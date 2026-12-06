@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-06",
+  "slug": "san-nicolas-de-bari",
+  "image": "img/2026-12-06-san-nicolas-de-bari.jpg",
+  "available": true,
+  "es": {
+    "name": "San Nicolás de Bari",
+    "title": "Obispo de Mira",
+    "liturgy": "II Domingo de Adviento",
+    "virtue": "Dar sin que se note",
+    "gesture": "Haz hoy un regalo o una ayuda en silencio, sin decir que fuiste tú.",
+    "prayer": "San Nicolás, pastor generoso, enséñanos a dar sin buscar que nos vean. Que este día, que empieza con el sol, sea ocasión de alegrar a alguien en silencio. Cuida a los niños, a los que viajan y a los que no tienen. Amén.",
+    "life": [
+      "Nicolás nació en Patara, en la antigua Licia (hoy Turquía), hacia finales del siglo III, en una familia cristiana acomodada. Heredó una fortuna y la fue repartiendo entre los pobres.",
+      "Fue elegido obispo de Mira. En la persecución de Diocleciano estuvo preso, y una vez libre participó en el Concilio de Nicea, el año 325, donde se proclamó la fe que hoy rezamos en el Credo.",
+      "Murió un 6 de diciembre, a mediados del siglo IV. En 1087 sus restos fueron llevados a Bari, en Italia, y por eso en Occidente lo llamamos San Nicolás de Bari."
+    ],
+    "facts": [
+      "Su historia más conocida: dejó en secreto el dinero para la dote de tres hermanas pobres. De ahí nace la tradición de los regalos que, con los siglos, se volvió Santa Claus.",
+      "Es patrono de los niños, de los marineros y de los viajeros.",
+      "Se le han dedicado más de dos mil iglesias en el mundo."
+    ],
+    "book": {
+      "title": "La Encarnación del Verbo",
+      "author": "San Atanasio de Alejandría",
+      "quote": "El Verbo se hizo hombre para que nosotros fuéramos divinizados.",
+      "cite": "Capítulo 54",
+      "note": "Atanasio fue el gran defensor de la fe del Concilio de Nicea, el mismo al que asistió San Nicolás. En este libro breve explica por qué Dios se hizo hombre: una lectura perfecta para el Adviento."
+    },
+    "sources": [
+      { "label": "Vatican News", "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html" },
+      { "label": "ACI Prensa", "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900" },
+      { "label": "Catholic.net", "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html" }
+    ]
+  },
+  "en": {
+    "name": "Saint Nicholas of Myra",
+    "title": "Bishop of Myra",
+    "liturgy": "Second Sunday of Advent",
+    "virtue": "Giving without being seen",
+    "gesture": "Today, give a gift or a helping hand quietly, without saying it was you.",
+    "prayer": "Saint Nicholas, generous shepherd, teach us to give without seeking to be seen. May this day, which begins with the sun, be a chance to bring joy to someone in silence. Watch over children, travelers and those in need. Amen.",
+    "life": [
+      "Nicholas was born in Patara, in ancient Lycia (today's Turkey), toward the end of the third century, to a well-off Christian family. He inherited a fortune and gave it away to the poor.",
+      "He was chosen bishop of Myra. He was imprisoned during the persecution of Diocletian and, once freed, took part in the Council of Nicaea in 325, where the faith we still pray in the Creed was proclaimed.",
+      "He died on a December 6 in the mid-fourth century. In 1087 his relics were taken to Bari, Italy, which is why the West also calls him Saint Nicholas of Bari."
+    ],
+    "facts": [
+      "His best-known story: he secretly left the dowry money for three poor sisters. That is the root of the gift-giving tradition that, over the centuries, became Santa Claus.",
+      "He is the patron saint of children, sailors and travelers.",
+      "More than two thousand churches around the world are dedicated to him."
+    ],
+    "book": {
+      "title": "On the Incarnation",
+      "author": "Saint Athanasius of Alexandria",
+      "quote": "He became man so that we might become God.",
+      "cite": "Chapter 54",
+      "note": "Athanasius was the great defender of the faith of the Council of Nicaea, the council Saint Nicholas attended. This short book explains why God became man: a fitting read for Advent."
+    },
+    "sources": [
+      { "label": "Vatican News", "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html" },
+      { "label": "ACI Prensa", "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900" },
+      { "label": "Catholic.net", "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html" }
+    ]
+  }
+}

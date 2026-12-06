@@ -1,0 +1,123 @@
+/* VOICE   devocional, sereno, luminoso; pocas palabras y mucho aire.
+   IDEA    una estampa que sale del horizonte: el dibujo del día sube como el sol sobre la línea del alba.
+   PICTURE el cielo de Bucaramanga cambia con la hora real (noche, alba, día, ocaso); el dibujo, enmarcado, cruza el horizonte.
+   COLOUR  papel de algodón, azul de Laudes para los títulos, oro litúrgico, rosa del alba solo en el cielo.
+   TYPE    Cinzel (letra romana de inscripción) solo para la marca; EB Garamond para todo lo demás.
+   LAYOUT  eje central en la portada, como una estampa; texto de lectura alineado a la izquierda, a 64 caracteres. */
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#fbf5ee, #121a2e);
+  --paper-2: light-dark(#f4eadc, #19223b);
+  --ink: light-dark(#2b2420, #efe6d8);
+  --quiet: light-dark(#6f6155, #b4ab9c);
+  --laudes: light-dark(#22305a, #d4dcf5);
+  --gold: light-dark(#94701f, #e2bf6b);
+  --sun: #e7b85a;
+  --line: light-dark(#e4d3ba, #2c3657);
+  --mat: light-dark(#fffaf2, #f6efe3);
+  --dw: min(78vw, 500px);
+  --serif: 'EB Garamond', Garamond, 'Times New Roman', serif;
+}
+:root[data-theme=light] { color-scheme: light } :root[data-theme=dark] { color-scheme: dark }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }
+* { box-sizing: border-box; min-width: 0 }
+html { scroll-padding-top: 24px }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--serif); overflow-x: clip; font-variant-numeric: oldstyle-nums }
+a { color: var(--laudes); text-decoration-color: var(--gold); text-underline-offset: 3px }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px }
+h1, h2 { color: var(--laudes); font-weight: 500; line-height: 1.08; text-wrap: balance; margin: 0 0 .4em }
+h2 { font-size: 26px }
+.band { padding: clamp(32px, 5vw, 72px) max(6vw, 18px) }
+.quiet { color: var(--quiet); font-size: 16px }
+
+/* Cabecera */
+.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 28px; padding: 18px max(6vw, 18px); border-bottom: 1px solid var(--line) }
+.mark { font: 500 26px/1 Cinzel, var(--serif); letter-spacing: .14em; color: var(--laudes); text-decoration: none; display: flex; align-items: baseline; gap: 14px }
+.mark span { font: italic 400 17px/1 var(--serif); letter-spacing: 0; color: var(--quiet) }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-inline-start: auto }
+.nav a, .langs a, .langs span { text-decoration: none; padding: 10px 0; display: inline-block }
+.nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--gold) }
+.langs { display: flex; gap: 12px; font-size: 16px }
+.langs a { color: var(--quiet) } .langs span { color: var(--laudes); font-weight: 600 }
+
+/* El cielo: sus colores los decide app.js según la hora real en Bucaramanga */
+.sky {
+  --s1: #2a3765; --s2: #8a6a98; --s3: #e8a497; --s4: #f3cf8f; --sky-ink: #fdf6ea;
+  background: linear-gradient(180deg, var(--s1) 0%, var(--s2) 34%, var(--s3) 64%, var(--s4) 88%, var(--paper) 100%);
+  text-align: center; padding: clamp(28px, 5vw, 56px) 18px 0; position: relative; border-bottom: 1.5px solid var(--gold);
+  transition: background 1.2s ease;
+}
+.sky[data-phase=night] { --s1: #0e1428; --s2: #1c2647; --s3: #39406a; --s4: #6b5f80; --sky-ink: #e9e3f2 }
+.sky[data-phase=day] { --s1: #f2d9a8; --s2: #f7e6c6; --s3: #faefdc; --s4: #fbf3e7; --sky-ink: #3a2f28 }
+.sky[data-phase=dusk] { --s1: #2f2c58; --s2: #8d5f7f; --s3: #d98a7c; --s4: #efbe85; --sky-ink: #fdf3e6 }
+.sky-text { color: var(--sky-ink); max-width: 52ch; margin: 0 auto }
+.dateline { margin: 0; font-size: 20px }
+.sunline { margin: .2em 0 0; font-style: italic; font-size: 17px; opacity: .9; min-height: 1.6em }
+.drawing {
+  margin: clamp(22px, 4vw, 40px) auto calc(var(--dw) * -.24); width: var(--dw); aspect-ratio: 1; background: var(--mat); padding: 14px;
+  box-shadow: 0 1px 0 rgba(120, 90, 40, .25), 0 18px 40px -18px rgba(60, 40, 20, .45); position: relative; z-index: 1;
+  animation: rise 1.8s cubic-bezier(.2, .7, .2, 1) both;
+}
+.drawing img, .drawing svg { display: block; width: 100%; height: 100%; object-fit: cover }
+@keyframes rise { from { transform: translateY(48px); opacity: 0 } to { transform: none; opacity: 1 } }
+
+/* El santo */
+.saint { text-align: center; padding-top: calc(var(--dw) * .24 + clamp(28px, 4vw, 48px)) }
+.saint-name { font-size: clamp(40px, 6.4vw, 64px); margin-bottom: .1em }
+.saint-role { margin: 0; font-style: italic; color: var(--quiet); font-size: 21px }
+.prayer { margin: 1.4em auto 1.6em; max-width: 30ch; font-size: clamp(21px, 2.6vw, 25px); line-height: 1.5; font-style: italic }
+.prayer p { margin: 0 }
+.prayer::before { content: ''; display: block; width: 44px; height: 1.5px; background: var(--gold); margin: 0 auto 1em }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 16px }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 22px; border-radius: 999px; font: 500 19px/1.2 var(--serif); text-decoration: none; transition: transform .15s ease, background .15s ease }
+.btn-sun { background: radial-gradient(circle at 50% 120%, #f6d58c, var(--sun) 70%); color: #2b2016; box-shadow: inset 0 0 0 1px rgba(120, 85, 20, .35) }
+.btn-sun:hover { transform: translateY(-1px) }
+.btn-line { color: var(--laudes); box-shadow: inset 0 0 0 1.5px var(--gold) }
+.btn-line:hover { background: var(--paper-2) }
+.price { color: var(--quiet); font-size: 16px; max-width: 46ch; margin: 1em auto 0 }
+
+/* Gesto y libro del día */
+.today { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 72px); max-width: 1100px; margin: 0 auto; border-top: 1px solid var(--line) }
+.today h2 { font-size: 19px; color: var(--gold); font-weight: 600; margin-bottom: .6em }
+.virtue { font-size: 28px; line-height: 1.2; color: var(--laudes); margin: 0 0 .4em }
+.book { border-inline-start: 1.5px solid var(--gold); padding-inline-start: clamp(20px, 3vw, 40px) }
+.book-quote { font-size: clamp(24px, 3vw, 30px); line-height: 1.3; font-style: italic; color: var(--laudes); margin: 0 0 .5em }
+.book-ref { margin: 0 0 .8em } .book-ref cite { font-style: italic }
+
+/* Ofertas */
+.offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; background: var(--paper-2) }
+.offer { display: block; padding: clamp(20px, 3vw, 36px); text-decoration: none; color: var(--ink); border-top: 1.5px solid var(--gold); transition: background .15s ease }
+.offer:hover { background: var(--paper) }
+.offer h2 { font-size: 28px }
+.offer p { margin: 0; max-width: 52ch }
+
+/* Páginas interiores */
+.page-head { padding-bottom: 0 }
+.page-head h1 { font-size: clamp(40px, 5.5vw, 56px) }
+.lead { font-size: 21px; max-width: 52ch; margin: 0 }
+.life, .prose { max-width: calc(64ch + 12vw); margin: 0 auto }
+.life h2 { margin-top: 1.2em }
+.life p, .prose p { max-width: 64ch }
+.facts { padding-inline-start: 1.1em; max-width: 62ch } .facts li { margin-bottom: .6em } .facts li::marker { color: var(--gold) }
+.sources { border-top: 1px solid var(--line); max-width: 1100px; margin: 0 auto }
+.sources h2 { font-size: 19px }
+.pager { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 2em }
+.calendar { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 28px 22px }
+.calendar a { text-decoration: none; color: var(--ink); display: grid; gap: 4px }
+.thumb { display: block; aspect-ratio: 1; background: var(--mat); padding: 8px; box-shadow: 0 10px 24px -16px rgba(60, 40, 20, .5) }
+.thumb img, .thumb svg { width: 100%; height: 100%; display: block; object-fit: cover }
+.cal-date { color: var(--quiet); font-size: 16px; margin-top: 8px } .cal-name { color: var(--laudes); font-size: 21px; line-height: 1.2 }
+.steps { max-width: 56ch; padding-inline-start: 1.4em; font-size: 20px } .steps li { margin-bottom: .7em; padding-inline-start: .3em } .steps li::marker { color: var(--gold); font-weight: 600 }
+
+/* Pie */
+.foot { text-align: center; padding: 56px 18px 64px; border-top: 1.5px solid var(--gold); background: var(--paper-2) }
+.foot p { margin: .3em auto; max-width: 60ch }
+.foot-mark { font: 500 22px/1 Cinzel, var(--serif); letter-spacing: .14em; color: var(--laudes) }
+
+@media (max-width: 760px) {
+  .today, .offers { grid-template-columns: minmax(0, 1fr) }
+  .book { border-inline-start: 0; border-top: 1.5px solid var(--gold); padding: 24px 0 0 }
+  .nav { margin-inline-start: 0; order: 3; width: 100% }
+  .top { gap: 4px 20px }
+  .langs { margin-inline-start: auto }
+}
