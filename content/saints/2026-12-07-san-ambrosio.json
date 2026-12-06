@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-07",
+  "slug": "san-ambrosio",
+  "image": "img/2026-12-07-san-ambrosio.jpg",
+  "available": true,
+  "es": {
+    "name": "San Ambrosio de Milán",
+    "title": "Obispo y doctor de la Iglesia",
+    "liturgy": "",
+    "virtue": "Acoger sin juzgar",
+    "gesture": "Llama o escríbele a alguien que anda lejos de la fe o con dudas. Sin sermón: solo escúchalo. Y esta noche, al prender las velitas, pide por esa persona.",
+    "prayer": "San Ambrosio, pastor de puertas abiertas, tú recibiste a Agustín cuando todavía andaba lejos. Enséñanos a escuchar sin juzgar al que busca a Dios a su manera. Que la luz de este amanecer prepare nuestro corazón para la Navidad. Amén.",
+    "life": [
+      "Ambrosio nació hacia el año 340 en Tréveris, en una familia romana noble. Estudió derecho y llegó a ser gobernador de la región de Milán.",
+      "En 374 murió el obispo de Milán y la ciudad estaba dividida. Ambrosio fue a la iglesia a calmar los ánimos y el pueblo lo pidió como obispo, aunque todavía no estaba bautizado. En pocos días recibió el bautismo y fue ordenado; según la tradición, un 7 de diciembre.",
+      "Repartió sus bienes entre los pobres, predicó con una palabra que conmovía, defendió la fe frente al arrianismo y compuso himnos que todavía se cantan. Murió en Milán el 4 de abril de 397."
+    ],
+    "facts": [
+      "Era gobernador y todavía catecúmeno cuando el pueblo lo pidió como obispo.",
+      "Bautizó a San Agustín en la Vigilia Pascual del año 387.",
+      "Es uno de los cuatro primeros doctores de la Iglesia de Occidente. La tradición dice que, de niño, un enjambre de abejas se posó en su boca: señal de su palabra dulce."
+    ],
+    "book": {
+      "title": "Confesiones",
+      "author": "San Agustín",
+      "quote": "Aquel hombre de Dios me recibió como un padre.",
+      "cite": "Libro V, 13",
+      "note": "Así recuerda Agustín su llegada a Milán: antes de convencerlo con argumentos, Ambrosio lo acogió. Las Confesiones cuentan esa conversión desde adentro."
+    },
+    "sources": [
+      {
+        "label": "ACI Prensa",
+        "url": "https://www.aciprensa.com/santo/329/san-ambrosio"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/ambrosio-14758"
+      },
+      {
+        "label": "Catholic.net",
+        "url": "https://www.es.catholic.net/imprimir.php?id=60357"
+      }
+    ]
+  },
+  "en": {
+    "name": "Saint Ambrose of Milan",
+    "title": "Bishop and Doctor of the Church",
+    "liturgy": "",
+    "virtue": "Welcoming without judging",
+    "gesture": "Call or write to someone who is far from the faith or full of doubts. No sermon: just listen. And tonight, pray for them.",
+    "prayer": "Saint Ambrose, shepherd with open doors, you welcomed Augustine while he was still far away. Teach us to listen without judging those who seek God in their own way. May the light of this sunrise prepare our hearts for Christmas. Amen.",
+    "life": [
+      "Ambrose was born around 340 in Trier, into a noble Roman family. He studied law and became governor of the region of Milan.",
+      "In 374 the bishop of Milan died and the city was divided. Ambrose went to the church to calm the crowd, and the people asked for him as their bishop, though he was not yet baptized. Within days he was baptized and ordained; by tradition, on December 7.",
+      "He gave his wealth to the poor, preached with words that moved hearts, defended the faith against Arianism and wrote hymns still sung today. He died in Milan on April 4, 397."
+    ],
+    "facts": [
+      "He was governor and still a catechumen when the people asked for him as bishop.",
+      "He baptized Saint Augustine at the Easter Vigil of 387.",
+      "He is one of the four original Doctors of the Western Church. Tradition says that as a baby a swarm of bees settled on his mouth: a sign of his sweet speech."
+    ],
+    "book": {
+      "title": "Confessions",
+      "author": "Saint Augustine",
+      "quote": "That man of God received me like a father.",
+      "cite": "Book V, 13",
+      "note": "This is how Augustine remembers arriving in Milan: before Ambrose persuaded him with arguments, he welcomed him. The Confessions tell that conversion from the inside."
+    },
+    "sources": [
+      {
+        "label": "ACI Prensa",
+        "url": "https://www.aciprensa.com/santo/329/san-ambrosio"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/ambrosio-14758"
+      },
+      {
+        "label": "Catholic.net",
+        "url": "https://www.es.catholic.net/imprimir.php?id=60357"
+      }
+    ]
+  }
+}

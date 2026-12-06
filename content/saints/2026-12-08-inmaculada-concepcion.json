@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-08",
+  "slug": "inmaculada-concepcion",
+  "image": "img/2026-12-08-inmaculada-concepcion.jpg",
+  "available": true,
+  "es": {
+    "name": "La Inmaculada Concepción",
+    "title": "Solemnidad de la Virgen María",
+    "liturgy": "Solemnidad",
+    "virtue": "Un corazón limpio que dice sí",
+    "gesture": "Enciende una vela por alguien y dile que rezaste por él.",
+    "prayer": "María, mujer vestida de sol, aurora que anuncia a Cristo: tú dijiste sí sin guardarte nada. Limpia nuestro corazón para que este día, que empieza con la luz, sea también un sí a Dios. Amén.",
+    "life": [
+      "La Iglesia celebra que María, por un don singular de Dios y en vista de los méritos de Cristo, fue preservada de toda mancha del pecado original desde el primer instante de su existencia.",
+      "Esta fe, vivida por los cristianos durante siglos, fue proclamada como dogma por el papa Pío IX el 8 de diciembre de 1854. Cuatro años después, en Lourdes, la Virgen se presentó a Santa Bernardita diciendo: «Yo soy la Inmaculada Concepción».",
+      "En Colombia la fiesta empieza la noche del 7 de diciembre con la Noche de las Velitas: familias enteras encienden velas y faroles en las puertas para recibir a María. El 8 es día festivo en todo el país."
+    ],
+    "facts": [
+      "Inmaculada no se refiere al nacimiento de Jesús, sino a la concepción de María en el vientre de su madre, Santa Ana.",
+      "El Apocalipsis la describe como «una mujer vestida de sol, con la luna bajo sus pies y una corona de doce estrellas» (Ap 12,1). De ahí su imagen tradicional.",
+      "Es patrona de España, de Estados Unidos y de muchas diócesis del mundo."
+    ],
+    "book": {
+      "title": "Ineffabilis Deus",
+      "author": "Pío IX",
+      "quote": "La beatísima Virgen María fue preservada inmune de toda mancha de culpa original.",
+      "cite": "Definición del dogma, 1854",
+      "note": "Es la bula con la que la Iglesia proclamó el dogma. Además de la definición, recorre cómo los Padres de la Iglesia hablaron de la pureza de María durante siglos."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/es/fiestas-liturgicas/inmaculada-concepcion-de-la-santisima-virgen-maria.html"
+      },
+      {
+        "label": "ACI Prensa",
+        "url": "https://www.aciprensa.com/recurso/2276/la-inmaculada-concepcion"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/inmaculada-concepcion-14906"
+      }
+    ]
+  },
+  "en": {
+    "name": "The Immaculate Conception",
+    "title": "Solemnity of the Virgin Mary",
+    "liturgy": "Solemnity",
+    "virtue": "A pure heart that says yes",
+    "gesture": "Light a candle for someone and tell them you prayed for them.",
+    "prayer": "Mary, woman clothed with the sun, dawn that announces Christ: you said yes and held nothing back. Cleanse our hearts so that this day, which begins with light, may also be a yes to God. Amen.",
+    "life": [
+      "The Church celebrates that Mary, by a unique gift of God and in view of the merits of Christ, was preserved from every stain of original sin from the first instant of her existence.",
+      "Christians lived this faith for centuries, and Pope Pius IX proclaimed it a dogma on December 8, 1854. Four years later, at Lourdes, the Virgin presented herself to Saint Bernadette saying: “I am the Immaculate Conception.”",
+      "In Colombia the feast begins on the night of December 7 with the Night of the Little Candles: whole families light candles and lanterns at their doors to welcome Mary. December 8 is a national holiday."
+    ],
+    "facts": [
+      "Immaculate does not refer to the birth of Jesus, but to Mary’s conception in the womb of her mother, Saint Anne.",
+      "Revelation describes her as “a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars” (Rev 12:1). That is the source of her traditional image.",
+      "She is the patroness of Spain, of the United States and of many dioceses around the world."
+    ],
+    "book": {
+      "title": "Ineffabilis Deus",
+      "author": "Pius IX",
+      "quote": "The most Blessed Virgin Mary was preserved free from all stain of original sin.",
+      "cite": "Definition of the dogma, 1854",
+      "note": "This is the bull in which the Church proclaimed the dogma. Beyond the definition, it traces how the Fathers of the Church spoke of Mary’s purity over the centuries."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/es/fiestas-liturgicas/inmaculada-concepcion-de-la-santisima-virgen-maria.html"
+      },
+      {
+        "label": "ACI Prensa",
+        "url": "https://www.aciprensa.com/recurso/2276/la-inmaculada-concepcion"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/inmaculada-concepcion-14906"
+      }
+    ]
+  }
+}
