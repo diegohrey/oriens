@@ -1,19 +1,34 @@
 {
   "site": "https://oriens.today",
   "artist": "Consuelo de los Ríos",
-  "whatsapp": "",
+  "whatsapp": "573228145293",
   "instagram": "",
   "facebook": "",
   "tiktok": "",
   "youtube": "",
   "whatsappChannel": "",
   "paypal": "",
-  "languages": ["es", "en"],
-  "plannedLanguages": ["la", "it", "pt", "fr", "de"],
+  "languages": [
+    "es",
+    "en"
+  ],
+  "plannedLanguages": [
+    "la",
+    "it",
+    "pt",
+    "fr",
+    "de"
+  ],
   "defaultLanguage": "es",
   "prices": {
-    "original": { "es": "30.000 COP", "en": "10 USD / EUR" },
-    "portrait": { "es": "desde 350.000 COP", "en": "from 100 USD / EUR" }
+    "original": {
+      "es": "30.000 COP",
+      "en": "10 USD / EUR"
+    },
+    "portrait": {
+      "es": "desde 350.000 COP",
+      "en": "from 100 USD / EUR"
+    }
   },
   "launchPrice": true
 }
