@@ -22,13 +22,16 @@
   "defaultLanguage": "es",
   "prices": {
     "original": {
-      "es": "30.000 COP",
-      "en": "10 USD / EUR"
+      "es": "350.000 COP",
+      "en": "100 USD"
+    },
+    "print": {
+      "es": "35.000 COP",
+      "en": "10 USD"
     },
     "portrait": {
-      "es": "desde 350.000 COP",
-      "en": "from 100 USD / EUR"
+      "es": "desde 900.000 COP",
+      "en": "from 250 USD"
     }
-  },
-  "launchPrice": true
+  }
 }

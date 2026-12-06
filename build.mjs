@@ -116,9 +116,10 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   <blockquote class="prayer" data-f="prayer"><p>${esc(c.prayer)}</p></blockquote>
   <div class="actions">
     ${buy}
+    ${s.available ? `<a class="btn btn-line" data-f="print" href="${wa(t.wa.print(c.name))}">${t.askPrint}</a>` : ''}
     ${ficha ? `<a class="btn btn-line" data-f="link" href="${link(P.saint(L, s))}">${t.readLife}</a>` : ''}
   </div>
-  <p class="price" data-f="price">${s.available ? esc(t.priceNote(price, cfg.launchPrice)) : esc(t.sold)}</p>
+  <p class="price" data-f="price">${s.available ? esc(t.priceNote(price, cfg.prices.print[L])) : esc(t.sold)}</p>
 </section>`;
 }
 function todayBlock(s, L) {
@@ -174,14 +175,14 @@ for (const L of cfg.languages) {
     const data = saints.map(s => ({
       date: s.date, sunrise: sunriseOf(s), available: s.available, url: link(P.saint(L, s)),
       img: hasImg(s) ? link(s.image) : null, dateLabel: dateLabel(s, L),
-      buy: s.available ? wa(t.wa.buy(s[L].name, dateLabel(s, L))) : wa(t.wa.print(s[L].name)),
+      buy: s.available ? wa(t.wa.buy(s[L].name, dateLabel(s, L))) : wa(t.wa.print(s[L].name)), print: wa(t.wa.print(s[L].name)),
       name: s[L].name, title: s[L].title, liturgy: s[L].liturgy || '', prayer: s[L].prayer,
       virtue: s[L].virtue, gesture: s[L].gesture, quote: s[L].book.quote,
       bookref: `${s[L].book.title}|${s[L].book.author}|${s[L].book.cite}`, booknote: s[L].book.note
     }));
     const body = `${saintHero(cur, L, link)}${todayBlock(cur, L)}${offers(L, link)}
 <script type="application/json" id="saints">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
-<script type="application/json" id="strings">${JSON.stringify({ buy: t.buy, askPrint: t.askPrint, sold: t.sold, price: t.priceNote(cfg.prices.original[L], cfg.launchPrice), sunBefore: t.sunBefore('{h}', '{at}'), sunAfter: t.sunAfter('{at}') })}</script>`;
+<script type="application/json" id="strings">${JSON.stringify({ buy: t.buy, askPrint: t.askPrint, sold: t.sold, price: t.priceNote(cfg.prices.original[L], cfg.prices.print[L]), sunBefore: t.sunBefore('{h}', '{at}'), sunAfter: t.sunAfter('{at}') })}</script>`;
     write(pagePath, layout({ L, pagePath, title: `Oriens · ${t.tagline}`, desc: t.siteDesc, body, alt: x => P.home(x) }));
   }
 

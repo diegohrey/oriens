@@ -33,6 +33,7 @@
     const link = document.querySelector('[data-f="link"]'); if (link) link.href = s.url;
     const buy = document.querySelector('[data-f="buy"]');
     if (buy) { buy.href = s.buy; buy.textContent = s.available ? strings.buy : strings.askPrint; }
+    const pr = document.querySelector('[data-f="print"]'); if (pr) { pr.href = s.print; pr.hidden = !s.available; }
     set('price', s.available ? strings.price : strings.sold);
     const fig = document.querySelector('[data-f="drawing"]');
     if (fig && s.img) {
