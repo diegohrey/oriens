@@ -21,10 +21,10 @@ export const T = {
     book: 'El libro del día', life: 'Su vida', facts: 'Para recordar', prayer: 'Oración',
     sources: 'Fuentes', prev: 'Día anterior', next: 'Día siguiente',
     calendarTitle: 'Santoral', calendarLead: 'Todos los santos que han salido con el sol, del más reciente al primero.',
-    portraitsTitle: 'Retratos como santo',
-    portraitsLead: 'Consuelo dibuja a una persona con los atributos de un santo: para un bautizo, una primera comunión, una confirmación o para recordar a alguien que ya partió.',
-    portraitsSteps: ['Nos escribes por WhatsApp para quién es y para qué ocasión.', 'Eliges el santo o la virtud que lo acompaña y nos envías fotos.', 'Consuelo hace un boceto y lo apruebas.', 'Recibes el original, firmado, en tu casa.'],
-    portraitsCta: 'Encargar un retrato',
+    portraitsTitle: 'Retrato de bendición',
+    portraitsLead: 'Consuelo dibuja a una persona que amas, acompañada del santo que la cuida: para un bautizo, una primera comunión, una confirmación, un matrimonio o para recordar a alguien que ya partió.',
+    portraitsSteps: ['Nos escribes por WhatsApp para quién es y para qué ocasión.', 'Eliges el santo o la bendición que la acompaña y nos envías fotos.', 'Consuelo hace un boceto y lo apruebas.', 'Recibes el original, firmado, en tu casa.'],
+    portraitsCta: 'Conversar sobre un retrato',
     novena: 'Novena de Aguinaldos ilustrada', novenaText: 'Del 16 al 24 de diciembre, una escena de Consuelo para cada noche de la novena, en PDF y en cuadernillo impreso.', novenaCta: 'Quiero que me avisen',
     aboutTitle: 'Quiénes somos',
     aboutText: [
@@ -35,7 +35,7 @@ export const T = {
     aboutDraft: 'Texto provisional: falta la historia de Consuelo en sus palabras.',
     follow: 'Síguenos', contact: 'Escríbenos por WhatsApp', comingLangs: 'Próximamente en latín, italiano, portugués, francés y alemán.',
     footer: 'Dibujado a mano en Bucaramanga, Colombia.',
-    wa: { obra: (n) => `Hola, Consuelo. Quisiera saber del dibujo de ${n}.`, portrait: 'Hola, quiero encargar un retrato como santo.', novena: 'Hola, avísenme cuando salga la Novena ilustrada.' },
+    wa: { obra: (n) => `Hola, Consuelo. Quisiera saber del dibujo de ${n}.`, portrait: 'Hola, Consuelo. Quisiera conversar sobre un retrato de bendición.', novena: 'Hola, avísenme cuando salga la Novena ilustrada.' },
     empty: 'Aún no hay santos publicados.', notFound: 'Esta página no existe.', backHome: 'Volver al santo de hoy'
   },
   en: {
@@ -58,10 +58,10 @@ export const T = {
     book: 'Book of the day', life: 'Life', facts: 'Worth remembering', prayer: 'Prayer',
     sources: 'Sources', prev: 'Previous day', next: 'Next day',
     calendarTitle: 'Saints', calendarLead: 'Every saint who has risen with the sun, newest first.',
-    portraitsTitle: 'Portraits as a saint',
-    portraitsLead: 'Consuelo draws a person with the attributes of a saint: for a baptism, a First Communion, a Confirmation, or to remember someone who has passed.',
-    portraitsSteps: ['Message us on WhatsApp: who it is for and the occasion.', 'Choose the saint or virtue to go with them and send photos.', 'Consuelo makes a sketch for your approval.', 'The signed original is shipped to your home.'],
-    portraitsCta: 'Commission a portrait',
+    portraitsTitle: 'Blessing portrait',
+    portraitsLead: 'Consuelo draws someone you love, accompanied by the saint who watches over them: for a baptism, a First Communion, a Confirmation, a wedding, or to remember someone who has passed.',
+    portraitsSteps: ['Message us on WhatsApp: who it is for and the occasion.', 'Choose the saint or blessing to go with them and send photos.', 'Consuelo makes a sketch for your approval.', 'The signed original is shipped to your home.'],
+    portraitsCta: 'Talk about a portrait',
     novena: 'Illustrated Christmas Novena', novenaText: 'From December 16 to 24, one of Consuelo’s scenes for each night of Colombia’s Novena de Aguinaldos, as a PDF and a printed booklet.', novenaCta: 'Let me know',
     aboutTitle: 'About Oriens',
     aboutText: [
@@ -72,7 +72,7 @@ export const T = {
     aboutDraft: 'Draft text: Consuelo’s story in her own words is still to come.',
     follow: 'Follow us', contact: 'Message us on WhatsApp', comingLangs: 'Coming soon in Latin, Italian, Portuguese, French and German.',
     footer: 'Hand-drawn in Bucaramanga, Colombia.',
-    wa: { obra: (n) => `Hello, Consuelo. I’d like to know about the drawing of ${n}.`, portrait: 'Hello, I’d like to commission a portrait as a saint.', novena: 'Hello, please let me know when the illustrated Novena is out.' },
+    wa: { obra: (n) => `Hello, Consuelo. I’d like to know about the drawing of ${n}.`, portrait: 'Hello, Consuelo. I’d like to talk about a blessing portrait.', novena: 'Hello, please let me know when the illustrated Novena is out.' },
     empty: 'No saints published yet.', notFound: 'This page does not exist.', backHome: 'Back to today’s saint'
   }
 };
