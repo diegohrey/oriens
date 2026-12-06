@@ -97,14 +97,12 @@ ${body}
 </html>`;
 }
 
-// Bloque principal de un santo: cielo, dibujo saliendo del horizonte, nombre, oración y compra.
+// Bloque principal de un santo: cielo, dibujo saliendo del horizonte, nombre y oración. Sin venta: la compañía va primero.
 function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
-  const c = s[L], t = T[L], price = cfg.prices.original[L];
-  const buy = s.available
-    ? `<a class="btn btn-sun" data-f="buy" href="${wa(t.wa.buy(c.name, dateLabel(s, L)))}">${t.buy}</a>`
-    : `<a class="btn btn-sun" data-f="buy" href="${wa(t.wa.print(c.name))}">${t.askPrint}</a>`;
+  const c = s[L], t = T[L];
   return `<section class="sky" data-sky data-date="${s.date}">
   <div class="sky-text">
+    ${ficha ? `<p class="vow">${esc(t.vow)}</p>` : ''}
     <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span><span data-f="liturgy">${c.liturgy ? `, ${esc(c.liturgy)}` : ''}</span></p>
     <p class="sunline" data-sunline data-at="${sunriseOf(s)}">${esc(t.sunOn(sunriseOf(s)))}</p>
   </div>
@@ -114,12 +112,17 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   <${headingTag} class="saint-name" data-f="name">${esc(c.name)}</${headingTag}>
   <p class="saint-role" data-f="title">${esc(c.title)}</p>
   <blockquote class="prayer" data-f="prayer"><p>${esc(c.prayer)}</p></blockquote>
-  <div class="actions">
-    ${buy}
-    ${s.available ? `<a class="btn btn-line" data-f="print" href="${wa(t.wa.print(c.name))}">${t.askPrint}</a>` : ''}
-    ${ficha ? `<a class="btn btn-line" data-f="link" href="${link(P.saint(L, s))}">${t.readLife}</a>` : ''}
-  </div>
-  <p class="price" data-f="price">${s.available ? esc(t.priceNote(price, cfg.prices.print[L])) : esc(t.sold)}</p>
+  <div class="voice" data-f="voice"${c.audio ? '' : ' hidden'}><audio controls preload="none" aria-label="${esc(t.listen)}" src="${c.audio ? link(c.audio) : ''}"></audio></div>
+  ${ficha ? `<div class="actions"><a class="btn btn-line" data-f="link" href="${link(P.saint(L, s))}">${t.readLife}</a></div>` : ''}
+</section>`;
+}
+// La obra: al final, en voz baja. Invita a conversar, no muestra precios.
+function obraBlock(s, L) {
+  const c = s[L], t = T[L];
+  return `<section class="obra band">
+  <h2>${t.obraTitle}</h2>
+  <p data-f="obra">${esc(s.available ? t.obraText(c.name) : t.obraSold(c.name))}</p>
+  <a class="obra-link" data-f="obralink" href="${wa(t.wa.obra(c.name))}">${t.obraCta}</a>
 </section>`;
 }
 function todayBlock(s, L) {
@@ -175,14 +178,15 @@ for (const L of cfg.languages) {
     const data = saints.map(s => ({
       date: s.date, sunrise: sunriseOf(s), available: s.available, url: link(P.saint(L, s)),
       img: hasImg(s) ? link(s.image) : null, dateLabel: dateLabel(s, L),
-      buy: s.available ? wa(t.wa.buy(s[L].name, dateLabel(s, L))) : wa(t.wa.print(s[L].name)), print: wa(t.wa.print(s[L].name)),
+      obra: s.available ? t.obraText(s[L].name) : t.obraSold(s[L].name), obralink: wa(t.wa.obra(s[L].name)),
+      audio: s[L].audio ? link(s[L].audio) : '',
       name: s[L].name, title: s[L].title, liturgy: s[L].liturgy || '', prayer: s[L].prayer,
       virtue: s[L].virtue, gesture: s[L].gesture, quote: s[L].book.quote,
       bookref: `${s[L].book.title}|${s[L].book.author}|${s[L].book.cite}`, booknote: s[L].book.note
     }));
-    const body = `${saintHero(cur, L, link)}${todayBlock(cur, L)}${offers(L, link)}
+    const body = `${saintHero(cur, L, link)}${todayBlock(cur, L)}${obraBlock(cur, L)}${offers(L, link)}
 <script type="application/json" id="saints">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
-<script type="application/json" id="strings">${JSON.stringify({ buy: t.buy, askPrint: t.askPrint, sold: t.sold, price: t.priceNote(cfg.prices.original[L], cfg.prices.print[L]), sunBefore: t.sunBefore('{h}', '{at}'), sunAfter: t.sunAfter('{at}') })}</script>`;
+<script type="application/json" id="strings">${JSON.stringify({ sunBefore: t.sunBefore('{h}', '{at}'), sunAfter: t.sunAfter('{at}') })}</script>`;
     write(pagePath, layout({ L, pagePath, title: `Oriens · ${t.tagline}`, desc: t.siteDesc, body, alt: x => P.home(x) }));
   }
 
@@ -198,6 +202,7 @@ for (const L of cfg.languages) {
   <ul class="facts">${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
 </article>
 ${todayBlock(s, L)}
+${obraBlock(s, L)}
 <section class="band sources">
   <h2>${t.sources}</h2>
   <p>${c.sources.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a>`).join(', ')}</p>

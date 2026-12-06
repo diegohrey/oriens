@@ -31,10 +31,10 @@
     const ref = document.querySelector('[data-f="bookref"]');
     if (ref) { ref.textContent = ''; const c = document.createElement('cite'); c.textContent = bt; ref.append(c, `, ${ba}. ${bc}.`); }
     const link = document.querySelector('[data-f="link"]'); if (link) link.href = s.url;
-    const buy = document.querySelector('[data-f="buy"]');
-    if (buy) { buy.href = s.buy; buy.textContent = s.available ? strings.buy : strings.askPrint; }
-    const pr = document.querySelector('[data-f="print"]'); if (pr) { pr.href = s.print; pr.hidden = !s.available; }
-    set('price', s.available ? strings.price : strings.sold);
+    set('obra', s.obra);
+    const ol = document.querySelector('[data-f="obralink"]'); if (ol) ol.href = s.obralink;
+    const v = document.querySelector('[data-f="voice"]');
+    if (v) { v.hidden = !s.audio; const au = v.querySelector('audio'); if (au) { if (s.audio) au.src = s.audio; else au.removeAttribute('src'); } }
     const fig = document.querySelector('[data-f="drawing"]');
     if (fig && s.img) {
       const img = document.createElement('img');
