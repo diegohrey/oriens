@@ -116,6 +116,19 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   ${ficha ? `<div class="actions"><a class="btn btn-line" data-f="link" href="${link(P.saint(L, s))}">${t.readLife}</a></div>` : ''}
 </section>`;
 }
+// Su nombre en las siete lenguas de Oriens.
+const NAME_ORDER = ['la', 'es', 'it', 'pt', 'fr', 'en', 'de'];
+function nameRows(s, L) {
+  return NAME_ORDER.filter(k => s.names?.[k]).map(k => [T[L].langLabels[k], s.names[k]]);
+}
+function nameBlock(s, L) {
+  const rows = nameRows(s, L);
+  return `<section class="names band"${rows.length ? '' : ' hidden'} data-f="namesblock">
+  <h2>${T[L].nameTitle}</h2>
+  <dl class="name-list" data-f="names">${rows.map(([l, n]) => `<div><dt>${esc(l)}</dt><dd>${esc(n)}</dd></div>`).join('')}</dl>
+  <p class="quiet" data-f="namenote">${esc(s[L].nameNote || '')}</p>
+</section>`;
+}
 // La obra: al final, en voz baja. Invita a conversar, no muestra precios.
 function obraBlock(s, L) {
   const c = s[L], t = T[L];
@@ -179,12 +192,12 @@ for (const L of cfg.languages) {
       date: s.date, sunrise: sunriseOf(s), available: s.available, url: link(P.saint(L, s)),
       img: hasImg(s) ? link(s.image) : null, dateLabel: dateLabel(s, L),
       obra: s.available ? t.obraText(s[L].name) : t.obraSold(s[L].name), obralink: wa(t.wa.obra(s[L].name)),
-      audio: s[L].audio ? link(s[L].audio) : '',
+      audio: s[L].audio ? link(s[L].audio) : '', names: nameRows(s, L), namenote: s[L].nameNote || '',
       name: s[L].name, title: s[L].title, liturgy: s[L].liturgy || '', prayer: s[L].prayer,
       virtue: s[L].virtue, gesture: s[L].gesture, quote: s[L].book.quote,
       bookref: `${s[L].book.title}|${s[L].book.author}|${s[L].book.cite}`, booknote: s[L].book.note
     }));
-    const body = `${saintHero(cur, L, link)}${todayBlock(cur, L)}${obraBlock(cur, L)}${offers(L, link)}
+    const body = `${saintHero(cur, L, link)}${todayBlock(cur, L)}${nameBlock(cur, L)}${obraBlock(cur, L)}${offers(L, link)}
 <script type="application/json" id="saints">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
 <script type="application/json" id="strings">${JSON.stringify({ sunBefore: t.sunBefore('{h}', '{at}'), sunAfter: t.sunAfter('{at}') })}</script>`;
     write(pagePath, layout({ L, pagePath, title: `Oriens · ${t.tagline}`, desc: t.siteDesc, body, alt: x => P.home(x) }));
@@ -202,6 +215,7 @@ for (const L of cfg.languages) {
   <ul class="facts">${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
 </article>
 ${todayBlock(s, L)}
+${nameBlock(s, L)}
 ${obraBlock(s, L)}
 <section class="band sources">
   <h2>${t.sources}</h2>

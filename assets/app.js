@@ -31,7 +31,10 @@
     const ref = document.querySelector('[data-f="bookref"]');
     if (ref) { ref.textContent = ''; const c = document.createElement('cite'); c.textContent = bt; ref.append(c, `, ${ba}. ${bc}.`); }
     const link = document.querySelector('[data-f="link"]'); if (link) link.href = s.url;
-    set('obra', s.obra);
+    set('obra', s.obra); set('namenote', s.namenote || '');
+    const nb = document.querySelector('[data-f="namesblock"]'), nl = document.querySelector('[data-f="names"]');
+    if (nb) nb.hidden = !(s.names && s.names.length);
+    if (nl && s.names) nl.replaceChildren(...s.names.map(([l, n]) => { const d = document.createElement('div'), t = document.createElement('dt'), v = document.createElement('dd'); t.textContent = l; v.textContent = n; d.append(t, v); return d; }));
     const ol = document.querySelector('[data-f="obralink"]'); if (ol) ol.href = s.obralink;
     const v = document.querySelector('[data-f="voice"]');
     if (v) { v.hidden = !s.audio; const au = v.querySelector('audio'); if (au) { if (s.audio) au.src = s.audio; else au.removeAttribute('src'); } }

@@ -28,10 +28,20 @@
       "note": "Atanasio fue el gran defensor de la fe del Concilio de Nicea, el mismo al que asistió San Nicolás. En este libro breve explica por qué Dios se hizo hombre: una lectura perfecta para el Adviento."
     },
     "sources": [
-      { "label": "Vatican News", "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html" },
-      { "label": "ACI Prensa", "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900" },
-      { "label": "Catholic.net", "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html" }
-    ]
+      {
+        "label": "Vatican News",
+        "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html"
+      },
+      {
+        "label": "ACI Prensa",
+        "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900"
+      },
+      {
+        "label": "Catholic.net",
+        "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html"
+      }
+    ],
+    "nameNote": "Del griego Nikólaos: «victoria del pueblo». En español tuvo también forma femenina, Nicolasa, hoy casi olvidada."
   },
   "en": {
     "name": "Saint Nicholas of Myra",
@@ -58,9 +68,28 @@
       "note": "Athanasius was the great defender of the faith of the Council of Nicaea, the council Saint Nicholas attended. This short book explains why God became man: a fitting read for Advent."
     },
     "sources": [
-      { "label": "Vatican News", "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html" },
-      { "label": "ACI Prensa", "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900" },
-      { "label": "Catholic.net", "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html" }
-    ]
+      {
+        "label": "Vatican News",
+        "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html"
+      },
+      {
+        "label": "ACI Prensa",
+        "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900"
+      },
+      {
+        "label": "Catholic.net",
+        "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html"
+      }
+    ],
+    "nameNote": "From the Greek Nikólaos, “victory of the people.” Spanish once had a feminine form too, Nicolasa, now almost forgotten."
+  },
+  "names": {
+    "la": "Nicolaus",
+    "es": "Nicolás · Nicolasa",
+    "it": "Nicola · Niccolò · Nicoletta",
+    "pt": "Nicolau",
+    "fr": "Nicolas · Nicole",
+    "en": "Nicholas",
+    "de": "Nikolaus"
   }
 }

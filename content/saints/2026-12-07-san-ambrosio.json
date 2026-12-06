@@ -40,7 +40,8 @@
         "label": "Catholic.net",
         "url": "https://www.es.catholic.net/imprimir.php?id=60357"
       }
-    ]
+    ],
+    "nameNote": "Del griego ambrósios: «inmortal». Los cristianos lo leyeron como promesa de la vida que no termina."
   },
   "en": {
     "name": "Saint Ambrose of Milan",
@@ -79,6 +80,16 @@
         "label": "Catholic.net",
         "url": "https://www.es.catholic.net/imprimir.php?id=60357"
       }
-    ]
+    ],
+    "nameNote": "From the Greek ambrósios, “immortal.” Christians read it as a promise of the life that does not end."
+  },
+  "names": {
+    "la": "Ambrosius",
+    "es": "Ambrosio · Ambrosia",
+    "it": "Ambrogio",
+    "pt": "Ambrósio",
+    "fr": "Ambroise",
+    "en": "Ambrose",
+    "de": "Ambrosius"
   }
 }

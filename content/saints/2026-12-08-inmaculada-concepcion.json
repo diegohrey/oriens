@@ -40,7 +40,8 @@
         "label": "EWTN",
         "url": "https://www.ewtn.com/es/catolicismo/santos/inmaculada-concepcion-14906"
       }
-    ]
+    ],
+    "nameNote": "Del latín immaculata: «sin mancha». De esta fiesta nacen nombres como Concepción, Concetta y Conceição, que muchas abuelas llevaron con orgullo."
   },
   "en": {
     "name": "The Immaculate Conception",
@@ -79,6 +80,16 @@
         "label": "EWTN",
         "url": "https://www.ewtn.com/es/catolicismo/santos/inmaculada-concepcion-14906"
       }
-    ]
+    ],
+    "nameNote": "From the Latin immaculata, “without stain.” This feast gave rise to names like Concepción, Concetta and Conceição, borne proudly by many grandmothers."
+  },
+  "names": {
+    "la": "Immaculata",
+    "es": "Inmaculada · Concepción · Concha",
+    "it": "Immacolata · Concetta",
+    "pt": "Imaculada · Conceição",
+    "fr": "Immaculée",
+    "en": "Immaculata",
+    "de": "Immaculata"
   }
 }

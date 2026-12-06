@@ -14,9 +14,10 @@ export const T = {
     vow: 'Cada amanecer, un santo y una oración para empezar el día juntos.',
     listen: 'Escuchar la oración',
     obraTitle: 'La obra',
-    obraText: (n) => `Consuelo dibujó a ${n} a mano, en una hoja de 30 × 30 cm, para la oración de este día. Si quieres que también te acompañe en casa, conversemos.`,
-    obraSold: (n) => `El original de ${n} ya está en otro hogar. Si quieres que te acompañe en el tuyo, Consuelo firma reproducciones de cada dibujo.`,
-    obraCta: 'Escribir a Consuelo',
+    obraText: (n) => `Este dibujo de ${n} lo hizo a mano Consuelo de los Ríos, en una hoja de 30 × 30 cm. El original, o una reproducción firmada, puede llegar a tu hogar.`,
+    obraSold: (n) => `El original de ${n} ya llegó a otro hogar. Una reproducción firmada por Consuelo de los Ríos puede llegar al tuyo.`,
+    obraCta: 'Preguntar por esta obra',
+    nameTitle: 'Su nombre', langLabels: { la: 'Latín', es: 'Español', it: 'Italiano', pt: 'Portugués', fr: 'Francés', en: 'Inglés', de: 'Alemán' },
     gesture: 'El gesto de hoy', virtue: 'Virtud del día',
     book: 'El libro del día', life: 'Su vida', facts: 'Para recordar', prayer: 'Oración',
     sources: 'Fuentes', prev: 'Día anterior', next: 'Día siguiente',
@@ -30,12 +31,12 @@ export const T = {
     aboutText: [
       'Oriens es el sol que nace. La palabra viene del Benedictus, el cántico que la Iglesia reza cada mañana: «nos visitará el sol que nace de lo alto» (Lucas 1,78).',
       'Cada día, a la hora en que sale el sol en Bucaramanga, Colombia, publicamos el santo del día dibujado a mano por Consuelo de los Ríos, con una oración, su vida y un libro de la tradición de la Iglesia para profundizar.',
-      'Oriens quiere ser compañía: una oración compartida cada mañana. Quien desee tener en casa alguno de los dibujos puede escribirnos; así se sostiene el proyecto.'
+      'Oriens quiere difundir la Palabra de Dios a través de la vida de los santos, y ser compañía: una oración compartida cada mañana.', 'También quiere devolverles la voz a sus nombres. Ambrosio, Nicolasa, Concepción, Immacolata, Conceição: nombres hermosos de nuestras lenguas romances que se han ido olvidando. Cada día mostramos el nombre del santo en latín, español, italiano, portugués, francés, inglés y alemán.', 'Quien desee tener en casa alguno de los dibujos puede escribirnos; así se sostiene el proyecto.'
     ],
     aboutDraft: 'Texto provisional: falta la historia de Consuelo en sus palabras.',
     follow: 'Síguenos', contact: 'Escríbenos por WhatsApp', comingLangs: 'Próximamente en latín, italiano, portugués, francés y alemán.',
     footer: 'Dibujado a mano en Bucaramanga, Colombia.',
-    wa: { obra: (n) => `Hola, Consuelo. Quisiera saber del dibujo de ${n}.`, portrait: 'Hola, Consuelo. Quisiera conversar sobre un retrato de bendición.', novena: 'Hola, avísenme cuando salga la Novena ilustrada.' },
+    wa: { obra: (n) => `Hola. Quisiera saber del dibujo de ${n}.`, portrait: 'Hola. Quisiera conversar sobre un retrato de bendición.', novena: 'Hola, avísenme cuando salga la Novena ilustrada.' },
     empty: 'Aún no hay santos publicados.', notFound: 'Esta página no existe.', backHome: 'Volver al santo de hoy'
   },
   en: {
@@ -51,9 +52,10 @@ export const T = {
     vow: 'Every sunrise, a saint and a prayer to begin the day together.',
     listen: 'Listen to the prayer',
     obraTitle: 'The drawing',
-    obraText: (n) => `Consuelo drew ${n} by hand, on a 12 × 12 in sheet, for today’s prayer. If you would like it to keep you company at home too, let’s talk.`,
-    obraSold: (n) => `The original of ${n} is already in another home. If you would like it in yours, Consuelo signs reproductions of every drawing.`,
-    obraCta: 'Write to Consuelo',
+    obraText: (n) => `This drawing of ${n} was made by hand by Consuelo de los Ríos, on a 12 × 12 in sheet. The original, or a signed reproduction, can come to your home.`,
+    obraSold: (n) => `The original of ${n} has already gone to another home. A reproduction signed by Consuelo de los Ríos can come to yours.`,
+    obraCta: 'Ask about this drawing',
+    nameTitle: 'The name', langLabels: { la: 'Latin', es: 'Spanish', it: 'Italian', pt: 'Portuguese', fr: 'French', en: 'English', de: 'German' },
     gesture: 'Today’s gesture', virtue: 'Virtue of the day',
     book: 'Book of the day', life: 'Life', facts: 'Worth remembering', prayer: 'Prayer',
     sources: 'Sources', prev: 'Previous day', next: 'Next day',
@@ -67,12 +69,12 @@ export const T = {
     aboutText: [
       'Oriens is the rising sun. The word comes from the Benedictus, the canticle the Church prays every morning: “the dawn from on high shall break upon us” (Luke 1:78).',
       'Every day, at the hour the sun rises in Bucaramanga, Colombia, we publish the saint of the day hand-drawn by Consuelo de los Ríos, with a prayer, a life and a book from the Church’s tradition.',
-      'Oriens wants to be company: a prayer shared every morning. If you would like one of the drawings in your home, write to us; that is how the project is sustained.'
+      'Oriens seeks to spread the Word of God through the lives of the saints, and to be company: a prayer shared every morning.', 'It also wants to give their names a voice again. Ambrose, Nicolasa, Concepción, Immacolata, Conceição: beautiful names from the Romance languages that have been fading away. Each day we show the saint’s name in Latin, Spanish, Italian, Portuguese, French, English and German.', 'If you would like one of the drawings in your home, write to us; that is how the project is sustained.'
     ],
     aboutDraft: 'Draft text: Consuelo’s story in her own words is still to come.',
     follow: 'Follow us', contact: 'Message us on WhatsApp', comingLangs: 'Coming soon in Latin, Italian, Portuguese, French and German.',
     footer: 'Hand-drawn in Bucaramanga, Colombia.',
-    wa: { obra: (n) => `Hello, Consuelo. I’d like to know about the drawing of ${n}.`, portrait: 'Hello, Consuelo. I’d like to talk about a blessing portrait.', novena: 'Hello, please let me know when the illustrated Novena is out.' },
+    wa: { obra: (n) => `Hello. I’d like to know about the drawing of ${n}.`, portrait: 'Hello. I’d like to talk about a blessing portrait.', novena: 'Hello, please let me know when the illustrated Novena is out.' },
     empty: 'No saints published yet.', notFound: 'This page does not exist.', backHome: 'Back to today’s saint'
   }
 };
