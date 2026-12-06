@@ -29,23 +29,18 @@ node build.mjs            # producción → dist/
 node build.mjs --preview  # para abrir dist/es/index.html directo en el navegador
 ```
 
-## Montarlo en oriens.today con Cloudflare Pages (gratis)
+## Montarlo en oriens.today con Cloudflare Workers (gratis)
 
-**Opción rápida (hoy):** subida directa.
-1. Crear cuenta en dash.cloudflare.com → Workers & Pages → Create → Pages → *Upload assets*.
-2. Nombre del proyecto: `oriens`. Arrastrar la carpeta `dist/`. Queda en `oriens.pages.dev`.
+El repositorio ya trae `wrangler.jsonc`, que publica la carpeta `dist/` como Worker de archivos estáticos.
 
-**Opción automática (recomendada desde enero):** GitHub.
-1. Crear el repositorio `oriens` en GitHub y subir esta carpeta (sin `dist/`).
-2. Cloudflare Pages → Create → *Connect to Git* → elegir el repo.
-   Build command: `node build.mjs` · Output directory: `dist`.
-3. Cada vez que se sube un santo nuevo al repo, el sitio se publica solo.
+1. dash.cloudflare.com → Workers & Pages → Create → Import a repository → `diegohrey/oriens`.
+2. Build command: `node build.mjs` · Deploy command: `npx wrangler deploy` (el que viene por defecto).
+3. Queda en `oriens.<tu-subdominio>.workers.dev`. Cada push a `main` vuelve a publicar.
 
-**Conectar el dominio de GoDaddy:**
-1. En Cloudflare: *Add a site* → `oriens.today` → plan Free. Cloudflare muestra dos *nameservers*.
-2. En GoDaddy: Mis dominios → oriens.today → DNS → Nameservers → *Cambiar* → "Usaré mis propios nameservers" → pegar los dos de Cloudflare.
-3. Esperar la activación (de minutos a 24 h).
-4. En el proyecto de Pages → *Custom domains* → agregar `oriens.today` y `www.oriens.today`.
+**Dominio de GoDaddy:**
+1. En Cloudflare: Add a domain → `oriens.today` → plan Free. Cloudflare muestra dos *nameservers*.
+2. En GoDaddy: Mis dominios → oriens.today → DNS → Nameservers → Cambiar → "Usaré mis propios nameservers" → pegar los dos de Cloudflare.
+3. Cuando la zona quede activa: en el Worker `oriens` → Settings → Domains & Routes → Add → Custom domain → `oriens.today` (y otro para `www.oriens.today`).
 
 ## Antes de lanzar
 
