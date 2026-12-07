@@ -719,17 +719,17 @@
       },
       "listen": [
         {
-          "by": "Sevilla",
+          "by": "Francisco Correa de Arauxo",
           "kind": {
-            "es": "en la misa de la fiesta",
-            "en": "at the feast-day Mass",
-            "it": "nella Messa della festa",
-            "pt": "na missa da festa",
-            "fr": "à la messe de la fête",
-            "de": "in der Festmesse",
-            "la": "in Missa festi"
+            "es": "tiento con glosas",
+            "en": "tiento with variations",
+            "it": "tiento con variazioni",
+            "pt": "tento com glosas",
+            "fr": "tiento avec variations",
+            "de": "Tiento mit Variationen",
+            "la": "variationes"
           },
-          "url": "https://www.youtube.com/watch?v=QnhuqzvmCxA"
+          "url": "https://www.youtube.com/watch?v=gIlvwNy5Lug"
         },
         {
           "by": "Via Artis Konsort · Bandcamp",
@@ -778,7 +778,7 @@
             "de": "Chor",
             "la": "chorus"
           },
-          "url": "https://www.youtube.com/watch?v=CQJpul5OIbA"
+          "url": "https://www.youtube.com/watch?v=IaOGWOibsCE"
         }
       ]
     },
@@ -830,7 +830,7 @@
       },
       "listen": [
         {
-          "by": "Vox Reflexa",
+          "by": "Vox Reflexa · YouTube",
           "kind": {
             "es": "voces femeninas",
             "en": "women’s voices",
@@ -840,7 +840,8 @@
             "de": "Frauenstimmen",
             "la": "voces feminarum"
           },
-          "url": "https://www.youtube.com/watch?v=coJ9SyY1zO8"
+          "url": "https://www.youtube.com/watch?v=coJ9SyY1zO8",
+          "embed": false
         }
       ]
     }
