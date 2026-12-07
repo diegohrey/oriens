@@ -77,3 +77,14 @@
   tick();
   setInterval(tick, 30000);
 }
+
+// Mundo católico: al pasar por un santo de la lista, su camino se ilumina en el mapa.
+(function () {
+  const maps = document.querySelector('[data-f=map]'); if (!maps) return;
+  const set = slug => { if (slug) maps.dataset.active = slug; else delete maps.dataset.active;
+    document.querySelectorAll('.route, .legend > li').forEach(el => el.classList.toggle('on', el.dataset.saint === slug)); };
+  document.querySelectorAll('.legend > li').forEach(li => {
+    li.addEventListener('mouseenter', () => set(li.dataset.saint)); li.addEventListener('mouseleave', () => set(null));
+    li.addEventListener('focusin', () => set(li.dataset.saint)); li.addEventListener('focusout', () => set(null));
+  });
+})();

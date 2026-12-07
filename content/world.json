@@ -1,0 +1,90 @@
+{
+  "_fuente": "Agenzia Fides, Catholic Church Statistics 2026 (Annuarium Statisticum Ecclesiae 2024). Población y católicos al 30-06-2024; clero al 31-12-2024. Actualizar cada octubre, con el dossier del Domund.",
+  "asOf": "2024",
+  "continents": {
+    "america": {
+      "population": 1060484000,
+      "catholics": 678869000,
+      "bishops": 2041,
+      "priests": 118544,
+      "deacons": 34746,
+      "brothers": 12484,
+      "sisters": 132783,
+      "seminarians": 27149,
+      "catechists": 1581475,
+      "perPriest": 5727
+    },
+    "africa": {
+      "population": 1451890000,
+      "catholics": 288312000,
+      "bishops": 790,
+      "priests": 56786,
+      "deacons": 519,
+      "brothers": 9368,
+      "sisters": 87184,
+      "seminarians": 35710,
+      "catechists": 466852,
+      "perPriest": 5077
+    },
+    "europe": {
+      "population": 723957000,
+      "catholics": 287240000,
+      "bishops": 1693,
+      "priests": 152608,
+      "deacons": 15914,
+      "brothers": 12831,
+      "sisters": 179367,
+      "seminarians": 12099,
+      "catechists": 441985,
+      "perPriest": 1882
+    },
+    "asia": {
+      "population": 4714572000,
+      "catholics": 156166000,
+      "bishops": 869,
+      "priests": 75121,
+      "deacons": 340,
+      "brothers": 12962,
+      "sisters": 175294,
+      "seminarians": 27703,
+      "catechists": 386149,
+      "perPriest": 2079
+    },
+    "oceania": {
+      "population": 44670000,
+      "catholics": 11557000,
+      "bishops": 132,
+      "priests": 4362,
+      "deacons": 583,
+      "brothers": 866,
+      "sisters": 5503,
+      "seminarians": 943,
+      "catechists": 12875,
+      "perPriest": 2649
+    }
+  },
+  "total": {
+    "population": 7995573000,
+    "catholics": 1422144000,
+    "bishops": 5525,
+    "priests": 407421,
+    "deacons": 52102,
+    "brothers": 48511,
+    "sisters": 580131,
+    "seminarians": 103604,
+    "catechists": 2889336,
+    "perPriest": 3491
+  },
+  "sources": [
+    {
+      "label": "Agenzia Fides, Las estadísticas de la Iglesia católica 2026",
+      "labelEn": "Agenzia Fides, Catholic Church Statistics 2026",
+      "url": "https://www.fides.org/en/attachments/view/file/Catholic_Church_Statistics_2026-ENG.pdf"
+    },
+    {
+      "label": "Vatican News, Anuario Pontificio 2025 y Anuario estadístico 2023",
+      "labelEn": "Vatican News, Pontifical Yearbook 2025 and Statistical Yearbook 2023",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2025-03/pontifical-yearbook-2025-priests-religious-statistics.html"
+    }
+  ]
+}

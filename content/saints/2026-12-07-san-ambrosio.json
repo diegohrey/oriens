@@ -91,5 +91,47 @@
     "fr": "Ambroise",
     "en": "Ambrose",
     "de": "Ambrosius"
-  }
+  },
+  "places": [
+    {
+      "lat": 49.75,
+      "lon": 6.637,
+      "year": "c. 340",
+      "es": {
+        "place": "Tréveris",
+        "note": "Nace en una familia romana noble."
+      },
+      "en": {
+        "place": "Trier",
+        "note": "Born to a noble Roman family."
+      }
+    },
+    {
+      "lat": 41.902,
+      "lon": 12.496,
+      "year": "s. IV",
+      "yearEn": "4th c.",
+      "es": {
+        "place": "Roma",
+        "note": "Estudia derecho y retórica."
+      },
+      "en": {
+        "place": "Rome",
+        "note": "Studies law and rhetoric."
+      }
+    },
+    {
+      "lat": 45.464,
+      "lon": 9.19,
+      "year": "374",
+      "es": {
+        "place": "Milán",
+        "note": "El pueblo lo pide como obispo; allí bautiza a Agustín en 387 y muere en 397."
+      },
+      "en": {
+        "place": "Milan",
+        "note": "The people ask for him as bishop; he baptizes Augustine there in 387 and dies in 397."
+      }
+    }
+  ]
 }

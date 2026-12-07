@@ -137,3 +137,48 @@ h2 { font-size: 26px }
 .name-list dt { font-size: 14px; color: var(--quiet); letter-spacing: .04em }
 .name-list dd { margin: .15em 0 0; font-size: clamp(20px, 2.2vw, 24px); color: var(--laudes); font-style: italic }
 .names .quiet { max-width: 52ch; margin: 0 auto }
+
+/* Mundo católico: el mapa es una carta nocturna; los caminos de los santos amanecen en oro. */
+.map-band .lead, .stats > p { max-width: 64ch }
+.maps { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); margin-top: 28px }
+@media (min-width: 980px) { .maps { grid-template-columns: 1.7fr 1fr; align-items: start } }
+.chart { margin: 0; background: #16213f; border: 1px solid var(--gold); padding: 6px; border-radius: 2px }
+.chart svg { display: block; width: 100%; height: auto }
+.chart figcaption { color: #d9cfbd; font-style: italic; font-size: 15px; padding: 6px 6px 2px }
+.chart .sea { fill: #1b2850 }
+.chart .grat { fill: none; stroke: #2f3d6c; stroke-width: .6; vector-effect: non-scaling-stroke }
+.chart .land { fill: #34457a; stroke: #46598f; stroke-width: .5; vector-effect: non-scaling-stroke }
+.chart .detail-frame { fill: none; stroke: #e7b85a; stroke-width: 1; stroke-dasharray: 3 3; opacity: .6; vector-effect: non-scaling-stroke }
+.route path { fill: none; stroke: var(--sun); stroke-linecap: round;
+  stroke-dasharray: 1; animation: trace 2.4s cubic-bezier(.4, .1, .2, 1) both; animation-delay: calc(.5s + var(--i) * .5s); filter: drop-shadow(0 0 2px rgba(231, 184, 90, .7)) }
+.route circle { fill: #fdf3dc; stroke: var(--sun); stroke-width: 1; vector-effect: non-scaling-stroke }
+.place-labels text { fill: #f3e7cf; font-family: var(--serif); font-style: italic; text-anchor: middle; paint-order: stroke; stroke: #1b2850; stroke-width: 3; vector-effect: non-scaling-stroke }
+@keyframes trace { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+.maps[data-active] .route { opacity: .25; transition: opacity .3s }
+.maps[data-active] .route.on { opacity: 1 }
+.legend { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 22px 40px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) }
+.legend > li > a { font-size: 21px; color: var(--laudes) }
+.legend ol { margin: 6px 0 0; padding-inline-start: 1.3em; color: var(--ink); font-size: 16.5px }
+.legend ol li::marker { color: var(--gold) }
+.legend .place { font-style: italic }
+.legend > li.on > a { text-decoration-thickness: 2px }
+
+.stats h2 { margin-top: 2em }
+.share { display: grid; gap: 18px 36px; align-items: center; grid-template-columns: minmax(0, 1fr) }
+@media (min-width: 760px) { .share { grid-template-columns: minmax(260px, 420px) 1fr } }
+.share h2 { margin-top: 0; font-size: clamp(30px, 4vw, 44px); font-style: italic }
+.share svg circle { fill: var(--line) } .share svg .on { fill: var(--gold) } .share svg .part { fill: url(#part) }
+.bars, .where { list-style: none; padding: 0; margin: 18px 0 0 }
+.bars li { display: grid; grid-template-columns: 7.5em 1fr; gap: 4px 16px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line) }
+.bars .c-num { grid-column: 2; font-size: 16px; color: var(--quiet) }
+.bars .c-num strong { color: var(--ink); font-size: 19px; font-weight: 600; margin-inline-end: 8px }
+.bar { display: block; height: 12px; width: var(--w); background: var(--paper-2); outline: 1px solid var(--line); outline-offset: -1px; min-width: 6px }
+.bar span { display: block; height: 100%; width: var(--w); background: var(--gold) }
+.where { display: flex; flex-wrap: wrap; gap: 12px 34px }
+.where strong { display: block; font-size: 46px; line-height: 1; color: var(--laudes); font-weight: 500 }
+.table-wrap { overflow-x: auto; margin-top: 14px }
+.serve { border-collapse: collapse; font-size: 16px; font-variant-numeric: lining-nums tabular-nums; min-width: 760px }
+.serve th, .serve td { padding: 8px 12px; text-align: end; border-bottom: 1px solid var(--line) }
+.serve thead th { font-weight: 500; color: var(--quiet); vertical-align: bottom; font-size: 15px }
+.serve tbody th, .serve tfoot th { text-align: start; font-weight: 500 }
+.serve tfoot { font-weight: 600 } .serve tfoot th, .serve tfoot td { border-top: 1.5px solid var(--gold); border-bottom: 0 }

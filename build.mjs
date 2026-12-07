@@ -11,6 +11,8 @@ const OUT = path.join(ROOT, 'dist');
 const PREVIEW = process.argv.includes('--preview');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
 const Sun = globalThis.OriensSun;
+const GEO = JSON.parse(fs.readFileSync(path.join(ROOT, 'geo/world.json'), 'utf8'));
+const WORLD = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/world.json'), 'utf8'));
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ymd = s => s.split('-').map(Number);
@@ -28,7 +30,8 @@ const sunriseOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunri
 // Rutas: cada página conoce su profundidad para armar enlaces relativos (funciona en cualquier host).
 const P = {
   home: L => `${L}/`, saint: (L, s) => `${L}/santos/${s.slug}/`, calendar: L => `${L}/santoral/`,
-  portraits: L => `${L}/retratos/`, about: L => `${L}/sobre/`
+  portraits: L => `${L}/retratos/`, about: L => `${L}/sobre/`,
+  world: L => (L === 'es' ? 'es/mundo/' : `${L}/world/`)
 };
 function linker(fromPath) {
   const depth = fromPath.split('/').filter(Boolean).length;
@@ -79,7 +82,7 @@ function layout({ L, pagePath, title, desc, body, alt }) {
 <body>
 <header class="top">
   <a class="mark" href="${link(P.home(L))}">Oriens<span>${esc(t.tagline)}</span></a>
-  <nav class="nav" aria-label="${t.nav.today}">${navItem('calendar', P.calendar(L))}${navItem('portraits', P.portraits(L))}${navItem('about', P.about(L))}</nav>
+  <nav class="nav" aria-label="${t.nav.today}">${navItem('calendar', P.calendar(L))}${navItem('world', P.world(L))}${navItem('portraits', P.portraits(L))}${navItem('about', P.about(L))}</nav>
   <div class="langs" aria-label="Idioma / Language">${langs}</div>
 </header>
 <main id="main">
@@ -162,6 +165,104 @@ function offers(L, link) {
 </section>`;
 }
 
+
+// ——— Mundo católico ———
+// Proyección Natural Earth (la misma fórmula de d3-geo con la escala de geo/world.json), para ubicar los lugares al compilar.
+function project([lon, lat]) {
+  const l = lon * Math.PI / 180, f = lat * Math.PI / 180, f2 = f * f, f4 = f2 * f2;
+  const x = l * (0.8707 - 0.131979 * f2 + f4 * (-0.013791 + f4 * (0.003971 * f2 - 0.001529 * f4)));
+  const y = f * (1.007226 + f2 * (0.015085 + f4 * (-0.044475 + 0.028874 * f2 - 0.005916 * f4)));
+  return [GEO.translate[0] + GEO.scale * x, GEO.translate[1] - GEO.scale * y];
+}
+// Camino por el círculo máximo entre dos lugares: así se ven las rutas reales sobre la esfera.
+function arc(a, b, n = 24) {
+  const r = Math.PI / 180, v = ([lon, lat]) => [Math.cos(lat * r) * Math.cos(lon * r), Math.cos(lat * r) * Math.sin(lon * r), Math.sin(lat * r)];
+  const A = v(a), B = v(b), d = Math.acos(Math.min(1, A[0] * B[0] + A[1] * B[1] + A[2] * B[2]));
+  if (d < 1e-6) return [a, b];
+  return Array.from({ length: n + 1 }, (_, i) => {
+    const t = i / n, ka = Math.sin((1 - t) * d) / Math.sin(d), kb = Math.sin(t * d) / Math.sin(d);
+    const x = ka * A[0] + kb * B[0], y = ka * A[1] + kb * B[1], z = ka * A[2] + kb * B[2];
+    return [Math.atan2(y, x) / r, Math.atan2(z, Math.hypot(x, y)) / r];
+  });
+}
+const pt = p => project([p.lon, p.lat]).map(n => n.toFixed(1));
+function routeD(places) {
+  const pts = places.slice(1).flatMap((p, i) => arc([places[i].lon, places[i].lat], [p.lon, p.lat]).slice(i ? 1 : 0));
+  return pts.length ? 'M' + pts.map(q => project(q).map(n => n.toFixed(1)).join(',')).join('L') : '';
+}
+// Recuadro de detalle (Mediterráneo y Asia Menor), en las mismas coordenadas del mapa grande.
+const DETAIL = (() => {
+  const c = [[-6, 33], [38, 33], [-6, 51.5], [38, 51.5], [16, 51.5], [16, 33]].map(project);
+  const x0 = Math.min(...c.map(p => p[0])), x1 = Math.max(...c.map(p => p[0])), y0 = Math.min(...c.map(p => p[1])), y1 = Math.max(...c.map(p => p[1]));
+  return { x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
+})();
+const inDetail = p => { const [x, y] = project([p.lon, p.lat]); return x >= DETAIL.x && x <= DETAIL.x + DETAIL.w && y >= DETAIL.y && y <= DETAIL.y + DETAIL.h; };
+
+function saintsMap(L, link) {
+  const t = T[L].world, withPlaces = saints.filter(s => s.places?.length);
+  const routes = (k, labels) => withPlaces.map((s, i) => {
+    const dots = s.places.map(p => { const [x, y] = pt(p); return `<circle cx="${x}" cy="${y}" r="${(3.2 / k).toFixed(2)}"><title>${esc(p[L].place)}, ${esc(L === 'en' && p.yearEn ? p.yearEn : p.year)}</title></circle>`; }).join('');
+    return `<g class="route" data-saint="${s.slug}" style="--i:${i}"><path d="${routeD(s.places)}" pathLength="1" stroke-width="${(2 / k).toFixed(2)}"/>${dots}</g>`;
+  }).join('') + (labels ? `<g class="place-labels">${[...new Map(withPlaces.flatMap(s => s.places).filter(inDetail).map(p => [p[L].place, p])).values()]
+    .map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y + (p.label === 'below' ? 15 : -7) / k).toFixed(1)}" font-size="${(13 / k).toFixed(2)}">${esc(p[L].place)}</text>`; }).join('')}</g>` : '');
+  const k = 430 / DETAIL.w; // la vista de detalle se ve a unos 430 px de ancho
+  const vb = [DETAIL.x, DETAIL.y, DETAIL.w, DETAIL.h].map(n => n.toFixed(1)).join(' ');
+  const legend = withPlaces.map(s => `<li data-saint="${s.slug}"><a href="${link(P.saint(L, s))}">${esc(s[L].name)}</a>
+    <ol>${s.places.map(p => `<li><span class="place">${esc(p[L].place)}</span>, ${esc((L === 'en' && p.yearEn ? p.yearEn : p.year).replace(/\.$/, ''))}. ${esc(p[L].note)}</li>`).join('')}</ol></li>`).join('');
+  return `<section class="band map-band">
+  <h2>${t.mapTitle}</h2><p class="lead">${esc(t.mapLead)}</p>
+  <div class="maps" data-f="map">
+    <figure class="chart world"><svg viewBox="0 0 ${GEO.w} ${GEO.h}" role="img" aria-label="${esc(t.mapLabel)}">
+      <defs><path id="land" d="${GEO.land}"/></defs>
+      <path class="sea" d="${GEO.sphere}"/><path class="grat" d="${GEO.graticule}"/><use href="#land" class="land"/>
+      <rect class="detail-frame" x="${DETAIL.x.toFixed(1)}" y="${DETAIL.y.toFixed(1)}" width="${DETAIL.w.toFixed(1)}" height="${DETAIL.h.toFixed(1)}"/>
+      ${routes(0.75, false)}</svg></figure>
+    <figure class="chart detail"><svg viewBox="${vb}" role="img" aria-label="${esc(t.detail)}">
+      <rect class="sea" x="${DETAIL.x}" y="${DETAIL.y}" width="${DETAIL.w}" height="${DETAIL.h}"/><path class="grat" d="${GEO.graticule}"/><use href="#land" class="land"/>
+      ${routes(k, true)}</svg><figcaption>${esc(t.detail)}</figcaption></figure>
+  </div>
+  <ol class="legend">${legend}</ol>
+</section>`;
+}
+
+function worldPage(L, link) {
+  const t = T[L].world, nf = new Intl.NumberFormat(T[L].locale), W = WORLD, tot = W.total;
+  const mill = n => new Intl.NumberFormat(T[L].locale, { maximumFractionDigits: 1, minimumFractionDigits: 1 }).format(n / 1e6);
+  const pct = (a, b, d = 1) => new Intl.NumberFormat(T[L].locale, { style: 'percent', maximumFractionDigits: d, minimumFractionDigits: d }).format(a / b);
+  const order = Object.keys(W.continents).sort((a, b) => W.continents[b].catholics - W.continents[a].catholics);
+  const share = tot.catholics / tot.population * 100;
+  const dots = Array.from({ length: 100 }, (_, i) => {
+    const x = 6 + (i % 20) * 12, y = 6 + Math.floor(i / 20) * 12, f = Math.max(0, Math.min(1, share - i));
+    return `<circle cx="${x}" cy="${y}" r="4.2" class="${f >= 1 ? 'on' : f > 0 ? 'part' : ''}"/>`;
+  }).join('');
+  const maxPop = Math.max(...order.map(k => W.continents[k].population));
+  const bars = order.map(k => { const c = W.continents[k]; return `<li><span class="c-name">${t.continents[k]}</span>
+    <span class="bar" style="--w:${(c.population / maxPop * 100).toFixed(2)}%"><span style="--w:${(c.catholics / c.population * 100).toFixed(2)}%"></span></span>
+    <span class="c-num"><strong>${pct(c.catholics, c.population)}</strong> ${L === 'es' ? `${mill(c.catholics)} de ${mill(c.population)} millones` : `${mill(c.catholics)} of ${mill(c.population)} million`}</span></li>`; }).join('');
+  const where = order.map(k => `<li><strong>${nf.format(Math.round(W.continents[k].catholics / tot.catholics * 100))}</strong> ${L === 'es' ? 'en' : 'in'} ${t.continents[k]}</li>`).join('');
+  const cols = ['bishops', 'priests', 'deacons', 'brothers', 'sisters', 'seminarians', 'catechists', 'perPriest'];
+  const row = (name, c, th = 'th') => `<tr><${th} scope="row">${name}</${th}>${cols.map(f => `<td>${nf.format(c[f])}</td>`).join('')}</tr>`;
+  const head = `<tr><td></td>${cols.map(f => `<th scope="col">${t.serveCols[f]}</th>`).join('')}</tr>`;
+  return `<section class="band page-head"><h1>${t.title}</h1><p class="lead">${esc(t.lead)}</p></section>
+${saintsMap(L, link)}
+<section class="band stats">
+  <div class="share">
+    <svg viewBox="0 0 240 60" role="img" aria-label="${esc(t.dotsLabel(pct(tot.catholics, tot.population)))}"><defs><linearGradient id="part"><stop offset="${((share % 1) * 100).toFixed(0)}%" stop-color="var(--gold)"/><stop offset="${((share % 1) * 100).toFixed(0)}%" stop-color="var(--line)"/></linearGradient></defs>${dots}</svg>
+    <div><h2>${t.shareTitle}</h2><p>${esc(t.shareText(nf.format(tot.catholics), nf.format(tot.population), pct(tot.catholics, tot.population)))}</p></div>
+  </div>
+  <h2>${t.contTitle}</h2><p class="quiet">${esc(t.contLead)}</p>
+  <ul class="bars">${bars}</ul>
+  <h2>${t.whereTitle}</h2><p>${esc(t.whereLead)}</p>
+  <ul class="where">${where}</ul>
+  <h2>${t.serveTitle}</h2><p>${esc(t.serveLead(nf.format(tot.perPriest)))}</p>
+  <div class="table-wrap" tabindex="0"><table class="serve"><thead>${head}</thead><tbody>${order.map(k => row(t.continents[k], W.continents[k])).join('')}</tbody><tfoot>${row(t.total, tot)}</tfoot></table></div>
+  <h2>${t.countriesTitle}</h2>${t.countriesText.map(p => `<p>${esc(p)}</p>`).join('')}
+  <h2>${t.langTitle}</h2><p>${esc(t.langText)}</p>
+</section>
+<section class="band sources"><h2>${t.sources}</h2><p class="quiet">${esc(t.sourcesNote)}</p>
+<p>${W.sources.map(x => `<a href="${esc(x.url)}">${esc(L === 'en' ? x.labelEn : x.label)}</a>`).join(', ')}</p></section>`;
+}
+
 // Selección del santo vigente en el momento del build (el navegador lo vuelve a decidir al amanecer).
 function currentSaint() {
   const n = Sun.now();
@@ -236,6 +337,12 @@ ${obraBlock(s, L)}
     write(pagePath, layout({ L, pagePath, title: `${t.calendarTitle} · Oriens`, desc: t.calendarLead, body, alt: x => P.calendar(x) }));
   }
 
+  // Mundo católico.
+  {
+    const pagePath = P.world(L), link = linker(pagePath);
+    write(pagePath, layout({ L, pagePath, title: `${t.world.title} · Oriens`, desc: t.world.lead, body: worldPage(L, link), alt: x => P.world(x) }));
+  }
+
   // Retratos como santo.
   {
     const pagePath = P.portraits(L), link = linker(pagePath);
@@ -266,7 +373,7 @@ location.replace(p+'/${PREVIEW ? 'index.html' : ''}')})()</script></head>
 write('404.html', layout({ L: cfg.defaultLanguage, pagePath: '404/', title: 'Oriens', desc: T.es.siteDesc,
   body: `<section class="band page-head"><h1>${T.es.notFound}</h1><p><a class="btn btn-sun" href="../es/">${T.es.backHome}</a></p></section>` }));
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${cfg.site}/sitemap.xml\n`);
-const urls = cfg.languages.flatMap(L => [P.home(L), P.calendar(L), P.portraits(L), P.about(L), ...saints.map(s => P.saint(L, s))]);
+const urls = cfg.languages.flatMap(L => [P.home(L), P.calendar(L), P.world(L), P.portraits(L), P.about(L), ...saints.map(s => P.saint(L, s))]);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${cfg.site}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 if (!cfg.whatsapp) console.warn('Aviso: config.json → whatsapp está vacío; los botones abren WhatsApp sin número.');

@@ -91,5 +91,33 @@
     "fr": "Immaculée",
     "en": "Immaculata",
     "de": "Immaculata"
-  }
+  },
+  "places": [
+    {
+      "lat": 41.902,
+      "lon": 12.453,
+      "year": "1854",
+      "es": {
+        "place": "Roma",
+        "note": "Pío IX proclama el dogma el 8 de diciembre."
+      },
+      "en": {
+        "place": "Rome",
+        "note": "Pius IX proclaims the dogma on December 8."
+      }
+    },
+    {
+      "lat": 43.095,
+      "lon": -0.046,
+      "year": "1858",
+      "es": {
+        "place": "Lourdes",
+        "note": "La Virgen le dice a Bernardita: «Yo soy la Inmaculada Concepción»."
+      },
+      "en": {
+        "place": "Lourdes",
+        "note": "Our Lady tells Bernadette: \"I am the Immaculate Conception.\""
+      }
+    }
+  ]
 }

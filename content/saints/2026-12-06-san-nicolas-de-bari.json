@@ -91,5 +91,61 @@
     "fr": "Nicolas · Nicole",
     "en": "Nicholas",
     "de": "Nikolaus"
-  }
+  },
+  "places": [
+    {
+      "lat": 36.262,
+      "lon": 29.316,
+      "year": "c. 270",
+      "es": {
+        "place": "Pátara",
+        "note": "Nace en una familia cristiana de Licia."
+      },
+      "en": {
+        "place": "Patara",
+        "note": "Born to a Christian family in Lycia."
+      },
+      "label": "below"
+    },
+    {
+      "lat": 36.259,
+      "lon": 29.985,
+      "year": "s. IV",
+      "yearEn": "4th c.",
+      "es": {
+        "place": "Mira",
+        "note": "Es obispo de su pueblo y ayuda en secreto a los pobres."
+      },
+      "en": {
+        "place": "Myra",
+        "note": "Bishop of his people; he helps the poor in secret."
+      }
+    },
+    {
+      "lat": 40.429,
+      "lon": 29.721,
+      "year": "325",
+      "es": {
+        "place": "Nicea",
+        "note": "Según la tradición, participa en el primer concilio."
+      },
+      "en": {
+        "place": "Nicaea",
+        "note": "By tradition, he takes part in the first council."
+      }
+    },
+    {
+      "lat": 41.117,
+      "lon": 16.871,
+      "year": "1087",
+      "es": {
+        "place": "Bari",
+        "note": "Sus reliquias llegan por mar y allí se veneran hasta hoy."
+      },
+      "en": {
+        "place": "Bari",
+        "note": "His relics arrive by sea and are venerated there to this day."
+      }
+    }
+  ]
 }
