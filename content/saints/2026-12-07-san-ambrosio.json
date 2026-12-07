@@ -225,5 +225,222 @@
       }
     ],
     "nameNote": "Do grego ambrósios: «imortal». Os cristãos o leram como promessa da vida que não acaba."
-  }
+  },
+  "hymns": [
+    {
+      "title": "Aeterne rerum conditor",
+      "sub": {
+        "es": "Himno de la aurora",
+        "en": "Hymn for daybreak",
+        "it": "Inno dell'aurora",
+        "pt": "Hino da aurora"
+      },
+      "note": {
+        "es": "San Agustín lo cita como obra de Ambrosio. Se canta en Laudes, al despuntar el día: el canto del gallo anuncia la luz y recuerda las lágrimas de Pedro. Es, en cierto modo, el himno de Oriens.",
+        "en": "Saint Augustine quotes it as Ambrose’s work. It is sung at Lauds, as day breaks: the cock’s crow announces the light and recalls Peter’s tears. In a way, it is the hymn of Oriens.",
+        "it": "Sant'Agostino lo cita come opera di Ambrogio. Si canta alle Lodi, allo spuntare del giorno: il canto del gallo annuncia la luce e ricorda le lacrime di Pietro. In un certo senso, è l'inno di Oriens.",
+        "pt": "Santo Agostinho o cita como obra de Ambrósio. Canta-se nas Laudes, ao romper do dia: o canto do galo anuncia a luz e recorda as lágrimas de Pedro. De certo modo, é o hino de Oriens."
+      },
+      "latin": [
+        "Aeterne rerum conditor,\nnoctem diemque qui regis,\net temporum das tempora\nut alleves fastidium;",
+        "praeco diei iam sonat,\nnoctis profundae pervigil,\nnocturna lux viantibus\na nocte noctem segregans.",
+        "Hoc excitatus lucifer\nsolvit polum caligine,\nhoc omnis erronum cohors\nviam nocendi deserit.",
+        "Hoc nauta vires colligit\npontique mitescunt freta;\nhoc ipsa petra Ecclesiae\ncanente culpam diluit.",
+        "Surgamus ergo strenue:\ngallus iacentes excitat\net somnolentos increpat,\ngallus negantes arguit.",
+        "Gallo canente spes redit,\naegris salus refunditur,\nmucro latronis conditur,\nlapsis fides revertitur.",
+        "Iesu, labantes respice\net nos videndo corrige;\nsi respicis, lapsus cadunt\nfletuque culpa solvitur.",
+        "Tu lux refulge sensibus\nmentisque somnum discute;\nte nostra vox primum sonet\net vota solvamus tibi.",
+        "Sit, Christe, rex piissime,\ntibi Patrique gloria\ncum Spiritu Paraclito,\nin sempiterna saecula. Amen."
+      ],
+      "tr": {
+        "es": [
+          "Eterno creador de todo,\ntú que gobiernas la noche y el día\ny das a los tiempos su tiempo\npara aliviar nuestro cansancio:",
+          "ya suena el heraldo del día,\ncentinela de la noche profunda,\nluz nocturna del caminante\nque separa una noche de otra.",
+          "Al oírlo, el lucero despierta\ny libra el cielo de tinieblas;\nal oírlo, los que andan errantes\ndejan el camino del mal.",
+          "Al oírlo, el marinero recobra fuerzas\ny se calman las olas del mar;\ncuando él canta, la roca misma de la Iglesia\nlava con llanto su culpa.",
+          "Levantémonos, pues, con ánimo:\nel gallo despierta a los que yacen,\nreprende a los dormidos,\nel gallo acusa a los que niegan.",
+          "Cuando canta el gallo vuelve la esperanza,\nlos enfermos recobran la salud,\nel ladrón esconde su puñal,\nlos caídos recuperan la fe.",
+          "Jesús, mira a los que vacilan\ny corrígenos con tu mirada;\nsi nos miras, caen las faltas\ny el llanto deshace la culpa.",
+          "Tú, luz, brilla en nuestros sentidos\ny aparta el sueño de la mente;\nque nuestra voz te cante a ti primero\ny a ti te ofrezcamos el día.",
+          "Gloria a ti, Cristo, rey bondadoso,\ny gloria al Padre,\ncon el Espíritu Consolador,\npor los siglos de los siglos. Amén."
+        ],
+        "en": [
+          "Eternal Maker of all things,\nwho rule the night and the day\nand give the seasons their times\nto lighten our weariness:",
+          "now the herald of the day sounds,\nwatchman of the deep night,\na night-light for travellers\nparting one night from the next.",
+          "At his call the morning star awakes\nand frees the sky from darkness;\nat his call the wandering throng\nforsakes the path of harm.",
+          "At his call the sailor gathers strength\nand the waves of the sea grow calm;\nas he crows, the very Rock of the Church\nwashes away his fault in tears.",
+          "So let us rise with eager hearts:\nthe cock rouses those who lie still,\nrebukes the drowsy,\nand reproves those who deny.",
+          "When the cock crows, hope returns,\nhealth flows back to the sick,\nthe robber sheathes his blade,\nfaith comes back to the fallen.",
+          "Jesus, look upon those who waver\nand set us right with your gaze;\nif you look on us, our failings fall\nand tears dissolve our guilt.",
+          "You, Light, shine on our senses\nand shake the sleep from our minds;\nlet our voice sing first to you\nand let us offer you the day.",
+          "Glory to you, Christ, most loving King,\nand glory to the Father,\nwith the Spirit, the Comforter,\nfor ever and ever. Amen."
+        ],
+        "it": [
+          "Eterno creatore di tutto,\ntu che governi la notte e il giorno\ne dai ai tempi il loro tempo\nper alleviare la nostra stanchezza:",
+          "già risuona l'araldo del giorno,\nsentinella della notte profonda,\nluce notturna per chi è in cammino,\nche separa una notte dall'altra.",
+          "Al suo canto la stella del mattino si desta\ne libera il cielo dalle tenebre;\nal suo canto la schiera degli erranti\nabbandona la via del male.",
+          "Al suo canto il marinaio riprende forza\ne si placano le onde del mare;\nmentre canta, la roccia stessa della Chiesa\nlava nel pianto la sua colpa.",
+          "Alziamoci dunque con slancio:\nil gallo sveglia chi giace,\nrimprovera chi è assonnato,\nil gallo accusa chi rinnega.",
+          "Al canto del gallo torna la speranza,\nai malati ritorna la salute,\nil ladro nasconde il pugnale,\nai caduti ritorna la fede.",
+          "Gesù, guarda chi vacilla\ne correggici con il tuo sguardo;\nse tu ci guardi, cadono le colpe\ne il pianto scioglie il peccato.",
+          "Tu, luce, risplendi nei sensi\ne scuoti il sonno dalla mente;\na te per prima canti la nostra voce\ne a te offriamo il giorno.",
+          "Sia gloria a te, Cristo, re pietoso,\ne gloria al Padre,\ncon lo Spirito Consolatore,\nnei secoli dei secoli. Amen."
+        ],
+        "pt": [
+          "Eterno criador de tudo,\ntu que governas a noite e o dia\ne dás aos tempos o seu tempo\npara aliviar o nosso cansaço:",
+          "já soa o arauto do dia,\nsentinela da noite profunda,\nluz noturna do caminhante\nque separa uma noite da outra.",
+          "Ao ouvi-lo, a estrela da manhã desperta\ne livra o céu das trevas;\nao ouvi-lo, os que andam errantes\ndeixam o caminho do mal.",
+          "Ao ouvi-lo, o marinheiro recobra as forças\ne acalmam-se as ondas do mar;\nquando ele canta, a própria rocha da Igreja\nlava com lágrimas a sua culpa.",
+          "Levantemo-nos, pois, com ânimo:\no galo desperta os que jazem,\nrepreende os sonolentos,\no galo acusa os que negam.",
+          "Quando o galo canta, volta a esperança,\nos doentes recobram a saúde,\no ladrão esconde o punhal,\naos caídos volta a fé.",
+          "Jesus, olha para os que vacilam\ne corrige-nos com o teu olhar;\nse nos olhas, caem as faltas\ne o pranto desfaz a culpa.",
+          "Tu, luz, brilha nos nossos sentidos\ne afasta o sono da mente;\nque a nossa voz cante a ti primeiro\ne a ti ofereçamos o dia.",
+          "Glória a ti, Cristo, rei bondoso,\ne glória ao Pai,\ncom o Espírito Consolador,\npelos séculos dos séculos. Amém."
+        ]
+      },
+      "listen": [
+        {
+          "by": "Schola Gregoriana Mediolanensis",
+          "kind": {
+            "es": "canto ambrosiano de Milán",
+            "en": "Ambrosian chant from Milan",
+            "it": "canto ambrosiano di Milano",
+            "pt": "canto ambrosiano de Milão"
+          },
+          "url": "https://www.youtube.com/watch?v=UMxSmR1GM18"
+        },
+        {
+          "by": "Capella Antiqua München",
+          "kind": {
+            "es": "canto llano",
+            "en": "plainchant",
+            "it": "canto piano",
+            "pt": "cantochão"
+          },
+          "url": "https://www.youtube.com/watch?v=_exSf8188Hg"
+        }
+      ]
+    },
+    {
+      "title": "Veni, redemptor gentium",
+      "sub": {
+        "es": "Himno de Adviento y Navidad",
+        "en": "Hymn for Advent and Christmas",
+        "it": "Inno di Avvento e Natale",
+        "pt": "Hino do Advento e do Natal"
+      },
+      "note": {
+        "es": "Su himno de Navidad, que la Iglesia sigue rezando del 17 al 24 de diciembre. Lutero lo tradujo al alemán como «Nun komm, der Heiden Heiland», y sobre esa melodía Bach escribió dos cantatas de Adviento.",
+        "en": "His Christmas hymn, which the Church still prays from December 17 to 24. Luther translated it into German as “Nun komm, der Heiden Heiland”, and Bach wrote two Advent cantatas on that melody.",
+        "it": "Il suo inno di Natale, che la Chiesa prega ancora dal 17 al 24 dicembre. Lutero lo tradusse in tedesco come «Nun komm, der Heiden Heiland», e su quella melodia Bach scrisse due cantate di Avvento.",
+        "pt": "O seu hino de Natal, que a Igreja continua a rezar de 17 a 24 de dezembro. Lutero o traduziu para o alemão como «Nun komm, der Heiden Heiland», e sobre essa melodia Bach escreveu duas cantatas do Advento."
+      },
+      "latin": [
+        "Veni, redemptor gentium,\nostende partum Virginis;\nmiretur omne saeculum:\ntalis decet partus Deum.",
+        "Non ex virili semine,\nsed mystico spiramine\nVerbum Dei factum est caro\nfructusque ventris floruit.",
+        "Alvus tumescit Virginis,\nclaustrum pudoris permanet,\nvexilla virtutum micant,\nversatur in templo Deus.",
+        "Procedat e thalamo suo,\npudoris aula regia,\ngeminae gigas substantiae\nalacris ut currat viam.",
+        "Aequalis aeterno Patri,\ncarnis tropaeo cingere,\ninfirma nostri corporis\nvirtute firmans perpeti.",
+        "Praesepe iam fulget tuum\nlumenque nox spirat novum,\nquod nulla nox interpolet\nfideque iugi luceat.",
+        "Sit, Christe, rex piissime,\ntibi Patrique gloria\ncum Spiritu Paraclito,\nin sempiterna saecula. Amen."
+      ],
+      "tr": {
+        "es": [
+          "Ven, redentor de los pueblos,\nmuestra el parto de la Virgen;\nque se asombre el mundo entero:\ntal nacimiento es digno de Dios.",
+          "No de semilla de varón,\nsino por un soplo misterioso,\nel Verbo de Dios se hizo carne\ny floreció el fruto del vientre.",
+          "Crece el seno de la Virgen,\nintacto queda el sello de su pureza;\nbrillan las banderas de las virtudes:\nDios habita en su templo.",
+          "Salga de su cámara nupcial,\npalacio real de la pureza,\nel gigante de doble naturaleza,\nalegre a recorrer su camino.",
+          "Igual al Padre eterno,\ncíñete el trofeo de la carne\ny sostén lo débil de nuestro cuerpo\ncon tu fuerza que no acaba.",
+          "Ya resplandece tu pesebre\ny la noche respira una luz nueva\nque ninguna noche interrumpa\ny que brille con fe constante.",
+          "Gloria a ti, Cristo, rey bondadoso,\ny gloria al Padre,\ncon el Espíritu Consolador,\npor los siglos de los siglos. Amén."
+        ],
+        "en": [
+          "Come, Redeemer of the nations,\nshow forth the Virgin's child-bearing;\nlet every age be filled with wonder:\nsuch a birth befits God.",
+          "Not from the seed of man,\nbut by a mystic breath,\nthe Word of God was made flesh\nand the fruit of the womb blossomed.",
+          "The Virgin's womb grows full,\nthe seal of her purity remains;\nthe banners of the virtues shine:\nGod dwells within his temple.",
+          "Let him come forth from his chamber,\nthe royal hall of purity,\nthe giant of twofold nature,\neager to run his course.",
+          "Equal to the eternal Father,\ngird on the trophy of our flesh,\nand strengthen our frail bodies\nwith your never-failing power.",
+          "Your manger already shines\nand the night breathes a new light,\nwhich no night may ever break\nand which shines with constant faith.",
+          "Glory to you, Christ, most loving King,\nand glory to the Father,\nwith the Spirit, the Comforter,\nfor ever and ever. Amen."
+        ],
+        "it": [
+          "Vieni, redentore delle genti,\nmostra il parto della Vergine;\nsi stupisca il mondo intero:\nuna tale nascita è degna di Dio.",
+          "Non da seme d'uomo,\nma per un soffio misterioso\nil Verbo di Dio si è fatto carne\ne il frutto del grembo è fiorito.",
+          "Cresce il grembo della Vergine,\nintatto resta il sigillo della purezza;\nrisplendono i vessilli delle virtù:\nDio abita nel suo tempio.",
+          "Esca dalla sua stanza nuziale,\nreggia della purezza,\nil gigante dalla duplice natura,\nlieto di percorrere la sua via.",
+          "Uguale al Padre eterno,\ncingiti del trofeo della carne\ne sostieni la debolezza del nostro corpo\ncon la tua forza che non viene meno.",
+          "Già risplende il tuo presepio\ne la notte respira una luce nuova,\nche nessuna notte possa interrompere\ne che brilli di fede costante.",
+          "Sia gloria a te, Cristo, re pietoso,\ne gloria al Padre,\ncon lo Spirito Consolatore,\nnei secoli dei secoli. Amen."
+        ],
+        "pt": [
+          "Vem, redentor dos povos,\nmostra o parto da Virgem;\nque o mundo inteiro se admire:\ntal nascimento é digno de Deus.",
+          "Não de semente de varão,\nmas por um sopro misterioso,\no Verbo de Deus se fez carne\ne floresceu o fruto do ventre.",
+          "Cresce o seio da Virgem,\nintacto fica o selo da sua pureza;\nbrilham as bandeiras das virtudes:\nDeus habita no seu templo.",
+          "Saia da sua câmara nupcial,\npalácio real da pureza,\no gigante de dupla natureza,\nalegre para percorrer o seu caminho.",
+          "Igual ao Pai eterno,\ncinge-te do troféu da carne\ne sustenta o que é frágil em nosso corpo\ncom a tua força que não acaba.",
+          "Já resplandece o teu presépio\ne a noite respira uma luz nova\nque nenhuma noite interrompa\ne que brilhe com fé constante.",
+          "Glória a ti, Cristo, rei bondoso,\ne glória ao Pai,\ncom o Espírito Consolador,\npelos séculos dos séculos. Amém."
+        ]
+      },
+      "listen": [
+        {
+          "by": "Schola Cantorum Riga",
+          "kind": {
+            "es": "canto gregoriano con saxofón",
+            "en": "Gregorian chant with saxophone",
+            "it": "canto gregoriano con sassofono",
+            "pt": "canto gregoriano com saxofone"
+          },
+          "url": "https://www.youtube.com/watch?v=lY5EztLcSVo"
+        },
+        {
+          "by": "Schola Gregoriana Mediolanensis",
+          "kind": {
+            "es": "canto ambrosiano de Milán",
+            "en": "Ambrosian chant from Milan",
+            "it": "canto ambrosiano di Milano",
+            "pt": "canto ambrosiano de Milão"
+          },
+          "url": "https://www.youtube.com/watch?v=Z4NEEZXFCo4"
+        },
+        {
+          "by": "J. S. Bach, BWV 61 · Netherlands Bach Society",
+          "kind": {
+            "es": "cantata «Nun komm, der Heiden Heiland»",
+            "en": "cantata “Nun komm, der Heiden Heiland”",
+            "it": "cantata «Nun komm, der Heiden Heiland»",
+            "pt": "cantata «Nun komm, der Heiden Heiland»"
+          },
+          "url": "https://www.youtube.com/watch?v=MzWJsRjanC4"
+        }
+      ]
+    },
+    {
+      "title": "Deus creator omnium",
+      "sub": {
+        "es": "Himno del atardecer",
+        "en": "Hymn for evening",
+        "it": "Inno della sera",
+        "pt": "Hino do entardecer"
+      },
+      "note": {
+        "es": "Agustín cuenta en las Confesiones (IX, 12) que, después de la muerte de su madre, Mónica, recitó a solas este himno de Ambrosio y encontró consuelo.",
+        "en": "Augustine tells in the Confessions (IX, 12) that after the death of his mother, Monica, he recited this hymn of Ambrose alone and found comfort.",
+        "it": "Agostino racconta nelle Confessioni (IX, 12) che, dopo la morte di sua madre Monica, recitò da solo quest'inno di Ambrogio e vi trovò consolazione.",
+        "pt": "Agostinho conta nas Confissões (IX, 12) que, depois da morte de sua mãe, Mônica, recitou sozinho este hino de Ambrósio e encontrou consolo."
+      },
+      "listen": [
+        {
+          "by": "Schola Gregoriana Mediolanensis",
+          "kind": {
+            "es": "canto ambrosiano de Milán",
+            "en": "Ambrosian chant from Milan",
+            "it": "canto ambrosiano di Milano",
+            "pt": "canto ambrosiano de Milão"
+          },
+          "url": "https://www.youtube.com/watch?v=0-Gxv7VAgKM"
+        }
+      ]
+    }
+  ]
 }

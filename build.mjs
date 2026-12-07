@@ -134,6 +134,19 @@ function nameBlock(s, L) {
 </section>`;
 }
 // La obra: al final, en voz baja. Invita a conversar, no muestra precios.
+// Himnos (o textos de la tradición) de un santo: original en latín, traducción y grabaciones recomendadas.
+function hymnBlock(s, L) {
+  if (!s.hymns?.length) return '';
+  const t = T[L], br = x => esc(x).replace(/\n/g, '<br>');
+  return `<section class="hymns band"><h2>${t.hymnsTitle}</h2><p class="lead">${esc(t.hymnsLead)}</p>
+${s.hymns.map(h => `<article class="hymn">
+  <h3 lang="la">${esc(h.title)}</h3><p class="hymn-sub">${esc(h.sub[L])}</p><p>${esc(h.note[L])}</p>
+  ${h.latin ? `<div class="hymn-text">${h.latin.map((st, i) => `<p class="la" lang="la">${br(st)}</p><p class="tr">${br(h.tr[L][i])}</p>`).join('')}</div>` : ''}
+  ${h.listen?.length ? `<p class="listen"><span>${t.listenTo}:</span> ${h.listen.map(v => `<a href="${esc(v.url)}" rel="noopener">${esc(v.by)}</a> <span class="quiet">(${esc(v.kind[L])})</span>`).join('; ')}</p>` : ''}
+</article>`).join('')}
+</section>`;
+}
+
 function obraBlock(s, L) {
   const c = s[L], t = T[L];
   return `<section class="obra band">
@@ -316,6 +329,7 @@ for (const L of cfg.languages) {
   <h2>${t.facts}</h2>
   <ul class="facts">${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
 </article>
+${hymnBlock(s, L)}
 ${todayBlock(s, L)}
 ${nameBlock(s, L)}
 ${obraBlock(s, L)}

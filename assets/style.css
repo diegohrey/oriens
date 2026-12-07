@@ -182,3 +182,16 @@ h2 { font-size: 26px }
 .serve thead th { font-weight: 500; color: var(--quiet); vertical-align: bottom; font-size: 15px }
 .serve tbody th, .serve tfoot th { text-align: start; font-weight: 500 }
 .serve tfoot { font-weight: 600 } .serve tfoot th, .serve tfoot td { border-top: 1.5px solid var(--gold); border-bottom: 0 }
+
+/* Himnos: latín y traducción frente a frente, estrofa por estrofa */
+.hymns .lead { max-width: 64ch }
+.hymn { border-top: 1px solid var(--line); padding-top: 26px; margin-top: 30px; max-width: 900px }
+.hymn h3 { font-size: 28px; font-weight: 500; font-style: italic; color: var(--laudes); margin: 0 }
+.hymn-sub { color: var(--gold); margin: 2px 0 10px }
+.hymn > p { max-width: 64ch }
+.hymn-text { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 40px; margin: 22px 0 }
+.hymn-text p { margin: 0 0 18px; line-height: 1.5 }
+.hymn-text .la { font-style: italic; color: var(--laudes) }
+@media (min-width: 720px) { .hymn-text { grid-template-columns: 1fr 1fr } }
+@media (max-width: 719px) { .hymn-text .la { margin-bottom: 6px } .hymn-text .tr { color: var(--quiet); margin-bottom: 22px } }
+.listen { font-size: 17px } .listen > span:first-child { color: var(--gold); font-weight: 600 }
