@@ -49,5 +49,27 @@
     }
   },
   "kofi": "https://ko-fi.com/orienstoday",
-  "x": "https://x.com/oriens_today"
+  "x": "https://x.com/oriens_today",
+  "playlists": [
+    {
+      "key": "dawn",
+      "id": "PLGZAUSyZ10qk",
+      "thumb": "UMxSmR1GM18"
+    },
+    {
+      "key": "advent",
+      "id": "PLIUbZn_3duF0",
+      "thumb": "lY5EztLcSVo"
+    },
+    {
+      "key": "hymns",
+      "id": "PLP_w8GOzt738",
+      "thumb": "0-Gxv7VAgKM"
+    },
+    {
+      "key": "mary",
+      "id": "PLE8iANCjGtzw",
+      "thumb": "N_oknR9l33g"
+    }
+  ]
 }

@@ -214,3 +214,10 @@ h2 { font-size: 26px }
 .support { margin: 18px 0 4px } .support-text { max-width: 52ch; margin: 0 auto 18px }
 .book-deep > * { max-width: 64ch } .book-deep h3 { font-size: 20px; font-weight: 500; color: var(--laudes); margin: 1.4em 0 .4em }
 .read-links { padding-inline-start: 1.1em } .read-links li { margin: .3em 0 } .read-links li::marker { color: var(--gold) }
+/* Listas de YouTube */
+.music .lead { max-width: 64ch }
+.playlists { list-style: none; padding: 0; margin: 20px 0 8px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) }
+.playlists a { display: block; text-decoration: none; color: var(--laudes) }
+.playlists img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border: 1px solid var(--gold) }
+.pl-name { display: block; font-size: 19px; margin-top: 8px }
+.playlists a:hover .pl-name { text-decoration: underline; text-decoration-color: var(--gold) }

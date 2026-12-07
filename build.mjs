@@ -171,6 +171,18 @@ function bookDeepBlock(s, L) {
 </section>`;
 }
 
+// Las listas de YouTube de Oriens: miniaturas livianas que enlazan a cada lista.
+function musicBlock(L) {
+  const m = T[L].music, lists = cfg.playlists || [];
+  if (!lists.length) return '';
+  return `<section class="band music">
+  <h2>${esc(m.title)}</h2><p class="lead">${esc(m.lead)}</p>
+  <ul class="playlists">${lists.map(p => `<li><a href="https://www.youtube.com/playlist?list=${p.id}" rel="noopener">
+    <img src="https://i.ytimg.com/vi/${p.thumb}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="pl-name">${esc(m.names[p.key])}</span></a></li>`).join('')}</ul>
+  <p class="quiet">${esc(m.cta)}</p>
+</section>`;
+}
+
 function obraBlock(s, L) {
   const c = s[L], t = T[L];
   return `<section class="obra band">
@@ -337,7 +349,7 @@ for (const L of cfg.languages) {
       virtue: s[L].virtue, gesture: s[L].gesture, quote: s[L].book.quote,
       bookref: `${s[L].book.title}|${s[L].book.author}|${s[L].book.cite}`, booknote: s[L].book.note
     }));
-    const body = `${saintHero(cur, L, link)}${todayBlock(cur, L)}${nameBlock(cur, L)}${obraBlock(cur, L)}${offers(L, link)}
+    const body = `${saintHero(cur, L, link)}${todayBlock(cur, L)}${nameBlock(cur, L)}${obraBlock(cur, L)}${musicBlock(L)}${offers(L, link)}
 <script type="application/json" id="saints">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
 <script type="application/json" id="strings">${JSON.stringify({ sunBefore: t.sunBefore('{h}', '{at}'), sunAfter: t.sunAfter('{at}') })}</script>`;
     write(pagePath, layout({ L, pagePath, title: `Oriens · ${t.tagline}`, desc: t.siteDesc, body, alt: x => P.home(x) }));
@@ -355,6 +367,7 @@ for (const L of cfg.languages) {
   <ul class="facts">${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
 </article>
 ${hymnBlock(s, L)}
+${s.hymns?.length ? musicBlock(L) : ''}
 ${todayBlock(s, L)}
 ${bookDeepBlock(s, L)}
 ${nameBlock(s, L, { story: true })}
