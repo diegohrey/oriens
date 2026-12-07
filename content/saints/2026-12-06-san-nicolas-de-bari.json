@@ -105,13 +105,20 @@
         "place": "Patara",
         "note": "Born to a Christian family in Lycia."
       },
-      "label": "below"
+      "label": "below",
+      "it": {
+        "place": "Patara",
+        "note": "Nasce in una famiglia cristiana della Licia."
+      },
+      "pt": {
+        "place": "Pátara",
+        "note": "Nasce numa família cristã da Lícia."
+      }
     },
     {
       "lat": 36.259,
       "lon": 29.985,
       "year": "s. IV",
-      "yearEn": "4th c.",
       "es": {
         "place": "Mira",
         "note": "Es obispo de su pueblo y ayuda en secreto a los pobres."
@@ -119,6 +126,19 @@
       "en": {
         "place": "Myra",
         "note": "Bishop of his people; he helps the poor in secret."
+      },
+      "it": {
+        "place": "Mira",
+        "note": "È vescovo del suo popolo e aiuta i poveri in segreto."
+      },
+      "pt": {
+        "place": "Mira",
+        "note": "É bispo do seu povo e ajuda os pobres em segredo."
+      },
+      "yearL": {
+        "en": "4th c.",
+        "it": "sec. IV",
+        "pt": "séc. IV"
       }
     },
     {
@@ -132,6 +152,14 @@
       "en": {
         "place": "Nicaea",
         "note": "By tradition, he takes part in the first council."
+      },
+      "it": {
+        "place": "Nicea",
+        "note": "Secondo la tradizione, partecipa al primo concilio."
+      },
+      "pt": {
+        "place": "Niceia",
+        "note": "Segundo a tradição, participa do primeiro concílio."
       }
     },
     {
@@ -145,7 +173,79 @@
       "en": {
         "place": "Bari",
         "note": "His relics arrive by sea and are venerated there to this day."
+      },
+      "it": {
+        "place": "Bari",
+        "note": "Le sue reliquie arrivano dal mare e lì sono venerate ancora oggi."
+      },
+      "pt": {
+        "place": "Bari",
+        "note": "As suas relíquias chegam pelo mar e ali são veneradas até hoje."
       }
     }
-  ]
+  ],
+  "it": {
+    "name": "San Nicola di Bari",
+    "title": "Vescovo di Mira",
+    "liturgy": "II Domenica di Avvento",
+    "virtue": "Donare senza farsi notare",
+    "gesture": "Fai oggi un regalo o un aiuto in silenzio, senza dire che sei stato tu.",
+    "prayer": "San Nicola, pastore generoso, insegnaci a donare senza cercare di essere visti. Che questo giorno, che comincia con il sole, sia occasione per rallegrare qualcuno in silenzio. Proteggi i bambini, chi viaggia e chi non ha nulla. Amen.",
+    "life": [
+      "Nicola nacque a Patara, nell'antica Licia (oggi Turchia), verso la fine del III secolo, in una famiglia cristiana benestante. Ereditò una fortuna e la distribuì ai poveri.",
+      "Fu eletto vescovo di Mira. Durante la persecuzione di Diocleziano fu imprigionato e, una volta libero, partecipò al Concilio di Nicea, nel 325, dove fu proclamata la fede che oggi preghiamo nel Credo.",
+      "Morì un 6 dicembre, verso la metà del IV secolo. Nel 1087 le sue reliquie furono portate a Bari, in Italia, e per questo in Occidente lo chiamiamo San Nicola di Bari."
+    ],
+    "facts": [
+      "La sua storia più nota: lasciò in segreto il denaro per la dote di tre sorelle povere. Da lì nasce la tradizione dei doni che, nei secoli, è diventata Babbo Natale.",
+      "È patrono dei bambini, dei marinai e dei viaggiatori.",
+      "Gli sono state dedicate più di duemila chiese nel mondo."
+    ],
+    "book": {
+      "title": "L'incarnazione del Verbo",
+      "author": "Sant'Atanasio di Alessandria",
+      "quote": "Il Verbo si fece uomo perché noi fossimo divinizzati.",
+      "cite": "Capitolo 54",
+      "note": "Atanasio fu il grande difensore della fede del Concilio di Nicea, lo stesso a cui partecipò San Nicola. In questo breve libro spiega perché Dio si è fatto uomo: una lettura perfetta per l'Avvento."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/it/santo-del-giorno/12/06/san-nicola-di-bari--vescovo-di-mira.html"
+      }
+    ],
+    "nameNote": "Dal greco Nikólaos: «vittoria del popolo». In Italia ha tante forme, Nicola, Niccolò, Nicoletta, e a Bari è ancora un nome di famiglia."
+  },
+  "pt": {
+    "name": "São Nicolau",
+    "title": "Bispo de Mira",
+    "liturgy": "II Domingo do Advento",
+    "virtue": "Dar sem que se perceba",
+    "gesture": "Dê hoje um presente ou uma ajuda em silêncio, sem dizer que foi você.",
+    "prayer": "São Nicolau, pastor generoso, ensina-nos a dar sem procurar ser vistos. Que este dia, que começa com o sol, seja ocasião de alegrar alguém em silêncio. Cuida das crianças, de quem viaja e de quem não tem nada. Amém.",
+    "life": [
+      "Nicolau nasceu em Pátara, na antiga Lícia (hoje Turquia), por volta do fim do século III, numa família cristã abastada. Herdou uma fortuna e foi repartindo-a entre os pobres.",
+      "Foi eleito bispo de Mira. Na perseguição de Diocleciano esteve preso e, uma vez livre, participou do Concílio de Niceia, no ano 325, onde foi proclamada a fé que hoje rezamos no Credo.",
+      "Morreu num 6 de dezembro, em meados do século IV. Em 1087 as suas relíquias foram levadas para Bari, na Itália, onde são veneradas até hoje."
+    ],
+    "facts": [
+      "A sua história mais conhecida: deixou em segredo o dinheiro para o dote de três irmãs pobres. Daí nasce a tradição dos presentes que, com os séculos, se tornou o Papai Noel.",
+      "É padroeiro das crianças, dos marinheiros e dos viajantes.",
+      "Mais de duas mil igrejas no mundo lhe foram dedicadas."
+    ],
+    "book": {
+      "title": "A Encarnação do Verbo",
+      "author": "Santo Atanásio de Alexandria",
+      "quote": "O Verbo se fez homem para que nós fôssemos divinizados.",
+      "cite": "Capítulo 54",
+      "note": "Atanásio foi o grande defensor da fé do Concílio de Niceia, o mesmo de que participou São Nicolau. Neste livro breve explica por que Deus se fez homem: uma leitura perfeita para o Advento."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/pt/santo-do-dia/12/06/s--nicolau-de-bari--bispo-de-mira.html"
+      }
+    ],
+    "nameNote": "Do grego Nikólaos: «vitória do povo». Em português ficou Nicolau, nome que hoje quase não se dá."
+  }
 }

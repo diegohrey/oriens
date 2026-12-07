@@ -10,12 +10,12 @@
   "paypal": "",
   "languages": [
     "es",
-    "en"
+    "en",
+    "it",
+    "pt"
   ],
   "plannedLanguages": [
     "la",
-    "it",
-    "pt",
     "fr",
     "de"
   ],
@@ -23,15 +23,21 @@
   "prices": {
     "original": {
       "es": "350.000 COP",
-      "en": "100 USD"
+      "en": "100 USD",
+      "it": "300 €",
+      "pt": "100 USD"
     },
     "print": {
       "es": "35.000 COP",
-      "en": "10 USD"
+      "en": "10 USD",
+      "it": "10 €",
+      "pt": "10 USD"
     },
     "portrait": {
       "es": "desde 900.000 COP",
-      "en": "from 250 USD"
+      "en": "from 250 USD",
+      "it": "da 230 €",
+      "pt": "a partir de 250 USD"
     }
   }
 }

@@ -104,13 +104,20 @@
       "en": {
         "place": "Trier",
         "note": "Born to a noble Roman family."
+      },
+      "it": {
+        "place": "Treviri",
+        "note": "Nasce in una nobile famiglia romana."
+      },
+      "pt": {
+        "place": "Tréveris",
+        "note": "Nasce numa família romana nobre."
       }
     },
     {
       "lat": 41.902,
       "lon": 12.496,
       "year": "s. IV",
-      "yearEn": "4th c.",
       "es": {
         "place": "Roma",
         "note": "Estudia derecho y retórica."
@@ -118,6 +125,19 @@
       "en": {
         "place": "Rome",
         "note": "Studies law and rhetoric."
+      },
+      "it": {
+        "place": "Roma",
+        "note": "Studia diritto e retorica."
+      },
+      "pt": {
+        "place": "Roma",
+        "note": "Estuda direito e retórica."
+      },
+      "yearL": {
+        "en": "4th c.",
+        "it": "sec. IV",
+        "pt": "séc. IV"
       }
     },
     {
@@ -131,7 +151,79 @@
       "en": {
         "place": "Milan",
         "note": "The people ask for him as bishop; he baptizes Augustine there in 387 and dies in 397."
+      },
+      "it": {
+        "place": "Milano",
+        "note": "Il popolo lo chiede come vescovo; qui battezza Agostino nel 387 e muore nel 397."
+      },
+      "pt": {
+        "place": "Milão",
+        "note": "O povo o pede como bispo; ali batiza Agostinho em 387 e morre em 397."
       }
     }
-  ]
+  ],
+  "it": {
+    "name": "Sant'Ambrogio di Milano",
+    "title": "Vescovo e dottore della Chiesa",
+    "liturgy": "",
+    "virtue": "Accogliere senza giudicare",
+    "gesture": "Chiama o scrivi a qualcuno che è lontano dalla fede o ha dei dubbi. Senza prediche: ascoltalo e basta. E stasera prega per quella persona.",
+    "prayer": "Sant'Ambrogio, pastore dalle porte aperte, tu accogliesti Agostino quando era ancora lontano. Insegnaci ad ascoltare senza giudicare chi cerca Dio a modo suo. La luce di quest'alba prepari il nostro cuore al Natale. Amen.",
+    "life": [
+      "Ambrogio nacque verso il 340 a Treviri, in una nobile famiglia romana. Studiò diritto e divenne governatore della regione di Milano.",
+      "Nel 374 morì il vescovo di Milano e la città era divisa. Ambrogio andò in chiesa per calmare gli animi e il popolo lo chiese come vescovo, benché non fosse ancora battezzato. In pochi giorni ricevette il battesimo e fu ordinato; secondo la tradizione, un 7 dicembre.",
+      "Distribuì i suoi beni ai poveri, predicò con una parola che commuoveva, difese la fede contro l'arianesimo e compose inni che ancora si cantano. Morì a Milano il 4 aprile 397."
+    ],
+    "facts": [
+      "Era governatore e ancora catecumeno quando il popolo lo chiese come vescovo.",
+      "Battezzò Sant'Agostino nella Veglia pasquale del 387.",
+      "È uno dei quattro primi dottori della Chiesa d'Occidente. La tradizione racconta che da bambino uno sciame di api si posò sulla sua bocca: segno della sua parola dolce."
+    ],
+    "book": {
+      "title": "Confessioni",
+      "author": "Sant'Agostino",
+      "quote": "Quell'uomo di Dio mi accolse come un padre.",
+      "cite": "Libro V, 13",
+      "note": "Così Agostino ricorda il suo arrivo a Milano: prima di convincerlo con gli argomenti, Ambrogio lo accolse. Le Confessioni raccontano quella conversione dall'interno."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/it/santo-del-giorno/12/07/sant-ambrogio--vescovo-di-milano-e-dottore-della-chiesa.html"
+      }
+    ],
+    "nameNote": "Dal greco ambrósios: «immortale». A Milano il 7 dicembre è festa e il nome Ambrogio è di casa."
+  },
+  "pt": {
+    "name": "Santo Ambrósio de Milão",
+    "title": "Bispo e doutor da Igreja",
+    "liturgy": "",
+    "virtue": "Acolher sem julgar",
+    "gesture": "Ligue ou escreva para alguém que anda longe da fé ou com dúvidas. Sem sermão: só escute. E à noite reze por essa pessoa.",
+    "prayer": "Santo Ambrósio, pastor de portas abertas, tu acolheste Agostinho quando ele ainda andava longe. Ensina-nos a escutar sem julgar quem procura a Deus do seu jeito. Que a luz deste amanhecer prepare o nosso coração para o Natal. Amém.",
+    "life": [
+      "Ambrósio nasceu por volta do ano 340 em Tréveris, numa família romana nobre. Estudou direito e chegou a ser governador da região de Milão.",
+      "Em 374 morreu o bispo de Milão e a cidade estava dividida. Ambrósio foi à igreja para acalmar os ânimos e o povo o pediu como bispo, embora ainda não fosse batizado. Em poucos dias recebeu o batismo e foi ordenado; segundo a tradição, num 7 de dezembro.",
+      "Repartiu os seus bens entre os pobres, pregou com uma palavra que comovia, defendeu a fé contra o arianismo e compôs hinos que ainda se cantam. Morreu em Milão em 4 de abril de 397."
+    ],
+    "facts": [
+      "Era governador e ainda catecúmeno quando o povo o pediu como bispo.",
+      "Batizou Santo Agostinho na Vigília Pascal do ano 387.",
+      "É um dos quatro primeiros doutores da Igreja do Ocidente. Conta a tradição que, quando criança, um enxame de abelhas pousou na sua boca: sinal da sua palavra doce."
+    ],
+    "book": {
+      "title": "Confissões",
+      "author": "Santo Agostinho",
+      "quote": "Aquele homem de Deus me acolheu como um pai.",
+      "cite": "Livro V, 13",
+      "note": "Assim Agostinho recorda a sua chegada a Milão: antes de o convencer com argumentos, Ambrósio o acolheu. As Confissões contam essa conversão por dentro."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/pt/santo-do-dia/12/07/s--ambrosio--bispo-de-milao-e-doutor-da-igreja.html"
+      }
+    ],
+    "nameNote": "Do grego ambrósios: «imortal». Os cristãos o leram como promessa da vida que não acaba."
+  }
 }

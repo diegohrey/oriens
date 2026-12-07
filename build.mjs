@@ -31,7 +31,7 @@ const sunriseOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunri
 const P = {
   home: L => `${L}/`, saint: (L, s) => `${L}/santos/${s.slug}/`, calendar: L => `${L}/santoral/`,
   portraits: L => `${L}/retratos/`, about: L => `${L}/sobre/`,
-  world: L => (L === 'es' ? 'es/mundo/' : `${L}/world/`)
+  world: L => `${L}/${{ es: 'mundo', pt: 'mundo', it: 'mondo' }[L] || 'world'}/`
 };
 function linker(fromPath) {
   const depth = fromPath.split('/').filter(Boolean).length;
@@ -201,14 +201,14 @@ const inDetail = p => { const [x, y] = project([p.lon, p.lat]); return x >= DETA
 function saintsMap(L, link) {
   const t = T[L].world, withPlaces = saints.filter(s => s.places?.length);
   const routes = (k, labels) => withPlaces.map((s, i) => {
-    const dots = s.places.map(p => { const [x, y] = pt(p); return `<circle cx="${x}" cy="${y}" r="${(3.2 / k).toFixed(2)}"><title>${esc(p[L].place)}, ${esc(L === 'en' && p.yearEn ? p.yearEn : p.year)}</title></circle>`; }).join('');
+    const dots = s.places.map(p => { const [x, y] = pt(p); return `<circle cx="${x}" cy="${y}" r="${(3.2 / k).toFixed(2)}"><title>${esc(p[L].place)}, ${esc(p.yearL?.[L] || p.year)}</title></circle>`; }).join('');
     return `<g class="route" data-saint="${s.slug}" style="--i:${i}"><path d="${routeD(s.places)}" pathLength="1" stroke-width="${(2 / k).toFixed(2)}"/>${dots}</g>`;
   }).join('') + (labels ? `<g class="place-labels">${[...new Map(withPlaces.flatMap(s => s.places).filter(inDetail).map(p => [p[L].place, p])).values()]
     .map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y + (p.label === 'below' ? 15 : -7) / k).toFixed(1)}" font-size="${(13 / k).toFixed(2)}">${esc(p[L].place)}</text>`; }).join('')}</g>` : '');
   const k = 430 / DETAIL.w; // la vista de detalle se ve a unos 430 px de ancho
   const vb = [DETAIL.x, DETAIL.y, DETAIL.w, DETAIL.h].map(n => n.toFixed(1)).join(' ');
   const legend = withPlaces.map(s => `<li data-saint="${s.slug}"><a href="${link(P.saint(L, s))}">${esc(s[L].name)}</a>
-    <ol>${s.places.map(p => `<li><span class="place">${esc(p[L].place)}</span>, ${esc((L === 'en' && p.yearEn ? p.yearEn : p.year).replace(/\.$/, ''))}. ${esc(p[L].note)}</li>`).join('')}</ol></li>`).join('');
+    <ol>${s.places.map(p => `<li><span class="place">${esc(p[L].place)}</span>, ${esc((p.yearL?.[L] || p.year).replace(/\.$/, ''))}. ${esc(p[L].note)}</li>`).join('')}</ol></li>`).join('');
   return `<section class="band map-band">
   <h2>${t.mapTitle}</h2><p class="lead">${esc(t.mapLead)}</p>
   <div class="maps" data-f="map">

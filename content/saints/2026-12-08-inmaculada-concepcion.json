@@ -104,6 +104,14 @@
       "en": {
         "place": "Rome",
         "note": "Pius IX proclaims the dogma on December 8."
+      },
+      "it": {
+        "place": "Roma",
+        "note": "Pio IX proclama il dogma l'8 dicembre."
+      },
+      "pt": {
+        "place": "Roma",
+        "note": "Pio IX proclama o dogma em 8 de dezembro."
       }
     },
     {
@@ -117,7 +125,79 @@
       "en": {
         "place": "Lourdes",
         "note": "Our Lady tells Bernadette: \"I am the Immaculate Conception.\""
+      },
+      "it": {
+        "place": "Lourdes",
+        "note": "La Vergine dice a Bernadette: «Io sono l'Immacolata Concezione»."
+      },
+      "pt": {
+        "place": "Lourdes",
+        "note": "A Virgem diz a Bernadete: «Eu sou a Imaculada Conceição»."
       }
     }
-  ]
+  ],
+  "it": {
+    "name": "L'Immacolata Concezione",
+    "title": "Solennità della Vergine Maria",
+    "liturgy": "Solennità",
+    "virtue": "Un cuore puro che dice sì",
+    "gesture": "Accendi una candela per qualcuno e digli che hai pregato per lui.",
+    "prayer": "Maria, donna vestita di sole, aurora che annuncia Cristo: tu hai detto sì senza tenere nulla per te. Purifica il nostro cuore perché questo giorno, che comincia con la luce, sia anche un sì a Dio. Amen.",
+    "life": [
+      "La Chiesa celebra che Maria, per un dono singolare di Dio e in vista dei meriti di Cristo, fu preservata da ogni macchia del peccato originale fin dal primo istante della sua esistenza.",
+      "Questa fede, vissuta dai cristiani per secoli, fu proclamata dogma da papa Pio IX l'8 dicembre 1854. Quattro anni dopo, a Lourdes, la Vergine si presentò a Santa Bernadette dicendo: «Io sono l'Immacolata Concezione».",
+      "In Colombia la festa comincia la sera del 7 dicembre con la Notte delle Candeline: intere famiglie accendono candele e lanterne sulle porte per accogliere Maria. L'8 è festa in tutto il paese, come in Italia, dove il Papa rende omaggio all'Immacolata in Piazza di Spagna."
+    ],
+    "facts": [
+      "Immacolata non si riferisce alla nascita di Gesù, ma al concepimento di Maria nel grembo di sua madre, Sant'Anna.",
+      "L'Apocalisse la descrive come «una donna vestita di sole, con la luna sotto i suoi piedi e sul capo una corona di dodici stelle» (Ap 12,1). Da qui la sua immagine tradizionale.",
+      "È patrona della Spagna, degli Stati Uniti, del Brasile (come Aparecida) e di molte diocesi del mondo."
+    ],
+    "book": {
+      "title": "Ineffabilis Deus",
+      "author": "Pio IX",
+      "quote": "La beatissima Vergine Maria fu preservata immune da ogni macchia di colpa originale.",
+      "cite": "Definizione del dogma, 1854",
+      "note": "È la bolla con cui la Chiesa proclamò il dogma. Oltre alla definizione, ripercorre come i Padri della Chiesa parlarono per secoli della purezza di Maria."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/it/santo-del-giorno/12/08.html"
+      }
+    ],
+    "nameNote": "Dal latino immaculata: «senza macchia». Da questa festa nascono nomi come Immacolata, Concetta e Conceição, che tante nonne hanno portato con orgoglio."
+  },
+  "pt": {
+    "name": "A Imaculada Conceição",
+    "title": "Solenidade da Virgem Maria",
+    "liturgy": "Solenidade",
+    "virtue": "Um coração puro que diz sim",
+    "gesture": "Acenda uma vela por alguém e diga a essa pessoa que rezou por ela.",
+    "prayer": "Maria, mulher vestida de sol, aurora que anuncia Cristo: tu disseste sim sem guardar nada para ti. Purifica o nosso coração para que este dia, que começa com a luz, seja também um sim a Deus. Amém.",
+    "life": [
+      "A Igreja celebra que Maria, por um dom singular de Deus e em vista dos méritos de Cristo, foi preservada de toda mancha do pecado original desde o primeiro instante da sua existência.",
+      "Esta fé, vivida pelos cristãos durante séculos, foi proclamada dogma pelo papa Pio IX em 8 de dezembro de 1854. Quatro anos depois, em Lourdes, a Virgem apresentou-se a Santa Bernadete dizendo: «Eu sou a Imaculada Conceição».",
+      "Na Colômbia a festa começa na noite de 7 de dezembro com a Noite das Velinhas: famílias inteiras acendem velas e lanternas nas portas para receber Maria. Em Portugal, a Imaculada Conceição é padroeira do país desde 1646."
+    ],
+    "facts": [
+      "Imaculada não se refere ao nascimento de Jesus, mas à concepção de Maria no ventre de sua mãe, Sant'Ana.",
+      "O Apocalipse a descreve como «uma mulher vestida de sol, com a lua debaixo dos pés e uma coroa de doze estrelas na cabeça» (Ap 12,1). Daí vem a sua imagem tradicional.",
+      "É padroeira de Portugal, da Espanha, dos Estados Unidos e do Brasil, onde é venerada como Nossa Senhora da Conceição Aparecida."
+    ],
+    "book": {
+      "title": "Ineffabilis Deus",
+      "author": "Pio IX",
+      "quote": "A beatíssima Virgem Maria foi preservada imune de toda mancha da culpa original.",
+      "cite": "Definição do dogma, 1854",
+      "note": "É a bula com que a Igreja proclamou o dogma. Além da definição, percorre como os Padres da Igreja falaram durante séculos da pureza de Maria."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/pt/santo-do-dia/12/08.html"
+      }
+    ],
+    "nameNote": "Do latim immaculata: «sem mancha». Desta festa nascem nomes como Conceição, Concetta e Concepción, que tantas avós levaram com orgulho."
+  }
 }
