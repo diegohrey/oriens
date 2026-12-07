@@ -257,7 +257,7 @@ function routeD(places) {
 }
 // Recuadro de detalle (Mediterráneo y Asia Menor), en las mismas coordenadas del mapa grande.
 const DETAIL = (() => {
-  const c = [[-6, 33], [38, 33], [-6, 51.5], [38, 51.5], [16, 51.5], [16, 33]].map(project);
+  const c = [[-6, 31], [38, 31], [-6, 51.5], [38, 51.5], [16, 51.5], [16, 31]].map(project);
   const x0 = Math.min(...c.map(p => p[0])), x1 = Math.max(...c.map(p => p[0])), y0 = Math.min(...c.map(p => p[1])), y1 = Math.max(...c.map(p => p[1]));
   return { x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
 })();

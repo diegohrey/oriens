@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-10",
+  "slug": "virgen-de-loreto",
+  "kind": "feast",
+  "image": "img/2026-12-10-virgen-de-loreto.jpg",
+  "available": true,
+  "es": {
+    "name": "Nuestra Señora de Loreto",
+    "title": "La Virgen de la casa de Nazaret",
+    "liturgy": "",
+    "virtue": "Hacer hogar",
+    "gesture": "Al entrar hoy a tu casa, detente un momento en la puerta y da las gracias. Y reza un avemaría por alguien que tuvo que dejar la suya.",
+    "prayer": "Virgen de Loreto, en tu casa de Nazaret el Hijo de Dios aprendió a caminar. Entra hoy en la nuestra, aunque esté en desorden, y haz de ella un hogar. Acompaña a los que viajan y a los que tuvieron que dejarlo todo: sé tú su casa hasta que amanezca. Amén.",
+    "life": [
+      "En Loreto, Italia, dentro de una gran basílica, hay una habitación pequeña de piedra. Según la tradición, son las paredes de la casa de María en Nazaret: allí la saludó el ángel y allí creció Jesús.",
+      "Cuenta la tradición que, cuando los cruzados perdieron Tierra Santa en 1291, los ángeles alzaron la casa y la llevaron por los aires, primero a Tersatto, en la actual Croacia, y en la noche del 9 al 10 de diciembre de 1294 a tierras de Loreto.",
+      "Algunos estudiosos piensan que las piedras viajaron en barco, quizá por encargo de una familia noble llamada precisamente Ángelo; las pruebas no son concluyentes. Lo que sí muestran las excavaciones es que los tres muros no tienen cimientos propios y coinciden con la gruta que se venera en Nazaret."
+    ],
+    "facts": [
+      "Es la patrona de los aviadores desde 1920, por voluntad del papa Benedicto XV: ¿quién mejor que la dueña de una casa que voló?",
+      "La imagen antigua se perdió en un incendio en 1921. La que hoy se venera, de rostro moreno, es de 1922.",
+      "El papa Francisco inscribió su fiesta en el calendario de toda la Iglesia en 2019."
+    ],
+    "book": {
+      "title": "Letanías lauretanas",
+      "author": "oración de la Iglesia",
+      "quote": "Estrella de la mañana, salud de los enfermos, refugio de los pecadores, consuelo de los migrantes: ruega por nosotros.",
+      "cite": "Aprobadas por Sixto V en 1587",
+      "note": "Se llaman lauretanas por Loreto, donde se cantaban. Son más de cincuenta nombres para una sola Madre. El de «Consuelo de los migrantes» lo añadió Francisco en 2020, y qué bien le va a una casa que tuvo que irse de su tierra."
+    },
+    "sources": [
+      {
+        "label": "Santuario de Loreto",
+        "url": "https://www.santuarioloreto.va/it/storia.html"
+      },
+      {
+        "label": "Vatican.va, decreto de 2019",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20191007_decreto-celebrazione-verginediloreto_en.html"
+      },
+      {
+        "label": "Aleteia",
+        "url": "https://aleteia.org/2021/12/10/why-is-our-lady-of-loreto-patron-of-airplane-pilots/"
+      }
+    ],
+    "nameNote": "Del latín lauretum, «bosque de laureles». Es nombre de lugar que se volvió nombre de mujer, y en Italia también de hombre."
+  },
+  "en": {
+    "name": "Our Lady of Loreto",
+    "title": "Our Lady of the house of Nazareth",
+    "liturgy": "",
+    "virtue": "Making a home",
+    "gesture": "When you come home today, stop for a moment at the door and give thanks. Then pray a Hail Mary for someone who had to leave theirs.",
+    "prayer": "Our Lady of Loreto, in your house at Nazareth the Son of God learned to walk. Come into ours today, untidy as it is, and make it a home. Go with those who travel and those who had to leave everything behind: be their home until daybreak. Amen.",
+    "life": [
+      "In Loreto, Italy, inside a great basilica, stands a small stone room. According to tradition these are the walls of Mary’s house in Nazareth, where the angel greeted her and where Jesus grew up.",
+      "Tradition tells that when the crusaders lost the Holy Land in 1291, angels lifted the house and carried it through the air, first to Tersatto, in today’s Croatia, and then, on the night of December 9 to 10, 1294, to the land of Loreto.",
+      "Some scholars think the stones travelled by ship, perhaps for a noble family whose name was, of all things, Angelo; the evidence is not conclusive. What excavations do show is that the three walls have no foundations of their own and match the grotto venerated in Nazareth."
+    ],
+    "facts": [
+      "She has been patroness of aviators since 1920, by decision of Pope Benedict XV: who better than the lady of a house that flew?",
+      "The ancient statue was lost in a fire in 1921. The dark-faced image venerated today dates from 1922.",
+      "Pope Francis added her feast to the calendar of the whole Church in 2019."
+    ],
+    "book": {
+      "title": "Litany of Loreto",
+      "author": "prayer of the Church",
+      "quote": "Morning star, health of the sick, refuge of sinners, solace of migrants: pray for us.",
+      "cite": "Approved by Sixtus V in 1587",
+      "note": "It takes its name from Loreto, where it was sung: more than fifty names for a single Mother. “Solace of migrants” was added by Pope Francis in 2020, and it suits a house that had to leave its land."
+    },
+    "sources": [
+      {
+        "label": "Santuario de Loreto",
+        "url": "https://www.santuarioloreto.va/it/storia.html"
+      },
+      {
+        "label": "Vatican.va, decreto de 2019",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20191007_decreto-celebrazione-verginediloreto_en.html"
+      },
+      {
+        "label": "Aleteia",
+        "url": "https://aleteia.org/2021/12/10/why-is-our-lady-of-loreto-patron-of-airplane-pilots/"
+      }
+    ],
+    "nameNote": "From the Latin lauretum, “laurel grove.” A place name that became a woman’s name, and in Italy a man’s too."
+  },
+  "it": {
+    "name": "Madonna di Loreto",
+    "title": "La Vergine della casa di Nazaret",
+    "liturgy": "",
+    "virtue": "Fare casa",
+    "gesture": "Entrando oggi in casa, fermati un momento sulla porta e ringrazia. E recita un'Ave Maria per qualcuno che ha dovuto lasciare la sua.",
+    "prayer": "Madonna di Loreto, nella tua casa di Nazaret il Figlio di Dio imparò a camminare. Entra oggi nella nostra, anche se è in disordine, e fanne una dimora. Accompagna chi viaggia e chi ha dovuto lasciare tutto: sii tu la loro casa finché non spunti il giorno. Amen.",
+    "life": [
+      "A Loreto, dentro una grande basilica, c'è una piccola stanza di pietra. Secondo la tradizione sono le pareti della casa di Maria a Nazaret: lì la salutò l'angelo e lì crebbe Gesù.",
+      "La tradizione racconta che, quando i crociati persero la Terra Santa nel 1291, gli angeli sollevarono la casa e la portarono in volo, prima a Tersatto, nell'odierna Croazia, e nella notte tra il 9 e il 10 dicembre 1294 nelle terre di Loreto.",
+      "Alcuni studiosi pensano che le pietre abbiano viaggiato per mare, forse per incarico di una famiglia nobile chiamata proprio Angeli; le prove non sono conclusive. Gli scavi mostrano però che le tre pareti non hanno fondamenta proprie e corrispondono alla grotta venerata a Nazaret."
+    ],
+    "facts": [
+      "È patrona degli aviatori dal 1920, per volontà di Benedetto XV: chi meglio della padrona di una casa che ha volato?",
+      "L'antica statua andò perduta in un incendio nel 1921. Quella venerata oggi, dal volto scuro, è del 1922.",
+      "Papa Francesco ha iscritto la sua festa nel calendario di tutta la Chiesa nel 2019."
+    ],
+    "book": {
+      "title": "Litanie lauretane",
+      "author": "preghiera della Chiesa",
+      "quote": "Stella del mattino, salute degli infermi, rifugio dei peccatori, conforto dei migranti: prega per noi.",
+      "cite": "Approvate da Sisto V nel 1587",
+      "note": "Si chiamano lauretane da Loreto, dove si cantavano: più di cinquanta nomi per una sola Madre. «Conforto dei migranti» fu aggiunto da Francesco nel 2020, e si addice a una casa che dovette lasciare la sua terra."
+    },
+    "sources": [
+      {
+        "label": "Santuario de Loreto",
+        "url": "https://www.santuarioloreto.va/it/storia.html"
+      },
+      {
+        "label": "Vatican.va, decreto de 2019",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20191007_decreto-celebrazione-verginediloreto_en.html"
+      },
+      {
+        "label": "Aleteia",
+        "url": "https://aleteia.org/2021/12/10/why-is-our-lady-of-loreto-patron-of-airplane-pilots/"
+      }
+    ],
+    "nameNote": "Dal latino lauretum, «bosco di allori». Un nome di luogo diventato nome di persona, in Italia anche maschile."
+  },
+  "pt": {
+    "name": "Nossa Senhora do Loreto",
+    "title": "A Virgem da casa de Nazaré",
+    "liturgy": "",
+    "virtue": "Fazer lar",
+    "gesture": "Ao entrar hoje em casa, pare um momento à porta e agradeça. E reze uma Ave-Maria por alguém que teve de deixar a sua.",
+    "prayer": "Senhora do Loreto, na tua casa de Nazaré o Filho de Deus aprendeu a andar. Entra hoje na nossa, mesmo em desordem, e faz dela um lar. Acompanha os que viajam e os que tiveram de deixar tudo: sê tu a sua casa até que amanheça. Amém.",
+    "life": [
+      "Em Loreto, na Itália, dentro de uma grande basílica, há um pequeno cômodo de pedra. Segundo a tradição, são as paredes da casa de Maria em Nazaré: ali a saudou o anjo e ali cresceu Jesus.",
+      "Conta a tradição que, quando os cruzados perderam a Terra Santa em 1291, os anjos ergueram a casa e a levaram pelos ares, primeiro a Tersatto, na atual Croácia, e na noite de 9 para 10 de dezembro de 1294 às terras de Loreto.",
+      "Alguns estudiosos pensam que as pedras viajaram de navio, talvez por encargo de uma família nobre chamada precisamente Ângelo; as provas não são conclusivas. O que as escavações mostram é que as três paredes não têm alicerces próprios e coincidem com a gruta venerada em Nazaré."
+    ],
+    "facts": [
+      "É padroeira dos aviadores desde 1920, por vontade do papa Bento XV: quem melhor que a dona de uma casa que voou?",
+      "A imagem antiga perdeu-se num incêndio em 1921. A que hoje se venera, de rosto moreno, é de 1922.",
+      "O papa Francisco inscreveu a sua festa no calendário de toda a Igreja em 2019."
+    ],
+    "book": {
+      "title": "Ladainha lauretana",
+      "author": "oração da Igreja",
+      "quote": "Estrela da manhã, saúde dos enfermos, refúgio dos pecadores, conforto dos migrantes: rogai por nós.",
+      "cite": "Aprovada por Sisto V em 1587",
+      "note": "Chama-se lauretana por causa de Loreto, onde se cantava: mais de cinquenta nomes para uma só Mãe. «Conforto dos migrantes» foi acrescentado por Francisco em 2020, e fica bem a uma casa que teve de deixar a sua terra."
+    },
+    "sources": [
+      {
+        "label": "Santuario de Loreto",
+        "url": "https://www.santuarioloreto.va/it/storia.html"
+      },
+      {
+        "label": "Vatican.va, decreto de 2019",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20191007_decreto-celebrazione-verginediloreto_en.html"
+      },
+      {
+        "label": "Aleteia",
+        "url": "https://aleteia.org/2021/12/10/why-is-our-lady-of-loreto-patron-of-airplane-pilots/"
+      }
+    ],
+    "nameNote": "Do latim lauretum, «bosque de loureiros». Nome de lugar que se tornou nome de mulher e, na Itália, também de homem."
+  },
+  "fr": {
+    "name": "Notre-Dame de Lorette",
+    "title": "La Vierge de la maison de Nazareth",
+    "liturgy": "",
+    "virtue": "Faire de sa maison un foyer",
+    "gesture": "En rentrant chez toi aujourd'hui, arrête-toi un instant à la porte et rends grâce. Puis dis un Je vous salue Marie pour quelqu'un qui a dû quitter sa maison.",
+    "prayer": "Notre-Dame de Lorette, dans ta maison de Nazareth le Fils de Dieu apprit à marcher. Entre aujourd'hui dans la nôtre, même en désordre, et fais-en un foyer. Accompagne ceux qui voyagent et ceux qui ont dû tout quitter : sois leur maison jusqu'au lever du jour. Amen.",
+    "life": [
+      "À Lorette, en Italie, une grande basilique abrite une petite chambre de pierre. Selon la tradition, ce sont les murs de la maison de Marie à Nazareth : l'ange l'y salua et Jésus y grandit.",
+      "La tradition raconte que, lorsque les croisés perdirent la Terre sainte en 1291, les anges soulevèrent la maison et l'emportèrent dans les airs, d'abord à Tersatto, dans l'actuelle Croatie, puis, dans la nuit du 9 au 10 décembre 1294, sur les terres de Lorette.",
+      "Certains savants pensent que les pierres ont voyagé par bateau, peut-être pour une famille noble nommée justement Ange ; les preuves ne sont pas concluantes. Les fouilles montrent en revanche que les trois murs n'ont pas de fondations propres et correspondent à la grotte vénérée à Nazareth."
+    ],
+    "facts": [
+      "Elle est la patronne des aviateurs depuis 1920, par la volonté de Benoît XV : qui mieux que la maîtresse d'une maison qui a volé ?",
+      "L'ancienne statue a disparu dans un incendie en 1921. Celle qu'on vénère aujourd'hui, au visage sombre, date de 1922.",
+      "Le pape François a inscrit sa fête au calendrier de toute l'Église en 2019."
+    ],
+    "book": {
+      "title": "Litanies de Lorette",
+      "author": "prière de l'Église",
+      "quote": "Étoile du matin, santé des malades, refuge des pécheurs, réconfort des migrants : priez pour nous.",
+      "cite": "Approuvées par Sixte V en 1587",
+      "note": "Elles doivent leur nom à Lorette, où on les chantait : plus de cinquante noms pour une seule Mère. « Réconfort des migrants » fut ajouté par François en 2020, et convient bien à une maison qui dut quitter sa terre."
+    },
+    "sources": [
+      {
+        "label": "Santuario de Loreto",
+        "url": "https://www.santuarioloreto.va/it/storia.html"
+      },
+      {
+        "label": "Vatican.va, decreto de 2019",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20191007_decreto-celebrazione-verginediloreto_en.html"
+      },
+      {
+        "label": "Aleteia",
+        "url": "https://aleteia.org/2021/12/10/why-is-our-lady-of-loreto-patron-of-airplane-pilots/"
+      }
+    ],
+    "nameNote": "Du latin lauretum, « bois de lauriers ». Un nom de lieu devenu prénom féminin et, en Italie, masculin aussi."
+  },
+  "de": {
+    "name": "Unsere Liebe Frau von Loreto",
+    "title": "Die Jungfrau vom Haus in Nazaret",
+    "liturgy": "",
+    "virtue": "Ein Zuhause schaffen",
+    "gesture": "Wenn du heute nach Hause kommst, bleib einen Moment an der Tür stehen und danke. Und bete ein Ave Maria für jemanden, der sein Zuhause verlassen musste.",
+    "prayer": "Jungfrau von Loreto, in deinem Haus in Nazaret lernte der Sohn Gottes laufen. Tritt heute in das unsere ein, auch wenn es unordentlich ist, und mach daraus ein Zuhause. Begleite die Reisenden und alle, die alles zurücklassen mussten: Sei du ihr Haus, bis der Tag anbricht. Amen.",
+    "life": [
+      "In Loreto in Italien steht in einer großen Basilika ein kleiner Raum aus Stein. Der Überlieferung nach sind es die Mauern von Marias Haus in Nazaret: Dort grüßte sie der Engel, dort wuchs Jesus auf.",
+      "Die Überlieferung erzählt, dass Engel das Haus emporhoben, als die Kreuzfahrer 1291 das Heilige Land verloren, und es durch die Luft trugen, zuerst nach Tersatto im heutigen Kroatien und in der Nacht vom 9. auf den 10. Dezember 1294 in die Gegend von Loreto.",
+      "Manche Forscher nehmen an, dass die Steine mit dem Schiff kamen, vielleicht im Auftrag einer Adelsfamilie, die ausgerechnet Angelos hieß; die Belege sind nicht schlüssig. Die Grabungen zeigen jedoch, dass die drei Mauern keine eigenen Fundamente haben und zur Grotte passen, die in Nazaret verehrt wird."
+    ],
+    "facts": [
+      "Seit 1920 ist sie nach dem Willen Benedikts XV. Patronin der Flieger: Wer wäre geeigneter als die Herrin eines Hauses, das geflogen ist?",
+      "Die alte Statue ging 1921 bei einem Brand verloren. Die heute verehrte, mit dunklem Gesicht, stammt von 1922.",
+      "Papst Franziskus nahm ihr Fest 2019 in den Kalender der ganzen Kirche auf."
+    ],
+    "book": {
+      "title": "Lauretanische Litanei",
+      "author": "Gebet der Kirche",
+      "quote": "Du Morgenstern, du Heil der Kranken, du Zuflucht der Sünder, du Trost der Migranten: Bitte für uns.",
+      "cite": "Approbiert von Sixtus V. 1587",
+      "note": "Sie heißt nach Loreto, wo sie gesungen wurde: über fünfzig Namen für eine einzige Mutter. „Trost der Migranten“ fügte Franziskus 2020 hinzu, und das passt zu einem Haus, das seine Heimat verlassen musste."
+    },
+    "sources": [
+      {
+        "label": "Santuario de Loreto",
+        "url": "https://www.santuarioloreto.va/it/storia.html"
+      },
+      {
+        "label": "Vatican.va, decreto de 2019",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20191007_decreto-celebrazione-verginediloreto_en.html"
+      },
+      {
+        "label": "Aleteia",
+        "url": "https://aleteia.org/2021/12/10/why-is-our-lady-of-loreto-patron-of-airplane-pilots/"
+      }
+    ],
+    "nameNote": "Vom lateinischen lauretum, „Lorbeerhain“. Ein Ortsname, der zum Frauennamen wurde, in Italien auch zum Männernamen."
+  },
+  "la": {
+    "name": "Beata Maria Virgo de Loreto",
+    "title": "Virgo domus Nazarethanae",
+    "liturgy": "",
+    "virtue": "Domum facere",
+    "gesture": "Hodie domum intrans, paulum ad ianuam consiste et gratias age. Deinde Ave Maria ora pro aliquo qui suam relinquere coactus est.",
+    "prayer": "Virgo Lauretana, in domo tua Nazarethana Filius Dei ambulare didicit. Nostram hodie intra, etsi inordinatam, et domum veram fac. Comitare viatores et eos qui omnia reliquerunt: esto eis domus donec dies illucescat. Amen.",
+    "life": [
+      "Laureti in Italia, intra magnam basilicam, parvum est conclave lapideum. Ut traditur, muri sunt domus Mariae Nazarethanae: ibi eam angelus salutavit, ibi Iesus crevit.",
+      "Traditur angelos, cum milites cruce signati anno 1291 Terram Sanctam amisissent, domum sustulisse et per aera portavisse, primum Tersactum in hodierna Croatia, deinde nocte inter diem IX et X Decembris anni 1294 in agrum Lauretanum.",
+      "Quidam docti lapides nave advectos putant, fortasse iussu familiae nobilis cui nomen ipsum Angelus; argumenta certa non sunt. Effossiones tamen ostendunt tres muros fundamentis propriis carere et cum specu convenire quae Nazareth colitur."
+    ],
+    "facts": [
+      "Ab anno 1920, Benedicto XV volente, patrona est aeronautarum: quis aptior quam domina domus quae volavit?",
+      "Antiqua imago anno 1921 incendio periit. Quae nunc colitur, fusco vultu, anni est 1922.",
+      "Franciscus papa festum eius anno 2019 in Calendarium totius Ecclesiae inscripsit."
+    ],
+    "book": {
+      "title": "Litaniae Lauretanae",
+      "author": "oratio Ecclesiae",
+      "quote": "Stella matutina, salus infirmorum, refugium peccatorum, solacium migrantium: ora pro nobis.",
+      "cite": "A Sixto V anno 1587 approbatae",
+      "note": "A Laureto, ubi canebantur, nomen habent: plus quam quinquaginta nomina unius Matris. «Solacium migrantium» Franciscus anno 2020 addidit, quod domui quae patriam reliquit bene convenit."
+    },
+    "sources": [
+      {
+        "label": "Santuario de Loreto",
+        "url": "https://www.santuarioloreto.va/it/storia.html"
+      },
+      {
+        "label": "Vatican.va, decreto de 2019",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20191007_decreto-celebrazione-verginediloreto_en.html"
+      },
+      {
+        "label": "Aleteia",
+        "url": "https://aleteia.org/2021/12/10/why-is-our-lady-of-loreto-patron-of-airplane-pilots/"
+      }
+    ],
+    "nameNote": "A Latino lauretum, «silva laurorum». Nomen loci quod mulieribus, in Italia etiam viris, inditum est."
+  },
+  "names": {
+    "la": "Lauretana",
+    "es": "Loreto",
+    "it": "Loreto · Loreta · Loretta",
+    "pt": "Loreto",
+    "fr": "Lorette",
+    "en": "Loretta",
+    "de": "Loreto · Loretta"
+  },
+  "feast": {
+    "es": "10 de diciembre",
+    "en": "December 10",
+    "it": "10 dicembre",
+    "pt": "10 de dezembro",
+    "fr": "10 décembre",
+    "de": "10. Dezember",
+    "la": "die X Decembris"
+  },
+  "places": [
+    {
+      "lat": 32.702,
+      "lon": 35.298,
+      "year": "1291",
+      "es": {
+        "place": "Nazaret",
+        "note": "La casa de María. Según la tradición, parte al perderse Tierra Santa."
+      },
+      "en": {
+        "place": "Nazareth",
+        "note": "Mary's house. By tradition it leaves when the Holy Land is lost."
+      },
+      "it": {
+        "place": "Nazaret",
+        "note": "La casa di Maria. Secondo la tradizione, parte quando si perde la Terra Santa."
+      },
+      "pt": {
+        "place": "Nazaré",
+        "note": "A casa de Maria. Segundo a tradição, parte ao perder-se a Terra Santa."
+      },
+      "fr": {
+        "place": "Nazareth",
+        "note": "La maison de Marie. Selon la tradition, elle part à la perte de la Terre sainte."
+      },
+      "de": {
+        "place": "Nazaret",
+        "note": "Marias Haus. Der Überlieferung nach verlässt es das verlorene Heilige Land."
+      },
+      "la": {
+        "place": "Nazareth",
+        "note": "Domus Mariae. Ut traditur, Terra Sancta amissa discedit."
+      }
+    },
+    {
+      "lat": 45.331,
+      "lon": 14.456,
+      "year": "1291",
+      "es": {
+        "place": "Tersatto",
+        "note": "Primera parada, en la actual Croacia."
+      },
+      "en": {
+        "place": "Tersatto",
+        "note": "First stop, in today's Croatia."
+      },
+      "it": {
+        "place": "Tersatto",
+        "note": "Prima tappa, nell'odierna Croazia."
+      },
+      "pt": {
+        "place": "Tersatto",
+        "note": "Primeira parada, na atual Croácia."
+      },
+      "fr": {
+        "place": "Tersatto",
+        "note": "Première étape, dans l'actuelle Croatie."
+      },
+      "de": {
+        "place": "Tersatto",
+        "note": "Erste Station, im heutigen Kroatien."
+      },
+      "la": {
+        "place": "Tersactum",
+        "note": "Prima statio, in hodierna Croatia."
+      }
+    },
+    {
+      "lat": 43.441,
+      "lon": 13.61,
+      "year": "1294",
+      "label": "below",
+      "es": {
+        "place": "Loreto",
+        "note": "Llega en la noche del 9 al 10 de diciembre. Allí se venera hasta hoy."
+      },
+      "en": {
+        "place": "Loreto",
+        "note": "It arrives on the night of December 9 to 10, and is venerated there to this day."
+      },
+      "it": {
+        "place": "Loreto",
+        "note": "Arriva nella notte tra il 9 e il 10 dicembre. Lì si venera ancora oggi."
+      },
+      "pt": {
+        "place": "Loreto",
+        "note": "Chega na noite de 9 para 10 de dezembro. Ali se venera até hoje."
+      },
+      "fr": {
+        "place": "Lorette",
+        "note": "Elle arrive dans la nuit du 9 au 10 décembre. On l'y vénère encore."
+      },
+      "de": {
+        "place": "Loreto",
+        "note": "Es kommt in der Nacht vom 9. auf den 10. Dezember an und wird dort bis heute verehrt."
+      },
+      "la": {
+        "place": "Lauretum",
+        "note": "Nocte inter diem IX et X Decembris advenit. Ibi adhuc colitur."
+      }
+    }
+  ],
+  "nameStory": {
+    "es": [
+      "Loreto viene del latín lauretum, «bosque de laureles»: así se llamaba el lugar de Italia adonde, según la tradición, llegó la casa de María.",
+      "En español es nombre de mujer, por Nuestra Señora de Loreto; en Italia es sobre todo de hombre, y para ellas existen Loreta y Loretta. En Francia dio Lorette, y en inglés Loretta, muy querido hace un siglo y hoy casi olvidado.",
+      "El laurel coronaba a los vencedores. Es un nombre sencillo para una casa pequeña que guarda la mayor de las victorias: Dios hecho vecino nuestro."
+    ],
+    "en": [
+      "Loreto comes from the Latin lauretum, “laurel grove”: the place in Italy where, by tradition, Mary’s house arrived.",
+      "In Spanish it is a woman’s name, from Our Lady of Loreto; in Italy it is mostly a man’s, with Loreta and Loretta for women. France has Lorette, and English has Loretta, much loved a century ago and now almost forgotten.",
+      "Laurel crowned the victors. It is a simple name for a small house that holds the greatest of victories: God become our neighbor."
+    ],
+    "it": [
+      "Loreto viene dal latino lauretum, «bosco di allori»: così si chiamava il luogo dove, secondo la tradizione, giunse la casa di Maria.",
+      "In spagnolo è nome di donna, da Nostra Signora di Loreto; in Italia è soprattutto maschile, e al femminile ci sono Loreta e Loretta. In Francia diede Lorette e in inglese Loretta, molto amato un secolo fa e oggi quasi dimenticato.",
+      "L'alloro coronava i vincitori. È un nome semplice per una piccola casa che custodisce la più grande delle vittorie: Dio fatto nostro vicino."
+    ],
+    "pt": [
+      "Loreto vem do latim lauretum, «bosque de loureiros»: assim se chamava o lugar da Itália aonde, segundo a tradição, chegou a casa de Maria.",
+      "Em espanhol é nome de mulher, por Nossa Senhora do Loreto; na Itália é sobretudo de homem, e para elas existem Loreta e Loretta. Na França deu Lorette e, em inglês, Loretta, muito querido há um século e hoje quase esquecido.",
+      "O louro coroava os vencedores. É um nome simples para uma casa pequena que guarda a maior das vitórias: Deus feito nosso vizinho."
+    ],
+    "fr": [
+      "Loreto vient du latin lauretum, « bois de lauriers » : ainsi s'appelait le lieu d'Italie où, selon la tradition, arriva la maison de Marie.",
+      "En espagnol, c'est un prénom féminin, d'après Notre-Dame de Lorette ; en Italie, il est surtout masculin, avec Loreta et Loretta au féminin. La France a Lorette, et l'anglais Loretta, très aimé il y a un siècle et presque oublié aujourd'hui.",
+      "Le laurier couronnait les vainqueurs. C'est un nom simple pour une petite maison qui garde la plus grande des victoires : Dieu devenu notre voisin."
+    ],
+    "de": [
+      "Loreto kommt vom lateinischen lauretum, „Lorbeerhain“: So hieß der Ort in Italien, an dem der Überlieferung nach Marias Haus ankam.",
+      "Im Spanischen ist es ein Frauenname, nach Unserer Lieben Frau von Loreto; in Italien meist ein Männername, für Frauen gibt es Loreta und Loretta. In Frankreich wurde daraus Lorette, im Englischen Loretta, vor hundert Jahren sehr beliebt und heute fast vergessen.",
+      "Lorbeer krönte die Sieger. Ein schlichter Name für ein kleines Haus, das den größten Sieg birgt: Gott, der unser Nachbar wurde."
+    ],
+    "la": [
+      "Loreto a Latino lauretum venit, id est «silva laurorum»: sic locus Italiae vocabatur quo, ut traditur, domus Mariae pervenit.",
+      "Hispanice mulierum nomen est; in Italia plerumque virorum, feminis autem Loreta et Loretta. Gallice Lorette, Anglice Loretta, ante centum annos dilectum, nunc fere oblivioni datum.",
+      "Laurus victores coronabat. Nomen simplex parvae domus, quae maximam victoriam custodit: Deum vicinum nostrum factum."
+    ]
+  },
+  "nameSources": [
+    {
+      "label": "Behind the Name: Loreto",
+      "url": "https://www.behindthename.com/name/loreto"
+    }
+  ],
+  "bookDeep": {
+    "links": [
+      {
+        "label": "Vatican.va · Letanías lauretanas",
+        "lang": "es",
+        "url": "https://www.vatican.va/special/rosary/documents/litanie-lauretane_sp.html"
+      },
+      {
+        "label": "EWTN · Letanías de la Santísima Virgen",
+        "lang": "es",
+        "url": "https://www.ewtn.com/es/oracion/letanias-de-la-santisima-virgen"
+      }
+    ],
+    "es": {
+      "title": "Las letanías, a fondo",
+      "paras": [
+        "No es un libro, sino una oración que se fue escribiendo durante siglos, invocación por invocación. Sus raíces son medievales y se cantaba en Loreto en el siglo XVI; de ahí su nombre. Sixto V la aprobó en 1587.",
+        "Está hecha como una casa con varias habitaciones: primero María como Madre, después como Virgen; luego vienen las imágenes más hermosas, casi todas de la Biblia («torre de David», «arca de la alianza», «puerta del cielo»); después, la que socorre, y al final, la Reina.",
+        "Sigue creciendo. Benedicto XV añadió «Reina de la paz» en plena Primera Guerra Mundial; Juan Pablo II, «Reina de la familia»; y Francisco, en 2020, «Madre de la misericordia», «Madre de la esperanza» y «Consuelo de los migrantes».",
+        "Para rezar hoy: de «Estrella de la mañana» a «Consoladora de los afligidos». La estrella de la mañana es la que anuncia el sol; por eso, al amanecer, es el nombre más nuestro. Elige una sola invocación, la que necesites, y repítela durante el día."
+      ]
+    },
+    "en": {
+      "title": "The Litany, in depth",
+      "paras": [
+        "It is not a book but a prayer written over centuries, invocation by invocation. Its roots are medieval and it was sung at Loreto in the 16th century, hence its name. Sixtus V approved it in 1587.",
+        "It is built like a house with several rooms: first Mary as Mother, then as Virgin; then the loveliest images, nearly all from the Bible (“tower of David,” “ark of the covenant,” “gate of heaven”); then the one who helps, and at last the Queen.",
+        "It is still growing. Benedict XV added “Queen of peace” in the middle of the First World War; John Paul II, “Queen of families”; and Francis, in 2020, “Mother of mercy,” “Mother of hope” and “Solace of migrants.”",
+        "To pray today: from “Morning star” to “Comforter of the afflicted.” The morning star announces the sun, so at daybreak it is the name closest to ours. Choose a single invocation, the one you need, and repeat it through the day."
+      ]
+    },
+    "it": {
+      "title": "Le litanie, in profondità",
+      "paras": [
+        "Non è un libro, ma una preghiera scritta nei secoli, invocazione dopo invocazione. Le sue radici sono medievali e si cantava a Loreto nel Cinquecento, da cui il nome. Sisto V l'approvò nel 1587.",
+        "È fatta come una casa con più stanze: prima Maria come Madre, poi come Vergine; poi le immagini più belle, quasi tutte bibliche («torre di Davide», «arca dell'alleanza», «porta del cielo»); poi colei che soccorre, e infine la Regina.",
+        "Continua a crescere. Benedetto XV aggiunse «Regina della pace» in piena Grande Guerra; Giovanni Paolo II, «Regina della famiglia»; e Francesco, nel 2020, «Madre della misericordia», «Madre della speranza» e «Conforto dei migranti».",
+        "Da pregare oggi: da «Stella del mattino» a «Consolatrice degli afflitti». La stella del mattino annuncia il sole: all'alba è il nome più nostro. Scegli una sola invocazione, quella di cui hai bisogno, e ripetila durante il giorno."
+      ]
+    },
+    "pt": {
+      "title": "A ladainha, a fundo",
+      "paras": [
+        "Não é um livro, mas uma oração escrita ao longo dos séculos, invocação por invocação. As suas raízes são medievais e cantava-se em Loreto no século XVI; daí o nome. Sisto V aprovou-a em 1587.",
+        "É feita como uma casa com vários cômodos: primeiro Maria como Mãe, depois como Virgem; a seguir as imagens mais belas, quase todas da Bíblia («torre de Davi», «arca da aliança», «porta do céu»); depois, a que socorre, e por fim a Rainha.",
+        "Continua a crescer. Bento XV acrescentou «Rainha da paz» em plena Primeira Guerra Mundial; João Paulo II, «Rainha da família»; e Francisco, em 2020, «Mãe da misericórdia», «Mãe da esperança» e «Conforto dos migrantes».",
+        "Para rezar hoje: de «Estrela da manhã» a «Consoladora dos aflitos». A estrela da manhã anuncia o sol; por isso, ao amanhecer, é o nome mais nosso. Escolha uma só invocação, a de que precisa, e repita-a durante o dia."
+      ]
+    },
+    "fr": {
+      "title": "Les litanies, en profondeur",
+      "paras": [
+        "Ce n'est pas un livre, mais une prière écrite au fil des siècles, invocation après invocation. Ses racines sont médiévales et on la chantait à Lorette au XVIᵉ siècle, d'où son nom. Sixte V l'approuva en 1587.",
+        "Elle est bâtie comme une maison à plusieurs pièces : d'abord Marie comme Mère, puis comme Vierge ; ensuite les plus belles images, presque toutes bibliques (« tour de David », « arche d'alliance », « porte du ciel ») ; puis celle qui secourt, et enfin la Reine.",
+        "Elle grandit encore. Benoît XV ajouta « Reine de la paix » en pleine Grande Guerre ; Jean-Paul II, « Reine de la famille » ; et François, en 2020, « Mère de la miséricorde », « Mère de l'espérance » et « Réconfort des migrants ».",
+        "À prier aujourd'hui : d'« Étoile du matin » à « Consolatrice des affligés ». L'étoile du matin annonce le soleil : à l'aube, c'est le nom le plus nôtre. Choisis une seule invocation, celle dont tu as besoin, et répète-la dans la journée."
+      ]
+    },
+    "de": {
+      "title": "Die Litanei, vertieft",
+      "paras": [
+        "Sie ist kein Buch, sondern ein Gebet, das über Jahrhunderte entstand, Anrufung um Anrufung. Seine Wurzeln sind mittelalterlich; im 16. Jahrhundert wurde es in Loreto gesungen, daher der Name. Sixtus V. approbierte es 1587.",
+        "Sie ist gebaut wie ein Haus mit mehreren Zimmern: zuerst Maria als Mutter, dann als Jungfrau; dann die schönsten Bilder, fast alle aus der Bibel („Turm Davids“, „Bundeslade“, „Pforte des Himmels“); dann die Helferin und am Ende die Königin.",
+        "Sie wächst noch. Benedikt XV. fügte mitten im Ersten Weltkrieg „Königin des Friedens“ hinzu, Johannes Paul II. „Königin der Familie“ und Franziskus 2020 „Mutter der Barmherzigkeit“, „Mutter der Hoffnung“ und „Trost der Migranten“.",
+        "Für heute: von „Du Morgenstern“ bis „Du Trösterin der Betrübten“. Der Morgenstern kündigt die Sonne an; bei Tagesanbruch ist es der Name, der uns am nächsten ist. Wähle eine einzige Anrufung, die du brauchst, und wiederhole sie durch den Tag."
+      ]
+    },
+    "la": {
+      "title": "Litaniae, altius",
+      "paras": [
+        "Liber non est, sed oratio per saecula scripta, invocatio post invocationem. Radices eius mediae aetatis sunt; saeculo XVI Laureti canebatur, unde nomen. Sixtus V eam anno 1587 approbavit.",
+        "Sicut domus pluribus conclavibus constat: primum Maria Mater, deinde Virgo; postea imagines pulcherrimae, fere omnes e Bibliis («turris Davidica», «foederis arca», «ianua caeli»); tum quae auxiliatur, denique Regina.",
+        "Adhuc crescit. Benedictus XV medio bello «Regina pacis» addidit; Ioannes Paulus II «Regina familiae»; Franciscus anno 2020 «Mater misericordiae», «Mater spei», «Solacium migrantium».",
+        "Hodie oranda: a «Stella matutina» usque ad «Consolatrix afflictorum». Stella matutina solem nuntiat; itaque prima luce nomen est maxime nostrum. Unam invocationem elige, qua eges, et per diem repete."
+      ]
+    }
+  },
+  "hymnsIntro": {
+    "es": {
+      "title": "Música para la Virgen de Loreto",
+      "lead": "Las letanías, rezadas y cantadas: en gregoriano y con un Mozart de dieciocho años."
+    },
+    "en": {
+      "title": "Music for Our Lady of Loreto",
+      "lead": "The Litany, prayed and sung: in Gregorian chant and by an eighteen-year-old Mozart."
+    },
+    "it": {
+      "title": "Musica per la Madonna di Loreto",
+      "lead": "Le litanie, pregate e cantate: in gregoriano e con un Mozart di diciotto anni."
+    },
+    "pt": {
+      "title": "Música para Nossa Senhora do Loreto",
+      "lead": "A ladainha, rezada e cantada: em gregoriano e com um Mozart de dezoito anos."
+    },
+    "fr": {
+      "title": "Musique pour Notre-Dame de Lorette",
+      "lead": "Les litanies, priées et chantées : en grégorien et par un Mozart de dix-huit ans."
+    },
+    "de": {
+      "title": "Musik zu Unserer Lieben Frau von Loreto",
+      "lead": "Die Litanei, gebetet und gesungen: gregorianisch und von einem achtzehnjährigen Mozart."
+    },
+    "la": {
+      "title": "Musica in honorem Virginis Lauretanae",
+      "lead": "Litaniae oratae et cantatae: cantu Gregoriano et a Mozart duodeviginti annos nato."
+    }
+  },
+  "hymns": [
+    {
+      "title": "Litaniae Lauretanae",
+      "sub": {
+        "es": "Letanías en canto gregoriano",
+        "en": "The Litany in Gregorian chant",
+        "it": "Le litanie in canto gregoriano",
+        "pt": "A ladainha em canto gregoriano",
+        "fr": "Les litanies en chant grégorien",
+        "de": "Die Litanei im gregorianischen Choral",
+        "la": "Cantus Gregorianus"
+      },
+      "note": {
+        "es": "Uno canta el nombre y todos responden: «ruega por nosotros». Es música hecha para rezar caminando, o en familia al final del rosario.",
+        "en": "One voice sings the name and all answer, “pray for us.” It is music made for praying on the road, or as a family after the rosary.",
+        "it": "Uno canta il nome e tutti rispondono: «prega per noi». È musica fatta per pregare camminando, o in famiglia alla fine del rosario.",
+        "pt": "Um canta o nome e todos respondem: «rogai por nós». É música feita para rezar caminhando, ou em família no fim do terço.",
+        "fr": "Une voix chante le nom et tous répondent : « priez pour nous ». Une musique faite pour prier en marchant, ou en famille après le chapelet.",
+        "de": "Einer singt den Namen, alle antworten: „Bitte für uns.“ Musik zum Beten unterwegs oder in der Familie nach dem Rosenkranz.",
+        "la": "Unus nomen canit, omnes respondent: «ora pro nobis». Cantus ad orandum in via vel in familia post rosarium."
+      },
+      "latin": [
+        "Stella matutina, ora pro nobis.\nSalus infirmorum, ora pro nobis.\nRefugium peccatorum, ora pro nobis.\nSolacium migrantium, ora pro nobis.\nConsolatrix afflictorum, ora pro nobis."
+      ],
+      "tr": {
+        "es": [
+          "Estrella de la mañana, ruega por nosotros.\nSalud de los enfermos, ruega por nosotros.\nRefugio de los pecadores, ruega por nosotros.\nConsuelo de los migrantes, ruega por nosotros.\nConsoladora de los afligidos, ruega por nosotros."
+        ],
+        "en": [
+          "Morning star, pray for us.\nHealth of the sick, pray for us.\nRefuge of sinners, pray for us.\nSolace of migrants, pray for us.\nComforter of the afflicted, pray for us."
+        ],
+        "it": [
+          "Stella del mattino, prega per noi.\nSalute degli infermi, prega per noi.\nRifugio dei peccatori, prega per noi.\nConforto dei migranti, prega per noi.\nConsolatrice degli afflitti, prega per noi."
+        ],
+        "pt": [
+          "Estrela da manhã, rogai por nós.\nSaúde dos enfermos, rogai por nós.\nRefúgio dos pecadores, rogai por nós.\nConforto dos migrantes, rogai por nós.\nConsoladora dos aflitos, rogai por nós."
+        ],
+        "fr": [
+          "Étoile du matin, priez pour nous.\nSanté des malades, priez pour nous.\nRefuge des pécheurs, priez pour nous.\nRéconfort des migrants, priez pour nous.\nConsolatrice des affligés, priez pour nous."
+        ],
+        "de": [
+          "Du Morgenstern, bitte für uns.\nDu Heil der Kranken, bitte für uns.\nDu Zuflucht der Sünder, bitte für uns.\nDu Trost der Migranten, bitte für uns.\nDu Trösterin der Betrübten, bitte für uns."
+        ],
+        "la": [
+          ""
+        ]
+      },
+      "listen": [
+        {
+          "by": "Litaniae Lauretanae",
+          "kind": {
+            "es": "canto gregoriano",
+            "en": "Gregorian chant",
+            "it": "canto gregoriano",
+            "pt": "canto gregoriano",
+            "fr": "chant grégorien",
+            "de": "Gregorianischer Choral",
+            "la": "cantus Gregorianus"
+          },
+          "url": "https://www.youtube.com/watch?v=qAkKr-Ajk_k"
+        }
+      ]
+    },
+    {
+      "title": "Litaniae Lauretanae · W. A. Mozart",
+      "sub": {
+        "es": "KV 195, Salzburgo, 1774",
+        "en": "K. 195, Salzburg, 1774",
+        "it": "KV 195, Salisburgo, 1774",
+        "pt": "KV 195, Salzburgo, 1774",
+        "fr": "KV 195, Salzbourg, 1774",
+        "de": "KV 195, Salzburg, 1774",
+        "la": "KV 195, Salisburgi, 1774"
+      },
+      "note": {
+        "es": "Mozart tenía dieciocho años y trabajaba para la catedral de Salzburgo. Convirtió la oración de las abuelas en una fiesta para solistas, coro y orquesta.",
+        "en": "Mozart was eighteen and working for Salzburg Cathedral. He turned grandmothers’ prayer into a feast for soloists, choir and orchestra.",
+        "it": "Mozart aveva diciotto anni e lavorava per la cattedrale di Salisburgo. Trasformò la preghiera delle nonne in una festa per solisti, coro e orchestra.",
+        "pt": "Mozart tinha dezoito anos e trabalhava para a catedral de Salzburgo. Transformou a oração das avós numa festa para solistas, coro e orquestra.",
+        "fr": "Mozart avait dix-huit ans et travaillait pour la cathédrale de Salzbourg. Il fit de la prière des grands-mères une fête pour solistes, chœur et orchestre.",
+        "de": "Mozart war achtzehn und arbeitete für den Salzburger Dom. Aus dem Gebet der Großmütter machte er ein Fest für Solisten, Chor und Orchester.",
+        "la": "Mozart duodeviginti annos natus cathedrali Salisburgensi serviebat. Aviarum orationem in festum vocum et instrumentorum vertit."
+      },
+      "listen": [
+        {
+          "by": "W. A. Mozart, KV 195",
+          "kind": {
+            "es": "solistas, coro y orquesta",
+            "en": "soloists, choir and orchestra",
+            "it": "solisti, coro e orchestra",
+            "pt": "solistas, coro e orquestra",
+            "fr": "solistes, chœur et orchestre",
+            "de": "Solisten, Chor und Orchester",
+            "la": "voces et instrumenta"
+          },
+          "url": "https://www.youtube.com/watch?v=ywRa2XAw06w"
+        }
+      ]
+    }
+  ]
+}
