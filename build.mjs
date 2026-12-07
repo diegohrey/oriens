@@ -151,10 +151,10 @@ function nameBlock(s, L, { story = false } = {}) {
 function hymnBlock(s, L) {
   if (!s.hymns?.length) return '';
   const t = T[L], br = x => esc(x).replace(/\n/g, '<br>');
-  return `<section class="hymns band"><h2>${t.hymnsTitle}</h2><p class="lead">${esc(t.hymnsLead)}</p>
+  return `<section class="hymns band"><h2>${esc(s.hymnsIntro?.[L]?.title || t.hymnsTitle)}</h2><p class="lead">${esc(s.hymnsIntro?.[L]?.lead || t.hymnsLead)}</p>
 ${s.hymns.map(h => `<article class="hymn">
-  <h3 lang="la">${esc(h.title)}</h3><p class="hymn-sub">${esc(h.sub[L])}</p><p>${esc(h.note[L])}</p>
-  ${h.latin ? `<div class="hymn-text${L === 'la' ? ' solo' : ''}">${h.latin.map((st, i) => `<p class="la" lang="la">${br(st)}</p>${L === 'la' ? '' : `<p class="tr">${br(h.tr[L][i])}</p>`}`).join('')}</div>` : ''}
+  <h3 lang="${h.lang || 'la'}">${esc(h.title)}</h3><p class="hymn-sub">${esc(h.sub[L])}</p><p>${esc(h.note[L])}</p>
+  ${h.latin ? `<div class="hymn-text${L === (h.lang || 'la') ? ' solo' : ''}">${h.latin.map((st, i) => `<p class="la" lang="${h.lang || 'la'}">${br(st)}</p>${L === (h.lang || 'la') ? '' : `<p class="tr">${br(h.tr[L][i])}</p>`}`).join('')}</div>` : ''}
   ${h.listen?.length ? `<div class="videos">${h.listen.map(v => { const id = (v.url.match(/[?&]v=([\w-]{11})/) || [])[1];
     return id ? `<figure class="video"><button type="button" class="yt" data-yt="${id}" aria-label="${esc(t.listenTo)}: ${esc(h.title)}, ${esc(v.by)}">
       <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></button>

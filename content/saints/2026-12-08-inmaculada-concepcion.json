@@ -490,5 +490,359 @@
         "label": "The Glories of Mary, LibriVox"
       }
     ]
-  }
+  },
+  "hymnsIntro": {
+    "es": {
+      "title": "Música para la Inmaculada",
+      "lead": "Cinco piezas para rezar esta fiesta: del canto gregoriano a una copla del pueblo, con el texto original y su traducción."
+    },
+    "en": {
+      "title": "Music for the Immaculate Conception",
+      "lead": "Five pieces for praying this feast: from Gregorian chant to a song of the people, with the original text and a translation."
+    },
+    "it": {
+      "title": "Musica per l'Immacolata",
+      "lead": "Cinque brani per pregare questa festa: dal canto gregoriano a un canto del popolo, con il testo originale e la traduzione."
+    },
+    "pt": {
+      "title": "Música para a Imaculada",
+      "lead": "Cinco peças para rezar esta festa: do canto gregoriano a uma copla do povo, com o texto original e a tradução."
+    },
+    "fr": {
+      "title": "Musique pour l'Immaculée",
+      "lead": "Cinq pièces pour prier cette fête : du chant grégorien à une chanson du peuple, avec le texte original et sa traduction."
+    },
+    "de": {
+      "title": "Musik zum Fest der Immaculata",
+      "lead": "Fünf Stücke zum Beten an diesem Fest: vom gregorianischen Choral bis zum Volkslied, mit Originaltext und Übersetzung."
+    },
+    "la": {
+      "title": "Musica in honorem Immaculatae",
+      "lead": "Quinque cantus ad hoc festum orandum: a cantu Gregoriano usque ad carmen populare."
+    }
+  },
+  "hymns": [
+    {
+      "title": "Gaudens gaudebo",
+      "sub": {
+        "es": "Canto de entrada de la misa",
+        "en": "Entrance chant of the Mass",
+        "it": "Canto d'ingresso della Messa",
+        "pt": "Canto de entrada da missa",
+        "fr": "Chant d'entrée de la messe",
+        "de": "Eröffnungsgesang der Messe",
+        "la": "Introitus Missae"
+      },
+      "note": {
+        "es": "Así empieza la misa de hoy, con palabras de Isaías (61,10) que la Iglesia pone en boca de María: la alegría de quien se sabe vestida por Dios.",
+        "en": "This is how today’s Mass begins, with words from Isaiah (61:10) that the Church places on Mary’s lips: the joy of one who knows God has clothed her.",
+        "it": "Così comincia la Messa di oggi, con parole di Isaia (61,10) che la Chiesa mette sulle labbra di Maria: la gioia di chi si sa rivestita da Dio.",
+        "pt": "Assim começa a missa de hoje, com palavras de Isaías (61,10) que a Igreja põe nos lábios de Maria: a alegria de quem se sabe vestida por Deus.",
+        "fr": "Ainsi commence la messe d'aujourd'hui, avec des paroles d'Isaïe (61,10) que l'Église met sur les lèvres de Marie : la joie de celle qui se sait revêtue par Dieu.",
+        "de": "So beginnt die heutige Messe, mit Worten Jesajas (61,10), die die Kirche Maria in den Mund legt: die Freude einer Frau, die sich von Gott bekleidet weiß.",
+        "la": "Sic hodierna Missa incipit, verbis Isaiae (61,10) quae Ecclesia in ore Mariae ponit: gaudium eius quae se a Deo indutam novit."
+      },
+      "latin": [
+        "Gaudens gaudebo in Domino,\net exsultabit anima mea in Deo meo,",
+        "quia induit me vestimentis salutis\net indumento iustitiae circumdedit me,\nquasi sponsam ornatam monilibus suis."
+      ],
+      "tr": {
+        "es": [
+          "Me alegraré con gozo en el Señor,\ny mi alma exultará en mi Dios,",
+          "porque me vistió con ropas de salvación\ny me envolvió en un manto de justicia,\ncomo novia adornada con sus joyas."
+        ],
+        "en": [
+          "I will rejoice greatly in the Lord,\nand my soul shall exult in my God,",
+          "for he has clothed me in garments of salvation\nand wrapped me in a mantle of justice,\nlike a bride adorned with her jewels."
+        ],
+        "it": [
+          "Gioirò pienamente nel Signore,\nl'anima mia esulterà nel mio Dio,",
+          "perché mi ha rivestita di vesti di salvezza\ne avvolta in un manto di giustizia,\ncome sposa ornata dei suoi gioielli."
+        ],
+        "pt": [
+          "Exultarei de alegria no Senhor,\ne a minha alma rejubilará no meu Deus,",
+          "porque me vestiu com vestes de salvação\ne me envolveu num manto de justiça,\ncomo noiva adornada com as suas joias."
+        ],
+        "fr": [
+          "Je tressaillirai de joie dans le Seigneur,\net mon âme exultera en mon Dieu,",
+          "car il m'a vêtue des vêtements du salut\net enveloppée d'un manteau de justice,\ncomme une épouse parée de ses bijoux."
+        ],
+        "de": [
+          "Von Herzen freue ich mich im Herrn,\nund meine Seele jubelt in meinem Gott,",
+          "denn er hat mich in Gewänder des Heils gekleidet\nund in einen Mantel der Gerechtigkeit gehüllt,\nwie eine Braut, geschmückt mit ihrem Geschmeide."
+        ],
+        "la": [
+          "",
+          ""
+        ]
+      },
+      "listen": [
+        {
+          "by": "Schola Gregoriana Mediolanensis",
+          "kind": {
+            "es": "canto gregoriano",
+            "en": "Gregorian chant",
+            "it": "canto gregoriano",
+            "pt": "canto gregoriano",
+            "fr": "chant grégorien",
+            "de": "Gregorianischer Choral",
+            "la": "cantus Gregorianus"
+          },
+          "url": "https://www.youtube.com/watch?v=kLETntQLDI8"
+        }
+      ]
+    },
+    {
+      "title": "Tota pulchra es",
+      "sub": {
+        "es": "La antífona de la fiesta",
+        "en": "The antiphon of the feast",
+        "it": "L'antifona della festa",
+        "pt": "A antífona da festa",
+        "fr": "L'antienne de la fête",
+        "de": "Die Antiphon des Festes",
+        "la": "Antiphona festi"
+      },
+      "note": {
+        "es": "Es la oración de este día. Toma palabras del Cantar de los Cantares (4,7) y de la alabanza del pueblo a Judit, y las vuelve saludo a María.",
+        "en": "This is the prayer of the day. It takes words from the Song of Songs (4:7) and from the people’s praise of Judith, and turns them into a greeting to Mary.",
+        "it": "È la preghiera di questo giorno. Prende parole dal Cantico dei Cantici (4,7) e dalla lode del popolo a Giuditta, e ne fa un saluto a Maria.",
+        "pt": "É a oração deste dia. Toma palavras do Cântico dos Cânticos (4,7) e do louvor do povo a Judite, e faz delas uma saudação a Maria.",
+        "fr": "C'est la prière de ce jour. Elle prend des paroles du Cantique des Cantiques (4,7) et de la louange du peuple à Judith, et en fait un salut à Marie.",
+        "de": "Es ist das Gebet dieses Tages. Es nimmt Worte aus dem Hohelied (4,7) und aus dem Lob des Volkes für Judit und macht daraus einen Gruß an Maria.",
+        "la": "Haec est huius diei oratio: verba e Cantico Canticorum (4,7) et e laude populi ad Iudith sumpta in salutationem Mariae vertit."
+      },
+      "latin": [
+        "Tota pulchra es, Maria,\net macula originalis non est in te.",
+        "Tu gloria Ierusalem,\ntu laetitia Israel,\ntu honorificentia populi nostri,\ntu advocata peccatorum.",
+        "O Maria, Virgo prudentissima,\nMater clementissima,\nora pro nobis, intercede pro nobis\nad Dominum Iesum Christum."
+      ],
+      "tr": {
+        "es": [
+          "Toda hermosa eres, María,\ny no hay en ti mancha original.",
+          "Tú, la gloria de Jerusalén;\ntú, la alegría de Israel;\ntú, el honor de nuestro pueblo;\ntú, abogada de los pecadores.",
+          "Oh María, Virgen prudentísima,\nMadre clementísima,\nruega por nosotros, intercede por nosotros\nante el Señor Jesucristo."
+        ],
+        "en": [
+          "You are all beautiful, Mary,\nand the original stain is not in you.",
+          "You are the glory of Jerusalem,\nyou are the joy of Israel,\nyou are the honor of our people,\nyou are the advocate of sinners.",
+          "O Mary, Virgin most prudent,\nMother most merciful,\npray for us, intercede for us\nwith the Lord Jesus Christ."
+        ],
+        "it": [
+          "Tutta bella sei, Maria,\ne la macchia originale non è in te.",
+          "Tu gloria di Gerusalemme,\ntu letizia d'Israele,\ntu onore del nostro popolo,\ntu avvocata dei peccatori.",
+          "O Maria, Vergine prudentissima,\nMadre clementissima,\nprega per noi, intercedi per noi\npresso il Signore Gesù Cristo."
+        ],
+        "pt": [
+          "Toda formosa és, Maria,\ne a mancha original não está em ti.",
+          "Tu, glória de Jerusalém,\ntu, alegria de Israel,\ntu, honra do nosso povo,\ntu, advogada dos pecadores.",
+          "Ó Maria, Virgem prudentíssima,\nMãe clementíssima,\nroga por nós, intercede por nós\njunto ao Senhor Jesus Cristo."
+        ],
+        "fr": [
+          "Tu es toute belle, Marie,\net la tache originelle n'est pas en toi.",
+          "Tu es la gloire de Jérusalem,\ntu es la joie d'Israël,\ntu es l'honneur de notre peuple,\ntu es l'avocate des pécheurs.",
+          "Ô Marie, Vierge très prudente,\nMère très clémente,\nprie pour nous, intercède pour nous\nauprès du Seigneur Jésus-Christ."
+        ],
+        "de": [
+          "Ganz schön bist du, Maria,\nund der Makel der Erbsünde ist nicht in dir.",
+          "Du Ruhm Jerusalems,\ndu Freude Israels,\ndu Ehre unseres Volkes,\ndu Fürsprecherin der Sünder.",
+          "O Maria, weiseste Jungfrau,\nmildreichste Mutter,\nbitte für uns, tritt für uns ein\nbeim Herrn Jesus Christus."
+        ],
+        "la": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "listen": [
+        {
+          "by": "Giovanni Vianini",
+          "kind": {
+            "es": "canto gregoriano",
+            "en": "Gregorian chant",
+            "it": "canto gregoriano",
+            "pt": "canto gregoriano",
+            "fr": "chant grégorien",
+            "de": "Gregorianischer Choral",
+            "la": "cantus Gregorianus"
+          },
+          "url": "https://www.youtube.com/watch?v=N-uJEr669ts"
+        }
+      ]
+    },
+    {
+      "title": "Todo el mundo en general",
+      "lang": "es",
+      "sub": {
+        "es": "Copla de Sevilla, hacia 1614",
+        "en": "Song from Seville, c. 1614",
+        "it": "Canto di Siviglia, 1614 circa",
+        "pt": "Copla de Sevilha, c. 1614",
+        "fr": "Chanson de Séville, vers 1614",
+        "de": "Lied aus Sevilla, um 1614",
+        "la": "Carmen Hispalense, circa annum 1614"
+      },
+      "note": {
+        "es": "Dos siglos antes del dogma, el pueblo ya lo cantaba. La letra es de Miguel Cid y la música se atribuye a Bernardo de Toro; Francisco Correa de Arauxo la llevó después al órgano.",
+        "en": "Two centuries before the dogma, the people were already singing it. The words are by Miguel Cid and the tune is attributed to Bernardo de Toro; Francisco Correa de Arauxo later set it for organ.",
+        "it": "Due secoli prima del dogma, il popolo già lo cantava. Le parole sono di Miguel Cid e la musica è attribuita a Bernardo de Toro; Francisco Correa de Arauxo la portò poi all'organo.",
+        "pt": "Dois séculos antes do dogma, o povo já o cantava. A letra é de Miguel Cid e a música é atribuída a Bernardo de Toro; Francisco Correa de Arauxo levou-a depois ao órgão.",
+        "fr": "Deux siècles avant le dogme, le peuple le chantait déjà. Les paroles sont de Miguel Cid et la mélodie est attribuée à Bernardo de Toro ; Francisco Correa de Arauxo la porta ensuite à l'orgue.",
+        "de": "Zwei Jahrhunderte vor dem Dogma sang es das Volk schon. Der Text stammt von Miguel Cid, die Melodie wird Bernardo de Toro zugeschrieben; Francisco Correa de Arauxo bearbeitete sie später für Orgel.",
+        "la": "Duobus saeculis ante dogma populus id iam canebat. Verba sunt Michaelis Cid, modi Bernardo de Toro tribuuntur; postea Franciscus Correa de Arauxo organo aptavit."
+      },
+      "latin": [
+        "Todo el mundo en general\na voces, Reina escogida,\ndiga que sois concebida\nsin pecado original."
+      ],
+      "tr": {
+        "es": [
+          ""
+        ],
+        "en": [
+          "Let the whole world together,\nO chosen Queen, cry aloud\nthat you were conceived\nwithout original sin."
+        ],
+        "it": [
+          "Tutto il mondo insieme,\no Regina eletta, dica a gran voce\nche siete concepita\nsenza peccato originale."
+        ],
+        "pt": [
+          "Que o mundo inteiro,\nó Rainha escolhida, diga em alta voz\nque sois concebida\nsem pecado original."
+        ],
+        "fr": [
+          "Que le monde entier,\nô Reine choisie, dise à haute voix\nque vous êtes conçue\nsans péché originel."
+        ],
+        "de": [
+          "Alle Welt soll laut,\no erwählte Königin, bekennen,\ndass Ihr empfangen seid\nohne Erbsünde."
+        ],
+        "la": [
+          "Universus mundus,\no Regina electa, magna voce dicat\nte conceptam esse\nsine peccato originali."
+        ]
+      },
+      "listen": [
+        {
+          "by": "Sevilla",
+          "kind": {
+            "es": "en la misa de la fiesta",
+            "en": "at the feast-day Mass",
+            "it": "nella Messa della festa",
+            "pt": "na missa da festa",
+            "fr": "à la messe de la fête",
+            "de": "in der Festmesse",
+            "la": "in Missa festi"
+          },
+          "url": "https://www.youtube.com/watch?v=QnhuqzvmCxA"
+        },
+        {
+          "by": "Via Artis Konsort · Bandcamp",
+          "kind": {
+            "es": "en la misa de la fiesta",
+            "en": "at the feast-day Mass",
+            "it": "nella Messa della festa",
+            "pt": "na missa da festa",
+            "fr": "à la messe de la fête",
+            "de": "in der Festmesse",
+            "la": "in Missa festi"
+          },
+          "url": "https://viaartiskonsort.bandcamp.com/track/todo-el-mundo-en-general"
+        }
+      ]
+    },
+    {
+      "title": "Tota pulchra es · Anton Bruckner",
+      "sub": {
+        "es": "Para coro, tenor y órgano, 1878",
+        "en": "For choir, tenor and organ, 1878",
+        "it": "Per coro, tenore e organo, 1878",
+        "pt": "Para coro, tenor e órgão, 1878",
+        "fr": "Pour chœur, ténor et orgue, 1878",
+        "de": "Für Chor, Tenor und Orgel, 1878",
+        "la": "Choro, voce acuta et organo, 1878"
+      },
+      "note": {
+        "es": "La antífona se vuelve diálogo: una voz sola saluda a María y el coro entero responde. Se estrenó en Linz, en la capilla de la nueva catedral de la Inmaculada.",
+        "en": "The antiphon becomes a dialogue: one voice greets Mary and the whole choir answers. It was first sung in Linz, in the chapel of the new cathedral of the Immaculate Conception.",
+        "it": "L'antifona diventa dialogo: una voce sola saluta Maria e tutto il coro risponde. Fu eseguita per la prima volta a Linz, nella cappella della nuova cattedrale dell'Immacolata.",
+        "pt": "A antífona torna-se diálogo: uma voz só saúda Maria e o coro inteiro responde. Estreou em Linz, na capela da nova catedral da Imaculada.",
+        "fr": "L'antienne devient dialogue : une voix seule salue Marie et tout le chœur répond. Elle fut créée à Linz, dans la chapelle de la nouvelle cathédrale de l'Immaculée.",
+        "de": "Die Antiphon wird zum Dialog: Eine einzelne Stimme grüßt Maria, der ganze Chor antwortet. Uraufgeführt wurde sie in Linz, in der Kapelle des neuen Mariä-Empfängnis-Doms.",
+        "la": "Antiphona fit colloquium: una vox Mariam salutat, totus chorus respondet. Primum Lentiae cantata est, in sacello novae cathedralis Immaculatae."
+      },
+      "listen": [
+        {
+          "by": "Anton Bruckner, WAB 46",
+          "kind": {
+            "es": "coro",
+            "en": "choir",
+            "it": "coro",
+            "pt": "coro",
+            "fr": "chœur",
+            "de": "Chor",
+            "la": "chorus"
+          },
+          "url": "https://www.youtube.com/watch?v=CQJpul5OIbA"
+        }
+      ]
+    },
+    {
+      "title": "Tota pulchra es · Maurice Duruflé",
+      "sub": {
+        "es": "Motete para voces femeninas, 1960",
+        "en": "Motet for women’s voices, 1960",
+        "it": "Mottetto per voci femminili, 1960",
+        "pt": "Motete para vozes femininas, 1960",
+        "fr": "Motet pour voix de femmes, 1960",
+        "de": "Motette für Frauenstimmen, 1960",
+        "la": "Motetum vocibus feminarum, 1960"
+      },
+      "note": {
+        "es": "Duruflé teje su motete sobre la melodía gregoriana. Canta un verso que parece escrito para Oriens: tu rostro es como el sol.",
+        "en": "Duruflé weaves his motet from the Gregorian melody. It sings a line that seems written for Oriens: your face is like the sun.",
+        "it": "Duruflé tesse il suo mottetto sulla melodia gregoriana. Canta un verso che sembra scritto per Oriens: il tuo volto è come il sole.",
+        "pt": "Duruflé tece o seu motete sobre a melodia gregoriana. Canta um verso que parece escrito para Oriens: o teu rosto é como o sol.",
+        "fr": "Duruflé tisse son motet sur la mélodie grégorienne. On y chante un vers qui semble écrit pour Oriens : ton visage est comme le soleil.",
+        "de": "Duruflé webt seine Motette aus der gregorianischen Melodie. Darin erklingt ein Vers wie für Oriens geschrieben: Dein Antlitz ist wie die Sonne.",
+        "la": "Duruflé motetum suum e cantu Gregoriano contexit, in quo versus quasi pro Oriente scriptus canitur: facies tua sicut sol."
+      },
+      "latin": [
+        "Vestimentum tuum candidum quasi nix,\net facies tua sicut sol."
+      ],
+      "tr": {
+        "es": [
+          "Tu vestido es blanco como la nieve,\ny tu rostro es como el sol."
+        ],
+        "en": [
+          "Your garment is white as snow,\nand your face is like the sun."
+        ],
+        "it": [
+          "La tua veste è candida come neve,\ne il tuo volto è come il sole."
+        ],
+        "pt": [
+          "A tua veste é branca como a neve,\ne o teu rosto é como o sol."
+        ],
+        "fr": [
+          "Ton vêtement est blanc comme neige,\net ton visage est comme le soleil."
+        ],
+        "de": [
+          "Dein Gewand ist weiß wie Schnee,\nund dein Antlitz ist wie die Sonne."
+        ],
+        "la": [
+          ""
+        ]
+      },
+      "listen": [
+        {
+          "by": "Vox Reflexa",
+          "kind": {
+            "es": "voces femeninas",
+            "en": "women’s voices",
+            "it": "voci femminili",
+            "pt": "vozes femininas",
+            "fr": "voix de femmes",
+            "de": "Frauenstimmen",
+            "la": "voces feminarum"
+          },
+          "url": "https://www.youtube.com/watch?v=coJ9SyY1zO8"
+        }
+      ]
+    }
+  ]
 }
