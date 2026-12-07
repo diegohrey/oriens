@@ -23,9 +23,9 @@
     "book": {
       "title": "Ineffabilis Deus",
       "author": "Pío IX",
-      "quote": "La beatísima Virgen María fue preservada inmune de toda mancha de culpa original.",
-      "cite": "Definición del dogma, 1854",
-      "note": "Es la bula con la que la Iglesia proclamó el dogma. Además de la definición, recorre cómo los Padres de la Iglesia hablaron de la pureza de María durante siglos."
+      "quote": "Apareció al mundo como aurora brillantísima en su Concepción Inmaculada.",
+      "cite": "Los Padres de la Iglesia, recogidos por Pío IX, 1854",
+      "note": "Así, cuenta la bula que proclamó el dogma, hablaban de María los Padres de la Iglesia: antes de que saliera el Sol, que es Cristo, Dios encendió la aurora."
     },
     "sources": [
       {
@@ -63,9 +63,9 @@
     "book": {
       "title": "Ineffabilis Deus",
       "author": "Pius IX",
-      "quote": "The most Blessed Virgin Mary was preserved free from all stain of original sin.",
-      "cite": "Definition of the dogma, 1854",
-      "note": "This is the bull in which the Church proclaimed the dogma. Beyond the definition, it traces how the Fathers of the Church spoke of Mary’s purity over the centuries."
+      "quote": "She came into the world all radiant like the dawn.",
+      "cite": "The Fathers of the Church, as recalled by Pius IX, 1854",
+      "note": "This, says the bull that proclaimed the dogma, is how the Fathers of the Church spoke of Mary: before the Sun rose, who is Christ, God kindled the dawn."
     },
     "sources": [
       {
@@ -180,9 +180,9 @@
     "book": {
       "title": "Ineffabilis Deus",
       "author": "Pio IX",
-      "quote": "La beatissima Vergine Maria fu preservata immune da ogni macchia di colpa originale.",
-      "cite": "Definizione del dogma, 1854",
-      "note": "È la bolla con cui la Chiesa proclamò il dogma. Oltre alla definizione, ripercorre come i Padri della Chiesa parlarono per secoli della purezza di Maria."
+      "quote": "Nella sua concezione immacolata comparve nel mondo come un'aurora di perfetto splendore.",
+      "cite": "I Padri della Chiesa, ricordati da Pio IX, 1854",
+      "note": "Così, racconta la bolla che proclamò il dogma, parlavano di Maria i Padri della Chiesa: prima che sorgesse il Sole, che è Cristo, Dio accese l'aurora."
     },
     "sources": [
       {
@@ -212,9 +212,9 @@
     "book": {
       "title": "Ineffabilis Deus",
       "author": "Pio IX",
-      "quote": "A beatíssima Virgem Maria foi preservada imune de toda mancha da culpa original.",
-      "cite": "Definição do dogma, 1854",
-      "note": "É a bula com que a Igreja proclamou o dogma. Além da definição, percorre como os Padres da Igreja falaram durante séculos da pureza de Maria."
+      "quote": "Apareceu no mundo, na sua Conceição Imaculada, como aurora toda resplandecente.",
+      "cite": "Os Padres da Igreja, recordados por Pio IX, 1854",
+      "note": "Assim, conta a bula que proclamou o dogma, falavam de Maria os Padres da Igreja: antes que nascesse o Sol, que é Cristo, Deus acendeu a aurora."
     },
     "sources": [
       {
@@ -244,9 +244,9 @@
     "book": {
       "title": "Ineffabilis Deus",
       "author": "Pie IX",
-      "quote": "La bienheureuse Vierge Marie a été préservée intacte de toute souillure du péché originel.",
-      "cite": "Définition du dogme, 1854",
-      "note": "C'est la bulle par laquelle l'Église a proclamé le dogme. En plus de la définition, elle parcourt la manière dont les Pères de l'Église ont parlé de la pureté de Marie au fil des siècles."
+      "quote": "Elle parut dans le monde, en sa Conception Immaculée, comme une aurore toute resplendissante.",
+      "cite": "Les Pères de l'Église, rappelés par Pie IX, 1854",
+      "note": "C'est ainsi, raconte la bulle qui proclama le dogme, que les Pères de l'Église parlaient de Marie : avant que se lève le Soleil, qui est le Christ, Dieu alluma l'aurore."
     },
     "sources": [
       {
@@ -276,9 +276,9 @@
     "book": {
       "title": "Ineffabilis Deus",
       "author": "Pius IX.",
-      "quote": "Die seligste Jungfrau Maria wurde von jedem Makel der Erbsünde unversehrt bewahrt.",
-      "cite": "Definition des Dogmas, 1854",
-      "note": "Mit dieser Bulle verkündete die Kirche das Dogma. Neben der Definition zeigt sie, wie die Kirchenväter über Jahrhunderte von der Reinheit Mariens sprachen."
+      "quote": "Sie trat in ihrer Unbefleckten Empfängnis in die Welt wie eine ganz erstrahlende Morgenröte.",
+      "cite": "Die Kirchenväter, wiedergegeben von Pius IX., 1854",
+      "note": "So, erzählt die Bulle, die das Dogma verkündete, sprachen die Kirchenväter von Maria: Bevor die Sonne aufging, die Christus ist, entzündete Gott die Morgenröte."
     },
     "sources": [
       {
@@ -372,9 +372,9 @@
     "book": {
       "title": "Ineffabilis Deus",
       "author": "Pius IX",
-      "quote": "Ab omni originalis culpae labe praeservatam immunem.",
-      "cite": "Definitio dogmatis, 1854",
-      "note": "Haec est bulla qua Ecclesia dogma proclamavit. Praeter definitionem, ostendit quomodo Patres Ecclesiae per saecula de puritate Mariae locuti sint."
+      "quote": "Tamquam aurora undequaque rutilans in mundum prodiverit in sua Conceptione Immaculata.",
+      "cite": "Patres Ecclesiae apud Pium IX, 1854",
+      "note": "Sic, ut bulla narrat qua dogma proclamatum est, Patres Ecclesiae de Maria loquebantur: priusquam Sol oriretur, qui est Christus, Deus auroram accendit."
     },
     "sources": [
       {
@@ -387,6 +387,11 @@
   "bookDeep": {
     "links": [
       {
+        "label": "Corazones.org · Ineffabilis Deus",
+        "lang": "es",
+        "url": "https://www.corazones.org/doc/ineffabilis_deus.htm"
+      },
+      {
         "label": "Vatican.va · Ineffabilis Deus",
         "lang": "it",
         "url": "https://www.vatican.va/content/pius-ix/it/documents/18541208-costituzione-apostolica-ineffabilis-deus.html"
@@ -395,6 +400,16 @@
         "label": "New Advent · Ineffabilis Deus",
         "lang": "en",
         "url": "https://www.newadvent.org/library/docs_pi09id.htm"
+      },
+      {
+        "label": "Archive.org · Las glorias de María (1868)",
+        "lang": "es",
+        "url": "https://archive.org/details/las-glorias-de-maria-san-alfonso-maria-de-ligorio.-an-o-1868"
+      },
+      {
+        "label": "Project Gutenberg · The Glories of Mary",
+        "lang": "en",
+        "url": "https://www.gutenberg.org/ebooks/72411"
       }
     ],
     "es": {
@@ -402,8 +417,9 @@
       "paras": [
         "Es la constitución apostólica con la que Pío IX definió el dogma el 8 de diciembre de 1854, después de consultar a los obispos de todo el mundo en 1849.",
         "Antes de la definición, el texto recorre cómo la Iglesia llegó a esta certeza: la promesa del Génesis de una mujer que vencería a la serpiente (Gn 3,15), el saludo del ángel «llena de gracia» (Lc 1,28), los Padres de la Iglesia que llamaron a María «toda santa» y la liturgia que durante siglos celebró su concepción.",
-        "Para leer hoy: el párrafo final, la definición misma, que se puede rezar despacio como una meditación sobre la obra de Dios en María.",
-        "Cómo leerla: el texto completo está en italiano en la página del Vaticano y en inglés en New Advent. Para un resumen breve en español, el Catecismo de la Iglesia Católica, números 490 a 493."
+        "Para leer hoy: primero «¡¡Inmaculada!!» (sección 15 de la edición en español), donde está la frase de la aurora; después el paralelo entre María y Eva (13), y al final la Definición (18), para rezarla despacio: María «fue preservada inmune de toda mancha de culpa original» por gracia de Dios y por los méritos de Cristo.",
+        "Cómo leerla: es breve y cabe en una tarde. Abajo está el texto completo en español, italiano e inglés. Para un resumen, el Catecismo de la Iglesia Católica, números 490 a 493.",
+        "Para seguir en casa: Las glorias de María (1750), de San Alfonso María de Ligorio, Doctor de la Iglesia. Dedicó un discurso a la Inmaculada un siglo antes del dogma, y lo escribió con ternura, para gente sencilla."
       ]
     },
     "en": {
@@ -411,8 +427,9 @@
       "paras": [
         "It is the apostolic constitution with which Pius IX defined the dogma on December 8, 1854, after consulting the bishops of the whole world in 1849.",
         "Before the definition, the text traces how the Church came to this certainty: the promise in Genesis of a woman who would crush the serpent (Gen 3:15), the angel’s greeting “full of grace” (Luke 1:28), the Fathers of the Church who called Mary “all holy,” and the liturgy that celebrated her conception for centuries.",
-        "To read today: the final paragraph, the definition itself, which can be prayed slowly as a meditation on God’s work in Mary.",
-        "How to read it: the full text is in Italian on the Vatican website and in English on New Advent. For a short summary, the Catechism of the Catholic Church, numbers 490 to 493."
+        "To read today: in the New Advent edition, start with “Of a Supereminent Sanctity,” where the line about the dawn appears; then “Mary Compared with Eve,” and finally “The Definition,” to be prayed slowly: Mary was preserved free from all stain of original sin, by the grace of God and the merits of Christ.",
+        "How to read it: it is short enough for one afternoon. The full text is below in Spanish, Italian and English. For a summary, see the Catechism of the Catholic Church, numbers 490 to 493.",
+        "To keep reading at home: The Glories of Mary (1750), by Saint Alphonsus Liguori, Doctor of the Church. He devoted a discourse to the Immaculate Conception a century before the dogma, and wrote it tenderly, for ordinary people."
       ]
     },
     "it": {
@@ -420,8 +437,9 @@
       "paras": [
         "È la costituzione apostolica con cui Pio IX definì il dogma l'8 dicembre 1854, dopo aver consultato nel 1849 i vescovi di tutto il mondo.",
         "Prima della definizione, il testo ripercorre come la Chiesa giunse a questa certezza: la promessa della Genesi di una donna che avrebbe schiacciato il serpente (Gn 3,15), il saluto dell'angelo «piena di grazia» (Lc 1,28), i Padri della Chiesa che chiamarono Maria «tutta santa» e la liturgia che per secoli celebrò la sua concezione.",
-        "Da leggere oggi: il paragrafo finale, la definizione stessa, da pregare lentamente come meditazione sull'opera di Dio in Maria.",
-        "Come leggerla: il testo completo in italiano è sul sito del Vaticano. Per una sintesi breve, il Catechismo della Chiesa Cattolica, numeri 490-493."
+        "Da leggere oggi: prima «Espressioni di lode», dove si trova la frase sull'aurora; poi il paragone tra Maria ed Eva, e infine la definizione, da pregare lentamente: Maria fu preservata immune da ogni macchia di colpa originale, per grazia di Dio e per i meriti di Cristo.",
+        "Come leggerla: è breve e basta un pomeriggio. Qui sotto c'è il testo completo in spagnolo, italiano e inglese. Per una sintesi, il Catechismo della Chiesa Cattolica, numeri 490-493.",
+        "Per continuare a casa: Le glorie di Maria (1750), di sant'Alfonso Maria de' Liguori, Dottore della Chiesa. Dedicò un discorso all'Immacolata un secolo prima del dogma, e lo scrisse con tenerezza, per la gente semplice."
       ]
     },
     "pt": {
@@ -429,8 +447,9 @@
       "paras": [
         "É a constituição apostólica com a qual Pio IX definiu o dogma em 8 de dezembro de 1854, depois de consultar em 1849 os bispos do mundo inteiro.",
         "Antes da definição, o texto percorre como a Igreja chegou a esta certeza: a promessa do Gênesis de uma mulher que esmagaria a serpente (Gn 3,15), a saudação do anjo «cheia de graça» (Lc 1,28), os Padres da Igreja que chamaram Maria «toda santa» e a liturgia que durante séculos celebrou a sua concepção.",
-        "Para ler hoje: o parágrafo final, a própria definição, para rezar devagar como meditação sobre a obra de Deus em Maria.",
-        "Como lê-la: o texto completo está em italiano no site do Vaticano e em inglês no New Advent. Para um resumo breve, o Catecismo da Igreja Católica, números 490 a 493."
+        "Para ler hoje: primeiro a passagem em que os Padres louvam a santidade de Maria, onde está a frase da aurora; depois o paralelo entre Maria e Eva, e por fim a definição, para rezar devagar: Maria foi preservada imune de toda mancha da culpa original, pela graça de Deus e pelos méritos de Cristo.",
+        "Como lê-la: é breve e cabe numa tarde. Abaixo está o texto completo em espanhol, italiano e inglês. Para um resumo, o Catecismo da Igreja Católica, números 490 a 493.",
+        "Para continuar em casa: As glórias de Maria (1750), de Santo Afonso Maria de Ligório, Doutor da Igreja. Dedicou um discurso à Imaculada um século antes do dogma, e escreveu-o com ternura, para gente simples."
       ]
     },
     "fr": {
@@ -438,8 +457,9 @@
       "paras": [
         "C'est la constitution apostolique par laquelle Pie IX définit le dogme le 8 décembre 1854, après avoir consulté en 1849 les évêques du monde entier.",
         "Avant la définition, le texte retrace comment l'Église est parvenue à cette certitude : la promesse de la Genèse d'une femme qui écraserait le serpent (Gn 3,15), la salutation de l'ange « pleine de grâce » (Lc 1,28), les Pères de l'Église qui appelèrent Marie « toute sainte » et la liturgie qui, pendant des siècles, célébra sa conception.",
-        "À lire aujourd'hui : le dernier paragraphe, la définition elle-même, à prier lentement comme une méditation sur l'œuvre de Dieu en Marie.",
-        "Comment la lire : le texte intégral est en italien sur le site du Vatican et en anglais sur New Advent. Pour un résumé bref, le Catéchisme de l'Église catholique, numéros 490 à 493."
+        "À lire aujourd'hui : d'abord le passage où les Pères louent la sainteté de Marie, où se trouve la phrase de l'aurore ; puis le parallèle entre Marie et Ève, et enfin la définition, à prier lentement : Marie fut préservée de toute souillure du péché originel, par la grâce de Dieu et les mérites du Christ.",
+        "Comment la lire : elle est brève et tient en un après-midi. Le texte intégral est ci-dessous en espagnol, en italien et en anglais. Pour un résumé, le Catéchisme de l'Église catholique, numéros 490 à 493.",
+        "Pour continuer chez soi : Les Gloires de Marie (1750), de saint Alphonse de Liguori, docteur de l'Église. Il consacra un discours à l'Immaculée un siècle avant le dogme, et l'écrivit avec tendresse, pour les gens simples."
       ]
     },
     "de": {
@@ -447,8 +467,9 @@
       "paras": [
         "Es ist die Apostolische Konstitution, mit der Pius IX. am 8. Dezember 1854 das Dogma definierte, nachdem er 1849 die Bischöfe der ganzen Welt befragt hatte.",
         "Vor der Definition zeichnet der Text nach, wie die Kirche zu dieser Gewissheit kam: die Verheißung im Buch Genesis von einer Frau, die der Schlange den Kopf zertritt (Gen 3,15), der Gruß des Engels „voll der Gnade“ (Lk 1,28), die Kirchenväter, die Maria „ganz heilig“ nannten, und die Liturgie, die jahrhundertelang ihre Empfängnis feierte.",
-        "Für heute: der Schlussabschnitt, die Definition selbst, langsam gebetet als Betrachtung über Gottes Werk an Maria.",
-        "Wie man sie liest: Der vollständige Text steht auf Italienisch auf der Website des Vatikans und auf Englisch bei New Advent. Eine kurze Zusammenfassung bietet der Katechismus der Katholischen Kirche, Nummern 490 bis 493."
+        "Für heute: zuerst die Stelle, an der die Väter die Heiligkeit Mariens preisen und wo der Satz von der Morgenröte steht; dann der Vergleich zwischen Maria und Eva und zuletzt die Definition, langsam gebetet: Maria wurde durch Gottes Gnade und die Verdienste Christi von jedem Makel der Erbsünde unversehrt bewahrt.",
+        "Wie man sie liest: Sie ist kurz, ein Nachmittag genügt. Der vollständige Text steht unten auf Spanisch, Italienisch und Englisch. Eine Zusammenfassung bietet der Katechismus der Katholischen Kirche, Nummern 490 bis 493.",
+        "Zum Weiterlesen zu Hause: Die Herrlichkeiten Mariens (1750) vom heiligen Alfons Maria von Liguori, Kirchenlehrer. Ein Jahrhundert vor dem Dogma widmete er der Unbefleckten Empfängnis eine Betrachtung, voll Zärtlichkeit und für einfache Menschen geschrieben."
       ]
     },
     "la": {
@@ -456,9 +477,17 @@
       "paras": [
         "Est constitutio apostolica qua Pius IX dogma die VIII Decembris anni 1854 definivit, episcopis totius orbis anno 1849 consultis.",
         "Ante definitionem textus percurrit quomodo Ecclesia ad hanc certitudinem pervenerit: promissionem Geneseos de muliere quae serpentis caput contereret (Gn 3,15), salutationem angeli «gratia plena» (Lc 1,28), Patres Ecclesiae qui Mariam «totam sanctam» appellaverunt, et liturgiam quae per saecula eius conceptionem celebravit.",
-        "Hodie legenda: paragraphus extrema, ipsa definitio, lente oranda ut meditatio de opere Dei in Maria.",
-        "Quomodo legatur: textus integer Italice in situ Vaticano et Anglice apud New Advent praesto est. Brevem summam praebet Catechismus Catholicae Ecclesiae, numeri 490–493."
+        "Hodie legenda: primum locus ubi Patres sanctitatem Mariae laudant, in quo verba de aurora inveniuntur; deinde comparatio Mariae cum Eva; postremo ipsa definitio, lente oranda: Maria, Dei gratia et Christi meritis, ab omni originalis culpae labe praeservata est immunis.",
+        "Quomodo legatur: brevis est et uno die perlegi potest. Infra textus integer Hispanice, Italice et Anglice praebetur. Brevem summam praebet Catechismus Catholicae Ecclesiae, numeri 490–493.",
+        "Domi ulterius legendum: De Mariae gloriis (1750), opus sancti Alfonsi Mariae de Ligorio, Ecclesiae Doctoris, qui saeculo ante dogma sermonem de Immaculata conscripsit, suaviter et ad simplices."
       ]
-    }
+    },
+    "audio": [
+      {
+        "lang": "en",
+        "url": "https://librivox.org/the-glories-of-mary-by-saint-alphonsus-liguori/",
+        "label": "The Glories of Mary, LibriVox"
+      }
+    ]
   }
 }
