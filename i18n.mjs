@@ -69,6 +69,7 @@ export const T = {
       'Cada día, a la hora en que sale el sol en Bucaramanga, Colombia, publicamos el santo del día dibujado a mano por Consuelo de los Ríos, con una oración, su vida y un libro de la tradición de la Iglesia para profundizar.',
       'Oriens quiere difundir la Palabra de Dios a través de la vida de los santos, y ser compañía: una oración compartida cada mañana.', 'También quiere devolverles la voz a sus nombres. Ambrosio, Nicolasa, Concepción, Immacolata, Conceição: nombres hermosos de nuestras lenguas romances que se han ido olvidando. Cada día mostramos el nombre del santo en latín, español, italiano, portugués, francés, inglés y alemán.', 'Quien desee tener en casa alguno de los dibujos puede escribirnos; así se sostiene el proyecto.'
     ],
+    community: {"title": "Una comunidad que crece", "paras": ["Oriens lo empezamos Consuelo de los Ríos, que dibuja cada santo, y Diego, que escribe las fichas y cuida la página y las redes. Pero Oriens no es de dos personas: es de quienes rezan con nosotros cada amanecer.", "Pronto se sumarán otros partícipes con su oficio: artesanos, músicos, voces para la oración, traductores y sacerdotes que nos acompañen. Cada uno firmará su obra.", "Si tienes un don que quieras poner al servicio de esta oración de cada mañana, escríbenos."], "cta": "Quiero sumarme", "msg": "Hola. Me gustaría sumarme a Oriens."},
     aboutDraft: 'Texto provisional: falta la historia de Consuelo en sus palabras.',
     follow: 'Síguenos', contact: 'Escríbenos por WhatsApp', comingLangs: 'Próximamente en latín.',
     support: 'Acompaña este amanecer', supportText: 'Oriens se sostiene con quienes lo acompañan. Tu aporte cubre el papel, el tiempo de Consuelo, la página y los envíos.',
@@ -144,6 +145,7 @@ export const T = {
       'Every day, at the hour the sun rises in Bucaramanga, Colombia, we publish the saint of the day hand-drawn by Consuelo de los Ríos, with a prayer, a life and a book from the Church’s tradition.',
       'Oriens seeks to spread the Word of God through the lives of the saints, and to be company: a prayer shared every morning.', 'It also wants to give their names a voice again. Ambrose, Nicolasa, Concepción, Immacolata, Conceição: beautiful names from the Romance languages that have been fading away. Each day we show the saint’s name in Latin, Spanish, Italian, Portuguese, French, English and German.', 'If you would like one of the drawings in your home, write to us; that is how the project is sustained.'
     ],
+    community: {"title": "A growing community", "paras": ["Oriens was begun by Consuelo de los Ríos, who draws each saint, and Diego, who writes the pages and looks after the site and social media. But Oriens does not belong to two people: it belongs to everyone who prays with us at sunrise.", "Other members will soon join with their craft: artisans, musicians, voices for the prayer, translators and priests to accompany us. Each will sign their own work.", "If you have a gift you would like to offer to this morning prayer, write to us."], "cta": "I’d like to join", "msg": "Hello. I’d like to join Oriens."},
     aboutDraft: 'Draft text: Consuelo’s story in her own words is still to come.',
     follow: 'Follow us', contact: 'Message us on WhatsApp', comingLangs: 'Coming soon in Latin.',
     support: 'Keep this sunrise company', supportText: 'Oriens is sustained by those who keep it company. Your gift covers paper, Consuelo’s time, the website and shipping.',
@@ -221,6 +223,7 @@ export const T = {
       "Vuole anche ridare voce ai loro nomi. Ambrogio, Nicoletta, Concetta, Immacolata, Conceição: nomi bellissimi delle nostre lingue romanze che si stanno dimenticando. Ogni giorno mostriamo il nome del santo in latino, spagnolo, italiano, portoghese, francese, inglese e tedesco.",
       "Chi desidera avere in casa uno dei disegni può scriverci: così si sostiene il progetto."
     ],
+    community: {"title": "Una comunità che cresce", "paras": ["Oriens l'abbiamo iniziato Consuelo de los Ríos, che disegna ogni santo, e Diego, che scrive le schede e cura il sito e i social. Ma Oriens non è di due persone: è di chi prega con noi a ogni alba.", "Presto si uniranno altri partecipanti con il loro mestiere: artigiani, musicisti, voci per la preghiera, traduttori e sacerdoti che ci accompagnino. Ognuno firmerà la propria opera.", "Se hai un dono che vuoi mettere al servizio di questa preghiera del mattino, scrivici."], "cta": "Voglio unirmi", "msg": "Ciao. Vorrei unirmi a Oriens."},
     aboutDraft: "Testo provvisorio: manca la storia di Consuelo con le sue parole.",
     follow: "Seguici", contact: "Scrivici su WhatsApp", comingLangs: "Prossimamente in latino.",
     support: "Accompagna quest'alba", supportText: "Oriens vive grazie a chi lo accompagna. Il tuo contributo copre la carta, il tempo di Consuelo, il sito e le spedizioni.",
@@ -298,6 +301,7 @@ export const T = {
       "Quer também devolver a voz aos seus nomes. Ambrósio, Nicolau, Conceição, Immacolata, Concepción: nomes belíssimos das nossas línguas românicas que foram sendo esquecidos. Cada dia mostramos o nome do santo em latim, espanhol, italiano, português, francês, inglês e alemão.",
       "Quem desejar ter em casa algum dos desenhos pode nos escrever: é assim que o projeto se sustenta."
     ],
+    community: {"title": "Uma comunidade que cresce", "paras": ["Oriens foi começado por Consuelo de los Ríos, que desenha cada santo, e por Diego, que escreve as fichas e cuida do site e das redes. Mas Oriens não é de duas pessoas: é de quem reza connosco a cada amanhecer.", "Em breve juntar-se-ão outros participantes com o seu ofício: artesãos, músicos, vozes para a oração, tradutores e sacerdotes que nos acompanhem. Cada um assinará a sua obra.", "Se tens um dom que queiras pôr ao serviço desta oração de cada manhã, escreve-nos."], "cta": "Quero juntar-me", "msg": "Olá. Gostaria de me juntar a Oriens."},
     aboutDraft: "Texto provisório: falta a história de Consuelo com as suas palavras.",
     follow: "Siga-nos", contact: "Escreva-nos pelo WhatsApp", comingLangs: "Em breve em latim.",
     support: "Acompanhe este amanhecer", supportText: "Oriens se sustenta com quem o acompanha. A sua contribuição cobre o papel, o tempo de Consuelo, o site e os envios.",
@@ -375,6 +379,7 @@ export const T = {
       "Il veut aussi redonner voix à leurs noms. Ambroise, Nicole, Concetta, Immaculée, Conceição : de beaux noms de nos langues que l'on oublie peu à peu. Chaque jour, nous donnons le nom du saint en latin, espagnol, italien, portugais, français, anglais et allemand.",
       "Ceux qui souhaitent avoir chez eux l'un des dessins peuvent nous écrire : c'est ainsi que le projet vit."
     ],
+    community: {"title": "Une communauté qui grandit", "paras": ["Oriens a été commencé par Consuelo de los Ríos, qui dessine chaque saint, et par Diego, qui écrit les fiches et prend soin du site et des réseaux. Mais Oriens n'appartient pas à deux personnes : il appartient à tous ceux qui prient avec nous à chaque aube.", "D'autres participants nous rejoindront bientôt avec leur métier : artisans, musiciens, voix pour la prière, traducteurs et prêtres pour nous accompagner. Chacun signera son œuvre.", "Si vous avez un don à mettre au service de cette prière du matin, écrivez-nous."], "cta": "Je veux participer", "msg": "Bonjour. J'aimerais participer à Oriens."},
     aboutDraft: "Texte provisoire : il manque l'histoire de Consuelo, racontée par elle.",
     follow: "Suivez-nous", contact: "Écrivez-nous sur WhatsApp", comingLangs: "Bientôt en latin.",
     support: "Accompagnez cette aube", supportText: "Oriens vit grâce à ceux qui l'accompagnent. Votre don couvre le papier, le temps de Consuelo, le site et les envois.",
@@ -452,6 +457,7 @@ export const T = {
       "Es möchte auch ihren Namen wieder eine Stimme geben. Ambrosius, Nikolaus, Concetta, Immaculata, Conceição: schöne Namen, die in Vergessenheit geraten. Jeden Tag zeigen wir den Namen des Heiligen auf Latein, Spanisch, Italienisch, Portugiesisch, Französisch, Englisch und Deutsch.",
       "Wer eine der Zeichnungen bei sich zu Hause haben möchte, kann uns schreiben: So trägt sich das Projekt."
     ],
+    community: {"title": "Eine Gemeinschaft, die wächst", "paras": ["Oriens haben Consuelo de los Ríos, die jeden Heiligen zeichnet, und Diego, der die Texte schreibt und Website und soziale Medien betreut, begonnen. Doch Oriens gehört nicht zwei Menschen: Es gehört allen, die mit uns bei jedem Sonnenaufgang beten.", "Bald kommen weitere Mitwirkende mit ihrem Handwerk dazu: Kunsthandwerker, Musiker, Stimmen für das Gebet, Übersetzer und Priester, die uns begleiten. Jeder signiert sein eigenes Werk.", "Wenn du eine Gabe hast, die du diesem Morgengebet schenken möchtest, schreib uns."], "cta": "Ich möchte mitmachen", "msg": "Hallo. Ich möchte bei Oriens mitmachen."},
     aboutDraft: "Vorläufiger Text: Consuelos Geschichte in ihren eigenen Worten fehlt noch.",
     follow: "Folgen Sie uns", contact: "Schreiben Sie uns auf WhatsApp", comingLangs: "Bald auch auf Latein.",
     support: "Diesen Sonnenaufgang begleiten", supportText: "Oriens lebt von denen, die es begleiten. Ihre Gabe deckt Papier, Consuelos Zeit, die Website und den Versand.",
@@ -529,6 +535,7 @@ export const T = {
       "Cupit etiam nominibus eorum vocem reddere. Ambrosius, Nicolaus, Immaculata, Concetta, Conceição: pulchra nomina quae paulatim in oblivionem veniunt. Cotidie nomen sancti Latine, Hispanice, Italice, Lusitane, Gallice, Anglice et Germanice ostendimus.",
       "Qui aliquam ex picturis domi habere cupit, nobis scribere potest: sic opus sustentatur."
     ],
+    community: {"title": "Communitas quae crescit", "paras": ["Oriens incohaverunt Consuelo de los Ríos, quae singulos sanctos delineat, et Didacus, qui paginas scribit et situm curat. Sed Oriens non est duorum: est omnium qui nobiscum singulis auroris orant.", "Mox alii participes cum arte sua accedent: artifices, musici, voces orationis, interpretes et sacerdotes qui nos comitentur. Quisque opus suum signabit.", "Si donum habes quod huic orationi matutinae offerre vis, nobis scribe."], "cta": "Volo accedere", "msg": "Salve. Velim Orienti accedere."},
     aboutDraft: "",
     follow: "Sequere nos", contact: "Scribe nobis per WhatsApp", comingLangs: "",
     support: "Hanc auroram comitare", supportText: "Oriens sustentatur ab iis qui eum comitantur. Donum tuum chartam, tempus Consuelo, situm interretialem et missiones sustinet.",

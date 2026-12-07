@@ -411,7 +411,8 @@ ${obraBlock(s, L)}
   {
     const pagePath = P.about(L), link = linker(pagePath);
     const body = `<section class="band page-head"><h1>${t.aboutTitle}</h1></section>
-<section class="band prose">${t.aboutText.map(p => `<p>${esc(p)}</p>`).join('')}</section>`;
+<section class="band prose">${t.aboutText.map(p => `<p>${esc(p)}</p>`).join('')}</section>
+<section class="band prose community"><h2>${esc(t.community.title)}</h2>${t.community.paras.map(p => `<p>${esc(p)}</p>`).join('')}<p><a class="btn btn-sun" href="${wa(t.community.msg)}">${esc(t.community.cta)}</a></p></section>`;
     write(pagePath, layout({ L, pagePath, title: `${t.aboutTitle} · Oriens`, desc: t.siteDesc, body, alt: x => P.about(x) }));
   }
 }
