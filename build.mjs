@@ -93,7 +93,6 @@ ${body}
   <p>${esc(t.footer)}</p>
   <p class="quiet">${esc(t.footerArt)}</p>
   <p><a href="${wa(t.wa.portrait.split(',')[0])}">${esc(t.contact)}</a>${social ? ` · ${social}` : ''}</p>
-  <p class="quiet">${esc(t.comingLangs)}</p>
 </footer>
 <script src="${link('assets/sun.js')}"></script>
 <script src="${link('assets/app.js')}"></script>
@@ -379,7 +378,7 @@ ${obraBlock(s, L)}
   {
     const pagePath = P.about(L), link = linker(pagePath);
     const body = `<section class="band page-head"><h1>${t.aboutTitle}</h1></section>
-<section class="band prose">${t.aboutText.map(p => `<p>${esc(p)}</p>`).join('')}<p class="quiet">${esc(t.aboutDraft)}</p></section>`;
+<section class="band prose">${t.aboutText.map(p => `<p>${esc(p)}</p>`).join('')}</section>`;
     write(pagePath, layout({ L, pagePath, title: `${t.aboutTitle} · Oriens`, desc: t.siteDesc, body, alt: x => P.about(x) }));
   }
 }
