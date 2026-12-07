@@ -71,5 +71,15 @@
       "id": "PLE8iANCjGtzw",
       "thumb": "N_oknR9l33g"
     }
+  ],
+  "readingLists": [
+    {
+      "key": "book",
+      "id": "PLaPHqYnwcr6Y"
+    },
+    {
+      "key": "night",
+      "id": "PLbRKbKpOl-Vo"
+    }
   ]
 }

@@ -167,7 +167,7 @@ function audioBook(list = [], L) {
   if (!list.length) return '';
   const t = T[L], own = list.find(a => a.lang === L && a.yt);
   const fig = own ? `<figure class="video"><button type="button" class="yt" data-yt="${own.yt}" aria-label="${esc(own.label)}"><img src="https://i.ytimg.com/vi/${own.yt}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play"></span></button><figcaption>${esc(own.label)} <a class="quiet" href="${esc(own.url)}">YouTube</a></figcaption></figure>` : '';
-  return `<h3>${t.listenBook}</h3>${fig}<ul class="read-links">${list.filter(a => a !== own).map(a => `<li><a href="${esc(a.url)}" hreflang="${a.lang}">${esc(a.label)}</a> <span class="quiet">${t.audiobook} · ${LANG_NAME[a.lang] || ''}</span></li>`).join('')}</ul>`;
+  return `<h3>${t.listenBook}</h3>${fig}<ul class="read-links">${list.filter(a => a !== own).map(a => `<li><a href="${esc(a.url)}" hreflang="${a.lang}">${esc(a.label)}</a> <span class="quiet">${t.audiobook} · ${LANG_NAME[a.lang] || ''}</span></li>`).join('')}</ul>${(cfg.readingLists || []).length ? `<p class="quiet">${esc(t.readingLists.lead)}: ${cfg.readingLists.map(r => `<a href="https://www.youtube.com/playlist?list=${r.id}">${esc(t.readingLists[r.key])}</a>`).join(' · ')}</p>` : ''}`;
 }
 
 function bookDeepBlock(s, L) {
