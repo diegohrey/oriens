@@ -755,6 +755,19 @@
             "la": "chorus"
           },
           "url": "https://www.youtube.com/watch?v=ovipwzbVVNU"
+        },
+        {
+          "by": "Anton Bruckner, WAB 46",
+          "kind": {
+            "es": "coro",
+            "en": "choir",
+            "it": "coro",
+            "pt": "coro",
+            "fr": "chœur",
+            "de": "Chor",
+            "la": "chorus"
+          },
+          "url": "https://www.youtube.com/watch?v=IaOGWOibsCE"
         }
       ]
     },
