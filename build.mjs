@@ -90,7 +90,8 @@ ${body}
 </main>
 <footer class="foot">
   <p class="foot-mark">Oriens</p>
-  <p>${esc(t.footer)} ${esc(cfg.artist)}.</p>
+  <p>${esc(t.footer)}</p>
+  <p class="quiet">${esc(t.footerArt)}</p>
   <p><a href="${wa(t.wa.portrait.split(',')[0])}">${esc(t.contact)}</a>${social ? ` · ${social}` : ''}</p>
   <p class="quiet">${esc(t.comingLangs)}</p>
 </footer>

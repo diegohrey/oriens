@@ -66,7 +66,7 @@ export const T = {
     ],
     aboutDraft: 'Texto provisional: falta la historia de Consuelo en sus palabras.',
     follow: 'Síguenos', contact: 'Escríbenos por WhatsApp', comingLangs: 'Próximamente en latín, francés y alemán.',
-    footer: 'Dibujado a mano en Bucaramanga, Colombia.',
+    footer: 'Una comunidad que reza cada amanecer, desde Bucaramanga, Colombia.', footerArt: 'Los santos los dibuja a mano Consuelo de los Ríos.',
     wa: { obra: (n) => `Hola. Quisiera saber del dibujo de ${n}.`, portrait: 'Hola. Quisiera conversar sobre un retrato de bendición.', novena: 'Hola, avísenme cuando salga la Novena ilustrada.' },
     empty: 'Aún no hay santos publicados.', notFound: 'Esta página no existe.', backHome: 'Volver al santo de hoy'
   },
@@ -135,7 +135,7 @@ export const T = {
     ],
     aboutDraft: 'Draft text: Consuelo’s story in her own words is still to come.',
     follow: 'Follow us', contact: 'Message us on WhatsApp', comingLangs: 'Coming soon in Latin, French and German.',
-    footer: 'Hand-drawn in Bucaramanga, Colombia.',
+    footer: 'A community that prays at every sunrise, from Bucaramanga, Colombia.', footerArt: 'The saints are drawn by hand by Consuelo de los Ríos.',
     wa: { obra: (n) => `Hello. I’d like to know about the drawing of ${n}.`, portrait: 'Hello. I’d like to talk about a blessing portrait.', novena: 'Hello, please let me know when the illustrated Novena is out.' },
     empty: 'No saints published yet.', notFound: 'This page does not exist.', backHome: 'Back to today’s saint'
   },
@@ -206,7 +206,7 @@ export const T = {
     ],
     aboutDraft: "Testo provvisorio: manca la storia di Consuelo con le sue parole.",
     follow: "Seguici", contact: "Scrivici su WhatsApp", comingLangs: "Prossimamente in latino, francese e tedesco.",
-    footer: "Disegnato a mano a Bucaramanga, in Colombia.",
+    footer: "Una comunità che prega a ogni alba, da Bucaramanga, in Colombia.", footerArt: "I santi li disegna a mano Consuelo de los Ríos.",
     wa: { obra: (n) => `Buongiorno. Vorrei sapere del disegno di ${n}.`, portrait: "Buongiorno. Vorrei parlare di un ritratto di benedizione.", novena: "Buongiorno, avvisatemi quando esce la Novena illustrata." },
     empty: "Non ci sono ancora santi pubblicati.", notFound: "Questa pagina non esiste.", backHome: "Torna al santo di oggi"
   },
@@ -277,7 +277,7 @@ export const T = {
     ],
     aboutDraft: "Texto provisório: falta a história de Consuelo com as suas palavras.",
     follow: "Siga-nos", contact: "Escreva-nos pelo WhatsApp", comingLangs: "Em breve em latim, francês e alemão.",
-    footer: "Desenhado à mão em Bucaramanga, na Colômbia.",
+    footer: "Uma comunidade que reza a cada amanhecer, desde Bucaramanga, na Colômbia.", footerArt: "Os santos são desenhados à mão por Consuelo de los Ríos.",
     wa: { obra: (n) => `Olá. Gostaria de saber sobre o desenho de ${n}.`, portrait: "Olá. Gostaria de conversar sobre um retrato de bênção.", novena: "Olá, me avisem quando sair a Novena ilustrada." },
     empty: "Ainda não há santos publicados.", notFound: "Esta página não existe.", backHome: "Voltar ao santo de hoje"
   }

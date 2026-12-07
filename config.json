@@ -24,19 +24,19 @@
     "original": {
       "es": "350.000 COP",
       "en": "100 USD",
-      "it": "300 €",
+      "it": "100 USD",
       "pt": "100 USD"
     },
     "print": {
       "es": "35.000 COP",
       "en": "10 USD",
-      "it": "10 €",
+      "it": "10 USD",
       "pt": "10 USD"
     },
     "portrait": {
       "es": "desde 900.000 COP",
       "en": "from 250 USD",
-      "it": "da 230 €",
+      "it": "da 250 USD",
       "pt": "a partir de 250 USD"
     }
   }
