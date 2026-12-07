@@ -30,6 +30,7 @@ function dateLabel(s, L) {
   return t.charAt(0).toUpperCase() + t.slice(1).replace(',', '');
 }
 const sunriseOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunrise(y, m, d)); };
+const sunsetOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunset(y, m, d)); };
 
 // Rutas: cada página conoce su profundidad para armar enlaces relativos (funciona en cualquier host).
 const P = {
@@ -113,6 +114,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
     ${ficha ? `<p class="vow">${esc(t.vow)}</p>` : ''}
     <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span><span data-f="liturgy">${c.liturgy ? `, ${esc(c.liturgy)}` : ''}</span></p>
     <p class="sunline" data-sunline data-at="${sunriseOf(s)}">${esc(t.sunOn(sunriseOf(s)))}</p>
+    <p class="duskline" data-f="dusk">${esc(t.duskOn(sunsetOf(s)))}</p>
   </div>
   <figure class="drawing" data-f="drawing">${drawing(s, L, link)}</figure>
 </section>
@@ -341,7 +343,7 @@ for (const L of cfg.languages) {
   {
     const pagePath = P.home(L), link = linker(pagePath);
     const data = saints.map(s => ({
-      date: s.date, sunrise: sunriseOf(s), available: s.available, url: link(P.saint(L, s)),
+      date: s.date, sunrise: sunriseOf(s), dusk: t.duskOn(sunsetOf(s)), available: s.available, url: link(P.saint(L, s)),
       img: hasImg(s) ? link(s.image) : null, dateLabel: dateLabel(s, L),
       obra: s.available ? t.obraText(s[L].name) : t.obraSold(s[L].name), obralink: wa(t.wa.obra(s[L].name)),
       audio: s[L].audio ? link(s[L].audio) : '', names: nameRows(s, L), namenote: s[L].nameNote || '',
