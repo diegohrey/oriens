@@ -14,11 +14,10 @@
     "it",
     "pt",
     "fr",
-    "de"
-  ],
-  "plannedLanguages": [
+    "de",
     "la"
   ],
+  "plannedLanguages": [],
   "defaultLanguage": "es",
   "prices": {
     "original": {
@@ -27,7 +26,8 @@
       "it": "100 USD",
       "pt": "100 USD",
       "fr": "100 USD",
-      "de": "100 USD"
+      "de": "100 USD",
+      "la": "100 USD"
     },
     "print": {
       "es": "35.000 COP",
@@ -35,7 +35,8 @@
       "it": "10 USD",
       "pt": "10 USD",
       "fr": "10 USD",
-      "de": "10 USD"
+      "de": "10 USD",
+      "la": "10 USD"
     },
     "portrait": {
       "es": "desde 900.000 COP",
@@ -43,7 +44,9 @@
       "it": "da 250 USD",
       "pt": "a partir de 250 USD",
       "fr": "à partir de 250 USD",
-      "de": "ab 250 USD"
+      "de": "ab 250 USD",
+      "la": "a 250 USD"
     }
-  }
+  },
+  "kofi": ""
 }

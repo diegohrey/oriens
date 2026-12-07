@@ -20,8 +20,12 @@ const saints = fs.readdirSync(path.join(ROOT, 'content/saints')).filter(f => f.e
   .map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'content/saints', f), 'utf8')));
 const hasImg = s => s.image && fs.existsSync(path.join(ROOT, s.image));
 
+const ROMAN = n => [['XXX', 30], ['XX', 20], ['X', 10], ['IX', 9], ['V', 5], ['IV', 4], ['I', 1]].reduce((a, [r, v]) => { while (n >= v) { a += r; n -= v; } return a; }, '');
+const LA_DAYS = ['Dominica', 'Feria secunda', 'Feria tertia', 'Feria quarta', 'Feria quinta', 'Feria sexta', 'Sabbatum'];
+const LA_MONTHS = ['Ianuarii', 'Februarii', 'Martii', 'Aprilis', 'Maii', 'Iunii', 'Iulii', 'Augusti', 'Septembris', 'Octobris', 'Novembris', 'Decembris'];
 function dateLabel(s, L) {
   const [y, m, d] = ymd(s.date);
+  if (L === 'la') return `${LA_DAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}, die ${ROMAN(d)} ${LA_MONTHS[m - 1]}`;
   const t = new Intl.DateTimeFormat(T[L].locale, { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, d)));
   return t.charAt(0).toUpperCase() + t.slice(1).replace(',', '');
 }
@@ -31,7 +35,7 @@ const sunriseOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunri
 const P = {
   home: L => `${L}/`, saint: (L, s) => `${L}/santos/${s.slug}/`, calendar: L => `${L}/santoral/`,
   portraits: L => `${L}/retratos/`, about: L => `${L}/sobre/`,
-  world: L => `${L}/${{ es: 'mundo', pt: 'mundo', it: 'mondo', fr: 'monde', de: 'welt' }[L] || 'world'}/`
+  world: L => `${L}/${{ es: 'mundo', pt: 'mundo', it: 'mondo', fr: 'monde', de: 'welt', la: 'orbis' }[L] || 'world'}/`
 };
 function linker(fromPath) {
   const depth = fromPath.split('/').filter(Boolean).length;
@@ -90,6 +94,7 @@ ${body}
 </main>
 <footer class="foot">
   <p class="foot-mark">Oriens</p>
+  ${cfg.kofi ? `<p class="support"><a class="btn btn-sun" href="${esc(cfg.kofi)}" rel="noopener">${esc(t.support)}</a></p><p class="quiet support-text">${esc(t.supportText)}</p>` : ''}
   <p>${esc(t.footer)}</p>
   <p class="quiet">${esc(t.footerArt)}</p>
   <p><a href="${wa(t.wa.portrait.split(',')[0])}">${esc(t.contact)}</a>${social ? ` · ${social}` : ''}</p>
@@ -143,7 +148,7 @@ function hymnBlock(s, L) {
   return `<section class="hymns band"><h2>${t.hymnsTitle}</h2><p class="lead">${esc(t.hymnsLead)}</p>
 ${s.hymns.map(h => `<article class="hymn">
   <h3 lang="la">${esc(h.title)}</h3><p class="hymn-sub">${esc(h.sub[L])}</p><p>${esc(h.note[L])}</p>
-  ${h.latin ? `<div class="hymn-text">${h.latin.map((st, i) => `<p class="la" lang="la">${br(st)}</p><p class="tr">${br(h.tr[L][i])}</p>`).join('')}</div>` : ''}
+  ${h.latin ? `<div class="hymn-text${L === 'la' ? ' solo' : ''}">${h.latin.map((st, i) => `<p class="la" lang="la">${br(st)}</p>${L === 'la' ? '' : `<p class="tr">${br(h.tr[L][i])}</p>`}`).join('')}</div>` : ''}
   ${h.listen?.length ? `<div class="videos">${h.listen.map(v => { const id = (v.url.match(/[?&]v=([\w-]{11})/) || [])[1];
     return id ? `<figure class="video"><button type="button" class="yt" data-yt="${id}" aria-label="${esc(t.listenTo)}: ${esc(h.title)}, ${esc(v.by)}">
       <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></button>
@@ -258,8 +263,8 @@ function worldPage(L, link) {
   const maxPop = Math.max(...order.map(k => W.continents[k].population));
   const bars = order.map(k => { const c = W.continents[k]; return `<li><span class="c-name">${t.continents[k]}</span>
     <span class="bar" style="--w:${(c.population / maxPop * 100).toFixed(2)}%"><span style="--w:${(c.catholics / c.population * 100).toFixed(2)}%"></span></span>
-    <span class="c-num"><strong>${pct(c.catholics, c.population)}</strong> ${L === 'es' ? `${mill(c.catholics)} de ${mill(c.population)} millones` : `${mill(c.catholics)} of ${mill(c.population)} million`}</span></li>`; }).join('');
-  const where = order.map(k => `<li><strong>${nf.format(Math.round(W.continents[k].catholics / tot.catholics * 100))}</strong> ${L === 'es' ? 'en' : 'in'} ${t.continents[k]}</li>`).join('');
+    <span class="c-num"><strong>${pct(c.catholics, c.population)}</strong> ${t.of(mill(c.catholics), mill(c.population))}</span></li>`; }).join('');
+  const where = order.map(k => `<li><strong>${nf.format(Math.round(W.continents[k].catholics / tot.catholics * 100))}</strong> ${t.inCont[k]}</li>`).join('');
   const cols = ['bishops', 'priests', 'deacons', 'brothers', 'sisters', 'seminarians', 'catechists', 'perPriest'];
   const row = (name, c, th = 'th') => `<tr><${th} scope="row">${name}</${th}>${cols.map(f => `<td>${nf.format(c[f])}</td>`).join('')}</tr>`;
   const head = `<tr><td></td>${cols.map(f => `<th scope="col">${t.serveCols[f]}</th>`).join('')}</tr>`;

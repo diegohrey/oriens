@@ -120,6 +120,10 @@
       "de": {
         "place": "Trier",
         "note": "Geboren in einer vornehmen römischen Familie."
+      },
+      "la": {
+        "place": "Augusta Treverorum",
+        "note": "In nobili familia Romana nascitur."
       }
     },
     {
@@ -147,7 +151,8 @@
         "it": "sec. IV",
         "pt": "séc. IV",
         "fr": "IVᵉ s.",
-        "de": "4. Jh."
+        "de": "4. Jh.",
+        "la": "saec. IV"
       },
       "fr": {
         "place": "Rome",
@@ -156,6 +161,10 @@
       "de": {
         "place": "Rom",
         "note": "Studiert Recht und Rhetorik."
+      },
+      "la": {
+        "place": "Roma",
+        "note": "Iuri et rhetoricae studet."
       }
     },
     {
@@ -185,6 +194,10 @@
       "de": {
         "place": "Mailand",
         "note": "Das Volk fordert ihn als Bischof; hier tauft er 387 Augustinus und stirbt 397."
+      },
+      "la": {
+        "place": "Mediolanum",
+        "note": "Populus eum episcopum postulat; ibi Augustinum anno 387 baptizat et anno 397 moritur."
       }
     }
   ],
@@ -261,7 +274,8 @@
         "it": "Inno dell'aurora",
         "pt": "Hino da aurora",
         "fr": "Hymne de l'aurore",
-        "de": "Hymnus zum Tagesanbruch"
+        "de": "Hymnus zum Tagesanbruch",
+        "la": "Hymnus ad auroram"
       },
       "note": {
         "es": "San Agustín lo cita como obra de Ambrosio. Se canta en Laudes, al despuntar el día: el canto del gallo anuncia la luz y recuerda las lágrimas de Pedro. Es, en cierto modo, el himno de Oriens.",
@@ -269,7 +283,8 @@
         "it": "Sant'Agostino lo cita come opera di Ambrogio. Si canta alle Lodi, allo spuntare del giorno: il canto del gallo annuncia la luce e ricorda le lacrime di Pietro. In un certo senso, è l'inno di Oriens.",
         "pt": "Santo Agostinho o cita como obra de Ambrósio. Canta-se nas Laudes, ao romper do dia: o canto do galo anuncia a luz e recorda as lágrimas de Pedro. De certo modo, é o hino de Oriens.",
         "fr": "Saint Augustin la cite comme une œuvre d'Ambroise. On la chante aux Laudes, au lever du jour : le chant du coq annonce la lumière et rappelle les larmes de Pierre. C'est, d'une certaine manière, l'hymne d'Oriens.",
-        "de": "Der heilige Augustinus zitiert ihn als Werk des Ambrosius. Er wird in den Laudes gesungen, bei Tagesanbruch: Der Hahnenschrei kündigt das Licht an und erinnert an die Tränen des Petrus. In gewisser Weise ist er der Hymnus von Oriens."
+        "de": "Der heilige Augustinus zitiert ihn als Werk des Ambrosius. Er wird in den Laudes gesungen, bei Tagesanbruch: Der Hahnenschrei kündigt das Licht an und erinnert an die Tränen des Petrus. In gewisser Weise ist er der Hymnus von Oriens.",
+        "la": "Sanctus Augustinus eum ut opus Ambrosii citat. Ad Laudes canitur, prima luce: cantus galli lucem nuntiat et lacrimas Petri commemorat. Quodammodo hymnus est Orientis."
       },
       "latin": [
         "Aeterne rerum conditor,\nnoctem diemque qui regis,\net temporum das tempora\nut alleves fastidium;",
@@ -359,7 +374,8 @@
             "it": "canto ambrosiano di Milano",
             "pt": "canto ambrosiano de Milão",
             "fr": "chant ambrosien de Milan",
-            "de": "Ambrosianischer Gesang aus Mailand"
+            "de": "Ambrosianischer Gesang aus Mailand",
+            "la": "cantus Ambrosianus Mediolanensis"
           },
           "url": "https://www.youtube.com/watch?v=UMxSmR1GM18"
         },
@@ -371,7 +387,8 @@
             "it": "canto piano",
             "pt": "cantochão",
             "fr": "plain-chant",
-            "de": "Choral"
+            "de": "Choral",
+            "la": "cantus planus"
           },
           "url": "https://www.youtube.com/watch?v=_exSf8188Hg"
         }
@@ -385,7 +402,8 @@
         "it": "Inno di Avvento e Natale",
         "pt": "Hino do Advento e do Natal",
         "fr": "Hymne de l'Avent et de Noël",
-        "de": "Hymnus für Advent und Weihnachten"
+        "de": "Hymnus für Advent und Weihnachten",
+        "la": "Hymnus Adventus et Nativitatis"
       },
       "note": {
         "es": "Su himno de Navidad, que la Iglesia sigue rezando del 17 al 24 de diciembre. Lutero lo tradujo al alemán como «Nun komm, der Heiden Heiland», y sobre esa melodía Bach escribió dos cantatas de Adviento.",
@@ -393,7 +411,8 @@
         "it": "Il suo inno di Natale, che la Chiesa prega ancora dal 17 al 24 dicembre. Lutero lo tradusse in tedesco come «Nun komm, der Heiden Heiland», e su quella melodia Bach scrisse due cantate di Avvento.",
         "pt": "O seu hino de Natal, que a Igreja continua a rezar de 17 a 24 de dezembro. Lutero o traduziu para o alemão como «Nun komm, der Heiden Heiland», e sobre essa melodia Bach escreveu duas cantatas do Advento.",
         "fr": "Son hymne de Noël, que l'Église prie encore du 17 au 24 décembre. Luther l'a traduite en allemand sous le titre « Nun komm, der Heiden Heiland », et Bach a écrit deux cantates de l'Avent sur cette mélodie.",
-        "de": "Sein Weihnachtshymnus, den die Kirche bis heute vom 17. bis 24. Dezember betet. Luther übertrug ihn als „Nun komm, der Heiden Heiland“ ins Deutsche, und Bach schrieb auf diese Melodie zwei Adventskantaten."
+        "de": "Sein Weihnachtshymnus, den die Kirche bis heute vom 17. bis 24. Dezember betet. Luther übertrug ihn als „Nun komm, der Heiden Heiland“ ins Deutsche, und Bach schrieb auf diese Melodie zwei Adventskantaten.",
+        "la": "Hymnus eius natalicius, quem Ecclesia adhuc a die XVII ad diem XXIV Decembris orat. Lutherus eum Germanice vertit «Nun komm, der Heiden Heiland», et Bach super eam melodiam duas cantatas Adventus composuit."
       },
       "latin": [
         "Veni, redemptor gentium,\nostende partum Virginis;\nmiretur omne saeculum:\ntalis decet partus Deum.",
@@ -469,7 +488,8 @@
             "it": "canto gregoriano con sassofono",
             "pt": "canto gregoriano com saxofone",
             "fr": "chant grégorien avec saxophone",
-            "de": "Gregorianischer Choral mit Saxophon"
+            "de": "Gregorianischer Choral mit Saxophon",
+            "la": "cantus Gregorianus cum saxophono"
           },
           "url": "https://www.youtube.com/watch?v=lY5EztLcSVo"
         },
@@ -481,7 +501,8 @@
             "it": "canto ambrosiano di Milano",
             "pt": "canto ambrosiano de Milão",
             "fr": "chant ambrosien de Milan",
-            "de": "Ambrosianischer Gesang aus Mailand"
+            "de": "Ambrosianischer Gesang aus Mailand",
+            "la": "cantus Ambrosianus Mediolanensis"
           },
           "url": "https://www.youtube.com/watch?v=Z4NEEZXFCo4"
         },
@@ -493,7 +514,8 @@
             "it": "cantata «Nun komm, der Heiden Heiland»",
             "pt": "cantata «Nun komm, der Heiden Heiland»",
             "fr": "cantate « Nun komm, der Heiden Heiland »",
-            "de": "Kantate „Nun komm, der Heiden Heiland“"
+            "de": "Kantate „Nun komm, der Heiden Heiland“",
+            "la": "cantata «Nun komm, der Heiden Heiland»"
           },
           "url": "https://www.youtube.com/watch?v=MzWJsRjanC4"
         }
@@ -507,7 +529,8 @@
         "it": "Inno della sera",
         "pt": "Hino do entardecer",
         "fr": "Hymne du soir",
-        "de": "Hymnus zum Abend"
+        "de": "Hymnus zum Abend",
+        "la": "Hymnus vespertinus"
       },
       "note": {
         "es": "Agustín cuenta en las Confesiones (IX, 12) que, después de la muerte de su madre, Mónica, recitó a solas este himno de Ambrosio y encontró consuelo.",
@@ -515,7 +538,8 @@
         "it": "Agostino racconta nelle Confessioni (IX, 12) che, dopo la morte di sua madre Monica, recitò da solo quest'inno di Ambrogio e vi trovò consolazione.",
         "pt": "Agostinho conta nas Confissões (IX, 12) que, depois da morte de sua mãe, Mônica, recitou sozinho este hino de Ambrósio e encontrou consolo.",
         "fr": "Augustin raconte dans les Confessions (IX, 12) qu'après la mort de sa mère, Monique, il récita seul cette hymne d'Ambroise et y trouva du réconfort.",
-        "de": "Augustinus erzählt in den Bekenntnissen (IX, 12), dass er nach dem Tod seiner Mutter Monika diesen Hymnus des Ambrosius für sich allein sprach und darin Trost fand."
+        "de": "Augustinus erzählt in den Bekenntnissen (IX, 12), dass er nach dem Tod seiner Mutter Monika diesen Hymnus des Ambrosius für sich allein sprach und darin Trost fand.",
+        "la": "Augustinus in Confessionibus (IX, 12) narrat se, post mortem matris Monicae, hunc Ambrosii hymnum solum recitavisse et solacium invenisse."
       },
       "listen": [
         {
@@ -526,7 +550,8 @@
             "it": "canto ambrosiano di Milano",
             "pt": "canto ambrosiano de Milão",
             "fr": "chant ambrosien de Milan",
-            "de": "Ambrosianischer Gesang aus Mailand"
+            "de": "Ambrosianischer Gesang aus Mailand",
+            "la": "cantus Ambrosianus Mediolanensis"
           },
           "url": "https://www.youtube.com/watch?v=0-Gxv7VAgKM"
         },
@@ -538,7 +563,8 @@
             "it": "canto ambrosiano",
             "pt": "canto ambrosiano",
             "fr": "chant ambrosien",
-            "de": "Ambrosianischer Gesang"
+            "de": "Ambrosianischer Gesang",
+            "la": "cantus Ambrosianus"
           },
           "url": "https://www.youtube.com/watch?v=7B2AY3avN8Q"
         }
@@ -687,7 +713,8 @@
     "it": "7 dicembre",
     "pt": "7 de dezembro",
     "fr": "7 décembre",
-    "de": "7. Dezember"
+    "de": "7. Dezember",
+    "la": "die VII Decembris"
   },
   "nameStory": {
     "es": [
@@ -719,6 +746,11 @@
       "Ambrosius kommt aus dem Spätlateinischen und geht auf das griechische Ἀμβρόσιος (Ambrósios) zurück: „unsterblich“. Die Wurzel ist ἄμβροτος (ámbrotos), aus der verneinenden Vorsilbe a-, „ohne“, und βροτός (brotós), „sterblich“. Also: „der nicht stirbt“.",
       "Zur selben Familie gehört die Ambrosia, in der griechischen Mythologie die Speise der Götter, die sie unsterblich machte. Schon Homer nennt die Götter in der Ilias ámbrotos.",
       "Die Christen lasen den Namen als Verheißung des Lebens, das nicht endet. Durch den Bischof von Mailand verbreitete er sich in ganz Europa: Ambrogio in Italien, Ambrosio in Spanien, Ambrósio in Portugal und Brasilien, Ambroise in Frankreich. Als Patron der Imker wird Ambrosius in Deutschland bis heute verehrt."
+    ],
+    "la": [
+      "Ambrosius e Graeco Ἀμβρόσιος (Ambrósios) venit, «immortalis». Radix est ἄμβροτος (ámbrotos): praefixum a-, «sine», et βροτός (brotós), «mortalis». Id est: «qui non moritur».",
+      "Ex eadem familia est ambrosia, quae in fabulis Graecis cibus deorum erat, eos immortales reddens. Iam Homerus in Iliade deos ámbrotos appellat.",
+      "Christiani nomen ut promissionem vitae quae non finitur legerunt. Per episcopum Mediolanensem in totam Europam diffusum est: Ambrogio in Italia, Ambrosio in Hispania, Ambrósio in Lusitania, Ambroise in Gallia, Ambrose in Anglia."
     ]
   },
   "nameSources": [
@@ -730,5 +762,37 @@
       "label": "Etimologías de Chile: ambrosía",
       "url": "https://etimologias.dechile.net/?ambrosi.a"
     }
-  ]
+  ],
+  "la": {
+    "name": "Sanctus Ambrosius Mediolanensis",
+    "title": "Episcopus et Ecclesiae doctor",
+    "liturgy": "",
+    "virtue": "Suscipere, non iudicare",
+    "gesture": "Voca vel scribe alicui qui a fide longe abest aut dubitat. Sine contione: tantum eum audi. Et hac nocte pro eo ora.",
+    "prayer": "Sancte Ambrosi, pastor apertarum ianuarum, tu Augustinum suscepisti cum adhuc longe esset. Doce nos audire, non iudicare, eum qui Deum suo modo quaerit. Lux huius aurorae cor nostrum ad Nativitatem praeparet. Amen.",
+    "life": [
+      "Ambrosius natus est circa annum 340 Augustae Treverorum, in nobili familia Romana. Iuri studuit et praefectus regionis Mediolanensis factus est.",
+      "Anno 374 episcopus Mediolanensis obiit, et civitas divisa erat. Ambrosius ad ecclesiam venit ut animos sedaret, et populus eum episcopum postulavit, quamvis nondum baptizatus esset. Paucis diebus baptismum accepit et ordinatus est; secundum traditionem, die septimo Decembris.",
+      "Bona sua pauperibus distribuit, verbo quod animos movebat praedicavit, fidem contra Arianismum defendit et hymnos composuit qui adhuc canuntur. Mediolani obiit die quarto Aprilis anno 397."
+    ],
+    "facts": [
+      "Praefectus erat et adhuc catechumenus cum populus eum episcopum postulavit.",
+      "Sanctum Augustinum in Vigilia Paschali anni 387 baptizavit.",
+      "Unus est e quattuor magnis Ecclesiae Occidentalis doctoribus. Traditio narrat examen apum, cum puer esset, in ore eius consedisse: signum dulcis eius eloquii."
+    ],
+    "book": {
+      "title": "Confessiones",
+      "author": "Sanctus Augustinus",
+      "quote": "Suscepit me paterne ille homo Dei.",
+      "cite": "Liber V, 13",
+      "note": "Sic Augustinus adventum suum Mediolanum recordatur: priusquam eum argumentis persuaderet, Ambrosius eum suscepit. Confessiones hanc conversionem ab intus narrant."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/it/santo-del-giorno/12/07/sant-ambrogio--vescovo-di-milano-e-dottore-della-chiesa.html"
+      }
+    ],
+    "nameNote": "E Graeco ambrósios: «immortalis»."
+  }
 }

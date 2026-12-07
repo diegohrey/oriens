@@ -210,3 +210,5 @@ h2 { font-size: 26px }
 .name-story { max-width: 64ch; margin: 30px auto 0; text-align: start }
 .name-story h3 { font-size: 21px; font-weight: 500; color: var(--laudes); margin: 0 0 .4em }
 .name-story strong { font-weight: 600; color: var(--gold) }
+.hymn-text.solo { grid-template-columns: minmax(0, 1fr) }
+.support { margin: 18px 0 4px } .support-text { max-width: 52ch; margin: 0 auto 18px }

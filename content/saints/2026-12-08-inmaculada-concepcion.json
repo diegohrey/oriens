@@ -120,6 +120,10 @@
       "de": {
         "place": "Rom",
         "note": "Pius IX. verkündet am 8. Dezember das Dogma."
+      },
+      "la": {
+        "place": "Roma",
+        "note": "Pius IX dogma die VIII Decembris proclamat."
       }
     },
     {
@@ -149,6 +153,10 @@
       "de": {
         "place": "Lourdes",
         "note": "Die Jungfrau sagt zu Bernadette: „Ich bin die Unbefleckte Empfängnis“."
+      },
+      "la": {
+        "place": "Lourdes",
+        "note": "Virgo Bernadettae dicit: «Ego sum Immaculata Conceptio»."
       }
     }
   ],
@@ -286,7 +294,8 @@
     "it": "8 dicembre",
     "pt": "8 de dezembro",
     "fr": "8 décembre",
-    "de": "8. Dezember"
+    "de": "8. Dezember",
+    "la": "die VIII Decembris"
   },
   "nameStory": {
     "es": [
@@ -318,6 +327,11 @@
       "Immaculata kommt vom lateinischen immaculata: der Vorsilbe in-, „ohne“, und macula, „Fleck“: „ohne Makel“. Das Wort Konzeption geht auf conceptio zurück, vom Verb concipere, aus con-, „zusammen“, und capere, „nehmen“: Empfangen heißt, ein Leben in sich aufnehmen.",
       "Diese Namen stammen nicht von einer Person, sondern von einem Fest: Sie ehren die Unbefleckte Empfängnis Mariens. Im Deutschen ist Immaculata als Vorname selten, meist als Ordensname.",
       "In Spanien entstanden aus dem Fest Inmaculada und Concepción, mit den Koseformen Concha und Conchita; in Italien Immacolata und Concetta, „die Empfangene“; in Portugal und Brasilien Conceição."
+    ],
+    "la": [
+      "Immaculata e praefixo in-, «sine», et macula constat: «sine macula». Conceptio a verbo concipere venit, quod ex con-, «simul», et capere, «sumere», componitur: concipere est vitam intus suscipere.",
+      "Haec nomina non ab homine sed a festo nascuntur: Immaculatam Conceptionem Mariae honorant.",
+      "In Hispania festum nomina Inmaculada et Concepción dedit, cum diminutivis Concha et Conchita; in Italia Immacolata et Concetta, id est «concepta»; in Lusitania et Brasilia Conceição; in Gallia Immaculée."
     ]
   },
   "nameSources": [
@@ -337,5 +351,37 @@
       "label": "Etimologías de Chile: concepción",
       "url": "https://etimologias.dechile.net/?concepcio.n"
     }
-  ]
+  ],
+  "la": {
+    "name": "Immaculata Conceptio",
+    "title": "Sollemnitas Beatae Mariae Virginis",
+    "liturgy": "Sollemnitas",
+    "virtue": "Cor purum quod dicit «fiat»",
+    "gesture": "Accende candelam pro aliquo et dic ei te pro eo orasse.",
+    "prayer": "Maria, mulier amicta sole, aurora quae Christum nuntiat: tu dixisti «fiat», nihil tibi retinens. Purifica cor nostrum, ut hic dies, qui cum luce incipit, sit etiam «fiat» Deo. Amen.",
+    "life": [
+      "Ecclesia celebrat Mariam, singulari Dei gratia et intuitu meritorum Christi, in primo instanti suae conceptionis ab omni originalis culpae labe praeservatam fuisse.",
+      "Haec fides, per saecula a Christianis vivida, a Pio IX dogma proclamata est die octavo Decembris anno 1854. Quattuor annis post, Lourdes, Virgo sanctae Bernadettae se ostendit dicens: «Ego sum Immaculata Conceptio».",
+      "In Columbia festum incipit vespere diei septimi Decembris, nocte candelarum: familiae integrae candelas et laternas ante ianuas accendunt ut Mariam excipiant."
+    ],
+    "facts": [
+      "Immaculata non ad nativitatem Iesu refertur, sed ad conceptionem Mariae in utero matris eius, sanctae Annae.",
+      "Apocalypsis eam describit ut «mulierem amictam sole, et lunam sub pedibus eius, et in capite eius coronam stellarum duodecim» (Ap 12,1). Hinc venit eius imago traditionalis.",
+      "Patrona est Hispaniae, Lusitaniae, Civitatum Foederatarum, Brasiliae et multarum dioecesium in orbe."
+    ],
+    "book": {
+      "title": "Ineffabilis Deus",
+      "author": "Pius IX",
+      "quote": "Ab omni originalis culpae labe praeservatam immunem.",
+      "cite": "Definitio dogmatis, 1854",
+      "note": "Haec est bulla qua Ecclesia dogma proclamavit. Praeter definitionem, ostendit quomodo Patres Ecclesiae per saecula de puritate Mariae locuti sint."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/it/santo-del-giorno/12/08.html"
+      }
+    ],
+    "nameNote": "E Latino immaculata: «sine macula»."
+  }
 }

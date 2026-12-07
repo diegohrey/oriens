@@ -121,6 +121,10 @@
       "de": {
         "place": "Patara",
         "note": "Geboren in einer christlichen Familie in Lykien."
+      },
+      "la": {
+        "place": "Patara",
+        "note": "In familia Christiana Lyciae nascitur."
       }
     },
     {
@@ -148,7 +152,8 @@
         "it": "sec. IV",
         "pt": "séc. IV",
         "fr": "IVᵉ s.",
-        "de": "4. Jh."
+        "de": "4. Jh.",
+        "la": "saec. IV"
       },
       "fr": {
         "place": "Myre",
@@ -157,6 +162,10 @@
       "de": {
         "place": "Myra",
         "note": "Bischof seines Volkes, hilft heimlich den Armen."
+      },
+      "la": {
+        "place": "Myra",
+        "note": "Episcopus populi sui est et pauperes clam adiuvat."
       }
     },
     {
@@ -186,6 +195,10 @@
       "de": {
         "place": "Nizäa",
         "note": "Nach der Überlieferung nimmt er am ersten Konzil teil."
+      },
+      "la": {
+        "place": "Nicaea",
+        "note": "Secundum traditionem primo concilio interest."
       }
     },
     {
@@ -215,6 +228,10 @@
       "de": {
         "place": "Bari",
         "note": "Seine Reliquien kommen übers Meer und werden dort bis heute verehrt."
+      },
+      "la": {
+        "place": "Barium",
+        "note": "Reliquiae eius mari advehuntur et ibi usque hodie venerantur."
       }
     }
   ],
@@ -352,7 +369,8 @@
     "it": "6 dicembre",
     "pt": "6 de dezembro",
     "fr": "6 décembre",
-    "de": "6. Dezember"
+    "de": "6. Dezember",
+    "la": "die VI Decembris"
   },
   "nameStory": {
     "es": [
@@ -384,6 +402,11 @@
       "Nikolaus kommt vom griechischen Νικόλαος (Nikólaos), zusammengesetzt aus νίκη (níkē), „Sieg“, und λαός (laós), „Volk“: „Sieg des Volkes“. Laós bezeichnete das einfache Volk; vom selben Stamm kommt das Wort „Laie“.",
       "Der Name verbreitete sich dank des Bischofs von Myra in der ganzen Christenheit: Nicola und Niccolò in Italien, Nicolau in Portugal und Brasilien, Nicolas und weiblich Nicole in Frankreich, Nikolai in Russland. Im Deutschen gibt es dazu die Kurzformen Klaus und Niklas. Aus der niederländischen Form Sinterklaas entstand im 19. Jahrhundert die Figur des Santa Claus.",
       "Fünf Päpste trugen den Namen Nikolaus. Am Vorabend des 6. Dezember stellen Kinder in Deutschland bis heute ihre Stiefel vor die Tür."
+    ],
+    "la": [
+      "Nicolaus e Graeco Νικόλαος (Nikólaos) venit, quod coniungit νίκη (níke), «victoria», et λαός (laós), «populus»: «victoria populi». Laós erat vulgus, homines communes; ex eadem radice venit vocabulum «laicus».",
+      "Nomen per totam Christianitatem propagatum est gratia episcopi Myrensis: Nicola et Niccolò in Italia, Nicolás in Hispania, Nicolau in Lusitania et Brasilia, Nicolas et Nicole in Gallia, Nikolaus in Germania. E forma Batava Sinterklaas saeculo undevicesimo figura Santa Claus orta est.",
+      "Quinque summi pontifices nomen Nicolai gesserunt."
     ]
   },
   "nameSources": [
@@ -395,5 +418,37 @@
       "label": "Etimologías de Chile: Nicolás",
       "url": "https://etimologias.dechile.net/?Nicola.s"
     }
-  ]
+  ],
+  "la": {
+    "name": "Sanctus Nicolaus",
+    "title": "Episcopus Myrensis",
+    "liturgy": "Dominica II Adventus",
+    "virtue": "Dare ita ut non animadvertatur",
+    "gesture": "Hodie donum da vel auxilium praesta in silentio, nec dicas te id fecisse.",
+    "prayer": "Sancte Nicolae, pastor liberalis, doce nos dare non quaerentes videri. Hic dies, qui cum sole incipit, occasio sit aliquem in silentio laetificandi. Custodi pueros, peregrinantes et eos qui nihil habent. Amen.",
+    "life": [
+      "Nicolaus natus est Patarae in antiqua Lycia (hodie Turcia), circa finem saeculi tertii, in familia Christiana opulenta. Hereditatem accepit eamque pauperibus distribuit.",
+      "Episcopus Myrensis electus est. In persecutione Diocletiani in carcerem coniectus est; liberatus, Concilio Nicaeno anno 325 interfuit, ubi fides proclamata est quam hodie in Symbolo oramus.",
+      "Die sexto Decembris obiit, medio fere saeculo quarto. Anno 1087 reliquiae eius Barium in Italiam translatae sunt, ubi usque hodie venerantur."
+    ],
+    "facts": [
+      "Notissima eius historia: pecuniam pro dote trium sororum pauperum clam reliquit. Hinc orta est consuetudo donorum, quae saeculorum decursu in Santa Claus mutata est.",
+      "Patronus est puerorum, nautarum et peregrinantium.",
+      "Plus quam bis mille ecclesiae in orbe ei dedicatae sunt."
+    ],
+    "book": {
+      "title": "De Incarnatione Verbi",
+      "author": "Sanctus Athanasius Alexandrinus",
+      "quote": "Ipse enim homo factus est, ut nos dii efficeremur.",
+      "cite": "Caput 54",
+      "note": "Athanasius magnus defensor fuit fidei Concilii Nicaeni, cui et sanctus Nicolaus interfuit. Hoc brevi libro explicat cur Deus homo factus sit: lectio Adventui aptissima."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/it/santo-del-giorno/12/06/san-nicola-di-bari--vescovo-di-mira.html"
+      }
+    ],
+    "nameNote": "E Graeco Nikólaos: «victoria populi»."
+  }
 }
