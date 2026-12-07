@@ -112,6 +112,14 @@
       "pt": {
         "place": "Tréveris",
         "note": "Nasce numa família romana nobre."
+      },
+      "fr": {
+        "place": "Trèves",
+        "note": "Il naît dans une noble famille romaine."
+      },
+      "de": {
+        "place": "Trier",
+        "note": "Geboren in einer vornehmen römischen Familie."
       }
     },
     {
@@ -137,7 +145,17 @@
       "yearL": {
         "en": "4th c.",
         "it": "sec. IV",
-        "pt": "séc. IV"
+        "pt": "séc. IV",
+        "fr": "IVᵉ s.",
+        "de": "4. Jh."
+      },
+      "fr": {
+        "place": "Rome",
+        "note": "Il étudie le droit et la rhétorique."
+      },
+      "de": {
+        "place": "Rom",
+        "note": "Studiert Recht und Rhetorik."
       }
     },
     {
@@ -159,6 +177,14 @@
       "pt": {
         "place": "Milão",
         "note": "O povo o pede como bispo; ali batiza Agostinho em 387 e morre em 397."
+      },
+      "fr": {
+        "place": "Milan",
+        "note": "Le peuple le réclame comme évêque ; il y baptise Augustin en 387 et y meurt en 397."
+      },
+      "de": {
+        "place": "Mailand",
+        "note": "Das Volk fordert ihn als Bischof; hier tauft er 387 Augustinus und stirbt 397."
       }
     }
   ],
@@ -233,13 +259,17 @@
         "es": "Himno de la aurora",
         "en": "Hymn for daybreak",
         "it": "Inno dell'aurora",
-        "pt": "Hino da aurora"
+        "pt": "Hino da aurora",
+        "fr": "Hymne de l'aurore",
+        "de": "Hymnus zum Tagesanbruch"
       },
       "note": {
         "es": "San Agustín lo cita como obra de Ambrosio. Se canta en Laudes, al despuntar el día: el canto del gallo anuncia la luz y recuerda las lágrimas de Pedro. Es, en cierto modo, el himno de Oriens.",
         "en": "Saint Augustine quotes it as Ambrose’s work. It is sung at Lauds, as day breaks: the cock’s crow announces the light and recalls Peter’s tears. In a way, it is the hymn of Oriens.",
         "it": "Sant'Agostino lo cita come opera di Ambrogio. Si canta alle Lodi, allo spuntare del giorno: il canto del gallo annuncia la luce e ricorda le lacrime di Pietro. In un certo senso, è l'inno di Oriens.",
-        "pt": "Santo Agostinho o cita como obra de Ambrósio. Canta-se nas Laudes, ao romper do dia: o canto do galo anuncia a luz e recorda as lágrimas de Pedro. De certo modo, é o hino de Oriens."
+        "pt": "Santo Agostinho o cita como obra de Ambrósio. Canta-se nas Laudes, ao romper do dia: o canto do galo anuncia a luz e recorda as lágrimas de Pedro. De certo modo, é o hino de Oriens.",
+        "fr": "Saint Augustin la cite comme une œuvre d'Ambroise. On la chante aux Laudes, au lever du jour : le chant du coq annonce la lumière et rappelle les larmes de Pierre. C'est, d'une certaine manière, l'hymne d'Oriens.",
+        "de": "Der heilige Augustinus zitiert ihn als Werk des Ambrosius. Er wird in den Laudes gesungen, bei Tagesanbruch: Der Hahnenschrei kündigt das Licht an und erinnert an die Tränen des Petrus. In gewisser Weise ist er der Hymnus von Oriens."
       },
       "latin": [
         "Aeterne rerum conditor,\nnoctem diemque qui regis,\net temporum das tempora\nut alleves fastidium;",
@@ -296,6 +326,28 @@
           "Jesus, olha para os que vacilam\ne corrige-nos com o teu olhar;\nse nos olhas, caem as faltas\ne o pranto desfaz a culpa.",
           "Tu, luz, brilha nos nossos sentidos\ne afasta o sono da mente;\nque a nossa voz cante a ti primeiro\ne a ti ofereçamos o dia.",
           "Glória a ti, Cristo, rei bondoso,\ne glória ao Pai,\ncom o Espírito Consolador,\npelos séculos dos séculos. Amém."
+        ],
+        "fr": [
+          "Éternel créateur de toutes choses,\ntoi qui gouvernes la nuit et le jour\net donnes aux temps leurs saisons\npour alléger notre lassitude :",
+          "déjà retentit le héraut du jour,\nsentinelle de la nuit profonde,\nlumière nocturne du voyageur\nqui sépare une nuit de l'autre.",
+          "À son chant, l'étoile du matin s'éveille\net délivre le ciel des ténèbres ;\nà son chant, la troupe des errants\nabandonne le chemin du mal.",
+          "À son chant, le marin reprend force\net les flots de la mer s'apaisent ;\nquand il chante, la pierre même de l'Église\nlave sa faute dans les larmes.",
+          "Levons-nous donc avec ardeur :\nle coq réveille ceux qui sont couchés,\nil gronde les endormis,\nle coq accuse ceux qui renient.",
+          "Au chant du coq, l'espérance revient,\nla santé revient aux malades,\nle brigand cache son poignard,\nla foi revient à ceux qui sont tombés.",
+          "Jésus, regarde ceux qui chancellent\net corrige-nous par ton regard ;\nsi tu nous regardes, les fautes tombent\net les larmes effacent le péché.",
+          "Toi, lumière, brille dans nos sens\net chasse le sommeil de notre esprit ;\nque notre voix chante d'abord pour toi\net que nous t'offrions la journée.",
+          "Gloire à toi, Christ, roi très bon,\net gloire au Père,\navec l'Esprit Consolateur,\npour les siècles des siècles. Amen."
+        ],
+        "de": [
+          "Ewiger Schöpfer aller Dinge,\nder du Nacht und Tag regierst\nund den Zeiten ihre Zeit gibst,\num unsere Müdigkeit zu lindern:",
+          "schon ruft der Bote des Tages,\nWächter der tiefen Nacht,\nnächtliches Licht für die Wanderer,\nder Nacht von Nacht scheidet.",
+          "Bei seinem Ruf erwacht der Morgenstern\nund befreit den Himmel vom Dunkel;\nbei seinem Ruf verlässt die Schar der Irrenden\nden Weg, der Schaden bringt.",
+          "Bei seinem Ruf schöpft der Seemann Kraft\nund die Wogen des Meeres werden still;\nals er kräht, wäscht der Fels der Kirche selbst\nmit Tränen seine Schuld ab.",
+          "So lasst uns munter aufstehen:\nder Hahn weckt die Liegenden,\ner schilt die Schläfrigen,\nder Hahn überführt die Leugnenden.",
+          "Wenn der Hahn kräht, kehrt die Hoffnung zurück,\nden Kranken strömt Heil zu,\nder Räuber steckt sein Messer ein,\nden Gefallenen kehrt der Glaube zurück.",
+          "Jesus, sieh auf die Wankenden\nund richte uns auf mit deinem Blick;\nwenn du uns ansiehst, fallen die Fehler\nund Tränen lösen die Schuld.",
+          "Du, Licht, leuchte in unseren Sinnen\nund vertreibe den Schlaf aus dem Geist;\ndir erklinge zuerst unsere Stimme,\ndir schenken wir den Tag.",
+          "Ehre sei dir, Christus, gütigster König,\nund Ehre dem Vater\nmit dem Geist, dem Tröster,\nin alle Ewigkeit. Amen."
         ]
       },
       "listen": [
@@ -305,7 +357,9 @@
             "es": "canto ambrosiano de Milán",
             "en": "Ambrosian chant from Milan",
             "it": "canto ambrosiano di Milano",
-            "pt": "canto ambrosiano de Milão"
+            "pt": "canto ambrosiano de Milão",
+            "fr": "chant ambrosien de Milan",
+            "de": "Ambrosianischer Gesang aus Mailand"
           },
           "url": "https://www.youtube.com/watch?v=UMxSmR1GM18"
         },
@@ -315,7 +369,9 @@
             "es": "canto llano",
             "en": "plainchant",
             "it": "canto piano",
-            "pt": "cantochão"
+            "pt": "cantochão",
+            "fr": "plain-chant",
+            "de": "Choral"
           },
           "url": "https://www.youtube.com/watch?v=_exSf8188Hg"
         }
@@ -327,13 +383,17 @@
         "es": "Himno de Adviento y Navidad",
         "en": "Hymn for Advent and Christmas",
         "it": "Inno di Avvento e Natale",
-        "pt": "Hino do Advento e do Natal"
+        "pt": "Hino do Advento e do Natal",
+        "fr": "Hymne de l'Avent et de Noël",
+        "de": "Hymnus für Advent und Weihnachten"
       },
       "note": {
         "es": "Su himno de Navidad, que la Iglesia sigue rezando del 17 al 24 de diciembre. Lutero lo tradujo al alemán como «Nun komm, der Heiden Heiland», y sobre esa melodía Bach escribió dos cantatas de Adviento.",
         "en": "His Christmas hymn, which the Church still prays from December 17 to 24. Luther translated it into German as “Nun komm, der Heiden Heiland”, and Bach wrote two Advent cantatas on that melody.",
         "it": "Il suo inno di Natale, che la Chiesa prega ancora dal 17 al 24 dicembre. Lutero lo tradusse in tedesco come «Nun komm, der Heiden Heiland», e su quella melodia Bach scrisse due cantate di Avvento.",
-        "pt": "O seu hino de Natal, que a Igreja continua a rezar de 17 a 24 de dezembro. Lutero o traduziu para o alemão como «Nun komm, der Heiden Heiland», e sobre essa melodia Bach escreveu duas cantatas do Advento."
+        "pt": "O seu hino de Natal, que a Igreja continua a rezar de 17 a 24 de dezembro. Lutero o traduziu para o alemão como «Nun komm, der Heiden Heiland», e sobre essa melodia Bach escreveu duas cantatas do Advento.",
+        "fr": "Son hymne de Noël, que l'Église prie encore du 17 au 24 décembre. Luther l'a traduite en allemand sous le titre « Nun komm, der Heiden Heiland », et Bach a écrit deux cantates de l'Avent sur cette mélodie.",
+        "de": "Sein Weihnachtshymnus, den die Kirche bis heute vom 17. bis 24. Dezember betet. Luther übertrug ihn als „Nun komm, der Heiden Heiland“ ins Deutsche, und Bach schrieb auf diese Melodie zwei Adventskantaten."
       },
       "latin": [
         "Veni, redemptor gentium,\nostende partum Virginis;\nmiretur omne saeculum:\ntalis decet partus Deum.",
@@ -380,6 +440,24 @@
           "Igual ao Pai eterno,\ncinge-te do troféu da carne\ne sustenta o que é frágil em nosso corpo\ncom a tua força que não acaba.",
           "Já resplandece o teu presépio\ne a noite respira uma luz nova\nque nenhuma noite interrompa\ne que brilhe com fé constante.",
           "Glória a ti, Cristo, rei bondoso,\ne glória ao Pai,\ncom o Espírito Consolador,\npelos séculos dos séculos. Amém."
+        ],
+        "fr": [
+          "Viens, rédempteur des nations,\nmontre l'enfantement de la Vierge ;\nque tous les siècles s'émerveillent :\nune telle naissance convient à Dieu.",
+          "Non d'une semence d'homme,\nmais par un souffle mystérieux,\nle Verbe de Dieu s'est fait chair\net le fruit du sein a fleuri.",
+          "Le sein de la Vierge s'arrondit,\nle sceau de sa pureté demeure ;\nles étendards des vertus brillent :\nDieu habite en son temple.",
+          "Qu'il sorte de sa chambre nuptiale,\npalais royal de la pureté,\nle géant aux deux natures,\njoyeux de courir sa route.",
+          "Égal au Père éternel,\nrevêts le trophée de la chair\net affermis la faiblesse de notre corps\npar ta force qui ne passe pas.",
+          "Déjà ta crèche resplendit\net la nuit respire une lumière nouvelle\nqu'aucune nuit ne vienne interrompre\net qui brille d'une foi constante.",
+          "Gloire à toi, Christ, roi très bon,\net gloire au Père,\navec l'Esprit Consolateur,\npour les siècles des siècles. Amen."
+        ],
+        "de": [
+          "Komm, Erlöser der Völker,\nzeige die Geburt aus der Jungfrau;\nstaunen soll die ganze Welt:\nsolche Geburt ziemt Gott.",
+          "Nicht aus dem Samen eines Mannes,\nsondern durch geheimnisvollen Hauch\nist Gottes Wort Fleisch geworden\nund die Frucht des Leibes erblüht.",
+          "Der Schoß der Jungfrau wird schwer,\ndas Siegel ihrer Reinheit bleibt;\nes leuchten die Banner der Tugenden:\nGott wohnt in seinem Tempel.",
+          "Er trete aus seiner Kammer,\ndem Königssaal der Reinheit,\nder Riese zweifachen Wesens,\nfroh, seinen Weg zu laufen.",
+          "Dem ewigen Vater gleich,\numgürte dich mit dem Siegeszeichen des Fleisches\nund stärke das Schwache unseres Leibes\nmit deiner nie versiegenden Kraft.",
+          "Schon erstrahlt deine Krippe,\nund die Nacht atmet ein neues Licht,\ndas keine Nacht unterbrechen soll\nund das in steter Treue leuchtet.",
+          "Ehre sei dir, Christus, gütigster König,\nund Ehre dem Vater\nmit dem Geist, dem Tröster,\nin alle Ewigkeit. Amen."
         ]
       },
       "listen": [
@@ -389,7 +467,9 @@
             "es": "canto gregoriano con saxofón",
             "en": "Gregorian chant with saxophone",
             "it": "canto gregoriano con sassofono",
-            "pt": "canto gregoriano com saxofone"
+            "pt": "canto gregoriano com saxofone",
+            "fr": "chant grégorien avec saxophone",
+            "de": "Gregorianischer Choral mit Saxophon"
           },
           "url": "https://www.youtube.com/watch?v=lY5EztLcSVo"
         },
@@ -399,7 +479,9 @@
             "es": "canto ambrosiano de Milán",
             "en": "Ambrosian chant from Milan",
             "it": "canto ambrosiano di Milano",
-            "pt": "canto ambrosiano de Milão"
+            "pt": "canto ambrosiano de Milão",
+            "fr": "chant ambrosien de Milan",
+            "de": "Ambrosianischer Gesang aus Mailand"
           },
           "url": "https://www.youtube.com/watch?v=Z4NEEZXFCo4"
         },
@@ -409,7 +491,9 @@
             "es": "cantata «Nun komm, der Heiden Heiland»",
             "en": "cantata “Nun komm, der Heiden Heiland”",
             "it": "cantata «Nun komm, der Heiden Heiland»",
-            "pt": "cantata «Nun komm, der Heiden Heiland»"
+            "pt": "cantata «Nun komm, der Heiden Heiland»",
+            "fr": "cantate « Nun komm, der Heiden Heiland »",
+            "de": "Kantate „Nun komm, der Heiden Heiland“"
           },
           "url": "https://www.youtube.com/watch?v=MzWJsRjanC4"
         }
@@ -421,13 +505,17 @@
         "es": "Himno del atardecer",
         "en": "Hymn for evening",
         "it": "Inno della sera",
-        "pt": "Hino do entardecer"
+        "pt": "Hino do entardecer",
+        "fr": "Hymne du soir",
+        "de": "Hymnus zum Abend"
       },
       "note": {
         "es": "Agustín cuenta en las Confesiones (IX, 12) que, después de la muerte de su madre, Mónica, recitó a solas este himno de Ambrosio y encontró consuelo.",
         "en": "Augustine tells in the Confessions (IX, 12) that after the death of his mother, Monica, he recited this hymn of Ambrose alone and found comfort.",
         "it": "Agostino racconta nelle Confessioni (IX, 12) che, dopo la morte di sua madre Monica, recitò da solo quest'inno di Ambrogio e vi trovò consolazione.",
-        "pt": "Agostinho conta nas Confissões (IX, 12) que, depois da morte de sua mãe, Mônica, recitou sozinho este hino de Ambrósio e encontrou consolo."
+        "pt": "Agostinho conta nas Confissões (IX, 12) que, depois da morte de sua mãe, Mônica, recitou sozinho este hino de Ambrósio e encontrou consolo.",
+        "fr": "Augustin raconte dans les Confessions (IX, 12) qu'après la mort de sa mère, Monique, il récita seul cette hymne d'Ambroise et y trouva du réconfort.",
+        "de": "Augustinus erzählt in den Bekenntnissen (IX, 12), dass er nach dem Tod seiner Mutter Monika diesen Hymnus des Ambrosius für sich allein sprach und darin Trost fand."
       },
       "listen": [
         {
@@ -436,7 +524,9 @@
             "es": "canto ambrosiano de Milán",
             "en": "Ambrosian chant from Milan",
             "it": "canto ambrosiano di Milano",
-            "pt": "canto ambrosiano de Milão"
+            "pt": "canto ambrosiano de Milão",
+            "fr": "chant ambrosien de Milan",
+            "de": "Ambrosianischer Gesang aus Mailand"
           },
           "url": "https://www.youtube.com/watch?v=0-Gxv7VAgKM"
         },
@@ -446,7 +536,9 @@
             "es": "canto ambrosiano",
             "en": "Ambrosian chant",
             "it": "canto ambrosiano",
-            "pt": "canto ambrosiano"
+            "pt": "canto ambrosiano",
+            "fr": "chant ambrosien",
+            "de": "Ambrosianischer Gesang"
           },
           "url": "https://www.youtube.com/watch?v=7B2AY3avN8Q"
         }
@@ -501,8 +593,142 @@
           "Não deixes que a alma adormeça;\nque seja a culpa a adormecer;\nque a fé, frescor dos puros,\ntempere o peso do sono.",
           "Livres de todo impulso desordenado,\nque o fundo do coração sonhe contigo,\ne que nenhum engano do inimigo invejoso\nvenha perturbar com medo o nosso descanso.",
           "Rogamos a Cristo e ao Pai,\ne ao Espírito de Cristo e do Pai:\num só Deus, poderoso em tudo,\nTrindade, ampara os que te rezam."
+        ],
+        "fr": [
+          "Dieu, créateur de toutes choses\net maître du ciel, toi qui revêts\nle jour d'une belle lumière\net la nuit de la grâce du sommeil,",
+          "pour que le repos rende\nau travail les membres las,\nsoulage les esprits fatigués\net dénoue les peines qui angoissent.",
+          "Le jour étant achevé,\nà la tombée de la nuit, nous te rendons grâce\net te chantons cette hymne :\nviens en aide à ceux qui te prient.",
+          "Que le fond du cœur te chante,\nque la voix sonore t'acclame,\nqu'un amour pur te chérisse,\nqu'un esprit sobre t'adore,",
+          "afin que, lorsque l'obscurité profonde\nde la nuit aura fermé le jour,\nla foi ne connaisse pas de ténèbres\net que la nuit brille de foi.",
+          "Ne laisse pas l'âme s'endormir ;\nque ce soit la faute qui s'endorme ;\nque la foi, fraîcheur des cœurs purs,\ntempère la lourdeur du sommeil.",
+          "Libres de tout élan trouble,\nque le fond du cœur rêve de toi,\net que nulle ruse de l'ennemi jaloux\nne vienne effrayer notre repos.",
+          "Nous prions le Christ et le Père,\net l'Esprit du Christ et du Père :\nDieu unique, puissant en toutes choses,\nTrinité, garde ceux qui te prient."
+        ],
+        "de": [
+          "Gott, Schöpfer aller Dinge\nund Lenker des Himmels, der du\nden Tag mit schönem Licht bekleidest\nund die Nacht mit der Gnade des Schlafes,",
+          "damit die Ruhe die gelösten Glieder\nder Arbeit wiedergibt,\ndie müden Seelen aufrichtet\nund bange Trauer löst.",
+          "Nun, da der Tag vollendet ist,\nsagen wir beim Anbruch der Nacht Dank\nund singen dir diesen Hymnus:\nhilf denen, die dich bitten.",
+          "Dir singe die Tiefe des Herzens,\ndir töne die klingende Stimme,\ndich liebe eine reine Liebe,\ndich bete ein nüchterner Geist an,",
+          "damit, wenn tiefe Finsternis\nder Nacht den Tag verschlossen hat,\nder Glaube kein Dunkel kennt\nund die Nacht vom Glauben leuchtet.",
+          "Lass nicht die Seele schlafen;\nschlafen soll die Schuld;\nder Glaube, Erfrischung der Reinen,\nmildere die Schwere des Schlafes.",
+          "Frei von jedem trüben Trieb\nträume die Tiefe des Herzens von dir,\nund keine List des neidischen Feindes\nschrecke uns aus der Ruhe auf.",
+          "Wir bitten Christus und den Vater\nund den Geist Christi und des Vaters:\neinziger Gott, mächtig über alles,\nDreifaltigkeit, behüte, die zu dir beten."
         ]
       }
+    }
+  ],
+  "fr": {
+    "name": "Saint Ambroise de Milan",
+    "title": "Évêque et docteur de l'Église",
+    "liturgy": "",
+    "virtue": "Accueillir sans juger",
+    "gesture": "Appelez ou écrivez à quelqu'un qui est loin de la foi ou qui doute. Sans sermon : écoutez-le, simplement. Et ce soir, priez pour cette personne.",
+    "prayer": "Saint Ambroise, pasteur aux portes ouvertes, tu as accueilli Augustin quand il était encore loin. Apprends-nous à écouter sans juger celui qui cherche Dieu à sa manière. Que la lumière de cette aube prépare notre cœur pour Noël. Amen.",
+    "life": [
+      "Ambroise naquit vers 340 à Trèves, dans une noble famille romaine. Il étudia le droit et devint gouverneur de la région de Milan.",
+      "En 374, l'évêque de Milan mourut et la ville était divisée. Ambroise alla à l'église pour apaiser les esprits, et le peuple le réclama comme évêque, alors qu'il n'était pas encore baptisé. En quelques jours, il reçut le baptême et fut ordonné ; selon la tradition, un 7 décembre.",
+      "Il distribua ses biens aux pauvres, prêcha avec une parole qui touchait les cœurs, défendit la foi contre l'arianisme et composa des hymnes que l'on chante encore. Il mourut à Milan le 4 avril 397."
+    ],
+    "facts": [
+      "Il était gouverneur et encore catéchumène quand le peuple le réclama comme évêque.",
+      "Il baptisa saint Augustin lors de la Veillée pascale de 387.",
+      "Il est l'un des quatre premiers docteurs de l'Église d'Occident. La tradition raconte qu'enfant, un essaim d'abeilles se posa sur sa bouche : signe de sa parole de miel."
+    ],
+    "book": {
+      "title": "Les Confessions",
+      "author": "Saint Augustin",
+      "quote": "Cet homme de Dieu m'accueillit comme un père.",
+      "cite": "Livre V, 13",
+      "note": "C'est ainsi qu'Augustin se souvient de son arrivée à Milan : avant de le convaincre par des arguments, Ambroise l'a accueilli. Les Confessions racontent cette conversion de l'intérieur."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/fr/saint-du-jour/12/07/saint-ambroise--eveque-de-milan-et-docteur-de-leglise.html"
+      }
+    ],
+    "nameNote": "Du grec ambrósios : « immortel ». Le même mot a donné l'ambroisie, nourriture des dieux."
+  },
+  "de": {
+    "name": "Heiliger Ambrosius von Mailand",
+    "title": "Bischof und Kirchenlehrer",
+    "liturgy": "",
+    "virtue": "Annehmen, ohne zu urteilen",
+    "gesture": "Rufen Sie jemanden an oder schreiben Sie jemandem, der dem Glauben fern ist oder zweifelt. Ohne Predigt: Hören Sie einfach zu. Und beten Sie heute Abend für diesen Menschen.",
+    "prayer": "Heiliger Ambrosius, Hirte mit offenen Türen, du hast Augustinus aufgenommen, als er noch fern war. Lehre uns zuzuhören, ohne zu urteilen, wenn jemand Gott auf seine Weise sucht. Das Licht dieses Morgens bereite unser Herz auf Weihnachten vor. Amen.",
+    "life": [
+      "Ambrosius wurde um 340 in Trier in einer vornehmen römischen Familie geboren. Er studierte Recht und wurde Statthalter der Provinz um Mailand.",
+      "374 starb der Bischof von Mailand, und die Stadt war gespalten. Ambrosius ging in die Kirche, um die Gemüter zu beruhigen, und das Volk forderte ihn als Bischof, obwohl er noch nicht getauft war. Innerhalb weniger Tage wurde er getauft und geweiht, der Überlieferung nach an einem 7. Dezember.",
+      "Er verteilte seinen Besitz an die Armen, predigte mit bewegenden Worten, verteidigte den Glauben gegen den Arianismus und dichtete Hymnen, die bis heute gesungen werden. Er starb am 4. April 397 in Mailand."
+    ],
+    "facts": [
+      "Er war Statthalter und noch Katechumene, als das Volk ihn zum Bischof wollte.",
+      "In der Osternacht 387 taufte er den heiligen Augustinus.",
+      "Er ist einer der vier großen Kirchenlehrer des Westens. Die Legende erzählt, dass sich als Kind ein Bienenschwarm auf seinem Mund niederließ: ein Zeichen seiner honigsüßen Worte. Deshalb ist er Patron der Imker."
+    ],
+    "book": {
+      "title": "Bekenntnisse",
+      "author": "Heiliger Augustinus",
+      "quote": "Dieser Mann Gottes nahm mich auf wie ein Vater.",
+      "cite": "Buch V, 13",
+      "note": "So erinnert sich Augustinus an seine Ankunft in Mailand: Bevor Ambrosius ihn mit Argumenten überzeugte, nahm er ihn auf. Die Bekenntnisse erzählen diese Bekehrung von innen."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/de/tagesheiliger/12/07/heiliger-ambrosius.html"
+      }
+    ],
+    "nameNote": "Vom griechischen ambrósios: „unsterblich“. Dasselbe Wort steckt in der Ambrosia, der Speise der Götter."
+  },
+  "feast": {
+    "es": "7 de diciembre",
+    "en": "December 7",
+    "it": "7 dicembre",
+    "pt": "7 de dezembro",
+    "fr": "7 décembre",
+    "de": "7. Dezember"
+  },
+  "nameStory": {
+    "es": [
+      "Ambrosio viene del latín tardío Ambrosius, y este del griego Ἀμβρόσιος (Ambrósios), «inmortal». Su raíz es ἄμβροτος (ámbrotos): el prefijo a-, «sin», y βροτός (brotós), «mortal». Es decir, «el que no muere».",
+      "De la misma familia es la ambrosía, que en la mitología griega era el alimento de los dioses, el que los hacía inmortales. Homero ya llama ámbrotos a los dioses en la Ilíada.",
+      "Los cristianos leyeron el nombre como una promesa de la vida que no termina. Gracias al obispo de Milán se difundió por toda Europa: Ambrogio en Italia, Ambrósio en Portugal y Brasil, Ambroise en Francia, Ambrosius en Alemania. Su femenino, Ambrosia, también existe."
+    ],
+    "en": [
+      "Ambrose comes from the Late Latin Ambrosius, from the Greek Ἀμβρόσιος (Ambrosios), “immortal”. Its root is ἄμβροτος (ambrotos): the prefix a-, “without”, and βροτός (brotos), “mortal”. In other words, “the one who does not die”.",
+      "From the same family comes ambrosia, the food of the gods in Greek mythology, which made them immortal. Homer already calls the gods ambrotos in the Iliad.",
+      "Christians read the name as a promise of the life that does not end. Thanks to the bishop of Milan it spread across Europe: Ambrogio in Italy, Ambrósio in Portugal and Brazil, Ambroise in France, Ambrosius in Germany. There is also a feminine form, Ambrosia."
+    ],
+    "it": [
+      "Ambrogio viene dal latino tardo Ambrosius, e questo dal greco Ἀμβρόσιος (Ambrósios), «immortale». La radice è ἄμβροτος (ámbrotos): il prefisso a-, «senza», e βροτός (brotós), «mortale». Cioè «colui che non muore».",
+      "Della stessa famiglia è l'ambrosia, che nella mitologia greca era il cibo degli dèi, quello che li rendeva immortali. Omero chiama già ámbrotos gli dèi nell'Iliade.",
+      "I cristiani lessero il nome come promessa della vita che non finisce. Grazie al vescovo di Milano si diffuse in tutta Europa. A Milano i suoi abitanti si chiamano ancora ambrosiani, e il 7 dicembre è festa in città."
+    ],
+    "pt": [
+      "Ambrósio vem do latim tardio Ambrosius, e este do grego Ἀμβρόσιος (Ambrósios), «imortal». A raiz é ἄμβροτος (ámbrotos): o prefixo a-, «sem», e βροτός (brotós), «mortal». Ou seja, «aquele que não morre».",
+      "Da mesma família é a ambrosia, que na mitologia grega era o alimento dos deuses, o que os tornava imortais. Homero já chama ámbrotos aos deuses na Ilíada.",
+      "Os cristãos leram o nome como promessa da vida que não acaba. Graças ao bispo de Milão espalhou-se por toda a Europa: Ambrogio na Itália, Ambroise na França, Ambrosius na Alemanha. Existe também o feminino, Ambrosia."
+    ],
+    "fr": [
+      "Ambroise vient du latin tardif Ambrosius, lui-même du grec Ἀμβρόσιος (Ambrósios), « immortel ». Sa racine est ἄμβροτος (ámbrotos) : le préfixe a-, « sans », et βροτός (brotós), « mortel ». Autrement dit, « celui qui ne meurt pas ».",
+      "De la même famille vient l'ambroisie, la nourriture des dieux dans la mythologie grecque, celle qui les rendait immortels. Homère appelle déjà les dieux ámbrotos dans l'Iliade.",
+      "Les chrétiens ont lu ce nom comme une promesse de la vie qui ne finit pas. Grâce à l'évêque de Milan, il s'est répandu dans toute l'Europe : Ambrogio en Italie, Ambrósio au Portugal et au Brésil, Ambrosio en Espagne, Ambrosius en Allemagne."
+    ],
+    "de": [
+      "Ambrosius kommt aus dem Spätlateinischen und geht auf das griechische Ἀμβρόσιος (Ambrósios) zurück: „unsterblich“. Die Wurzel ist ἄμβροτος (ámbrotos), aus der verneinenden Vorsilbe a-, „ohne“, und βροτός (brotós), „sterblich“. Also: „der nicht stirbt“.",
+      "Zur selben Familie gehört die Ambrosia, in der griechischen Mythologie die Speise der Götter, die sie unsterblich machte. Schon Homer nennt die Götter in der Ilias ámbrotos.",
+      "Die Christen lasen den Namen als Verheißung des Lebens, das nicht endet. Durch den Bischof von Mailand verbreitete er sich in ganz Europa: Ambrogio in Italien, Ambrosio in Spanien, Ambrósio in Portugal und Brasilien, Ambroise in Frankreich. Als Patron der Imker wird Ambrosius in Deutschland bis heute verehrt."
+    ]
+  },
+  "nameSources": [
+    {
+      "label": "Behind the Name: Ambrose",
+      "url": "https://www.behindthename.com/name/ambrose"
+    },
+    {
+      "label": "Etimologías de Chile: ambrosía",
+      "url": "https://etimologias.dechile.net/?ambrosi.a"
     }
   ]
 }

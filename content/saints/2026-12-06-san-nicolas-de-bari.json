@@ -113,6 +113,14 @@
       "pt": {
         "place": "Pátara",
         "note": "Nasce numa família cristã da Lícia."
+      },
+      "fr": {
+        "place": "Patara",
+        "note": "Il naît dans une famille chrétienne de Lycie."
+      },
+      "de": {
+        "place": "Patara",
+        "note": "Geboren in einer christlichen Familie in Lykien."
       }
     },
     {
@@ -138,7 +146,17 @@
       "yearL": {
         "en": "4th c.",
         "it": "sec. IV",
-        "pt": "séc. IV"
+        "pt": "séc. IV",
+        "fr": "IVᵉ s.",
+        "de": "4. Jh."
+      },
+      "fr": {
+        "place": "Myre",
+        "note": "Il est évêque de son peuple et aide les pauvres en secret."
+      },
+      "de": {
+        "place": "Myra",
+        "note": "Bischof seines Volkes, hilft heimlich den Armen."
       }
     },
     {
@@ -160,6 +178,14 @@
       "pt": {
         "place": "Niceia",
         "note": "Segundo a tradição, participa do primeiro concílio."
+      },
+      "fr": {
+        "place": "Nicée",
+        "note": "Selon la tradition, il participe au premier concile."
+      },
+      "de": {
+        "place": "Nizäa",
+        "note": "Nach der Überlieferung nimmt er am ersten Konzil teil."
       }
     },
     {
@@ -181,6 +207,14 @@
       "pt": {
         "place": "Bari",
         "note": "As suas relíquias chegam pelo mar e ali são veneradas até hoje."
+      },
+      "fr": {
+        "place": "Bari",
+        "note": "Ses reliques arrivent par la mer et y sont vénérées jusqu'à aujourd'hui."
+      },
+      "de": {
+        "place": "Bari",
+        "note": "Seine Reliquien kommen übers Meer und werden dort bis heute verehrt."
       }
     }
   ],
@@ -247,5 +281,119 @@
       }
     ],
     "nameNote": "Do grego Nikólaos: «vitória do povo». Em português ficou Nicolau, nome que hoje quase não se dá."
-  }
+  },
+  "fr": {
+    "name": "Saint Nicolas",
+    "title": "Évêque de Myre",
+    "liturgy": "IIᵉ dimanche de l'Avent",
+    "virtue": "Donner sans se faire remarquer",
+    "gesture": "Faites aujourd'hui un cadeau ou rendez un service en silence, sans dire que c'est vous.",
+    "prayer": "Saint Nicolas, pasteur généreux, apprends-nous à donner sans chercher à être vus. Que cette journée, qui commence avec le soleil, soit l'occasion de réjouir quelqu'un en silence. Protège les enfants, ceux qui voyagent et ceux qui n'ont rien. Amen.",
+    "life": [
+      "Nicolas naquit à Patara, dans l'ancienne Lycie (aujourd'hui la Turquie), vers la fin du IIIᵉ siècle, dans une famille chrétienne aisée. Il hérita d'une fortune et la distribua aux pauvres.",
+      "Il fut élu évêque de Myre. Pendant la persécution de Dioclétien, il fut emprisonné ; une fois libéré, il participa au concile de Nicée, en 325, où fut proclamée la foi que nous prions aujourd'hui dans le Credo.",
+      "Il mourut un 6 décembre, vers le milieu du IVᵉ siècle. En 1087, ses reliques furent transportées à Bari, en Italie, où elles sont vénérées encore aujourd'hui."
+    ],
+    "facts": [
+      "Son histoire la plus connue : il déposa en secret l'argent de la dot de trois sœurs pauvres. De là vient la tradition des cadeaux qui, au fil des siècles, est devenue le Père Noël.",
+      "Il est le patron des enfants, des marins et des voyageurs, et de la Lorraine.",
+      "Plus de deux mille églises lui sont dédiées dans le monde."
+    ],
+    "book": {
+      "title": "Sur l'Incarnation du Verbe",
+      "author": "Saint Athanase d'Alexandrie",
+      "quote": "Le Verbe s'est fait homme pour que nous soyons divinisés.",
+      "cite": "Chapitre 54",
+      "note": "Athanase fut le grand défenseur de la foi du concile de Nicée, celui-là même auquel assista saint Nicolas. Dans ce petit livre, il explique pourquoi Dieu s'est fait homme : une lecture parfaite pour l'Avent."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/fr/saint-du-jour/12/06/saint-nicolas-de-bari--eveque-de-myre.html"
+      }
+    ],
+    "nameNote": "Du grec Nikólaos : « victoire du peuple ». En français, il a aussi donné le féminin Nicole."
+  },
+  "de": {
+    "name": "Heiliger Nikolaus",
+    "title": "Bischof von Myra",
+    "liturgy": "Zweiter Adventssonntag",
+    "virtue": "Geben, ohne aufzufallen",
+    "gesture": "Machen Sie heute jemandem still ein Geschenk oder helfen Sie, ohne zu sagen, dass Sie es waren.",
+    "prayer": "Heiliger Nikolaus, großherziger Hirte, lehre uns zu geben, ohne gesehen werden zu wollen. Lass diesen Tag, der mit der Sonne beginnt, eine Gelegenheit sein, jemandem im Stillen Freude zu machen. Behüte die Kinder, die Reisenden und alle, die nichts haben. Amen.",
+    "life": [
+      "Nikolaus wurde gegen Ende des 3. Jahrhunderts in Patara im antiken Lykien (heute Türkei) in einer wohlhabenden christlichen Familie geboren. Er erbte ein Vermögen und verteilte es an die Armen.",
+      "Er wurde zum Bischof von Myra gewählt. In der Verfolgung unter Diokletian war er im Gefängnis; danach nahm er am Konzil von Nizäa im Jahr 325 teil, wo der Glaube verkündet wurde, den wir heute im Credo beten.",
+      "Er starb an einem 6. Dezember um die Mitte des 4. Jahrhunderts. 1087 wurden seine Reliquien nach Bari in Italien gebracht, wo sie bis heute verehrt werden."
+    ],
+    "facts": [
+      "Seine bekannteste Geschichte: Er legte heimlich das Geld für die Mitgift dreier armer Schwestern ins Haus. Daraus entstand der Brauch der Geschenke, aus dem im Lauf der Jahrhunderte der Weihnachtsmann wurde.",
+      "Er ist Patron der Kinder, der Seeleute und der Reisenden.",
+      "Ihm sind weltweit mehr als zweitausend Kirchen geweiht."
+    ],
+    "book": {
+      "title": "Über die Menschwerdung des Logos",
+      "author": "Heiliger Athanasius von Alexandrien",
+      "quote": "Das Wort wurde Mensch, damit wir vergöttlicht würden.",
+      "cite": "Kapitel 54",
+      "note": "Athanasius war der große Verteidiger des Glaubens von Nizäa, des Konzils, an dem auch der heilige Nikolaus teilnahm. In diesem kurzen Buch erklärt er, warum Gott Mensch wurde: eine ideale Lektüre für den Advent."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/de/tagesheiliger/12/06/heiliger-nikolaus-von-myra.html"
+      }
+    ],
+    "nameNote": "Vom griechischen Nikólaos: „Sieg des Volkes“. Im Deutschen leben davon auch Klaus und Niklas."
+  },
+  "feast": {
+    "es": "6 de diciembre",
+    "en": "December 6",
+    "it": "6 dicembre",
+    "pt": "6 de dezembro",
+    "fr": "6 décembre",
+    "de": "6. Dezember"
+  },
+  "nameStory": {
+    "es": [
+      "Nicolás viene del griego Νικόλαος (Nikólaos), que une νίκη (níke), «victoria», y λαός (laós), «pueblo»: «la victoria del pueblo». Laós era la gente común, el pueblo llano; de la misma raíz viene la palabra «laico».",
+      "El nombre se extendió por toda la cristiandad gracias al obispo de Mira. Dio Nicola y Niccolò en Italia, Nicolau en Portugal y Brasil, Nicolas y su femenino Nicole en Francia, Nikolaus en Alemania y Nikolái en Rusia. De la forma neerlandesa Sinterklaas nació en el siglo XIX la figura de Santa Claus.",
+      "En español tuvo también la forma femenina Nicolasa, hoy casi olvidada. Cinco papas llevaron el nombre de Nicolás."
+    ],
+    "en": [
+      "Nicholas comes from the Greek Νικόλαος (Nikolaos), joining νίκη (nike), “victory”, and λαός (laos), “people”: “victory of the people”. Laos meant ordinary folk, the common people; the word “lay” (as in laity) comes from the same root.",
+      "The name spread through all of Christendom thanks to the bishop of Myra. It became Nicola and Niccolò in Italy, Nicolau in Portugal and Brazil, Nicolas and the feminine Nicole in France, Nikolaus in Germany and Nikolai in Russia. From the Dutch form Sinterklaas came, in the 19th century, the figure of Santa Claus.",
+      "Spanish also had a feminine form, Nicolasa, now almost forgotten. Five popes have borne the name Nicholas."
+    ],
+    "it": [
+      "Nicola viene dal greco Νικόλαος (Nikólaos), che unisce νίκη (níke), «vittoria», e λαός (laós), «popolo»: «vittoria del popolo». Laós era la gente comune; dalla stessa radice viene la parola «laico».",
+      "Il nome si diffuse in tutta la cristianità grazie al vescovo di Mira. In Italia diede Nicola e Niccolò, e il femminile Nicoletta; in Portogallo e Brasile Nicolau, in Francia Nicolas e Nicole, in Germania Nikolaus, in Russia Nikolaj. Dalla forma olandese Sinterklaas nacque, nell'Ottocento, la figura di Santa Claus.",
+      "Cinque papi hanno portato il nome di Nicola. A Bari, dove riposano le sue reliquie, è ancora un nome di famiglia."
+    ],
+    "pt": [
+      "Nicolau vem do grego Νικόλαος (Nikólaos), que une νίκη (níke), «vitória», e λαός (laós), «povo»: «a vitória do povo». Laós era a gente comum; da mesma raiz vem a palavra «leigo».",
+      "O nome espalhou-se por toda a cristandade graças ao bispo de Mira. Deu Nicola e Niccolò na Itália, Nicolau em Portugal e no Brasil, Nicolas e o feminino Nicole na França, Nikolaus na Alemanha e Nikolai na Rússia. Da forma holandesa Sinterklaas nasceu, no século XIX, a figura do Papai Noel.",
+      "Cinco papas usaram o nome de Nicolau."
+    ],
+    "fr": [
+      "Nicolas vient du grec Νικόλαος (Nikólaos), qui unit νίκη (níkê), « victoire », et λαός (laós), « peuple » : « la victoire du peuple ». Laós désignait les gens ordinaires ; le mot « laïc » vient de la même racine.",
+      "Le nom s'est répandu dans toute la chrétienté grâce à l'évêque de Myre. Il a donné Nicola et Niccolò en Italie, Nicolau au Portugal et au Brésil, Nicolas et son féminin Nicole en France, Nikolaus en Allemagne et Nikolaï en Russie. De la forme néerlandaise Sinterklaas est né, au XIXᵉ siècle, le personnage de Santa Claus, notre Père Noël.",
+      "Cinq papes ont porté le nom de Nicolas. En Lorraine, dont il est le patron, la Saint-Nicolas se fête encore le 6 décembre."
+    ],
+    "de": [
+      "Nikolaus kommt vom griechischen Νικόλαος (Nikólaos), zusammengesetzt aus νίκη (níkē), „Sieg“, und λαός (laós), „Volk“: „Sieg des Volkes“. Laós bezeichnete das einfache Volk; vom selben Stamm kommt das Wort „Laie“.",
+      "Der Name verbreitete sich dank des Bischofs von Myra in der ganzen Christenheit: Nicola und Niccolò in Italien, Nicolau in Portugal und Brasilien, Nicolas und weiblich Nicole in Frankreich, Nikolai in Russland. Im Deutschen gibt es dazu die Kurzformen Klaus und Niklas. Aus der niederländischen Form Sinterklaas entstand im 19. Jahrhundert die Figur des Santa Claus.",
+      "Fünf Päpste trugen den Namen Nikolaus. Am Vorabend des 6. Dezember stellen Kinder in Deutschland bis heute ihre Stiefel vor die Tür."
+    ]
+  },
+  "nameSources": [
+    {
+      "label": "Behind the Name: Nicholas",
+      "url": "https://www.behindthename.com/name/nicholas"
+    },
+    {
+      "label": "Etimologías de Chile: Nicolás",
+      "url": "https://etimologias.dechile.net/?Nicola.s"
+    }
+  ]
 }

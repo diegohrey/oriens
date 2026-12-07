@@ -112,6 +112,14 @@
       "pt": {
         "place": "Roma",
         "note": "Pio IX proclama o dogma em 8 de dezembro."
+      },
+      "fr": {
+        "place": "Rome",
+        "note": "Pie IX proclame le dogme le 8 décembre."
+      },
+      "de": {
+        "place": "Rom",
+        "note": "Pius IX. verkündet am 8. Dezember das Dogma."
       }
     },
     {
@@ -133,6 +141,14 @@
       "pt": {
         "place": "Lourdes",
         "note": "A Virgem diz a Bernadete: «Eu sou a Imaculada Conceição»."
+      },
+      "fr": {
+        "place": "Lourdes",
+        "note": "La Vierge dit à Bernadette : « Je suis l'Immaculée Conception »."
+      },
+      "de": {
+        "place": "Lourdes",
+        "note": "Die Jungfrau sagt zu Bernadette: „Ich bin die Unbefleckte Empfängnis“."
       }
     }
   ],
@@ -199,5 +215,127 @@
       }
     ],
     "nameNote": "Do latim immaculata: «sem mancha». Desta festa nascem nomes como Conceição, Concetta e Concepción, que tantas avós levaram com orgulho."
-  }
+  },
+  "fr": {
+    "name": "L'Immaculée Conception",
+    "title": "Solennité de la Vierge Marie",
+    "liturgy": "Solennité",
+    "virtue": "Un cœur pur qui dit oui",
+    "gesture": "Allumez une bougie pour quelqu'un et dites-lui que vous avez prié pour lui.",
+    "prayer": "Marie, femme revêtue de soleil, aurore qui annonce le Christ : tu as dit oui sans rien garder pour toi. Purifie notre cœur pour que cette journée, qui commence avec la lumière, soit aussi un oui à Dieu. Amen.",
+    "life": [
+      "L'Église célèbre que Marie, par une grâce singulière de Dieu et en vue des mérites du Christ, a été préservée de toute tache du péché originel dès le premier instant de son existence.",
+      "Cette foi, vécue par les chrétiens pendant des siècles, a été proclamée dogme par le pape Pie IX le 8 décembre 1854. Quatre ans plus tard, à Lourdes, la Vierge se présenta à sainte Bernadette en disant : « Je suis l'Immaculée Conception ».",
+      "En Colombie, la fête commence le soir du 7 décembre avec la Nuit des petites bougies : des familles entières allument bougies et lanternes devant leurs portes pour accueillir Marie. À Lyon, la même nuit, la ville s'illumine pour la Fête des Lumières."
+    ],
+    "facts": [
+      "Immaculée ne se rapporte pas à la naissance de Jésus, mais à la conception de Marie dans le sein de sa mère, sainte Anne.",
+      "L'Apocalypse la décrit comme « une femme revêtue du soleil, la lune sous ses pieds et sur sa tête une couronne de douze étoiles » (Ap 12,1). De là vient son image traditionnelle.",
+      "Elle est la patronne de l'Espagne, du Portugal, des États-Unis, du Brésil et de nombreux diocèses dans le monde."
+    ],
+    "book": {
+      "title": "Ineffabilis Deus",
+      "author": "Pie IX",
+      "quote": "La bienheureuse Vierge Marie a été préservée intacte de toute souillure du péché originel.",
+      "cite": "Définition du dogme, 1854",
+      "note": "C'est la bulle par laquelle l'Église a proclamé le dogme. En plus de la définition, elle parcourt la manière dont les Pères de l'Église ont parlé de la pureté de Marie au fil des siècles."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/fr/saint-du-jour/12/08.html"
+      }
+    ],
+    "nameNote": "Du latin immaculata : « sans tache ». La fête a donné des prénoms comme Concepción, Concetta et Conceição."
+  },
+  "de": {
+    "name": "Die Unbefleckte Empfängnis",
+    "title": "Hochfest der Jungfrau Maria",
+    "liturgy": "Hochfest",
+    "virtue": "Ein reines Herz, das Ja sagt",
+    "gesture": "Zünden Sie für jemanden eine Kerze an und sagen Sie ihm, dass Sie für ihn gebetet haben.",
+    "prayer": "Maria, mit der Sonne bekleidete Frau, Morgenröte, die Christus ankündigt: Du hast Ja gesagt, ohne etwas für dich zu behalten. Reinige unser Herz, damit dieser Tag, der mit dem Licht beginnt, auch ein Ja zu Gott wird. Amen.",
+    "life": [
+      "Die Kirche feiert, dass Maria durch eine besondere Gnade Gottes und im Hinblick auf die Verdienste Christi vom ersten Augenblick ihres Daseins an vor jedem Makel der Erbsünde bewahrt wurde.",
+      "Dieser Glaube, von den Christen über Jahrhunderte gelebt, wurde am 8. Dezember 1854 von Papst Pius IX. als Dogma verkündet. Vier Jahre später zeigte sich die Jungfrau in Lourdes der heiligen Bernadette mit den Worten: „Ich bin die Unbefleckte Empfängnis“.",
+      "In Kolumbien beginnt das Fest am Abend des 7. Dezember mit der Nacht der Kerzen: Ganze Familien stellen Kerzen und Laternen vor die Türen, um Maria zu empfangen. In Österreich ist der 8. Dezember ein gesetzlicher Feiertag."
+    ],
+    "facts": [
+      "„Unbefleckt“ bezieht sich nicht auf die Geburt Jesu, sondern auf die Empfängnis Mariens im Schoß ihrer Mutter, der heiligen Anna.",
+      "Die Offenbarung beschreibt sie als „eine Frau, mit der Sonne bekleidet; der Mond war unter ihren Füßen und ein Kranz von zwölf Sternen auf ihrem Haupt“ (Offb 12,1). Daher stammt ihr traditionelles Bild.",
+      "Sie ist Patronin Spaniens, Portugals, der Vereinigten Staaten, Brasiliens und vieler Diözesen der Welt."
+    ],
+    "book": {
+      "title": "Ineffabilis Deus",
+      "author": "Pius IX.",
+      "quote": "Die seligste Jungfrau Maria wurde von jedem Makel der Erbsünde unversehrt bewahrt.",
+      "cite": "Definition des Dogmas, 1854",
+      "note": "Mit dieser Bulle verkündete die Kirche das Dogma. Neben der Definition zeigt sie, wie die Kirchenväter über Jahrhunderte von der Reinheit Mariens sprachen."
+    },
+    "sources": [
+      {
+        "label": "Vatican News",
+        "url": "https://www.vaticannews.va/de/tagesheiliger/12/08.html"
+      }
+    ],
+    "nameNote": "Vom lateinischen immaculata: „ohne Makel“. Aus dem Fest entstanden Namen wie Concepción, Concetta und Conceição."
+  },
+  "feast": {
+    "es": "8 de diciembre",
+    "en": "December 8",
+    "it": "8 dicembre",
+    "pt": "8 de dezembro",
+    "fr": "8 décembre",
+    "de": "8. Dezember"
+  },
+  "nameStory": {
+    "es": [
+      "Inmaculada viene del latín immaculata: el prefijo in-, «sin», y macula, «mancha»: «sin mancha». Concepción viene de conceptio, del verbo concipere, formado por con-, «junto», y capere, «tomar»: concebir es acoger dentro una vida.",
+      "Son nombres que no nacen de una persona sino de una fiesta: honran la Inmaculada Concepción de María. En español dieron Inmaculada, con sus cariñosos Inma y Macu, y Concepción, que en casa se volvió Concha y Conchita.",
+      "En Italia la fiesta dio Immacolata y Concetta, que significa «concebida»; en Portugal y Brasil, Conceição; en Francia, Immaculée. Muchas abuelas los llevaron con orgullo, y hoy vuelven poco a poco."
+    ],
+    "en": [
+      "Inmaculada comes from the Latin immaculata: the prefix in-, “without”, and macula, “stain”: “without stain”. Concepción comes from conceptio, from the verb concipere, made of con-, “together”, and capere, “to take”: to conceive is to welcome a life within.",
+      "These names do not come from a person but from a feast: they honour the Immaculate Conception of Mary. In Spanish they gave Inmaculada, with the pet forms Inma and Macu, and Concepción, which at home became Concha and Conchita.",
+      "In Italy the feast gave Immacolata and Concetta, meaning “conceived”; in Portugal and Brazil, Conceição; in France, Immaculée. Many grandmothers bore them proudly, and today they are slowly coming back."
+    ],
+    "it": [
+      "Immacolata viene dal latino immaculata: il prefisso in-, «senza», e macula, «macchia»: «senza macchia». Concetta viene da conceptus, participio del verbo concipere, formato da con-, «insieme», e capere, «prendere»: concepire è accogliere dentro una vita.",
+      "Sono nomi che non nascono da una persona ma da una festa: onorano l'Immacolata Concezione di Maria. In Italia diedero Immacolata, detta in casa Imma, e Concetta, cioè «concepita», con Concettina.",
+      "In Spagna la festa diede Inmaculada e Concepción, con Concha e Conchita; in Portogallo e Brasile Conceição; in Francia Immaculée. Tante nonne li hanno portati con orgoglio, soprattutto nel Sud."
+    ],
+    "pt": [
+      "Imaculada vem do latim immaculata: o prefixo in-, «sem», e macula, «mancha»: «sem mancha». Conceição vem de conceptio, do verbo concipere, formado por con-, «junto», e capere, «tomar»: conceber é acolher dentro uma vida.",
+      "São nomes que não nascem de uma pessoa, mas de uma festa: honram a Imaculada Conceição de Maria. Em Portugal e no Brasil deram Conceição, e também Maria da Conceição, tão comum nas avós.",
+      "Na Itália a festa deu Immacolata e Concetta, que significa «concebida»; na Espanha, Inmaculada e Concepción, com Concha e Conchita; na França, Immaculée."
+    ],
+    "fr": [
+      "Immaculée vient du latin immaculata : le préfixe in-, « sans », et macula, « tache » : « sans tache ». Conception vient de conceptio, du verbe concipere, formé de con-, « ensemble », et capere, « prendre » : concevoir, c'est accueillir une vie en soi.",
+      "Ce sont des noms qui ne viennent pas d'une personne mais d'une fête : ils honorent l'Immaculée Conception de Marie. En français, le prénom Immaculée reste rare.",
+      "En Espagne, la fête a donné Inmaculada et Concepción, avec les diminutifs Concha et Conchita ; en Italie, Immacolata et Concetta, qui signifie « conçue » ; au Portugal et au Brésil, Conceição."
+    ],
+    "de": [
+      "Immaculata kommt vom lateinischen immaculata: der Vorsilbe in-, „ohne“, und macula, „Fleck“: „ohne Makel“. Das Wort Konzeption geht auf conceptio zurück, vom Verb concipere, aus con-, „zusammen“, und capere, „nehmen“: Empfangen heißt, ein Leben in sich aufnehmen.",
+      "Diese Namen stammen nicht von einer Person, sondern von einem Fest: Sie ehren die Unbefleckte Empfängnis Mariens. Im Deutschen ist Immaculata als Vorname selten, meist als Ordensname.",
+      "In Spanien entstanden aus dem Fest Inmaculada und Concepción, mit den Koseformen Concha und Conchita; in Italien Immacolata und Concetta, „die Empfangene“; in Portugal und Brasilien Conceição."
+    ]
+  },
+  "nameSources": [
+    {
+      "label": "Behind the Name: Inmaculada",
+      "url": "https://www.behindthename.com/name/inmaculada"
+    },
+    {
+      "label": "Behind the Name: Concetta",
+      "url": "https://www.behindthename.com/name/concetta"
+    },
+    {
+      "label": "Etimologías de Chile: inmaculado",
+      "url": "https://etimologias.dechile.net/?inmaculado"
+    },
+    {
+      "label": "Etimologías de Chile: concepción",
+      "url": "https://etimologias.dechile.net/?concepcio.n"
+    }
+  ]
 }

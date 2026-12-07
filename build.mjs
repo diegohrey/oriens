@@ -31,7 +31,7 @@ const sunriseOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunri
 const P = {
   home: L => `${L}/`, saint: (L, s) => `${L}/santos/${s.slug}/`, calendar: L => `${L}/santoral/`,
   portraits: L => `${L}/retratos/`, about: L => `${L}/sobre/`,
-  world: L => `${L}/${{ es: 'mundo', pt: 'mundo', it: 'mondo' }[L] || 'world'}/`
+  world: L => `${L}/${{ es: 'mundo', pt: 'mundo', it: 'mondo', fr: 'monde', de: 'welt' }[L] || 'world'}/`
 };
 function linker(fromPath) {
   const depth = fromPath.split('/').filter(Boolean).length;
@@ -125,12 +125,15 @@ const NAME_ORDER = ['la', 'es', 'it', 'pt', 'fr', 'en', 'de'];
 function nameRows(s, L) {
   return NAME_ORDER.filter(k => s.names?.[k]).map(k => [T[L].langLabels[k], s.names[k]]);
 }
-function nameBlock(s, L) {
-  const rows = nameRows(s, L);
+function nameBlock(s, L, { story = false } = {}) {
+  const rows = nameRows(s, L), t = T[L], st = story && s.nameStory?.[L];
   return `<section class="names band"${rows.length ? '' : ' hidden'} data-f="namesblock">
   <h2>${T[L].nameTitle}</h2>
   <dl class="name-list" data-f="names">${rows.map(([l, n]) => `<div><dt>${esc(l)}</dt><dd>${esc(n)}</dd></div>`).join('')}</dl>
-  <p class="quiet" data-f="namenote">${esc(s[L].nameNote || '')}</p>
+  ${st ? `<div class="name-story"><h3>${t.nameStoryTitle}</h3>${st.map(p => `<p>${esc(p)}</p>`).join('')}
+    ${s.feast?.[L] ? `<p><strong>${t.feastLabel}:</strong> ${esc(s.feast[L])}</p>` : ''}
+    ${s.nameSources?.length ? `<p class="quiet">${t.nameSourcesLabel}: ${s.nameSources.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a>`).join(', ')}</p>` : ''}</div>`
+    : `<p class="quiet" data-f="namenote">${esc(s[L].nameNote || '')}</p>`}
 </section>`;
 }
 // La obra: al final, en voz baja. Invita a conversar, no muestra precios.
@@ -335,7 +338,7 @@ for (const L of cfg.languages) {
 </article>
 ${hymnBlock(s, L)}
 ${todayBlock(s, L)}
-${nameBlock(s, L)}
+${nameBlock(s, L, { story: true })}
 ${obraBlock(s, L)}
 <section class="band sources">
   <h2>${t.sources}</h2>

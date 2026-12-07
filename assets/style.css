@@ -207,3 +207,6 @@ h2 { font-size: 26px }
 .video iframe { width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--gold); display: block }
 .video figcaption { font-size: 16px; margin-top: 6px; line-height: 1.4 }
 .video figcaption .quiet { font-size: 15px }
+.name-story { max-width: 64ch; margin: 30px auto 0; text-align: start }
+.name-story h3 { font-size: 21px; font-weight: 500; color: var(--laudes); margin: 0 0 .4em }
+.name-story strong { font-weight: 600; color: var(--gold) }
