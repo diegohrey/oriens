@@ -476,6 +476,51 @@
         "To read today: chapters 8 to 10, where the Word takes a body to save man from death, and chapter 54, with the line of the day.",
         "How to read it: it is short and can be read in one week of Advent. It is free on New Advent. The 1944 English edition carries a famous introduction by C. S. Lewis inviting readers to read old books."
       ]
+    },
+    "it": {
+      "title": "L'incarnazione del Verbo, in profondità",
+      "paras": [
+        "Atanasio la scrisse da giovane, tra il 318 e il 337 (gli studiosi discutono la data), come seconda parte di un'opera doppia che inizia con il trattato Contro i pagani. Sono 57 brevi capitoli rivolti a un mondo ancora pagano.",
+        "Risponde alla domanda più profonda del Natale: perché Dio si è fatto uomo? Per vincere la morte dall'interno, prendendo un corpo mortale, e per restituire all'uomo l'immagine di Dio che aveva perduto. È la fede che il Concilio di Nicea, al quale partecipò San Nicola, proclamò nel Credo.",
+        "Da leggere oggi: i capitoli 8-10, dove il Verbo prende un corpo per salvare l'uomo dalla morte, e il capitolo 54, con la frase del libro del giorno.",
+        "Come leggerla: è breve e si legge in una settimana d'Avvento. In italiano c'è l'edizione di Città Nuova nella collana Testi patristici."
+      ]
+    },
+    "pt": {
+      "title": "A Encarnação do Verbo, a fundo",
+      "paras": [
+        "Atanásio escreveu-a jovem, entre 318 e 337 (os estudiosos discutem a data), como segunda parte de uma obra dupla que começa com o tratado Contra os pagãos. São 57 capítulos breves dirigidos a um mundo ainda pagão.",
+        "Responde à pergunta mais profunda do Natal: por que Deus se fez homem? Para vencer a morte por dentro, assumindo um corpo mortal, e para devolver ao ser humano a imagem de Deus que tinha perdido. É a fé que o Concílio de Niceia, do qual participou São Nicolau, proclamou no Credo.",
+        "Para ler hoje: os capítulos 8 a 10, onde o Verbo assume um corpo para salvar o homem da morte, e o capítulo 54, com a frase do livro do dia.",
+        "Como lê-la: é curta e lê-se numa semana do Advento. Em português há a edição da Paulus, na coleção Patrística."
+      ]
+    },
+    "fr": {
+      "title": "Sur l'Incarnation du Verbe, en profondeur",
+      "paras": [
+        "Athanase l'écrivit jeune, entre 318 et 337 (les spécialistes discutent la date), comme seconde partie d'une œuvre double qui commence par le traité Contre les païens. Ce sont 57 courts chapitres adressés à un monde encore païen.",
+        "Il répond à la question la plus profonde de Noël : pourquoi Dieu s'est-il fait homme ? Pour vaincre la mort de l'intérieur, en prenant un corps mortel, et pour rendre à l'être humain l'image de Dieu qu'il avait perdue. C'est la foi que le concile de Nicée, auquel participa saint Nicolas, proclama dans le Credo.",
+        "À lire aujourd'hui : les chapitres 8 à 10, où le Verbe prend un corps pour sauver l'homme de la mort, et le chapitre 54, avec la phrase du livre du jour.",
+        "Comment le lire : il est court et se lit en une semaine d'Avent. L'édition de référence en français est celle des Sources chrétiennes (n° 199), au Cerf."
+      ]
+    },
+    "de": {
+      "title": "Über die Menschwerdung, vertieft",
+      "paras": [
+        "Athanasius schrieb das Werk als junger Mann, zwischen 318 und 337 (die Datierung ist umstritten), als zweiten Teil eines Doppelwerks, das mit der Schrift Gegen die Heiden beginnt. Es sind 57 kurze Kapitel an eine noch heidnische Welt.",
+        "Es beantwortet die tiefste Frage von Weihnachten: Warum ist Gott Mensch geworden? Um den Tod von innen zu besiegen, indem er einen sterblichen Leib annahm, und um dem Menschen das verlorene Bild Gottes zurückzugeben. Es ist der Glaube, den das Konzil von Nizäa, an dem der heilige Nikolaus teilnahm, im Credo verkündete.",
+        "Für heute: die Kapitel 8 bis 10, in denen das Wort einen Leib annimmt, um den Menschen vom Tod zu retten, und Kapitel 54 mit dem Satz des Tages.",
+        "Wie man es liest: Es ist kurz und lässt sich in einer Adventswoche lesen. Die englische Ausgabe von 1944 trägt eine berühmte Einleitung von C. S. Lewis, der dazu einlädt, die Alten zu lesen."
+      ]
+    },
+    "la": {
+      "title": "De Incarnatione Verbi, altius",
+      "paras": [
+        "Athanasius iuvenis id scripsit, inter annos 318 et 337 (de tempore disputant docti), ut alteram partem operis duplicis quod a tractatu Contra gentes incipit. Sunt capita brevia 57 ad mundum adhuc paganum directa.",
+        "Respondet altissimae Nativitatis quaestioni: cur Deus homo factus est? Ut mortem ab intus vinceret, corpus mortale assumens, et ut homini imaginem Dei amissam redderet. Haec est fides quam Concilium Nicaenum, cui sanctus Nicolaus interfuit, in Symbolo proclamavit.",
+        "Hodie legenda: capita 8–10, ubi Verbum corpus assumit ut hominem a morte salvet, et caput 54, cum sententia libri diei.",
+        "Quomodo legatur: breve est et una Adventus hebdomade legitur. Graece scriptum est; versio Anglica gratis praesto est apud New Advent."
+      ]
     }
   }
 }

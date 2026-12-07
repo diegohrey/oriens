@@ -66,8 +66,8 @@ function layout({ L, pagePath, title, desc, body, alt }) {
     ? `<span aria-current="true">${x}</span>`
     : `<a href="${link(alt ? alt(x) : P.home(x))}" hreflang="${x}" lang="${x}">${x}</a>`).join('');
   const hreflang = cfg.languages.map(x => `<link rel="alternate" hreflang="${x}" href="${cfg.site}/${alt ? alt(x) : P.home(x)}">`).join('');
-  const social = ['instagram', 'facebook', 'tiktok', 'youtube', 'whatsappChannel'].filter(k => cfg[k])
-    .map(k => `<a href="${esc(cfg[k])}">${{ instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok', youtube: 'YouTube', whatsappChannel: 'WhatsApp' }[k]}</a>`).join('');
+  const social = ['instagram', 'facebook', 'tiktok', 'youtube', 'x', 'whatsappChannel'].filter(k => cfg[k])
+    .map(k => `<a href="${esc(cfg[k])}">${{ instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok', youtube: 'YouTube', x: 'X', whatsappChannel: 'WhatsApp' }[k]}</a>`).join('');
   const navItem = (key, to) => `<a href="${link(to)}"${pagePath === to ? ' aria-current="page"' : ''}>${t.nav[key]}</a>`;
   return `<!DOCTYPE html>
 <html lang="${L}">

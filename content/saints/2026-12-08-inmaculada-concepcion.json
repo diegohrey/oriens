@@ -414,6 +414,51 @@
         "To read today: the final paragraph, the definition itself, which can be prayed slowly as a meditation on God’s work in Mary.",
         "How to read it: the full text is in Italian on the Vatican website and in English on New Advent. For a short summary, the Catechism of the Catholic Church, numbers 490 to 493."
       ]
+    },
+    "it": {
+      "title": "Ineffabilis Deus, in profondità",
+      "paras": [
+        "È la costituzione apostolica con cui Pio IX definì il dogma l'8 dicembre 1854, dopo aver consultato nel 1849 i vescovi di tutto il mondo.",
+        "Prima della definizione, il testo ripercorre come la Chiesa giunse a questa certezza: la promessa della Genesi di una donna che avrebbe schiacciato il serpente (Gn 3,15), il saluto dell'angelo «piena di grazia» (Lc 1,28), i Padri della Chiesa che chiamarono Maria «tutta santa» e la liturgia che per secoli celebrò la sua concezione.",
+        "Da leggere oggi: il paragrafo finale, la definizione stessa, da pregare lentamente come meditazione sull'opera di Dio in Maria.",
+        "Come leggerla: il testo completo in italiano è sul sito del Vaticano. Per una sintesi breve, il Catechismo della Chiesa Cattolica, numeri 490-493."
+      ]
+    },
+    "pt": {
+      "title": "Ineffabilis Deus, a fundo",
+      "paras": [
+        "É a constituição apostólica com a qual Pio IX definiu o dogma em 8 de dezembro de 1854, depois de consultar em 1849 os bispos do mundo inteiro.",
+        "Antes da definição, o texto percorre como a Igreja chegou a esta certeza: a promessa do Gênesis de uma mulher que esmagaria a serpente (Gn 3,15), a saudação do anjo «cheia de graça» (Lc 1,28), os Padres da Igreja que chamaram Maria «toda santa» e a liturgia que durante séculos celebrou a sua concepção.",
+        "Para ler hoje: o parágrafo final, a própria definição, para rezar devagar como meditação sobre a obra de Deus em Maria.",
+        "Como lê-la: o texto completo está em italiano no site do Vaticano e em inglês no New Advent. Para um resumo breve, o Catecismo da Igreja Católica, números 490 a 493."
+      ]
+    },
+    "fr": {
+      "title": "Ineffabilis Deus, en profondeur",
+      "paras": [
+        "C'est la constitution apostolique par laquelle Pie IX définit le dogme le 8 décembre 1854, après avoir consulté en 1849 les évêques du monde entier.",
+        "Avant la définition, le texte retrace comment l'Église est parvenue à cette certitude : la promesse de la Genèse d'une femme qui écraserait le serpent (Gn 3,15), la salutation de l'ange « pleine de grâce » (Lc 1,28), les Pères de l'Église qui appelèrent Marie « toute sainte » et la liturgie qui, pendant des siècles, célébra sa conception.",
+        "À lire aujourd'hui : le dernier paragraphe, la définition elle-même, à prier lentement comme une méditation sur l'œuvre de Dieu en Marie.",
+        "Comment la lire : le texte intégral est en italien sur le site du Vatican et en anglais sur New Advent. Pour un résumé bref, le Catéchisme de l'Église catholique, numéros 490 à 493."
+      ]
+    },
+    "de": {
+      "title": "Ineffabilis Deus, vertieft",
+      "paras": [
+        "Es ist die Apostolische Konstitution, mit der Pius IX. am 8. Dezember 1854 das Dogma definierte, nachdem er 1849 die Bischöfe der ganzen Welt befragt hatte.",
+        "Vor der Definition zeichnet der Text nach, wie die Kirche zu dieser Gewissheit kam: die Verheißung im Buch Genesis von einer Frau, die der Schlange den Kopf zertritt (Gen 3,15), der Gruß des Engels „voll der Gnade“ (Lk 1,28), die Kirchenväter, die Maria „ganz heilig“ nannten, und die Liturgie, die jahrhundertelang ihre Empfängnis feierte.",
+        "Für heute: der Schlussabschnitt, die Definition selbst, langsam gebetet als Betrachtung über Gottes Werk an Maria.",
+        "Wie man sie liest: Der vollständige Text steht auf Italienisch auf der Website des Vatikans und auf Englisch bei New Advent. Eine kurze Zusammenfassung bietet der Katechismus der Katholischen Kirche, Nummern 490 bis 493."
+      ]
+    },
+    "la": {
+      "title": "Ineffabilis Deus, altius",
+      "paras": [
+        "Est constitutio apostolica qua Pius IX dogma die VIII Decembris anni 1854 definivit, episcopis totius orbis anno 1849 consultis.",
+        "Ante definitionem textus percurrit quomodo Ecclesia ad hanc certitudinem pervenerit: promissionem Geneseos de muliere quae serpentis caput contereret (Gn 3,15), salutationem angeli «gratia plena» (Lc 1,28), Patres Ecclesiae qui Mariam «totam sanctam» appellaverunt, et liturgiam quae per saecula eius conceptionem celebravit.",
+        "Hodie legenda: paragraphus extrema, ipsa definitio, lente oranda ut meditatio de opere Dei in Maria.",
+        "Quomodo legatur: textus integer Italice in situ Vaticano et Anglice apud New Advent praesto est. Brevem summam praebet Catechismus Catholicae Ecclesiae, numeri 490–493."
+      ]
     }
   }
 }
