@@ -158,6 +158,19 @@ ${s.hymns.map(h => `<article class="hymn">
 </section>`;
 }
 
+// El libro del día, a fondo: contexto, qué leer hoy y dónde leerlo gratis (solo en la ficha del santo).
+const LANG_NAME = { es: 'ES', en: 'EN', it: 'IT', pt: 'PT', fr: 'FR', de: 'DE', la: 'LA' };
+function bookDeepBlock(s, L) {
+  const d = s.bookDeep; if (!d) return '';
+  const t = T[L], c = d[L], links = d.links || [];
+  if (!c && !links.length) return '';
+  return `<section class="band book-deep">
+  <h2>${esc(c?.title || t.bookDeepTitle)}</h2>
+  ${c ? c.paras.map(p => `<p>${esc(p)}</p>`).join('') : `<p class="quiet">${esc(s[L].book.note)}</p>`}
+  ${links.length ? `<h3>${t.whereRead}</h3><ul class="read-links">${links.map(x => `<li><a href="${esc(x.url)}" hreflang="${x.lang}">${esc(x.label)}</a> <span class="quiet">${LANG_NAME[x.lang] || ''}</span></li>`).join('')}</ul>` : ''}
+</section>`;
+}
+
 function obraBlock(s, L) {
   const c = s[L], t = T[L];
   return `<section class="obra band">
@@ -343,6 +356,7 @@ for (const L of cfg.languages) {
 </article>
 ${hymnBlock(s, L)}
 ${todayBlock(s, L)}
+${bookDeepBlock(s, L)}
 ${nameBlock(s, L, { story: true })}
 ${obraBlock(s, L)}
 <section class="band sources">

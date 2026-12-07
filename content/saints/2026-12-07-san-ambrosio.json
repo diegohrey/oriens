@@ -795,5 +795,47 @@
       }
     ],
     "nameNote": "E Graeco ambrósios: «immortalis»."
+  },
+  "bookDeep": {
+    "links": [
+      {
+        "label": "Augustinus.it · Las Confesiones",
+        "lang": "es",
+        "url": "https://www.augustinus.it/spagnolo/confessioni/index.htm"
+      },
+      {
+        "label": "Augustinus.it · Confessionum libri XIII",
+        "lang": "la",
+        "url": "https://www.augustinus.it/latino/confessioni/index.htm"
+      },
+      {
+        "label": "Augustinus.it · Le Confessioni",
+        "lang": "it",
+        "url": "https://www.augustinus.it/italiano/confessioni/index.htm"
+      },
+      {
+        "label": "New Advent · Confessions",
+        "lang": "en",
+        "url": "https://www.newadvent.org/fathers/1101.htm"
+      }
+    ],
+    "es": {
+      "title": "Las Confesiones, a fondo",
+      "paras": [
+        "Agustín las escribió hacia el año 397, ya obispo de Hipona. Son trece libros dirigidos a Dios en forma de oración: los nueve primeros cuentan su vida, desde la infancia en Tagaste hasta la muerte de su madre, Mónica, en Ostia; el libro X medita sobre la memoria, y los tres últimos sobre el tiempo y la creación. En su latín, «confesar» quiere decir a la vez reconocer las propias faltas y alabar a Dios.",
+        "Se las considera la primera gran autobiografía interior de Occidente, y de ellas salen frases que la Iglesia repite desde hace dieciséis siglos: «Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti» (I, 1); el «toma y lee» del jardín de Milán (VIII, 12); «tarde te amé, hermosura tan antigua y tan nueva» (X, 27).",
+        "Para leer hoy: el libro V, capítulos 13 y 14, cuando Agustín llega a Milán y Ambrosio lo recibe; el libro VI, 3, donde lo describe leyendo en silencio, algo que entonces asombraba; y el libro IX, 6, el bautismo de Agustín por mano de Ambrosio en la Vigilia Pascual del año 387.",
+        "Cómo leerlas: empieza por los libros I a IX, un capítulo al día. Entre las ediciones en español destacan la bilingüe latín-español de la BAC (Obras de San Agustín, tomo II) y la de Gredos."
+      ]
+    },
+    "en": {
+      "title": "The Confessions, in depth",
+      "paras": [
+        "Augustine wrote them around the year 397, already bishop of Hippo. They are thirteen books addressed to God as a prayer: the first nine tell his life, from childhood in Thagaste to the death of his mother, Monica, at Ostia; book X meditates on memory, and the last three on time and creation. In his Latin, “to confess” means both to acknowledge one’s faults and to praise God.",
+        "They are considered the first great inner autobiography of the West, and from them come lines the Church has repeated for sixteen centuries: “You have made us for yourself, Lord, and our heart is restless until it rests in you” (I, 1); the “take up and read” of the garden in Milan (VIII, 12); “late have I loved you, beauty so ancient and so new” (X, 27).",
+        "To read today: book V, chapters 13 and 14, when Augustine arrives in Milan and Ambrose welcomes him; book VI, 3, where he describes Ambrose reading silently, something astonishing at the time; and book IX, 6, Augustine’s baptism at Ambrose’s hands at the Easter Vigil of 387.",
+        "How to read them: start with books I to IX, one chapter a day. The free translation on New Advent is a good start."
+      ]
+    }
   }
 }

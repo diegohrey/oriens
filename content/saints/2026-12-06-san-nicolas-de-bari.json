@@ -450,5 +450,32 @@
       }
     ],
     "nameNote": "E Graeco Nikólaos: «victoria populi»."
+  },
+  "bookDeep": {
+    "links": [
+      {
+        "label": "New Advent · On the Incarnation of the Word",
+        "lang": "en",
+        "url": "https://www.newadvent.org/fathers/2802.htm"
+      }
+    ],
+    "es": {
+      "title": "La Encarnación del Verbo, a fondo",
+      "paras": [
+        "Atanasio la escribió joven, entre los años 318 y 337 (los estudiosos discuten la fecha), como segunda parte de una obra doble que empieza con el tratado Contra los paganos. Son 57 capítulos breves dirigidos a un mundo todavía pagano.",
+        "Responde a la pregunta más honda de la Navidad: ¿por qué Dios se hizo hombre? Para vencer la muerte desde dentro, tomando un cuerpo mortal, y para devolver al ser humano la imagen de Dios que había perdido. Es la fe que el Concilio de Nicea, en el que estuvo San Nicolás, proclamó en el Credo.",
+        "Para leer hoy: los capítulos 8 a 10, donde el Verbo toma un cuerpo para salvar al hombre de la muerte, y el capítulo 54, con la frase del libro del día.",
+        "Cómo leerla: es corta y se lee en una semana de Adviento. En español está en la colección Biblioteca de Patrística de Ciudad Nueva; en inglés, gratis en New Advent. La edición inglesa de 1944 lleva una introducción famosa de C. S. Lewis, que invita a leer a los antiguos."
+      ]
+    },
+    "en": {
+      "title": "On the Incarnation, in depth",
+      "paras": [
+        "Athanasius wrote it as a young man, between 318 and 337 (scholars debate the date), as the second part of a double work that begins with Against the Pagans. It has 57 short chapters addressed to a world that was still pagan.",
+        "It answers the deepest question of Christmas: why did God become man? To defeat death from within, by taking a mortal body, and to give back to the human being the image of God that had been lost. It is the faith that the Council of Nicaea, attended by Saint Nicholas, proclaimed in the Creed.",
+        "To read today: chapters 8 to 10, where the Word takes a body to save man from death, and chapter 54, with the line of the day.",
+        "How to read it: it is short and can be read in one week of Advent. It is free on New Advent. The 1944 English edition carries a famous introduction by C. S. Lewis inviting readers to read old books."
+      ]
+    }
   }
 }
