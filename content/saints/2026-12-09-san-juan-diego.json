@@ -307,31 +307,31 @@
       "lon": -99.17,
       "year": "1474",
       "es": {
-        "place": "Cuauhtitlán",
+        "place": "Cuauhtitlán (México)",
         "note": "Nace, según la tradición, con el nombre de Cuauhtlatoatzin."
       },
       "en": {
-        "place": "Cuauhtitlán",
+        "place": "Cuauhtitlán (Mexico)",
         "note": "Born, according to tradition, with the name Cuauhtlatoatzin."
       },
       "it": {
-        "place": "Cuauhtitlán",
+        "place": "Cuauhtitlán (Messico)",
         "note": "Nasce, secondo la tradizione, con il nome di Cuauhtlatoatzin."
       },
       "pt": {
-        "place": "Cuauhtitlán",
+        "place": "Cuauhtitlán (México)",
         "note": "Nasce, segundo a tradição, com o nome de Cuauhtlatoatzin."
       },
       "fr": {
-        "place": "Cuauhtitlán",
+        "place": "Cuauhtitlán (Mexique)",
         "note": "Il naît, selon la tradition, sous le nom de Cuauhtlatoatzin."
       },
       "de": {
-        "place": "Cuauhtitlán",
+        "place": "Cuauhtitlán (Mexiko)",
         "note": "Geboren, der Überlieferung nach, mit dem Namen Cuauhtlatoatzin."
       },
       "la": {
-        "place": "Cuauhtitlán",
+        "place": "Cuauhtitlán (Mexicum)",
         "note": "Nascitur, ut traditur, nomine Cuauhtlatoatzin."
       }
     },
@@ -340,33 +340,34 @@
       "lon": -99.117,
       "year": "1531",
       "es": {
-        "place": "Tepeyac",
+        "place": "Tepeyac (México)",
         "note": "Ve a la Virgen; vive allí hasta su muerte en 1548."
       },
       "en": {
-        "place": "Tepeyac",
+        "place": "Tepeyac (Mexico)",
         "note": "He sees Our Lady, and lives there until his death in 1548."
       },
       "it": {
-        "place": "Tepeyac",
+        "place": "Tepeyac (Messico)",
         "note": "Vede la Vergine; vi abita fino alla morte nel 1548."
       },
       "pt": {
-        "place": "Tepeyac",
+        "place": "Tepeyac (México)",
         "note": "Vê a Virgem; vive ali até a morte, em 1548."
       },
       "fr": {
-        "place": "Tepeyac",
+        "place": "Tepeyac (Mexique)",
         "note": "Il voit la Vierge ; il y vit jusqu'à sa mort en 1548."
       },
       "de": {
-        "place": "Tepeyac",
+        "place": "Tepeyac (Mexiko)",
         "note": "Er sieht die Jungfrau und lebt dort bis zu seinem Tod 1548."
       },
       "la": {
-        "place": "Tepeyac",
+        "place": "Tepeyac (Mexicum)",
         "note": "Virginem videt; ibi usque ad mortem anno 1548 vivit."
-      }
+      },
+      "short": "Tepeyac"
     }
   ],
   "nameStory": {
@@ -419,12 +420,17 @@
   "bookDeep": {
     "links": [
       {
-        "label": "ACI Prensa · Nican Mopohua (fragmentos)",
+        "label": "ACI Prensa · Nican Mopohua, el relato",
         "lang": "es",
-        "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
+        "url": "https://www.aciprensa.com/juanpabloii/viajes/mexico/nican.htm"
       },
       {
-        "label": "D. K. Jordan, UCSD · Nican Mopohua",
+        "label": "Basílica de Guadalupe · El relato en varias lenguas",
+        "lang": "es",
+        "url": "https://virgendeguadalupe.org.mx/el-relato/"
+      },
+      {
+        "label": "D. K. Jordan, UCSD · Nican Mopohua (náhuatl + English)",
         "lang": "en",
         "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/nican/NicanMopohua.html"
       }
@@ -432,66 +438,87 @@
     "es": {
       "title": "Nican Mopohua, a fondo",
       "paras": [
-        "Nican mopohua son las dos primeras palabras del texto y quieren decir «aquí se narra». Es el relato en náhuatl de las apariciones de Guadalupe. Se atribuye a Antonio Valeriano, sabio indígena y discípulo de fray Bernardino de Sahagún, y se imprimió en 1649.",
-        "Es una joya de la literatura náhuatl: empieza de madrugada, con cantos de pájaros en el cerro, y todo en él es diálogo, delicadeza y flores.",
-        "Para leer hoy: el primer encuentro en el Tepeyac y, sobre todo, el momento en que Juan Diego vuelve derrotado y pide que manden a otro. La respuesta de la Virgen guárdala para el día 12, cuando celebramos a Guadalupe.",
-        "Cómo leerlo: es breve, se lee en media hora. Vale la pena hacerlo en voz alta."
+        "Nican mopohua son las dos primeras palabras del texto y quieren decir «aquí se narra». Es el relato en náhuatl de las apariciones de Guadalupe: 218 versículos en las ediciones modernas, y una de las cumbres de la literatura en esa lengua.",
+        "Ocurre al amanecer. Juan Diego llega al Tepeyac cuando «ya amanecía», oye cantos y mira hacia lo alto del cerro, «del lado de donde sale el sol». De allí lo llaman. Y cuando se acerca, el vestido de la Señora «relucía como el sol». Es, palabra por palabra, una página de Oriens.",
+        "Empieza con cantos y termina con flores, y no es casualidad. Para los nahuas, «flor y canto» era la poesía, y la poesía, la única manera de decir algo verdadero en esta tierra. Por eso Juan Diego, al oír los pájaros, se pregunta si ha llegado a «la tierra de las flores», el paraíso de sus abuelos. El Evangelio le habló con las imágenes que él ya amaba.",
+        "Son cuatro encuentros con la Virgen en cuatro días. El sábado 9, al alba, ella le da el encargo. Esa tarde él vuelve derrotado y pide que mande a otro. El martes 12, con su tío enfermo, da un rodeo para no encontrársela, y ella le sale al paso. Luego vienen las flores, la tilma y la imagen.",
+        "¿Quién lo escribió? La tradición, y muchos estudiosos mexicanos como Miguel León-Portilla, señalan a Antonio Valeriano, sabio nahua formado en el colegio de Tlatelolco, gobernador de México y colaborador de fray Bernardino de Sahagún, hacia 1556. Lo publicó Luis Lasso de la Vega en 1649, como obra suya, y otros historiadores piensan que de verdad lo fue. La copia más antigua que se conoce está en la Biblioteca Pública de Nueva York.",
+        "Para leer hoy: los dos encuentros del sábado, hasta que Juan Diego dice «soy mecapal, soy parihuela, soy cola, soy ala» y la Virgen le responde. Lo demás, guárdalo para el 12. Se lee en media hora, y mejor en voz alta."
       ]
     },
     "en": {
       "title": "Nican Mopohua, in depth",
       "paras": [
-        "Nican mopohua are the first two words of the text and mean “here it is told.” It is the Nahuatl account of the apparitions of Guadalupe, attributed to Antonio Valeriano, an Indigenous scholar and disciple of Fray Bernardino de Sahagún, and printed in 1649.",
-        "It is a jewel of Nahuatl literature: it opens before dawn, with birdsong on the hill, and is all dialogue, tenderness and flowers.",
-        "To read today: the first meeting at Tepeyac and, above all, the moment when Juan Diego comes back defeated and asks her to send someone else. Keep the rest for December 12, when we celebrate Guadalupe.",
-        "How to read it: it is short, about half an hour, and worth reading aloud."
+        "Nican mopohua are the first two words of the text and mean “here it is told.” It is the Nahuatl account of the apparitions of Guadalupe: 218 verses in modern editions, and one of the summits of literature in that language.",
+        "It happens at sunrise. Juan Diego reaches Tepeyac as day is breaking, hears singing and looks up the hill, toward the side where the sun rises. From there he is called. And when he draws near, the Lady’s dress shines like the sun. It is, word for word, a page of Oriens.",
+        "It begins with songs and ends with flowers, and not by chance. For the Nahuas, “flower and song” meant poetry, and poetry was the only way to say something true on this earth. That is why Juan Diego, hearing the birds, wonders if he has reached the land of flowers, the paradise of his forebears. The Gospel spoke to him in images he already loved.",
+        "There are four meetings with Our Lady in four days. On Saturday the 9th, at dawn, she gives him his errand. That evening he returns defeated and asks her to send another. On Tuesday the 12th, his uncle being ill, he takes a detour to avoid her, and she comes out to meet him. Then come the flowers, the tilma and the image.",
+        "Who wrote it? Tradition, and many Mexican scholars such as Miguel León-Portilla, point to Antonio Valeriano, a Nahua scholar trained at the college of Tlatelolco, governor of Mexico and collaborator of Fray Bernardino de Sahagún, around 1556. Luis Lasso de la Vega published it in 1649 as his own work, and other historians think it truly was. The oldest known copy is in the New York Public Library.",
+        "To read today: the two Saturday meetings, up to where Juan Diego says “I am a carrying strap, a burden frame, a tail, a wing” and Our Lady answers. Keep the rest for the 12th. It takes half an hour, and is best read aloud."
       ]
     },
     "it": {
       "title": "Nican Mopohua, in profondità",
       "paras": [
-        "Nican mopohua sono le prime due parole del testo e significano «qui si narra». È il racconto in nahuatl delle apparizioni di Guadalupe, attribuito ad Antonio Valeriano, dotto indigeno e discepolo di fra Bernardino de Sahagún, e stampato nel 1649.",
-        "È un gioiello della letteratura nahuatl: comincia prima dell'alba, con il canto degli uccelli sul colle, ed è tutto dialogo, delicatezza e fiori.",
-        "Da leggere oggi: il primo incontro al Tepeyac e soprattutto il momento in cui Juan Diego torna sconfitto e chiede di mandare un altro. Il resto conservalo per il 12, quando celebriamo Guadalupe.",
-        "Come leggerlo: è breve, basta mezz'ora. Vale la pena leggerlo ad alta voce."
+        "Nican mopohua sono le prime due parole del testo e significano «qui si narra». È il racconto in nahuatl delle apparizioni di Guadalupe: 218 versetti nelle edizioni moderne, e una delle vette della letteratura in quella lingua.",
+        "Accade all'alba. Juan Diego giunge al Tepeyac mentre si fa giorno, sente dei canti e guarda verso la cima del colle, dalla parte dove sorge il sole. Di là lo chiamano. E quando si avvicina, la veste della Signora risplende come il sole. È, parola per parola, una pagina di Oriens.",
+        "Comincia con i canti e finisce con i fiori, e non a caso. Per i nahua «fiore e canto» era la poesia, e la poesia l'unico modo di dire qualcosa di vero su questa terra. Perciò Juan Diego, sentendo gli uccelli, si chiede se è giunto alla terra dei fiori, il paradiso dei suoi avi. Il Vangelo gli parlò con le immagini che già amava.",
+        "Sono quattro incontri con la Vergine in quattro giorni. Sabato 9, all'alba, lei gli affida l'incarico. Quella sera lui torna sconfitto e chiede di mandare un altro. Martedì 12, con lo zio malato, fa un giro per non incontrarla, e lei gli viene incontro. Poi vengono i fiori, la tilma e l'immagine.",
+        "Chi lo scrisse? La tradizione, e molti studiosi messicani come Miguel León-Portilla, indicano Antonio Valeriano, dotto nahua formato nel collegio di Tlatelolco, governatore di Messico e collaboratore di fra Bernardino de Sahagún, verso il 1556. Luis Lasso de la Vega lo pubblicò nel 1649 come opera propria, e altri storici pensano che lo fosse davvero. La copia più antica conosciuta è nella Biblioteca Pubblica di New York.",
+        "Da leggere oggi: i due incontri del sabato, fino a quando Juan Diego si paragona a una cinghia, a una coda, a un'ala, e la Vergine gli risponde. Il resto conservalo per il 12. Basta mezz'ora, meglio ad alta voce."
       ]
     },
     "pt": {
       "title": "Nican Mopohua, a fundo",
       "paras": [
-        "Nican mopohua são as duas primeiras palavras do texto e querem dizer «aqui se narra». É o relato em náuatle das aparições de Guadalupe, atribuído a Antonio Valeriano, sábio indígena e discípulo de frei Bernardino de Sahagún, e impresso em 1649.",
-        "É uma joia da literatura náuatle: começa de madrugada, com cantos de pássaros na colina, e tudo nele é diálogo, delicadeza e flores.",
-        "Para ler hoje: o primeiro encontro no Tepeyac e, sobretudo, o momento em que João Diogo volta derrotado e pede que mandem outro. Guarde o resto para o dia 12, quando celebramos Guadalupe.",
-        "Como lê-lo: é breve, lê-se em meia hora. Vale a pena fazê-lo em voz alta."
+        "Nican mopohua são as duas primeiras palavras do texto e querem dizer «aqui se narra». É o relato em náuatle das aparições de Guadalupe: 218 versículos nas edições modernas, e um dos cumes da literatura nessa língua.",
+        "Acontece ao amanhecer. João Diogo chega ao Tepeyac quando o dia já clareava, ouve cantos e olha para o alto da colina, do lado de onde nasce o sol. Dali o chamam. E, quando se aproxima, o vestido da Senhora reluz como o sol. É, palavra por palavra, uma página de Oriens.",
+        "Começa com cantos e termina com flores, e não por acaso. Para os nauas, «flor e canto» era a poesia, e a poesia, a única maneira de dizer algo verdadeiro nesta terra. Por isso João Diogo, ao ouvir os pássaros, pergunta-se se chegou à terra das flores, o paraíso de seus avós. O Evangelho falou-lhe com as imagens que ele já amava.",
+        "São quatro encontros com a Virgem em quatro dias. No sábado 9, ao alvorecer, ela dá-lhe o encargo. Nessa tarde ele volta derrotado e pede que mande outro. Na terça-feira 12, com o tio doente, faz um desvio para não a encontrar, e ela sai ao seu encontro. Depois vêm as flores, a tilma e a imagem.",
+        "Quem o escreveu? A tradição, e muitos estudiosos mexicanos como Miguel León-Portilla, apontam Antonio Valeriano, sábio naua formado no colégio de Tlatelolco, governador do México e colaborador de frei Bernardino de Sahagún, por volta de 1556. Luis Lasso de la Vega publicou-o em 1649 como obra sua, e outros historiadores pensam que de fato o foi. A cópia mais antiga que se conhece está na Biblioteca Pública de Nova York.",
+        "Para ler hoje: os dois encontros do sábado, até João Diogo se comparar a uma correia, a uma cauda, a uma asa, e a Virgem lhe responder. O resto, guarde para o dia 12. Lê-se em meia hora, e melhor em voz alta."
       ]
     },
     "fr": {
       "title": "Nican Mopohua, en profondeur",
       "paras": [
-        "Nican mopohua sont les deux premiers mots du texte et signifient « ici l'on raconte ». C'est le récit en nahuatl des apparitions de Guadalupe, attribué à Antonio Valeriano, savant autochtone et disciple de frère Bernardino de Sahagún, et imprimé en 1649.",
-        "C'est un joyau de la littérature nahuatl : il s'ouvre avant l'aube, avec des chants d'oiseaux sur la colline, et tout y est dialogue, délicatesse et fleurs.",
-        "À lire aujourd'hui : la première rencontre au Tepeyac et surtout le moment où Juan Diego revient vaincu et demande qu'on envoie un autre. Garde le reste pour le 12, fête de Guadalupe.",
-        "Comment le lire : il est bref, une demi-heure suffit. Il gagne à être lu à voix haute."
+        "Nican mopohua sont les deux premiers mots du texte et signifient « ici l'on raconte ». C'est le récit en nahuatl des apparitions de Guadalupe : 218 versets dans les éditions modernes, et l'un des sommets de la littérature dans cette langue.",
+        "Tout se passe à l'aube. Juan Diego arrive au Tepeyac quand le jour se lève, entend des chants et regarde vers le haut de la colline, du côté où se lève le soleil. C'est de là qu'on l'appelle. Et quand il s'approche, la robe de la Dame resplendit comme le soleil. C'est, mot pour mot, une page d'Oriens.",
+        "Il commence par des chants et finit par des fleurs, et ce n'est pas un hasard. Pour les Nahuas, « fleur et chant » désignait la poésie, et la poésie était la seule manière de dire quelque chose de vrai sur cette terre. C'est pourquoi Juan Diego, en entendant les oiseaux, se demande s'il est arrivé à la terre des fleurs, le paradis de ses aïeux. L'Évangile lui parla avec les images qu'il aimait déjà.",
+        "Il y a quatre rencontres avec la Vierge en quatre jours. Le samedi 9, à l'aube, elle lui confie sa mission. Le soir, il revient vaincu et demande qu'elle envoie un autre. Le mardi 12, son oncle étant malade, il fait un détour pour l'éviter, et elle vient à sa rencontre. Puis viennent les fleurs, la tilma et l'image.",
+        "Qui l'a écrit ? La tradition, et bien des savants mexicains comme Miguel León-Portilla, désignent Antonio Valeriano, lettré nahua formé au collège de Tlatelolco, gouverneur de Mexico et collaborateur de frère Bernardino de Sahagún, vers 1556. Luis Lasso de la Vega le publia en 1649 comme son œuvre, et d'autres historiens pensent qu'elle l'était vraiment. La plus ancienne copie connue est à la Bibliothèque publique de New York.",
+        "À lire aujourd'hui : les deux rencontres du samedi, jusqu'au moment où Juan Diego se compare à une sangle, à une queue, à une aile, et où la Vierge lui répond. Garde le reste pour le 12. Une demi-heure suffit, de préférence à voix haute."
       ]
     },
     "de": {
       "title": "Nican Mopohua, vertieft",
       "paras": [
-        "Nican mopohua sind die ersten beiden Wörter des Textes und bedeuten „hier wird erzählt“. Es ist der Bericht auf Nahuatl über die Erscheinungen von Guadalupe, zugeschrieben dem indigenen Gelehrten Antonio Valeriano, einem Schüler von Bernardino de Sahagún, gedruckt 1649.",
-        "Es ist ein Juwel der Nahuatl-Literatur: Es beginnt vor Tagesanbruch mit Vogelgesang auf dem Hügel und ist ganz Gespräch, Zartheit und Blumen.",
-        "Für heute: die erste Begegnung am Tepeyac und vor allem der Augenblick, in dem Juan Diego niedergeschlagen zurückkehrt und bittet, einen anderen zu schicken. Den Rest bewahre für den 12., das Fest von Guadalupe.",
-        "Wie man es liest: Es ist kurz, eine halbe Stunde genügt. Am schönsten laut gelesen."
+        "Nican mopohua sind die ersten beiden Wörter des Textes und bedeuten „hier wird erzählt“. Es ist der Nahuatl-Bericht über die Erscheinungen von Guadalupe: 218 Verse in den modernen Ausgaben und einer der Gipfel der Literatur in dieser Sprache.",
+        "Es geschieht bei Sonnenaufgang. Juan Diego erreicht den Tepeyac, als es tagt, hört Gesang und blickt den Hügel hinauf, dorthin, wo die Sonne aufgeht. Von dort ruft man ihn. Und als er näher kommt, leuchtet das Kleid der Herrin wie die Sonne. Es ist, Wort für Wort, eine Seite von Oriens.",
+        "Es beginnt mit Gesang und endet mit Blumen, und das ist kein Zufall. Für die Nahua war „Blume und Gesang“ die Dichtung, und die Dichtung der einzige Weg, auf dieser Erde etwas Wahres zu sagen. Darum fragt sich Juan Diego beim Gesang der Vögel, ob er im Land der Blumen angekommen sei, dem Paradies seiner Ahnen. Das Evangelium sprach zu ihm in Bildern, die er schon liebte.",
+        "Es sind vier Begegnungen mit der Jungfrau in vier Tagen. Am Samstag, dem 9., gibt sie ihm im Morgengrauen seinen Auftrag. Am Abend kehrt er niedergeschlagen zurück und bittet, einen anderen zu schicken. Am Dienstag, dem 12., macht er wegen seines kranken Onkels einen Umweg, um ihr nicht zu begegnen, und sie kommt ihm entgegen. Dann folgen die Blumen, die Tilma und das Bild.",
+        "Wer hat es geschrieben? Die Überlieferung und viele mexikanische Gelehrte wie Miguel León-Portilla nennen Antonio Valeriano, einen am Kolleg von Tlatelolco ausgebildeten Nahua-Gelehrten, Gouverneur von Mexiko und Mitarbeiter von Bernardino de Sahagún, um 1556. Luis Lasso de la Vega veröffentlichte es 1649 als eigenes Werk, und andere Historiker halten ihn tatsächlich für den Autor. Die älteste bekannte Abschrift liegt in der New York Public Library.",
+        "Für heute: die beiden Begegnungen vom Samstag, bis Juan Diego sich mit einem Tragriemen, einem Schwanz, einem Flügel vergleicht und die Jungfrau ihm antwortet. Den Rest bewahre für den 12. Eine halbe Stunde genügt, am besten laut gelesen."
       ]
     },
     "la": {
       "title": "Nican Mopohua, altius",
       "paras": [
-        "Nican mopohua duo prima verba sunt et significant «hic narratur». Narratio est Nahuatlica de apparitionibus Guadalupensibus, Antonio Valeriano, viro docto indigenae et discipulo Bernardini de Sahagún, tributa, anno 1649 typis edita.",
-        "Gemma est litterarum Nahuatlicarum: ante lucem incipit, avibus in colle canentibus, et tota colloquiis, suavitate, floribus constat.",
-        "Hodie legenda: primus occursus in colle Tepeyac et praesertim illud, cum Ioannes Didacus victus redit et alium mitti rogat. Cetera in diem XII serva, cum Guadalupensem celebramus.",
-        "Quomodo legatur: brevis est, dimidia hora sufficit. Clara voce legere iuvat."
+        "Nican mopohua duo prima verba sunt et significant «hic narratur». Narratio est Nahuatlica de apparitionibus Guadalupensibus: in editionibus recentioribus versiculi 218, inter summa illius linguae opera.",
+        "Sole oriente res geritur. Ioannes Didacus ad Tepeyac prima luce pervenit, cantus audit, collem suspicit ad eam partem unde sol oritur. Inde vocatur. Cum accedit, vestis Dominae sicut sol fulget. Haec, ad verbum, pagina est Orientis.",
+        "A cantibus incipit, floribus finitur, neque casu. Apud Nahuas «flos et cantus» poesis erat, et sola poesi verum aliquid in terra dici posse credebant. Itaque Ioannes Didacus, avibus auditis, quaerit num in terram florum, maiorum suorum paradisum, pervenerit. Evangelium ei imaginibus locutum est quas iam amabat.",
+        "Quater intra quattuor dies Virgini occurrit. Sabbato, die IX, prima luce, illa ei munus mandat. Eodem vespere victus redit et alium mitti rogat. Die XII, avunculo aegrotante, ne ei occurrat viam flectit, et illa obviam venit. Deinde flores, pallium, imago.",
+        "Quis scripsit? Traditio et multi docti Mexicani, ut Michael León-Portilla, Antonium Valeriano nominant, virum Nahuatlicum in collegio Tlatelolcensi eruditum, Mexici gubernatorem et Bernardini de Sahagún adiutorem, circa annum 1556. Ludovicus Lasso de la Vega anno 1649 ut suum edidit, et alii historici vere eius esse putant. Exemplar antiquissimum in Bibliotheca Publica Neo-Eboracensi servatur.",
+        "Hodie legenda: duo sabbati colloquia, donec Ioannes Didacus se loro, caudae, alae comparat et Virgo respondet. Cetera in diem XII serva. Dimidia hora sufficit, clara voce."
       ]
-    }
+    },
+    "audio": [
+      {
+        "lang": "nah",
+        "url": "https://www.youtube.com/watch?v=YKbEdShHF_Y",
+        "label": "Nican Mopohua leído en náhuatl, YouTube"
+      }
+    ]
   },
   "hymnsIntro": {
     "es": {

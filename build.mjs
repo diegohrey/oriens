@@ -270,6 +270,8 @@ function saintsMap(L, link) {
     return `<g class="route" data-saint="${s.slug}" style="--i:${i}"><path d="${routeD(s.places)}" pathLength="1" stroke-width="${(2 / k).toFixed(2)}"/>${dots}</g>`;
   }).join('') + (labels ? `<g class="place-labels">${[...new Map(withPlaces.flatMap(s => s.places).filter(inDetail).map(p => [p[L].place, p])).values()]
     .map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y + (p.label === 'below' ? 15 : -7) / k).toFixed(1)}" font-size="${(13 / k).toFixed(2)}">${esc(p[L].place)}</text>`; }).join('')}</g>` : '');
+  // En el mapa grande solo llevan nombre los lugares fuera del recuadro de detalle (campo `short` en el JSON del santo).
+  const far = `<g class="place-labels">${withPlaces.flatMap(s => s.places).filter(p => p.short && !inDetail(p)).map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y - 10).toFixed(1)}" font-size="17">${esc(p.short)}</text>`; }).join('')}</g>`;
   const k = 430 / DETAIL.w; // la vista de detalle se ve a unos 430 px de ancho
   const vb = [DETAIL.x, DETAIL.y, DETAIL.w, DETAIL.h].map(n => n.toFixed(1)).join(' ');
   const legend = withPlaces.map(s => `<li data-saint="${s.slug}"><a href="${link(P.saint(L, s))}">${esc(s[L].name)}</a>
@@ -281,7 +283,7 @@ function saintsMap(L, link) {
       <defs><path id="land" d="${GEO.land}"/></defs>
       <path class="sea" d="${GEO.sphere}"/><path class="grat" d="${GEO.graticule}"/><use href="#land" class="land"/>
       <rect class="detail-frame" x="${DETAIL.x.toFixed(1)}" y="${DETAIL.y.toFixed(1)}" width="${DETAIL.w.toFixed(1)}" height="${DETAIL.h.toFixed(1)}"/>
-      ${routes(0.75, false)}</svg></figure>
+      ${routes(0.75, false)}${far}</svg></figure>
     <figure class="chart detail"><svg viewBox="${vb}" role="img" aria-label="${esc(t.detail)}">
       <rect class="sea" x="${DETAIL.x}" y="${DETAIL.y}" width="${DETAIL.w}" height="${DETAIL.h}"/><path class="grat" d="${GEO.graticule}"/><use href="#land" class="land"/>
       ${routes(k, true)}</svg><figcaption>${esc(t.detail)}</figcaption></figure>
