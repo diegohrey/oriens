@@ -881,6 +881,24 @@
         "Hodie legenda: liber V, capita 13 et 14, cum Augustinus Mediolanum venit et Ambrosius eum suscipit; liber VI, 3, ubi Ambrosium tacite legentem describit, quod tunc mirabile erat; et liber IX, 6, baptismus Augustini ab Ambrosio in Vigilia Paschali anni 387.",
         "Quomodo legantur: incipe a libris I–IX, singulis diebus caput unum. Textus Latinus gratis praesto est apud Augustinus.it."
       ]
-    }
+    },
+    "audio": [
+      {
+        "lang": "es",
+        "yt": "83I0aiGdddI",
+        "url": "https://www.youtube.com/playlist?list=PLi_Q1OEeshq1CD2Qi6NcTyDKjp6PhhXvg",
+        "label": "Las Confesiones de San Agustín, audiolibro de la Orden de San Agustín y los Agustinos Recoletos"
+      },
+      {
+        "lang": "la",
+        "url": "https://archive.org/details/confessionsofaugustine_1310_librivox",
+        "label": "Confessionum libri tredecim, LibriVox"
+      },
+      {
+        "lang": "en",
+        "url": "https://archive.org/details/confessions_1510_librivox",
+        "label": "The Confessions (Pusey translation), LibriVox"
+      }
+    ]
   }
 }

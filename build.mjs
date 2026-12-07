@@ -162,13 +162,22 @@ ${s.hymns.map(h => `<article class="hymn">
 
 // El libro del día, a fondo: contexto, qué leer hoy y dónde leerlo gratis (solo en la ficha del santo).
 const LANG_NAME = { es: 'ES', en: 'EN', it: 'IT', pt: 'PT', fr: 'FR', de: 'DE', la: 'LA' };
+// Audiolibros del libro del día: el de la lengua de la página, en reproductor liviano; los demás, enlazados.
+function audioBook(list = [], L) {
+  if (!list.length) return '';
+  const t = T[L], own = list.find(a => a.lang === L && a.yt);
+  const fig = own ? `<figure class="video"><button type="button" class="yt" data-yt="${own.yt}" aria-label="${esc(own.label)}"><img src="https://i.ytimg.com/vi/${own.yt}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play"></span></button><figcaption>${esc(own.label)} <a class="quiet" href="${esc(own.url)}">YouTube</a></figcaption></figure>` : '';
+  return `<h3>${t.listenBook}</h3>${fig}<ul class="read-links">${list.filter(a => a !== own).map(a => `<li><a href="${esc(a.url)}" hreflang="${a.lang}">${esc(a.label)}</a> <span class="quiet">${t.audiobook} · ${LANG_NAME[a.lang] || ''}</span></li>`).join('')}</ul>`;
+}
+
 function bookDeepBlock(s, L) {
   const d = s.bookDeep; if (!d) return '';
   const t = T[L], c = d[L], links = d.links || [];
-  if (!c && !links.length) return '';
+  if (!c && !links.length && !d.audio) return '';
   return `<section class="band book-deep">
   <h2>${esc(c?.title || t.bookDeepTitle)}</h2>
   ${c ? c.paras.map(p => `<p>${esc(p)}</p>`).join('') : `<p class="quiet">${esc(s[L].book.note)}</p>`}
+  ${audioBook(d.audio, L)}
   ${links.length ? `<h3>${t.whereRead}</h3><ul class="read-links">${links.map(x => `<li><a href="${esc(x.url)}" hreflang="${x.lang}">${esc(x.label)}</a> <span class="quiet">${LANG_NAME[x.lang] || ''}</span></li>`).join('')}</ul>` : ''}
 </section>`;
 }

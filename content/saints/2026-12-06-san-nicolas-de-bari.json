@@ -521,6 +521,13 @@
         "Hodie legenda: capita 8–10, ubi Verbum corpus assumit ut hominem a morte salvet, et caput 54, cum sententia libri diei.",
         "Quomodo legatur: breve est et una Adventus hebdomade legitur. Graece scriptum est; versio Anglica gratis praesto est apud New Advent."
       ]
-    }
+    },
+    "audio": [
+      {
+        "lang": "en",
+        "url": "https://archive.org/details/on_the_incarnation_2206_librivox",
+        "label": "On the Incarnation (Robertson translation), LibriVox"
+      }
+    ]
   }
 }
