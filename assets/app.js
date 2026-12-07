@@ -30,7 +30,7 @@
     const [bt, ba, bc] = s.bookref.split('|');
     const ref = document.querySelector('[data-f="bookref"]');
     if (ref) { ref.textContent = ''; const c = document.createElement('cite'); c.textContent = bt; ref.append(c, `, ${ba}. ${bc}.`); }
-    const link = document.querySelector('[data-f="link"]'); if (link) link.href = s.url;
+    const link = document.querySelector('[data-f="link"]'); if (link) { link.href = s.url; if (s.linkLabel) link.textContent = s.linkLabel; }
     set('obra', s.obra); set('namenote', s.namenote || '');
     const nb = document.querySelector('[data-f="namesblock"]'), nl = document.querySelector('[data-f="names"]');
     if (nb) nb.hidden = !(s.names && s.names.length);

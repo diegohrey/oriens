@@ -19,6 +19,7 @@ build.mjs                generador → carpeta dist/
 
 1. Copiar `content/saints/2026-12-06-san-nicolas-de-bari.json` con la fecha y el slug nuevos y llenar `es` y `en`.
 2. Guardar la foto del dibujo en `img/` con el nombre que dice el campo `image` (JPG, 1200 × 1200 px, menos de 400 KB).
+   Si es una fiesta, un misterio o una aparición (Inmaculada, Guadalupe, Loreto…), agregar `"kind": "feast"`: la web dirá «Su historia» en vez de «Su vida».
 3. Cuando se venda el original, cambiar `"available": true` a `false`.
 4. Compilar y subir (ver abajo).
 

@@ -106,6 +106,10 @@ ${body}
 </html>`;
 }
 
+// Fiestas, misterios y apariciones (Inmaculada, Guadalupe, Loreto…): no tienen «vida», sino «historia».
+const isMystery = s => s.kind === 'feast';
+const readLabel = (s, t) => isMystery(s) ? t.readStory : t.readLife;
+
 // Bloque principal de un santo: cielo, dibujo saliendo del horizonte, nombre y oración. Sin venta: la compañía va primero.
 function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   const c = s[L], t = T[L];
@@ -123,7 +127,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   <p class="saint-role" data-f="title">${esc(c.title)}</p>
   <blockquote class="prayer" data-f="prayer"><p>${esc(c.prayer)}</p></blockquote>
   <div class="voice" data-f="voice"${c.audio ? '' : ' hidden'}><audio controls preload="none" aria-label="${esc(t.listen)}" src="${c.audio ? link(c.audio) : ''}"></audio></div>
-  ${ficha ? `<div class="actions"><a class="btn btn-line" data-f="link" href="${link(P.saint(L, s))}">${t.readLife}</a></div>` : ''}
+  ${ficha ? `<div class="actions"><a class="btn btn-line" data-f="link" href="${link(P.saint(L, s))}">${readLabel(s, t)}</a></div>` : ''}
 </section>`;
 }
 // Su nombre en las siete lenguas de Oriens.
@@ -353,7 +357,7 @@ for (const L of cfg.languages) {
   {
     const pagePath = P.home(L), link = linker(pagePath);
     const data = saints.map(s => ({
-      date: s.date, sunrise: sunriseOf(s), dusk: t.duskOn(sunsetOf(s)), available: s.available, url: link(P.saint(L, s)),
+      date: s.date, sunrise: sunriseOf(s), dusk: t.duskOn(sunsetOf(s)), available: s.available, url: link(P.saint(L, s)), linkLabel: readLabel(s, t),
       img: hasImg(s) ? link(s.image) : null, dateLabel: dateLabel(s, L),
       obra: s.available ? t.obraText(s[L].name) : t.obraSold(s[L].name), obralink: wa(t.wa.obra(s[L].name)),
       audio: s[L].audio ? link(s[L].audio) : '', names: nameRows(s, L), namenote: s[L].nameNote || '',
@@ -373,7 +377,7 @@ for (const L of cfg.languages) {
     const prev = saints[i - 1], next = saints[i + 1];
     const body = `${saintHero(s, L, link, { ficha: false })}
 <article class="life band">
-  <h2>${t.life}</h2>
+  <h2>${isMystery(s) ? t.story : t.life}</h2>
   ${c.life.map(p => `<p>${esc(p)}</p>`).join('')}
   <h2>${t.facts}</h2>
   <ul class="facts">${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
