@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-11",
+  "slug": "san-damaso",
+  "image": "img/2026-12-11-san-damaso.jpg",
+  "available": true,
+  "es": {
+    "name": "San Dámaso I",
+    "title": "Papa",
+    "liturgy": "",
+    "virtue": "Cuidar la Palabra",
+    "gesture": "Léele hoy a alguien, en voz alta, una página del Evangelio. Si no sabes cuál, esta: Lucas 1,26-38.",
+    "prayer": "San Dámaso, tú quisiste que todos entendieran la Palabra de Dios y abriste a la luz las tumbas de los mártires. Danos hambre del Evangelio y memoria agradecida de quienes nos dieron la fe. Que hoy, al salir el sol, una palabra de Jesús nos acompañe todo el día. Amén.",
+    "life": [
+      "Dámaso era diácono en Roma y tenía unos sesenta años cuando fue elegido papa, en 366. Su elección fue disputada y hubo violencia en la ciudad; gobernó entre ataques y calumnias hasta el final.",
+      "Los cristianos de Roma hablaban latín, pero las traducciones de la Biblia eran muchas y descuidadas. Hacia 382 le pidió a su secretario, un monje sabio y de mal genio llamado Jerónimo, que las revisara. De ese encargo nació la Vulgata, la Biblia de Occidente durante más de mil años.",
+      "Bajó también a las catacumbas, que estaban quedando en el olvido. Las hizo limpiar, abrió pasos para los peregrinos y escribió versos en mármol para las tumbas de los mártires. Murió en diciembre de 384."
+    ],
+    "facts": [
+      "No quiso ser enterrado junto a los papas mártires: «Temí perturbar las cenizas santas de los justos», escribió. Está con su madre y su hermana.",
+      "Para su propia tumba compuso un poema que termina así: Cristo, que resucitó a Lázaro, «hará que Dámaso se levante de sus cenizas».",
+      "Sin saberlo, ayudó a nuestras lenguas: buena parte de las palabras con que rezamos en español, italiano, portugués o francés pasaron por el latín de aquella Biblia."
+    ],
+    "book": {
+      "title": "La Vulgata",
+      "author": "San Jerónimo",
+      "quote": "Ignorar las Escrituras es ignorar a Cristo.",
+      "cite": "San Jerónimo, prólogo al Comentario a Isaías",
+      "note": "Dámaso la encargó y Jerónimo le entregó la vida. Vulgata quiere decir «la divulgada», la de todos: la Palabra de Dios en la lengua de la gente."
+    },
+    "sources": [
+      {
+        "label": "Vatican.va, Scripturae Sacrae affectus",
+        "url": "https://c.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.pdf"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/damaso-14830"
+      },
+      {
+        "label": "University of Notre Dame",
+        "url": "https://faith.nd.edu/saint/pope-st-damasus-i/"
+      }
+    ],
+    "nameNote": "Del griego damázo, «domar»: el que doma. De la misma raíz que Damián. Un nombre de papa que hoy casi no se oye."
+  },
+  "en": {
+    "name": "Saint Damasus I",
+    "title": "Pope",
+    "liturgy": "",
+    "virtue": "Caring for the Word",
+    "gesture": "Read a page of the Gospel aloud to someone today. If you don’t know which, try this one: Luke 1:26-38.",
+    "prayer": "Saint Damasus, you wanted everyone to understand the Word of God, and you opened the martyrs’ tombs to the light. Give us hunger for the Gospel and grateful memory of those who gave us the faith. As the sun rises today, may one word of Jesus stay with us all day long. Amen.",
+    "life": [
+      "Damasus was a deacon in Rome, about sixty years old, when he was elected pope in 366. The election was disputed and there was violence in the city; he governed amid attacks and slander to the end.",
+      "Roman Christians spoke Latin, but their translations of the Bible were many and careless. Around 382 he asked his secretary, a learned and short-tempered monk named Jerome, to revise them. From that request came the Vulgate, the Bible of the West for more than a thousand years.",
+      "He also went down into the catacombs, which were falling into oblivion. He had them cleared, opened ways for pilgrims and wrote verses in marble for the martyrs’ tombs. He died in December 384."
+    ],
+    "facts": [
+      "He would not be buried beside the martyred popes: “I feared to disturb the holy ashes of the just,” he wrote. He rests with his mother and sister.",
+      "For his own tomb he wrote a poem that ends like this: Christ, who raised Lazarus, “will make Damasus rise from his ashes.”",
+      "Without knowing it, he helped our languages: many of the words we pray with in Spanish, Italian, Portuguese, French and even English came through the Latin of that Bible."
+    ],
+    "book": {
+      "title": "The Vulgate",
+      "author": "Saint Jerome",
+      "quote": "Ignorance of the Scriptures is ignorance of Christ.",
+      "cite": "Saint Jerome, prologue to the Commentary on Isaiah",
+      "note": "Damasus commissioned it and Jerome gave it his life. Vulgate means “made common,” everyone’s: the Word of God in the people’s language."
+    },
+    "sources": [
+      {
+        "label": "Vatican.va, Scripturae Sacrae affectus",
+        "url": "https://c.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.pdf"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/damaso-14830"
+      },
+      {
+        "label": "University of Notre Dame",
+        "url": "https://faith.nd.edu/saint/pope-st-damasus-i/"
+      }
+    ],
+    "nameNote": "From the Greek damazo, “to tame”: the one who tames. It shares its root with Damian. A pope’s name seldom heard today."
+  },
+  "it": {
+    "name": "San Damaso I",
+    "title": "Papa",
+    "liturgy": "",
+    "virtue": "Custodire la Parola",
+    "gesture": "Leggi oggi a qualcuno, ad alta voce, una pagina del Vangelo. Se non sai quale, questa: Luca 1,26-38.",
+    "prayer": "San Damaso, hai voluto che tutti capissero la Parola di Dio e hai aperto alla luce le tombe dei martiri. Donaci fame del Vangelo e memoria grata di chi ci ha dato la fede. Oggi, al sorgere del sole, una parola di Gesù ci accompagni tutto il giorno. Amen.",
+    "life": [
+      "Damaso era diacono a Roma e aveva circa sessant'anni quando fu eletto papa, nel 366. La sua elezione fu contesa e ci furono violenze in città; governò tra attacchi e calunnie fino alla fine.",
+      "I cristiani di Roma parlavano latino, ma le traduzioni della Bibbia erano molte e trascurate. Verso il 382 chiese al suo segretario, un monaco dotto e irascibile di nome Girolamo, di rivederle. Da quell'incarico nacque la Vulgata, la Bibbia dell'Occidente per più di mille anni.",
+      "Scese anche nelle catacombe, che stavano cadendo nell'oblio. Le fece sgomberare, aprì passaggi per i pellegrini e scrisse versi nel marmo per le tombe dei martiri. Morì nel dicembre del 384."
+    ],
+    "facts": [
+      "Non volle essere sepolto accanto ai papi martiri: «Ho temuto di turbare le ceneri sante dei giusti», scrisse. Riposa con la madre e la sorella.",
+      "Per la propria tomba compose una poesia che finisce così: Cristo, che risuscitò Lazzaro, «farà risorgere Damaso dalle ceneri».",
+      "Senza saperlo, aiutò le nostre lingue: molte delle parole con cui preghiamo in italiano, spagnolo, portoghese o francese passarono dal latino di quella Bibbia."
+    ],
+    "book": {
+      "title": "La Vulgata",
+      "author": "San Girolamo",
+      "quote": "L'ignoranza delle Scritture è ignoranza di Cristo.",
+      "cite": "San Girolamo, prologo al Commento a Isaia",
+      "note": "Damaso la commissionò e Girolamo le diede la vita. Vulgata vuol dire «divulgata», di tutti: la Parola di Dio nella lingua della gente."
+    },
+    "sources": [
+      {
+        "label": "Vatican.va, Scripturae Sacrae affectus",
+        "url": "https://c.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.pdf"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/damaso-14830"
+      },
+      {
+        "label": "University of Notre Dame",
+        "url": "https://faith.nd.edu/saint/pope-st-damasus-i/"
+      }
+    ],
+    "nameNote": "Dal greco damazo, «domare»: colui che doma. Ha la stessa radice di Damiano. Un nome di papa che oggi si sente poco."
+  },
+  "pt": {
+    "name": "São Dâmaso I",
+    "title": "Papa",
+    "liturgy": "",
+    "virtue": "Cuidar da Palavra",
+    "gesture": "Leia hoje a alguém, em voz alta, uma página do Evangelho. Se não sabe qual, esta: Lucas 1,26-38.",
+    "prayer": "São Dâmaso, tu quiseste que todos entendessem a Palavra de Deus e abriste à luz os túmulos dos mártires. Dá-nos fome do Evangelho e memória agradecida de quem nos deu a fé. Que hoje, ao nascer do sol, uma palavra de Jesus nos acompanhe o dia inteiro. Amém.",
+    "life": [
+      "Dâmaso era diácono em Roma e tinha cerca de sessenta anos quando foi eleito papa, em 366. A eleição foi disputada e houve violência na cidade; governou entre ataques e calúnias até o fim.",
+      "Os cristãos de Roma falavam latim, mas as traduções da Bíblia eram muitas e descuidadas. Por volta de 382 pediu ao seu secretário, um monge sábio e de mau gênio chamado Jerônimo, que as revisasse. Desse pedido nasceu a Vulgata, a Bíblia do Ocidente por mais de mil anos.",
+      "Desceu também às catacumbas, que caíam no esquecimento. Mandou limpá-las, abriu passagens para os peregrinos e escreveu versos em mármore para os túmulos dos mártires. Morreu em dezembro de 384."
+    ],
+    "facts": [
+      "Não quis ser sepultado junto aos papas mártires: «Temi perturbar as cinzas santas dos justos», escreveu. Está com a mãe e a irmã.",
+      "Para o seu próprio túmulo compôs um poema que termina assim: Cristo, que ressuscitou Lázaro, «fará Dâmaso erguer-se das cinzas».",
+      "Sem saber, ajudou as nossas línguas: boa parte das palavras com que rezamos em português, espanhol, italiano ou francês passou pelo latim daquela Bíblia."
+    ],
+    "book": {
+      "title": "A Vulgata",
+      "author": "São Jerônimo",
+      "quote": "Ignorar as Escrituras é ignorar Cristo.",
+      "cite": "São Jerônimo, prólogo ao Comentário a Isaías",
+      "note": "Dâmaso encomendou-a e Jerônimo deu-lhe a vida. Vulgata quer dizer «divulgada», de todos: a Palavra de Deus na língua do povo."
+    },
+    "sources": [
+      {
+        "label": "Vatican.va, Scripturae Sacrae affectus",
+        "url": "https://c.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.pdf"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/damaso-14830"
+      },
+      {
+        "label": "University of Notre Dame",
+        "url": "https://faith.nd.edu/saint/pope-st-damasus-i/"
+      }
+    ],
+    "nameNote": "Do grego damázo, «domar»: aquele que doma. Da mesma raiz de Damião. Um nome de papa que hoje quase não se ouve."
+  },
+  "fr": {
+    "name": "Saint Damase Iᵉʳ",
+    "title": "Pape",
+    "liturgy": "",
+    "virtue": "Prendre soin de la Parole",
+    "gesture": "Lis aujourd'hui à quelqu'un, à voix haute, une page de l'Évangile. Si tu ne sais pas laquelle, celle-ci : Luc 1, 26-38.",
+    "prayer": "Saint Damase, tu as voulu que tous comprennent la Parole de Dieu et tu as ouvert à la lumière les tombes des martyrs. Donne-nous faim de l'Évangile et mémoire reconnaissante de ceux qui nous ont transmis la foi. Aujourd'hui, au lever du soleil, qu'une parole de Jésus nous accompagne tout le jour. Amen.",
+    "life": [
+      "Damase était diacre à Rome et avait une soixantaine d'années quand il fut élu pape, en 366. Son élection fut contestée et la ville connut des violences ; il gouverna jusqu'au bout parmi les attaques et les calomnies.",
+      "Les chrétiens de Rome parlaient latin, mais les traductions de la Bible étaient nombreuses et négligées. Vers 382, il demanda à son secrétaire, un moine savant et colérique nommé Jérôme, de les réviser. De cette demande naquit la Vulgate, la Bible de l'Occident pendant plus de mille ans.",
+      "Il descendit aussi dans les catacombes, qui tombaient dans l'oubli. Il les fit déblayer, ouvrit des passages aux pèlerins et écrivit des vers dans le marbre pour les tombes des martyrs. Il mourut en décembre 384."
+    ],
+    "facts": [
+      "Il ne voulut pas être enterré près des papes martyrs : « J'ai craint de troubler les saintes cendres des justes », écrivit-il. Il repose avec sa mère et sa sœur.",
+      "Pour sa propre tombe, il composa un poème qui s'achève ainsi : le Christ, qui ressuscita Lazare, « fera se lever Damase de ses cendres ».",
+      "Sans le savoir, il aida nos langues : bien des mots avec lesquels nous prions en français, en espagnol, en italien ou en portugais sont passés par le latin de cette Bible."
+    ],
+    "book": {
+      "title": "La Vulgate",
+      "author": "saint Jérôme",
+      "quote": "Ignorer les Écritures, c'est ignorer le Christ.",
+      "cite": "Saint Jérôme, prologue du Commentaire sur Isaïe",
+      "note": "Damase la commanda et Jérôme lui donna sa vie. Vulgate veut dire « répandue », celle de tous : la Parole de Dieu dans la langue des gens."
+    },
+    "sources": [
+      {
+        "label": "Vatican.va, Scripturae Sacrae affectus",
+        "url": "https://c.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.pdf"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/damaso-14830"
+      },
+      {
+        "label": "University of Notre Dame",
+        "url": "https://faith.nd.edu/saint/pope-st-damasus-i/"
+      }
+    ],
+    "nameNote": "Du grec damazo, « dompter » : celui qui dompte. De la même racine que Damien. Un nom de pape qu'on n'entend plus guère."
+  },
+  "de": {
+    "name": "Heiliger Damasus I.",
+    "title": "Papst",
+    "liturgy": "",
+    "virtue": "Das Wort hüten",
+    "gesture": "Lies heute jemandem eine Seite aus dem Evangelium laut vor. Wenn du nicht weißt, welche: Lukas 1,26-38.",
+    "prayer": "Heiliger Damasus, du wolltest, dass alle das Wort Gottes verstehen, und hast die Gräber der Märtyrer ans Licht gebracht. Gib uns Hunger nach dem Evangelium und dankbares Gedenken an alle, die uns den Glauben geschenkt haben. Heute bei Sonnenaufgang begleite uns ein Wort Jesu durch den ganzen Tag. Amen.",
+    "life": [
+      "Damasus war Diakon in Rom und etwa sechzig Jahre alt, als er 366 zum Papst gewählt wurde. Die Wahl war umstritten, in der Stadt kam es zu Gewalt; er regierte bis zuletzt unter Angriffen und Verleumdungen.",
+      "Die Christen Roms sprachen Latein, doch ihre Bibelübersetzungen waren zahlreich und nachlässig. Um 382 bat er seinen Sekretär, einen gelehrten und aufbrausenden Mönch namens Hieronymus, sie zu überarbeiten. Daraus entstand die Vulgata, mehr als tausend Jahre lang die Bibel des Abendlandes.",
+      "Er stieg auch in die Katakomben hinab, die in Vergessenheit gerieten. Er ließ sie freilegen, öffnete Wege für die Pilger und schrieb Verse in Marmor für die Gräber der Märtyrer. Er starb im Dezember 384."
+    ],
+    "facts": [
+      "Er wollte nicht neben den Märtyrerpäpsten begraben werden: „Ich fürchtete, die heilige Asche der Gerechten zu stören“, schrieb er. Er ruht bei seiner Mutter und seiner Schwester.",
+      "Für sein eigenes Grab verfasste er ein Gedicht, das so endet: Christus, der Lazarus auferweckte, „wird Damasus aus der Asche aufstehen lassen“.",
+      "Ohne es zu wissen, half er unseren Sprachen: Viele Wörter, mit denen wir in den romanischen Sprachen beten, kamen durch das Latein jener Bibel."
+    ],
+    "book": {
+      "title": "Die Vulgata",
+      "author": "Hieronymus",
+      "quote": "Die Schrift nicht kennen heißt Christus nicht kennen.",
+      "cite": "Hieronymus, Prolog zum Jesajakommentar",
+      "note": "Damasus gab sie in Auftrag, Hieronymus schenkte ihr sein Leben. Vulgata heißt „die verbreitete“, die für alle: das Wort Gottes in der Sprache der Leute."
+    },
+    "sources": [
+      {
+        "label": "Vatican.va, Scripturae Sacrae affectus",
+        "url": "https://c.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.pdf"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/damaso-14830"
+      },
+      {
+        "label": "University of Notre Dame",
+        "url": "https://faith.nd.edu/saint/pope-st-damasus-i/"
+      }
+    ],
+    "nameNote": "Vom griechischen damazo, „zähmen“: der Bezwinger. Aus derselben Wurzel wie Damian. Ein Papstname, den man heute kaum noch hört."
+  },
+  "la": {
+    "name": "Sanctus Damasus I",
+    "title": "Papa",
+    "liturgy": "",
+    "virtue": "Verbum custodire",
+    "gesture": "Hodie alicui paginam Evangelii clara voce lege. Si nescis quam, hanc: Lc 1,26-38.",
+    "prayer": "Sancte Damase, tu voluisti ut omnes Verbum Dei intellegerent et martyrum sepulcra luci aperuisti. Da nobis Evangelii famem et gratam memoriam eorum qui fidem nobis tradiderunt. Hodie, sole oriente, unum Iesu verbum nos per totum diem comitetur. Amen.",
+    "life": [
+      "Damasus diaconus Romae erat, annos circiter sexaginta natus, cum anno 366 papa electus est. Electio in controversiam vocata est neque sine vi; inter impetus et calumnias usque ad finem Ecclesiam rexit.",
+      "Christiani Romani Latine loquebantur, sed multae erant Bibliorum versiones et neglegentes. Circa annum 382 a secretario suo Hieronymo, monacho docto et iracundo, petivit ut eas emendaret. Inde Vulgata orta est, per plus mille annos Biblia Occidentis.",
+      "In catacumbas quoque descendit, quae oblivione obruebantur. Eas purgavit, peregrinis vias aperuit, versus marmori inscriptos martyrum sepulcris dedit. Mense Decembri anni 384 mortuus est."
+    ],
+    "facts": [
+      "Iuxta papas martyres sepeliri noluit: «Cineres timui sanctos vexare piorum», scripsit. Cum matre et sorore iacet.",
+      "Sepulcro suo carmen fecit quod sic finitur: Christus, qui Lazarum suscitavit, «post cineres Damasum faciet quia surgere credo».",
+      "Inscius linguas nostras adiuvit: multa verba quibus in linguis Romanicis oramus per illorum Bibliorum sermonem Latinum transierunt."
+    ],
+    "book": {
+      "title": "Vulgata",
+      "author": "Sanctus Hieronymus",
+      "quote": "Ignoratio Scripturarum ignoratio Christi est.",
+      "cite": "Sanctus Hieronymus, prologus in Isaiam",
+      "note": "Damasus eam mandavit, Hieronymus vitam ei dedit. Vulgata id est omnibus communis: Verbum Dei lingua populi."
+    },
+    "sources": [
+      {
+        "label": "Vatican.va, Scripturae Sacrae affectus",
+        "url": "https://c.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20200930_scripturae-sacrae-affectus.pdf"
+      },
+      {
+        "label": "EWTN",
+        "url": "https://www.ewtn.com/es/catolicismo/santos/damaso-14830"
+      },
+      {
+        "label": "University of Notre Dame",
+        "url": "https://faith.nd.edu/saint/pope-st-damasus-i/"
+      }
+    ],
+    "nameNote": "A Graeco damazo, «domo»: qui domat. Ex eadem radice Damianus. Nomen papae hodie raro auditum."
+  },
+  "names": {
+    "la": "Damasus",
+    "es": "Dámaso",
+    "it": "Damaso",
+    "pt": "Dâmaso",
+    "fr": "Damase",
+    "en": "Damasus",
+    "de": "Damasus"
+  },
+  "feast": {
+    "es": "11 de diciembre",
+    "en": "December 11",
+    "it": "11 dicembre",
+    "pt": "11 de dezembro",
+    "fr": "11 décembre",
+    "de": "11. Dezember",
+    "la": "die XI Decembris"
+  },
+  "places": [
+    {
+      "lat": 41.902,
+      "lon": 12.453,
+      "year": "366",
+      "es": {
+        "place": "Roma",
+        "note": "Es elegido papa; hacia 382 le encarga la Biblia a Jerónimo."
+      },
+      "en": {
+        "place": "Rome",
+        "note": "Elected pope; around 382 he entrusts the Bible to Jerome."
+      },
+      "it": {
+        "place": "Roma",
+        "note": "È eletto papa; verso il 382 affida la Bibbia a Girolamo."
+      },
+      "pt": {
+        "place": "Roma",
+        "note": "É eleito papa; por volta de 382 confia a Bíblia a Jerônimo."
+      },
+      "fr": {
+        "place": "Rome",
+        "note": "Élu pape ; vers 382 il confie la Bible à Jérôme."
+      },
+      "de": {
+        "place": "Rom",
+        "note": "Zum Papst gewählt; um 382 vertraut er Hieronymus die Bibel an."
+      },
+      "la": {
+        "place": "Roma",
+        "note": "Papa eligitur; circa annum 382 Biblia Hieronymo mandat."
+      }
+    },
+    {
+      "lat": 31.705,
+      "lon": 35.203,
+      "year": "386",
+      "es": {
+        "place": "Belén",
+        "note": "Muerto Dámaso, Jerónimo se instala aquí y sigue traduciendo."
+      },
+      "en": {
+        "place": "Bethlehem",
+        "note": "After Damasus dies, Jerome settles here and goes on translating."
+      },
+      "it": {
+        "place": "Betlemme",
+        "note": "Morto Damaso, Girolamo si stabilisce qui e continua a tradurre."
+      },
+      "pt": {
+        "place": "Belém",
+        "note": "Morto Dâmaso, Jerônimo instala-se aqui e continua a traduzir."
+      },
+      "fr": {
+        "place": "Bethléem",
+        "note": "Après la mort de Damase, Jérôme s'y installe et continue de traduire."
+      },
+      "de": {
+        "place": "Betlehem",
+        "note": "Nach Damasus’ Tod lässt sich Hieronymus hier nieder und übersetzt weiter."
+      },
+      "la": {
+        "place": "Bethlehem",
+        "note": "Damaso mortuo, Hieronymus hic consedit et vertere pergit."
+      }
+    }
+  ],
+  "nameStory": {
+    "es": [
+      "Dámaso viene del griego Dámasos, del verbo damázo, «domar, someter»: el que doma. De la misma raíz es Damián, que sí sigue muy vivo.",
+      "En Italia es Damaso; en Portugal, Dâmaso; en Francia, Damase. Hubo dos papas con ese nombre, y en español lo llevó el poeta Dámaso Alonso.",
+      "Le va bien a quien tuvo que domar disputas, y al que le encargó a Jerónimo, hombre de genio indomable, la obra de su vida."
+    ],
+    "en": [
+      "Damasus comes from the Greek Damasos, from the verb damazo, “to tame, to subdue”: the one who tames. Damian, still very much alive, has the same root.",
+      "In Italy it is Damaso; in Portugal, Dâmaso; in France, Damase. Two popes bore the name and, in Spanish, the poet Dámaso Alonso.",
+      "It suits a man who had to tame quarrels, and who entrusted to Jerome, of untamable temper, the work of his life."
+    ],
+    "it": [
+      "Damaso viene dal greco Damasos, dal verbo damazo, «domare, sottomettere»: colui che doma. Dalla stessa radice viene Damiano, ancora molto vivo.",
+      "In Spagna è Dámaso; in Portogallo, Dâmaso; in Francia, Damase. Due papi portarono questo nome e, in spagnolo, il poeta Dámaso Alonso.",
+      "Si addice a chi dovette domare contese, e affidò a Girolamo, dal carattere indomabile, l'opera della vita."
+    ],
+    "pt": [
+      "Dâmaso vem do grego Damasos, do verbo damázo, «domar, submeter»: aquele que doma. Da mesma raiz é Damião, ainda muito vivo.",
+      "Na Espanha é Dámaso; na Itália, Damaso; na França, Damase. Dois papas tiveram esse nome e, em espanhol, o poeta Dámaso Alonso.",
+      "Fica bem a quem teve de domar disputas, e confiou a Jerônimo, de gênio indomável, a obra da sua vida."
+    ],
+    "fr": [
+      "Damase vient du grec Damasos, du verbe damazo, « dompter, soumettre » : celui qui dompte. Damien, toujours bien vivant, a la même racine.",
+      "En Espagne, c'est Dámaso ; en Italie, Damaso ; au Portugal, Dâmaso. Deux papes l'ont porté et, en espagnol, le poète Dámaso Alonso.",
+      "Il convient à celui qui dut dompter des querelles, et confia à Jérôme, au caractère indomptable, l'œuvre de sa vie."
+    ],
+    "de": [
+      "Damasus kommt vom griechischen Damasos, vom Verb damazo, „zähmen, bezwingen“: der Bezwinger. Damian, noch sehr lebendig, hat dieselbe Wurzel.",
+      "In Spanien heißt er Dámaso, in Italien Damaso, in Portugal Dâmaso, in Frankreich Damase. Zwei Päpste trugen den Namen und im Spanischen der Dichter Dámaso Alonso.",
+      "Er passt zu einem, der Streit zähmen musste und Hieronymus, dem Unzähmbaren, dessen Lebenswerk anvertraute."
+    ],
+    "la": [
+      "Damasus a Graeco Damasos venit, a verbo damazo, «domo, subigo»: qui domat. Ex eadem radice Damianus, adhuc frequens.",
+      "Hispanice Dámaso, Italice Damaso, Lusitane Dâmaso, Gallice Damase. Duo papae id nomen habuerunt et poeta Hispanus Dámaso Alonso.",
+      "Bene convenit ei qui lites domare debuit et Hieronymo, indomitae indolis viro, opus vitae mandavit."
+    ]
+  },
+  "nameSources": [
+    {
+      "label": "Behind the Name: Dámaso",
+      "url": "https://www.behindthename.com/name/da10maso"
+    }
+  ],
+  "bookDeep": {
+    "links": [
+      {
+        "label": "Biblia Clerus · Lucas, Biblia del Pueblo de Dios",
+        "lang": "es",
+        "url": "https://www.clerus.org/bibliaclerusonline/EN/t5.htm"
+      },
+      {
+        "label": "Biblia Clerus · Lucas, Nova Vulgata",
+        "lang": "la",
+        "url": "https://www.clerus.org/bibliaclerusonline/EN/t4.htm"
+      },
+      {
+        "label": "Biblia Clerus · Luke, Revised Standard Version",
+        "lang": "en",
+        "url": "https://www.clerus.org/bibliaclerusonline/EN/t3.htm"
+      }
+    ],
+    "audio": [
+      {
+        "lang": "es",
+        "url": "https://opusdei.org/es/article/evangelio-de-san-lucas-en-audio/",
+        "label": "Evangelio de San Lucas en audio, Opus Dei"
+      }
+    ],
+    "es": {
+      "title": "La Vulgata, a fondo",
+      "paras": [
+        "Dámaso pidió a Jerónimo revisar los Evangelios latinos comparándolos con los mejores manuscritos griegos. Cuando el papa murió, en 384, ya estaban listos. Jerónimo se fue a Belén y allí siguió por su cuenta, durante años, hasta traducir casi todo el Antiguo Testamento directamente del hebreo.",
+        "No fue un trabajo tranquilo. Muchos se escandalizaron de que tocara las palabras que sabían de memoria. Con el tiempo ocurrió lo contrario: su versión se volvió la de todos, y de ahí su nombre. Fue el primer gran libro que imprimió Gutenberg, hacia 1455; el Concilio de Trento la declaró auténtica, y Juan Pablo II promulgó su revisión, la Neovulgata, en 1979.",
+        "El papa Francisco llamó a la traducción una forma de hospitalidad: recibir al otro en la propia lengua. Eso hizo Jerónimo con la Palabra de Dios, y eso quiere hacer Oriens, humildemente, en siete idiomas.",
+        "Para leer hoy: Lucas 1,26-38, la Anunciación. Es el Evangelio de la misa Rorate, que en Adviento se celebra antes del amanecer, a la luz de las velas. Léelo despacio en español y después, aunque no entiendas todo, en latín: «Ecce ancilla Domini»."
+      ]
+    },
+    "en": {
+      "title": "The Vulgate, in depth",
+      "paras": [
+        "Damasus asked Jerome to revise the Latin Gospels against the best Greek manuscripts. By the time the pope died, in 384, they were ready. Jerome left for Bethlehem and there, for years and on his own initiative, went on to translate almost all the Old Testament straight from Hebrew.",
+        "It was no quiet task. Many were scandalized that he touched words they knew by heart. In time the opposite happened: his version became everyone’s, hence its name. It was the first great book Gutenberg printed, around 1455; the Council of Trent declared it authentic, and John Paul II promulgated its revision, the New Vulgate, in 1979.",
+        "Pope Francis called translation a form of hospitality: welcoming the other into one’s own language. That is what Jerome did with the Word of God and what Oriens, humbly, tries to do in seven languages.",
+        "To read today: Luke 1:26-38, the Annunciation. It is the Gospel of the Rorate Mass, celebrated in Advent before dawn by candlelight. Read it slowly in English and then, even if you don’t follow it all, in Latin: “Ecce ancilla Domini.”"
+      ]
+    },
+    "it": {
+      "title": "La Vulgata, in profondità",
+      "paras": [
+        "Damaso chiese a Girolamo di rivedere i Vangeli latini confrontandoli con i migliori manoscritti greci. Quando il papa morì, nel 384, erano pronti. Girolamo partì per Betlemme e lì continuò per conto suo, per anni, fino a tradurre quasi tutto l'Antico Testamento direttamente dall'ebraico.",
+        "Non fu un lavoro tranquillo. Molti si scandalizzarono che toccasse parole che sapevano a memoria. Col tempo accadde il contrario: la sua versione divenne di tutti, da cui il nome. Fu il primo grande libro stampato da Gutenberg, verso il 1455; il Concilio di Trento la dichiarò autentica e Giovanni Paolo II ne promulgò la revisione, la Neovulgata, nel 1979.",
+        "Papa Francesco ha chiamato la traduzione una forma di ospitalità: accogliere l'altro nella propria lingua. È ciò che fece Girolamo con la Parola di Dio, e che Oriens, umilmente, cerca di fare in sette lingue.",
+        "Da leggere oggi: Luca 1,26-38, l'Annunciazione. È il Vangelo della messa Rorate, che in Avvento si celebra prima dell'alba, a lume di candela. Leggilo adagio in italiano e poi, anche se non capisci tutto, in latino: «Ecce ancilla Domini»."
+      ]
+    },
+    "pt": {
+      "title": "A Vulgata, a fundo",
+      "paras": [
+        "Dâmaso pediu a Jerônimo que revisasse os Evangelhos latinos comparando-os com os melhores manuscritos gregos. Quando o papa morreu, em 384, estavam prontos. Jerônimo partiu para Belém e ali continuou por conta própria, durante anos, até traduzir quase todo o Antigo Testamento diretamente do hebraico.",
+        "Não foi um trabalho tranquilo. Muitos se escandalizaram por ele tocar em palavras que sabiam de cor. Com o tempo aconteceu o contrário: a sua versão tornou-se a de todos, daí o nome. Foi o primeiro grande livro impresso por Gutenberg, por volta de 1455; o Concílio de Trento declarou-a autêntica, e João Paulo II promulgou a sua revisão, a Neovulgata, em 1979.",
+        "O papa Francisco chamou à tradução uma forma de hospitalidade: receber o outro na própria língua. Foi o que Jerônimo fez com a Palavra de Deus, e o que Oriens, humildemente, quer fazer em sete idiomas.",
+        "Para ler hoje: Lucas 1,26-38, a Anunciação. É o Evangelho da missa Rorate, que no Advento se celebra antes do amanhecer, à luz de velas. Leia-o devagar em português e depois, mesmo sem entender tudo, em latim: «Ecce ancilla Domini»."
+      ]
+    },
+    "fr": {
+      "title": "La Vulgate, en profondeur",
+      "paras": [
+        "Damase demanda à Jérôme de réviser les Évangiles latins d'après les meilleurs manuscrits grecs. À la mort du pape, en 384, ils étaient prêts. Jérôme partit pour Bethléem et y continua de lui-même, des années durant, jusqu'à traduire presque tout l'Ancien Testament directement de l'hébreu.",
+        "Ce ne fut pas un travail paisible. Beaucoup se scandalisèrent qu'il touche à des mots qu'ils savaient par cœur. Avec le temps, ce fut l'inverse : sa version devint celle de tous, d'où son nom. Ce fut le premier grand livre imprimé par Gutenberg, vers 1455 ; le concile de Trente la déclara authentique, et Jean-Paul II en promulgua la révision, la Néo-Vulgate, en 1979.",
+        "Le pape François a appelé la traduction une forme d'hospitalité : accueillir l'autre dans sa propre langue. C'est ce que Jérôme fit avec la Parole de Dieu, et ce qu'Oriens, humblement, essaie de faire en sept langues.",
+        "À lire aujourd'hui : Luc 1, 26-38, l'Annonciation. C'est l'Évangile de la messe Rorate, célébrée en Avent avant l'aube, à la lueur des bougies. Lis-le lentement en français puis, même sans tout comprendre, en latin : « Ecce ancilla Domini »."
+      ]
+    },
+    "de": {
+      "title": "Die Vulgata, vertieft",
+      "paras": [
+        "Damasus bat Hieronymus, die lateinischen Evangelien anhand der besten griechischen Handschriften zu überarbeiten. Als der Papst 384 starb, waren sie fertig. Hieronymus ging nach Betlehem und übersetzte dort aus eigenem Antrieb jahrelang weiter, bis fast das ganze Alte Testament direkt aus dem Hebräischen vorlag.",
+        "Es war keine ruhige Arbeit. Viele waren empört, dass er Worte antastete, die sie auswendig kannten. Mit der Zeit geschah das Gegenteil: Seine Fassung wurde die aller, daher der Name. Sie war das erste große Buch, das Gutenberg um 1455 druckte; das Konzil von Trient erklärte sie für authentisch, und Johannes Paul II. promulgierte 1979 ihre Revision, die Nova Vulgata.",
+        "Papst Franziskus nannte das Übersetzen eine Form der Gastfreundschaft: den anderen in der eigenen Sprache aufnehmen. Das tat Hieronymus mit dem Wort Gottes, und das versucht Oriens demütig in sieben Sprachen.",
+        "Für heute: Lukas 1,26-38, die Verkündigung. Es ist das Evangelium der Roratemesse, die im Advent vor Tagesanbruch bei Kerzenschein gefeiert wird. Lies es langsam auf Deutsch und dann, auch wenn du nicht alles verstehst, auf Latein: „Ecce ancilla Domini“."
+      ]
+    },
+    "la": {
+      "title": "Vulgata, altius",
+      "paras": [
+        "Damasus Hieronymum rogavit ut Evangelia Latina ad optimos codices Graecos emendaret. Papa anno 384 mortuo, iam parata erant. Hieronymus Bethlehem petiit ibique sua sponte per annos fere totum Vetus Testamentum ex ipso Hebraico vertit.",
+        "Labor quietus non fuit. Multi offensi sunt quod verba memoria tenta tangeret. Postea contra accidit: versio eius omnium facta est, unde nomen. Primus fuit magnus liber a Gutenberg circa annum 1455 impressus; Concilium Tridentinum eam authenticam declaravit, Ioannes Paulus II anno 1979 Novam Vulgatam promulgavit.",
+        "Franciscus papa versionem hospitalitatis formam appellavit: alterum in sua lingua excipere. Hoc Hieronymus Verbo Dei fecit, hoc Oriens septem linguis humiliter conatur.",
+        "Hodie legenda: Lc 1,26-38, Annuntiatio. Evangelium est Missae Rorate, quae tempore Adventus ante lucem candelis accensis celebratur. Lente lege: «Ecce ancilla Domini»."
+      ]
+    }
+  },
+  "hymnsIntro": {
+    "es": {
+      "title": "Música para San Dámaso",
+      "lead": "Dos cantos con las palabras latinas de la Biblia que él encargó."
+    },
+    "en": {
+      "title": "Music for Saint Damasus",
+      "lead": "Two pieces sung to the Latin words of the Bible he commissioned."
+    },
+    "it": {
+      "title": "Musica per san Damaso",
+      "lead": "Due canti con le parole latine della Bibbia che commissionò."
+    },
+    "pt": {
+      "title": "Música para São Dâmaso",
+      "lead": "Dois cantos com as palavras latinas da Bíblia que ele encomendou."
+    },
+    "fr": {
+      "title": "Musique pour saint Damase",
+      "lead": "Deux chants sur les mots latins de la Bible qu'il commanda."
+    },
+    "de": {
+      "title": "Musik zum heiligen Damasus",
+      "lead": "Zwei Gesänge auf die lateinischen Worte der Bibel, die er in Auftrag gab."
+    },
+    "la": {
+      "title": "Musica in honorem sancti Damasi",
+      "lead": "Duo cantus verbis Bibliorum quae ipse mandavit."
+    }
+  },
+  "hymns": [
+    {
+      "title": "Rorate caeli",
+      "sub": {
+        "es": "Canto de Adviento",
+        "en": "Advent chant",
+        "it": "Canto d'Avvento",
+        "pt": "Canto de Advento",
+        "fr": "Chant de l'Avent",
+        "de": "Adventsgesang",
+        "la": "Cantus Adventus"
+      },
+      "note": {
+        "es": "Es Isaías (45,8) en la Vulgata. Da nombre a las misas Rorate, que se celebran en Adviento antes de que salga el sol, con la iglesia a oscuras y velas en las manos.",
+        "en": "It is Isaiah (45:8) in the Vulgate. It gives its name to the Rorate Masses, celebrated in Advent before sunrise, in a dark church, with candles in hand.",
+        "it": "È Isaia (45,8) nella Vulgata. Dà il nome alle messe Rorate, celebrate in Avvento prima del sorgere del sole, con la chiesa al buio e le candele in mano.",
+        "pt": "É Isaías (45,8) na Vulgata. Dá nome às missas Rorate, celebradas no Advento antes do nascer do sol, com a igreja às escuras e velas nas mãos.",
+        "fr": "C'est Isaïe (45, 8) dans la Vulgate. Il donne son nom aux messes Rorate, célébrées en Avent avant le lever du soleil, dans l'église obscure, cierges en main.",
+        "de": "Es ist Jesaja (45,8) in der Vulgata. Nach ihm heißen die Roratemessen, die im Advent vor Sonnenaufgang in der dunklen Kirche bei Kerzenlicht gefeiert werden.",
+        "la": "Isaias est (45,8) in Vulgata. Inde nomen Missarum Rorate, quae tempore Adventus ante solis ortum candelis celebrantur."
+      },
+      "latin": [
+        "Rorate caeli desuper,\net nubes pluant iustum."
+      ],
+      "tr": {
+        "es": [
+          "Destilad, cielos, el rocío,\ny que las nubes lluevan al Justo."
+        ],
+        "en": [
+          "Drop down dew, you heavens, from above,\nand let the clouds rain the Just One."
+        ],
+        "it": [
+          "Stillate rugiada, o cieli, dall'alto,\ne le nubi piovano il Giusto."
+        ],
+        "pt": [
+          "Destilai, ó céus, o orvalho,\ne as nuvens chovam o Justo."
+        ],
+        "fr": [
+          "Cieux, répandez d'en haut votre rosée,\net que les nuées fassent pleuvoir le Juste."
+        ],
+        "de": [
+          "Tauet, Himmel, von oben,\nihr Wolken, regnet den Gerechten."
+        ],
+        "la": [
+          ""
+        ]
+      },
+      "listen": [
+        {
+          "by": "Rorate caeli desuper",
+          "kind": {
+            "es": "canto gregoriano",
+            "en": "Gregorian chant",
+            "it": "canto gregoriano",
+            "pt": "canto gregoriano",
+            "fr": "chant grégorien",
+            "de": "Gregorianischer Choral",
+            "la": "cantus Gregorianus"
+          },
+          "url": "https://www.youtube.com/watch?v=0ethkcaRU6U"
+        }
+      ]
+    },
+    {
+      "title": "Tu es Petrus · G. P. da Palestrina",
+      "sub": {
+        "es": "Motete para seis voces, siglo XVI",
+        "en": "Motet for six voices, 16th century",
+        "it": "Mottetto a sei voci, XVI secolo",
+        "pt": "Motete a seis vozes, século XVI",
+        "fr": "Motet à six voix, XVIᵉ siècle",
+        "de": "Motette für sechs Stimmen, 16. Jahrhundert",
+        "la": "Motetum sex vocum, saeculo XVI"
+      },
+      "note": {
+        "es": "Las palabras de Jesús a Pedro (Mt 16,18), para un sucesor de Pedro. Palestrina las convierte en una basílica hecha de voces.",
+        "en": "Jesus’ words to Peter (Mt 16:18), for a successor of Peter. Palestrina turns them into a basilica made of voices.",
+        "it": "Le parole di Gesù a Pietro (Mt 16,18), per un successore di Pietro. Palestrina ne fa una basilica di voci.",
+        "pt": "As palavras de Jesus a Pedro (Mt 16,18), para um sucessor de Pedro. Palestrina faz delas uma basílica de vozes.",
+        "fr": "Les paroles de Jésus à Pierre (Mt 16, 18), pour un successeur de Pierre. Palestrina en fait une basilique de voix.",
+        "de": "Jesu Worte an Petrus (Mt 16,18), für einen Nachfolger Petri. Palestrina baut daraus eine Basilika aus Stimmen.",
+        "la": "Verba Iesu ad Petrum (Mt 16,18), Petri successori apta. Palestrina ex iis basilicam vocum facit."
+      },
+      "latin": [
+        "Tu es Petrus,\net super hanc petram\naedificabo Ecclesiam meam."
+      ],
+      "tr": {
+        "es": [
+          "Tú eres Pedro,\ny sobre esta piedra\nedificaré mi Iglesia."
+        ],
+        "en": [
+          "You are Peter,\nand upon this rock\nI will build my Church."
+        ],
+        "it": [
+          "Tu sei Pietro,\ne su questa pietra\nedificherò la mia Chiesa."
+        ],
+        "pt": [
+          "Tu és Pedro,\ne sobre esta pedra\nedificarei a minha Igreja."
+        ],
+        "fr": [
+          "Tu es Pierre,\net sur cette pierre\nje bâtirai mon Église."
+        ],
+        "de": [
+          "Du bist Petrus,\nund auf diesen Felsen\nwerde ich meine Kirche bauen."
+        ],
+        "la": [
+          ""
+        ]
+      },
+      "listen": [
+        {
+          "by": "Cappella Musicale Pontificia Sistina",
+          "kind": {
+            "es": "coro de la Capilla Sixtina",
+            "en": "Sistine Chapel Choir",
+            "it": "coro della Cappella Sistina",
+            "pt": "coro da Capela Sistina",
+            "fr": "chœur de la chapelle Sixtine",
+            "de": "Chor der Sixtinischen Kapelle",
+            "la": "chorus Cappellae Sixtinae"
+          },
+          "url": "https://www.youtube.com/watch?v=dPsMQwkDUdo"
+        }
+      ]
+    }
+  ]
+}
