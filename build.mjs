@@ -142,7 +142,11 @@ function hymnBlock(s, L) {
 ${s.hymns.map(h => `<article class="hymn">
   <h3 lang="la">${esc(h.title)}</h3><p class="hymn-sub">${esc(h.sub[L])}</p><p>${esc(h.note[L])}</p>
   ${h.latin ? `<div class="hymn-text">${h.latin.map((st, i) => `<p class="la" lang="la">${br(st)}</p><p class="tr">${br(h.tr[L][i])}</p>`).join('')}</div>` : ''}
-  ${h.listen?.length ? `<p class="listen"><span>${t.listenTo}:</span> ${h.listen.map(v => `<a href="${esc(v.url)}" rel="noopener">${esc(v.by)}</a> <span class="quiet">(${esc(v.kind[L])})</span>`).join('; ')}</p>` : ''}
+  ${h.listen?.length ? `<div class="videos">${h.listen.map(v => { const id = (v.url.match(/[?&]v=([\w-]{11})/) || [])[1];
+    return id ? `<figure class="video"><button type="button" class="yt" data-yt="${id}" aria-label="${esc(t.listenTo)}: ${esc(h.title)}, ${esc(v.by)}">
+      <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></button>
+      <figcaption>${esc(v.by)} <span class="quiet">${esc(v.kind[L])}</span> <a class="quiet" href="${esc(v.url)}" rel="noopener">YouTube</a></figcaption></figure>`
+      : `<p class="listen"><a href="${esc(v.url)}" rel="noopener">${esc(v.by)}</a></p>`; }).join('')}</div>` : ''}
 </article>`).join('')}
 </section>`;
 }

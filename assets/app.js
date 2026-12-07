@@ -88,3 +88,12 @@
     li.addEventListener('focusin', () => set(li.dataset.saint)); li.addEventListener('focusout', () => set(null));
   });
 })();
+
+// Videos: al tocar la miniatura se carga el reproductor (sin cookies) en su lugar.
+document.addEventListener('click', e => {
+  const b = e.target.closest('.yt'); if (!b) return;
+  const f = document.createElement('iframe');
+  f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+  f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+  b.replaceWith(f);
+});
