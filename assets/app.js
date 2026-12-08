@@ -21,6 +21,7 @@
   const set = (f, v) => { const el = document.querySelector(`[data-f="${f}"]`); if (el) el.textContent = v; };
 
   function fill(s) {
+    document.documentElement.classList.toggle('no-art', !!s.noArt);
     if (!sky || sky.dataset.date === s.date) return;
     sky.dataset.date = s.date;
     set('date', s.dateLabel); set('dusk', s.dusk); set('liturgy', s.liturgy ? `, ${s.liturgy}` : '');
@@ -43,7 +44,7 @@
       const img = document.createElement('img');
       img.src = s.img; img.alt = s.name; img.width = 1200; img.height = 1200;
       fig.replaceChildren(img);
-    }
+    } else if (fig && s.ph) fig.innerHTML = s.ph;
     if (fig) { fig.style.animation = 'none'; void fig.offsetWidth; fig.style.animation = ''; }
   }
 

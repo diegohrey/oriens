@@ -2,7 +2,8 @@
   "date": "2026-12-09",
   "slug": "san-juan-diego",
   "image": "img/2026-12-09-san-juan-diego.jpg",
-  "available": true,
+  "available": false,
+  "art": false,
   "es": {
     "name": "San Juan Diego",
     "title": "Vidente de la Virgen de Guadalupe",

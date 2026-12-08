@@ -224,3 +224,6 @@ h2 { font-size: 26px }
 
 /* Atardecer: la segunda cita del día */
 .duskline { margin-top: 4px; font-size: 16px; font-style: italic; color: var(--laudes); opacity: .8 }
+
+/* Día sin dibujo de Consuelo ("art": false): oculta la obra en la portada. */
+.no-art [data-art] { display: none !important }

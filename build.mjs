@@ -18,6 +18,8 @@ const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<':
 const ymd = s => s.split('-').map(Number);
 const saints = fs.readdirSync(path.join(ROOT, 'content/saints')).filter(f => f.endsWith('.json')).sort()
   .map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'content/saints', f), 'utf8')));
+// "art": false en el JSON = día sin dibujo de Consuelo: no se muestra nada sobre la obra ni su autoría.
+const noArt = s => s.art === false;
 const hasImg = s => s.image && fs.existsSync(path.join(ROOT, s.image));
 
 const ROMAN = n => [['XXX', 30], ['XX', 20], ['X', 10], ['IX', 9], ['V', 5], ['IV', 4], ['I', 1]].reduce((a, [r, v]) => { while (n >= v) { a += r; n -= v; } return a; }, '');
@@ -48,20 +50,20 @@ function wa(text) {
   return `https://wa.me/${n}?text=${encodeURIComponent(text)}`;
 }
 
-function placeholderSvg(L) {
-  return `<svg viewBox="0 0 600 600" role="img" aria-label="${esc(T[L].placeholder)}"><rect width="600" height="600" fill="#fffaf2"/>
+function placeholderSvg(L, plain = false) {
+  return `<svg viewBox="0 0 600 600" ${plain ? 'aria-hidden="true"' : `role="img" aria-label="${esc(T[L].placeholder)}"`}><rect width="600" height="600" fill="#fffaf2"/>
 <g fill="none" stroke="#c9a24f" stroke-width="1.2" opacity=".55">${[90, 140, 190, 240].map(r => `<path d="M${300 - r} 430a${r} ${r} 0 0 1 ${2 * r} 0"/>`).join('')}</g>
 <line x1="60" y1="430" x2="540" y2="430" stroke="#c9a24f" stroke-width="1.5"/>
-<text x="300" y="490" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="24" fill="#7a6a5a">${esc(T[L].placeholder)}</text></svg>`;
+${plain ? '' : `<text x="300" y="490" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="24" fill="#7a6a5a">${esc(T[L].placeholder)}</text>`}</svg>`;
 }
 function drawing(s, L, link) {
   const c = s[L];
   return hasImg(s)
-    ? `<img src="${link(s.image)}" width="1200" height="1200" alt="${esc(c.name)}, ${esc(T[L].drawingBy)} ${esc(cfg.artist)}">`
-    : placeholderSvg(L);
+    ? `<img src="${link(s.image)}" width="1200" height="1200" alt="${esc(c.name)}${noArt(s) ? '' : `, ${esc(T[L].drawingBy)} ${esc(cfg.artist)}`}">`
+    : placeholderSvg(L, noArt(s));
 }
 
-function layout({ L, pagePath, title, desc, body, alt }) {
+function layout({ L, pagePath, title, desc, body, alt, art = true }) {
   const link = linker(pagePath), t = T[L];
   const langs = cfg.languages.map(x => x === L
     ? `<span aria-current="true">${x}</span>`
@@ -95,9 +97,9 @@ ${body}
 </main>
 <footer class="foot">
   <p class="foot-mark">Oriens</p>
-  ${cfg.kofi ? `<p class="support"><a class="btn btn-sun" href="${esc(cfg.kofi)}" rel="noopener">${esc(t.support)}</a></p><p class="quiet support-text">${esc(t.supportText)}</p>` : ''}
+  ${cfg.kofi ? `<p class="support"><a class="btn btn-sun" href="${esc(cfg.kofi)}" rel="noopener">${esc(t.support)}</a></p>${art ? `<p class="quiet support-text" data-art>${esc(t.supportText)}</p>` : ''}` : ''}
   <p>${esc(t.footer)}</p>
-  <p class="quiet">${esc(t.footerArt)}</p>
+  ${art ? `<p class="quiet" data-art>${esc(t.footerArt)}</p>` : ''}
   <p><a href="${wa(t.wa.portrait.split(',')[0])}">${esc(t.contact)}</a>${social ? ` · ${social}` : ''}</p>
 </footer>
 <script src="${link('assets/sun.js')}"></script>
@@ -200,7 +202,7 @@ function musicBlock(L) {
 
 function obraBlock(s, L) {
   const c = s[L], t = T[L];
-  return `<section class="obra band">
+  return `<section class="obra band" data-art>
   <h2>${t.obraTitle}</h2>
   <p data-f="obra">${esc(s.available ? t.obraText(c.name) : t.obraSold(c.name))}</p>
   <a class="obra-link" data-f="obralink" href="${wa(t.wa.obra(c.name))}">${t.obraCta}</a>
@@ -224,7 +226,7 @@ function todayBlock(s, L) {
 }
 function offers(L, link) {
   const t = T[L];
-  return `<section class="offers band">
+  return `<section class="offers band" data-art>
   <a class="offer" href="${link(P.portraits(L))}"><h2>${t.portraitsTitle}</h2><p>${esc(t.portraitsLead)}</p></a>
   <a class="offer" href="${wa(t.wa.novena)}"><h2>${t.novena}</h2><p>${esc(t.novenaText)}</p></a>
 </section>`;
@@ -360,7 +362,7 @@ for (const L of cfg.languages) {
     const pagePath = P.home(L), link = linker(pagePath);
     const data = saints.map(s => ({
       date: s.date, sunrise: sunriseOf(s), dusk: t.duskOn(sunsetOf(s)), available: s.available, url: link(P.saint(L, s)), linkLabel: readLabel(s, t),
-      img: hasImg(s) ? link(s.image) : null, dateLabel: dateLabel(s, L),
+      img: hasImg(s) ? link(s.image) : null, ph: hasImg(s) ? '' : placeholderSvg(L, noArt(s)), noArt: noArt(s), dateLabel: dateLabel(s, L),
       obra: s.available ? t.obraText(s[L].name) : t.obraSold(s[L].name), obralink: wa(t.wa.obra(s[L].name)),
       audio: s[L].audio ? link(s[L].audio) : '', names: nameRows(s, L), namenote: s[L].nameNote || '',
       name: s[L].name, title: s[L].title, liturgy: s[L].liturgy || '', prayer: s[L].prayer,
@@ -389,20 +391,20 @@ ${s.hymns?.length ? musicBlock(L) : ''}
 ${todayBlock(s, L)}
 ${bookDeepBlock(s, L)}
 ${nameBlock(s, L, { story: true })}
-${obraBlock(s, L)}
+${noArt(s) ? '' : obraBlock(s, L)}
 <section class="band sources">
   <h2>${t.sources}</h2>
   <p>${c.sources.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a>`).join(', ')}</p>
   <nav class="pager">${prev ? `<a href="${link(P.saint(L, prev))}">${t.prev}: ${esc(prev[L].name)}</a>` : '<span></span>'}${next ? `<a href="${link(P.saint(L, next))}">${t.next}: ${esc(next[L].name)}</a>` : ''}</nav>
 </section>`;
-    write(pagePath, layout({ L, pagePath, title: `${c.name} · Oriens`, desc: `${c.name}, ${c.title}. ${c.prayer}`, body, alt: x => P.saint(x, s) }));
+    write(pagePath, layout({ L, pagePath, title: `${c.name} · Oriens`, desc: `${c.name}, ${c.title}. ${c.prayer}`, body, alt: x => P.saint(x, s), art: !noArt(s) }));
   });
 
   // Santoral.
   {
     const pagePath = P.calendar(L), link = linker(pagePath);
     const items = [...saints].reverse().map(s => `<li><a href="${link(P.saint(L, s))}">
-      <span class="thumb">${hasImg(s) ? `<img src="${link(s.image)}" alt="" loading="lazy" width="300" height="300">` : placeholderSvg(L)}</span>
+      <span class="thumb">${hasImg(s) ? `<img src="${link(s.image)}" alt="" loading="lazy" width="300" height="300">` : placeholderSvg(L, noArt(s))}</span>
       <span class="cal-date">${esc(dateLabel(s, L))}</span><span class="cal-name">${esc(s[L].name)}</span></a></li>`).join('');
     const body = `<section class="band page-head"><h1>${t.calendarTitle}</h1><p class="lead">${esc(t.calendarLead)}</p></section>
 <section class="band"><ul class="calendar">${items}</ul></section>`;
