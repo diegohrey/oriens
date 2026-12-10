@@ -23,6 +23,8 @@ build.mjs                generador → carpeta dist/
 3. Cuando se venda el original, cambiar `"available": true` a `false`.
 4. Compilar y subir (ver abajo).
 
+**La música del día** está en `content/music.json`, por fecha (ya cargada hasta el 1 de enero de 2027). Si la ficha del santo no trae su propio campo `hymns`, la web usa la de esa fecha. Todas las piezas están también en la lista de YouTube «Adviento y Navidad · Oriens».
+
 ## Compilar
 
 ```

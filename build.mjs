@@ -18,6 +18,10 @@ const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<':
 const ymd = s => s.split('-').map(Number);
 const saints = fs.readdirSync(path.join(ROOT, 'content/saints')).filter(f => f.endsWith('.json')).sort()
   .map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'content/saints', f), 'utf8')));
+// La música de cada día (content/music.json, por fecha) entra en la ficha que no trae la suya.
+const MUSIC_FILE = path.join(ROOT, 'content/music.json');
+const MUSIC = fs.existsSync(MUSIC_FILE) ? JSON.parse(fs.readFileSync(MUSIC_FILE, 'utf8')) : {};
+for (const s of saints) if (!s.hymns?.length && MUSIC[s.date]?.length) s.hymns = MUSIC[s.date];
 // "art": false en el JSON = día sin dibujo de Consuelo: no se muestra nada sobre la obra ni su autoría.
 const noArt = s => s.art === false;
 const hasImg = s => s.image && fs.existsSync(path.join(ROOT, s.image));
