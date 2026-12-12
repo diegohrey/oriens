@@ -355,6 +355,8 @@ fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true
 if (fs.existsSync(path.join(ROOT, 'img'))) fs.cpSync(path.join(ROOT, 'img'), path.join(OUT, 'img'), { recursive: true });
 if (fs.existsSync(path.join(ROOT, 'audio'))) fs.cpSync(path.join(ROOT, 'audio'), path.join(OUT, 'audio'), { recursive: true });
 if (fs.existsSync(path.join(ROOT, 'video'))) fs.cpSync(path.join(ROOT, 'video'), path.join(OUT, 'video'), { recursive: true });
+// Páginas estáticas hechas a mano (p. ej. static/es/contador/): se copian tal cual a la raíz del sitio.
+if (fs.existsSync(path.join(ROOT, 'static'))) fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true });
 
 for (const L of cfg.languages) {
   const t = T[L];

@@ -56,3 +56,7 @@ El repositorio ya trae `wrangler.jsonc`, que publica la carpeta `dist/` como Wor
 1. Copiar el bloque `es` de `i18n.mjs` con el código nuevo (`la`, `it`, `pt`, `fr`, `de`) y traducirlo.
 2. Agregar el bloque del idioma en cada JSON de santo.
 3. Añadir el código en `config.json → languages`.
+
+## Páginas estáticas
+
+Todo lo que está en `static/` se copia tal cual a la raíz del sitio. Ahí vive el contador de católicos (`static/es/contador/index.html` → oriens.today/es/contador/). Cada octubre, con el informe de Fides, se actualizan en su `<script>` el total y la fecha de partida (`TOTAL0`, `BASE`) y el crecimiento de cada continente (`g`).
