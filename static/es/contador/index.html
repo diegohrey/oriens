@@ -76,12 +76,12 @@ a{color:var(--gold)}
 <section class="band">
   <div class="wrap cols">
     <div>
-      <h2>África y América llevan el crecimiento</h2>
-      <p class="lead">De cada 100 católicos nuevos al año, 45 son africanos y 42 americanos. Europa y Asia suman muy poco, y África ya tiene más católicos que Europa.</p>
+      <h2>La Iglesia crece en los cinco continentes</h2>
+      <p class="lead">Cada día hay católicos nuevos en todos los continentes. De cada 100 en el año, 45 son africanos, 42 americanos, 6 asiáticos, 6 europeos y 1 de Oceanía. Detrás de cada cifra hay una persona, un nombre y una familia.</p>
       <p class="quiet" style="font-size:14px;color:var(--soft);margin:-12px 0 8px">Debajo de cada continente, cuántos católicos tiene. La barra y la cifra de la derecha, cuántos suma cada día en la cuenta oficial: su crecimiento del año dividido entre 365 días.</p>
       <div id="rows"></div>
       <h2 style="margin-top:34px">Los que parten</h2>
-      <p class="lead">Católicos que fallecen cada día, estimados con la tasa de mortalidad de cada continente. Europa pesa más que su tamaño porque su población es mayor de edad.</p>
+      <p class="lead">Católicos que fallecen cada día, estimados con la tasa de mortalidad de cada continente. En Europa la población es de más edad, y por eso allí parten más fieles cada año.</p>
       <div id="drows"></div>
     </div>
     <div>
@@ -210,9 +210,9 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 
     <div class="step" id="paso-5"><span>5</span><div>
       <h3>Los que parten: el segundo reloj</h3>
-      <p>El Anuario no publica cuántos católicos mueren cada año. Para estimarlo usamos un dato de la ONU: la tasa de mortalidad, que dice cuántas personas de cada 1.000 mueren en un año en cada región. Multiplicamos esa tasa por los católicos de cada continente:</p>
-      <div class="scroll"><table class="dt"><thead><tr><th>Continente</th><th>Católicos</th><th>Mueren de cada 1.000 al año</th><th>Fallecidos al año</th><th>Al día</th></tr></thead><tbody id="dtable"></tbody></table></div>
-      <p>En total, unos <b id="dyear">11</b> millones de católicos al año: uno cada <b id="devery">2,8</b> segundos. Europa tiene casi los mismos católicos que África, pero pierde más porque su gente es mayor: allí mueren 11 de cada 1.000 cada año, y en África menos de 8. En América la tasa es la de América Latina, donde vive la gran mayoría de los católicos del continente, un poco ajustada por la de Estados Unidos y Canadá.</p>
+      <p>El Anuario no publica cuántos católicos fallecen cada año. Para estimarlo usamos un dato de la ONU: la tasa de mortalidad, que dice cuántas personas de cada 1.000 fallecen en un año en cada región. Multiplicamos esa tasa por los católicos de cada continente:</p>
+      <div class="scroll"><table class="dt"><thead><tr><th>Continente</th><th>Católicos</th><th>Fallecen de cada 1.000 al año</th><th>Fallecidos al año</th><th>Al día</th></tr></thead><tbody id="dtable"></tbody></table></div>
+      <p>En total, unos <b id="dyear">11</b> millones de católicos al año: uno cada <b id="devery">2,8</b> segundos. Europa y África tienen casi los mismos católicos, pero en Europa parten más cada año porque su población es de más edad: allí fallecen 11 de cada 1.000, y en África menos de 8. En América la tasa es la de América Latina, donde vive la gran mayoría de los católicos del continente, un poco ajustada por la de Estados Unidos y Canadá.</p>
       <p>Cada vez que este reloj suma uno, el mapa enciende una luz blanca que se apaga despacio, en el continente que sale de otra ruleta, repartida según esta tabla. Es un buen momento para decir: <i>Dale, Señor, el descanso eterno.</i></p>
     </div></div>
 
@@ -223,7 +223,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
         <span><b id="dyear2">11.300.000</b><small>fallecidos al año (estimado)</small></span><span class="op">≠</span>
         <span><b>16.690.000</b><small>crecimiento de la cuenta oficial</small></span>
       </div>
-      <p>Si solo se sumaran bautizos y se restaran muertes, la Iglesia crecería unos dos millones al año. La cuenta oficial crece casi diecisiete. La diferencia sale de cómo se cuenta: cada diócesis informa su total de católicos, y ese total puede apoyarse en censos y en lo que conocen las parroquias, no solo en el libro de bautismos. El Anuario no detalla el método de cada diócesis. También cambia cada año el número de diócesis que responden: de más de 3.000, unas 140 no enviaron datos para el anuario de 2023.</p>
+      <p>Si solo se sumaran los bautizos y se restaran los fallecimientos, la Iglesia crecería unos dos millones al año. La cuenta oficial crece casi diecisiete. La diferencia sale de cómo se cuenta: cada diócesis informa su total de católicos, y ese total puede apoyarse en censos y en lo que conocen las parroquias, no solo en el libro de bautismos. El Anuario no detalla el método de cada diócesis. También cambia cada año el número de diócesis que responden: de más de 3.000, unas 140 no enviaron datos para el anuario de 2023.</p>
       <p>Por eso el contador muestra los tres relojes por separado y no inventa un número para que cuadren. El grande de arriba sigue la cuenta oficial; los bautizos y los fallecidos dicen cuántas vidas empiezan y terminan en la fe.</p>
     </div></div>
 
@@ -236,12 +236,12 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
     <div class="step" id="paso-8"><span>8</span><div>
       <h3>Lo que el contador no sabe</h3>
       <ul class="limits">
-        <li><b>No lee los libros en vivo</b>Ninguna parroquia avisa al instante. Los tres relojes reparten en el tiempo las cifras de un año completo.</li><li><b>Los bautizos no tienen mapa</b>Las cifras públicas dan los bautizos del mundo entero, no por continente. Por eso cuentan en la cifra de arriba, pero no se encienden en el mapa.</li><li><b>Las muertes son una estimación</b>Usa la mortalidad de toda la población de cada continente. Si los católicos fueran más jóvenes o más viejos que sus vecinos, la cifra cambiaría.</li>
+        <li><b>No lee los libros en vivo</b>Ninguna parroquia avisa al instante. Los tres relojes reparten en el tiempo las cifras de un año completo.</li><li><b>Los bautizos no tienen mapa</b>Las cifras públicas dan los bautizos del mundo entero, no por continente. Por eso cuentan en la cifra de arriba, pero no se encienden en el mapa.</li><li><b>Los fallecimientos son una estimación</b>Usa la mortalidad de toda la población de cada continente. Si los católicos de un lugar tuvieran más o menos edad que sus vecinos, la cifra cambiaría.</li>
         <li><b>Supone un ritmo parejo</b>En la realidad hay más bautismos en Pascua y en diciembre, y más los domingos. El contador reparte el año por igual, como el reloj del Censo.</li>
         <li><b>Mira hacia atrás</b>Usa el ritmo de 2023 a 2024 para los años siguientes. Si el crecimiento se acelera o se frena, el número se corrige cuando sale el nuevo Anuario.</li>
         <li><b>No sabe el país</b>Las cifras por país están en el Anuario impreso y en el Anuario digital, que es de suscripción. Con ellas se podría afinar la ruleta por país.</li>
         <li><b>Redondeos</b>La suma de los cinco continentes da 1.421,6 millones, medio millón menos que el total mundial publicado. Es la diferencia de redondeo entre las tablas.</li>
-        <li><b>Bautizados, no practicantes</b>Cuenta a todo bautizado católico. No mide quién va a misa ni quién reza.</li>
+        <li><b>Cuenta bautizados</b>Cuenta a todo bautizado católico, como lo hace la Iglesia. La fe de cada persona no cabe en una cifra.</li>
       </ul>
     </div></div>
 
@@ -252,7 +252,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 
     <div class="step" id="videos"><span>▶</span><div>
       <h3>Para ver y entender</h3>
-      <p>Una lista de reproducción, en orden, para entender de dónde salen los números y por qué crece la Iglesia donde crece.</p>
+      <p>Una lista de reproducción, en orden, para entender de dónde salen los números y cómo vive la Iglesia en distintos lugares del mundo.</p>
       <p><a class="playlist" id="plLink" href="https://www.youtube.com/playlist?list=PLIWlri3GOJ1w">Ver la lista en YouTube</a></p>
       <ul class="vids" id="vids"></ul>
     </div></div>
