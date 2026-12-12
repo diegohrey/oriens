@@ -317,7 +317,8 @@ function worldPage(L, link) {
   const row = (name, c, th = 'th') => `<tr><${th} scope="row">${name}</${th}>${cols.map(f => `<td>${nf.format(c[f])}</td>`).join('')}</tr>`;
   const head = `<tr><td></td>${cols.map(f => `<th scope="col">${t.serveCols[f]}</th>`).join('')}</tr>`;
   return `<section class="band page-head"><h1>${t.title}</h1><p class="lead">${esc(t.lead)}</p></section>
-${saintsMap(L, link)}
+<section class="counter-band"><iframe id="cnt" src="${link('es/contador/')}" title="${esc(t.title)}" style="display:block;width:100%;height:2600px;border:0"></iframe></section>
+<script>addEventListener('message',function(e){var d=e.data||{},f=document.getElementById('cnt');if(!f||e.source!==f.contentWindow)return;if(d.oriens==='h')f.style.height=d.h+'px';if(d.oriens==='y')scrollTo({top:f.getBoundingClientRect().top+scrollY+d.y-70,behavior:'smooth'})})</script>
 <section class="band stats">
   <div class="share">
     <svg viewBox="0 0 240 60" role="img" aria-label="${esc(t.dotsLabel(pct(tot.catholics, tot.population)))}"><defs><linearGradient id="part"><stop offset="${((share % 1) * 100).toFixed(0)}%" stop-color="var(--gold)"/><stop offset="${((share % 1) * 100).toFixed(0)}%" stop-color="var(--line)"/></linearGradient></defs>${dots}</svg>
@@ -413,7 +414,8 @@ ${noArt(s) ? '' : obraBlock(s, L)}
       <span class="thumb">${hasImg(s) ? `<img src="${link(s.image)}" alt="" loading="lazy" width="300" height="300">` : placeholderSvg(L, noArt(s))}</span>
       <span class="cal-date">${esc(dateLabel(s, L))}</span><span class="cal-name">${esc(s[L].name)}</span></a></li>`).join('');
     const body = `<section class="band page-head"><h1>${t.calendarTitle}</h1><p class="lead">${esc(t.calendarLead)}</p></section>
-<section class="band"><ul class="calendar">${items}</ul></section>`;
+<section class="band"><ul class="calendar">${items}</ul></section>
+${saintsMap(L, link)}`;
     write(pagePath, layout({ L, pagePath, title: `${t.calendarTitle} · Oriens`, desc: t.calendarLead, body, alt: x => P.calendar(x) }));
   }
 

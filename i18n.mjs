@@ -36,7 +36,7 @@ export const T = {
     novena: 'Novena de Aguinaldos ilustrada', novenaText: 'Del 16 al 24 de diciembre, una escena de Consuelo para cada noche de la novena, en PDF y en cuadernillo impreso.', novenaCta: 'Quiero que me avisen',
     world: {
       title: 'Mundo católico',
-      lead: 'Dónde caminaron los santos que nos acompañan cada amanecer, y cuántos rezamos hoy con ellos en el mundo.',
+      lead: 'Cuántos católicos somos en este momento, dónde nace la fe y dónde parten los nuestros, y quiénes sirven a la Iglesia en cada continente.',
       mapTitle: 'El camino de los santos',
       mapLead: 'Cada santo del santoral deja aquí su huella: dónde nació, dónde sirvió y adónde llegó su memoria. El mapa crece con cada amanecer.',
       mapLabel: 'Mapa del mundo con los lugares por donde pasaron los santos del santoral',
@@ -115,7 +115,7 @@ export const T = {
     novena: 'Illustrated Christmas Novena', novenaText: 'From December 16 to 24, one of Consuelo’s scenes for each night of Colombia’s Novena de Aguinaldos, as a PDF and a printed booklet.', novenaCta: 'Let me know',
     world: {
       title: 'Catholic world',
-      lead: 'Where the saints who keep us company each sunrise walked, and how many of us pray with them around the world today.',
+      lead: 'How many Catholics we are right now, where faith is born and where our own depart, and who serves the Church on each continent. The live counter is in Spanish for now.',
       mapTitle: 'The way of the saints',
       mapLead: 'Each saint in the calendar leaves a trace here: where they were born, where they served and where their memory travelled. The map grows with every sunrise.',
       mapLabel: 'World map with the places the saints of the calendar passed through',
@@ -194,7 +194,7 @@ export const T = {
     novena: "Novena di Natale illustrata", novenaText: "Dal 16 al 24 dicembre, una scena di Consuelo per ogni sera della novena colombiana degli Aguinaldos, in PDF e in libretto stampato.", novenaCta: "Avvisatemi",
     world: {
       title: "Mondo cattolico",
-      lead: "Dove camminarono i santi che ci accompagnano a ogni alba, e quanti preghiamo oggi con loro nel mondo.",
+      lead: "Quanti cattolici siamo in questo momento, dove nasce la fede e dove partono i nostri, e chi serve la Chiesa in ogni continente. Il contatore in diretta per ora è in spagnolo.",
       mapTitle: "Il cammino dei santi",
       mapLead: "Ogni santo del santorale lascia qui la sua impronta: dove nacque, dove servì e dove arrivò la sua memoria. La mappa cresce a ogni alba.",
       mapLabel: "Mappa del mondo con i luoghi in cui passarono i santi del santorale",
@@ -275,7 +275,7 @@ export const T = {
     novena: "Novena de Natal ilustrada", novenaText: "De 16 a 24 de dezembro, uma cena de Consuelo para cada noite da novena colombiana dos Aguinaldos, em PDF e em livreto impresso.", novenaCta: "Quero ser avisado",
     world: {
       title: "Mundo católico",
-      lead: "Por onde caminharam os santos que nos acompanham a cada amanhecer, e quantos rezamos hoje com eles no mundo.",
+      lead: "Quantos católicos somos neste momento, onde nasce a fé e onde partem os nossos, e quem serve a Igreja em cada continente. O contador ao vivo, por enquanto, está em espanhol.",
       mapTitle: "O caminho dos santos",
       mapLead: "Cada santo do santoral deixa aqui a sua marca: onde nasceu, onde serviu e até onde chegou a sua memória. O mapa cresce a cada amanhecer.",
       mapLabel: "Mapa do mundo com os lugares por onde passaram os santos do santoral",
@@ -356,7 +356,7 @@ export const T = {
     novena: "Neuvaine de Noël illustrée", novenaText: "Du 16 au 24 décembre, une scène de Consuelo pour chaque soir de la neuvaine colombienne des Aguinaldos, en PDF et en livret imprimé.", novenaCta: "Me prévenir",
     world: {
       title: "Monde catholique",
-      lead: "Où ont marché les saints qui nous accompagnent à chaque aube, et combien nous sommes aujourd'hui à prier avec eux dans le monde.",
+      lead: "Combien de catholiques nous sommes en ce moment, où naît la foi et où partent les nôtres, et qui sert l'Église sur chaque continent. Le compteur en direct est pour l'instant en espagnol.",
       mapTitle: "Le chemin des saints",
       mapLead: "Chaque saint du sanctoral laisse ici sa trace : où il est né, où il a servi et jusqu'où est allée sa mémoire. La carte grandit à chaque aube.",
       mapLabel: "Carte du monde avec les lieux par où sont passés les saints du sanctoral",
@@ -437,7 +437,7 @@ export const T = {
     novena: "Illustrierte Weihnachtsnovene", novenaText: "Vom 16. bis 24. Dezember eine Szene von Consuelo für jeden Abend der kolumbianischen Novene der Aguinaldos, als PDF und als gedrucktes Heft.", novenaCta: "Benachrichtigen Sie mich",
     world: {
       title: "Katholische Welt",
-      lead: "Wo die Heiligen gingen, die uns jeden Morgen begleiten, und wie viele wir heute weltweit mit ihnen beten.",
+      lead: "Wie viele Katholiken wir in diesem Augenblick sind, wo der Glaube geboren wird und wo die Unseren heimgehen, und wer der Kirche auf jedem Kontinent dient. Der Live-Zähler ist vorerst auf Spanisch.",
       mapTitle: "Der Weg der Heiligen",
       mapLead: "Jeder Heilige des Kalenders hinterlässt hier seine Spur: wo er geboren wurde, wo er diente und wohin sein Andenken gelangte. Die Karte wächst mit jedem Sonnenaufgang.",
       mapLabel: "Weltkarte mit den Orten, an denen die Heiligen des Kalenders waren",
@@ -518,7 +518,7 @@ export const T = {
     novena: "Novendiale Nativitatis illustratum", novenaText: "A die XVI ad diem XXIV Decembris, scaena a Consuelo delineata pro singulis noctibus novendialis Columbiani, quod Aguinaldos vocatur, forma PDF et libello impresso.", novenaCta: "Me certiorem fac",
     world: {
       title: "Orbis catholicus",
-      lead: "Ubi ambulaverunt sancti qui nos singulis auroris comitantur, et quot hodie cum eis per orbem oramus.",
+      lead: "Quot catholici nunc sumus, ubi fides nascitur et ubi nostri discedunt, et qui Ecclesiae in singulis continentibus serviunt. Numerator vivus nunc Hispanice tantum.",
       mapTitle: "Iter sanctorum",
       mapLead: "Quisque sanctus kalendarii hic vestigium relinquit: ubi natus est, ubi servivit, quo memoria eius pervenit. Tabula crescit singulis auroris.",
       mapLabel: "Tabula orbis terrarum cum locis per quae sancti kalendarii transierunt",

@@ -34,15 +34,18 @@ a{color:var(--gold)}
 .now{position:absolute;left:20px;bottom:14px;font:italic 22px "Crimson Text",serif;text-shadow:0 1px 8px rgba(0,0,0,.35)}
 .pulse{transform-box:fill-box;transform-origin:center;animation:p 2.2s ease-out forwards}
 @keyframes p{0%{transform:scale(.3);opacity:1}100%{transform:scale(3.2);opacity:0}}
+.fade{animation:f 3s ease-out forwards}
+@keyframes f{0%{opacity:1}100%{opacity:0}}
 </style>
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow"><a href="https://oriens.today/es/" style="color:inherit">Sale el sol · Oriens</a></p>
     <h1 class="big" id="total">1.422.144.000</h1>
-    <p class="sub">católicos en el mundo, en este momento. La Iglesia suma uno cada <b id="every">1,9</b> segundos: el contador avanza a ese ritmo y el mapa enciende el continente donde, según las cifras, nace cada uno.</p>
+    <p class="sub">católicos en el mundo, en este momento. La cuenta oficial suma uno cada <b id="every">1,9</b> segundos. En el mapa, la luz dorada es un católico más y la luz blanca, uno que parte a la casa del Padre.</p>
     <div class="stats">
-      <p><b id="sinceOpen">0</b><span>desde que abriste esta página</span></p>
-      <p><b id="today">0</b><span>hoy, desde la medianoche</span></p>
+      <p><b id="baptToday">0</b><span>bautizos hoy</span></p>
+      <p><b id="deathToday">0</b><span>católicos fallecidos hoy (estimado)</span></p>
+      <p><b id="today">0</b><span>más en la cuenta oficial hoy</span></p>
       <p><b>1 de cada 5,6</b><span>personas en el mundo es católica</span></p>
     </div>
   </div>
@@ -76,10 +79,13 @@ a{color:var(--gold)}
       <h2>África y América llevan el crecimiento</h2>
       <p class="lead">De cada 100 católicos nuevos al año, 45 son africanos y 42 americanos. Europa y Asia suman muy poco, y África ya tiene más católicos que Europa.</p>
       <div id="rows"></div>
+      <h2 style="margin-top:34px">Los que parten</h2>
+      <p class="lead">Católicos que fallecen cada día, estimados con la tasa de mortalidad de cada continente. Europa pesa más que su tamaño porque su población es mayor de edad.</p>
+      <div id="drows"></div>
     </div>
     <div>
       <h2>Los últimos</h2>
-      <p class="lead">Cada línea es un católico más, a la hora de Bucaramanga.</p>
+      <p class="lead">Cada línea dorada es un católico más; cada línea con cruz, uno que parte. A la hora de Bucaramanga.</p>
       <ul class="feed" id="feed"></ul>
     </div>
   </div>
@@ -89,6 +95,7 @@ a{color:var(--gold)}
 .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
 .notes h3{font:600 22px/1.2 "Crimson Text",serif;margin:0 0 6px}
 .notes p{margin:0 0 10px}
+html.framed footer{padding-bottom:12px}
 footer{padding:28px 0 40px;color:var(--soft);font-size:14px}
 </style>
 <section class="band">
@@ -136,6 +143,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .limits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:14px 0;padding:0;list-style:none}
 .limits li{background:var(--bg);border-radius:10px;padding:14px}
 .limits b{display:block;margin-bottom:4px}
+.dt{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}.dt th,.dt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:end}.dt th:first-child,.dt td:first-child{text-align:start}.dt th{font-size:14px;color:var(--soft);font-weight:600}
 .vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin:16px 0;padding:0;list-style:none}
 .vids a{display:block;height:100%;padding:14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
 .vids b{display:block;font-weight:600}
@@ -147,7 +155,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
     <h2>Cómo funciona por dentro</h2>
     <p class="lead">El contador hace tres cosas: toma una foto oficial, la convierte en un ritmo y, con ese ritmo, mueve el reloj y elige un lugar en el mapa. Aquí está cada paso, con sus números, para que cualquiera pueda revisarlo.</p>
     <nav class="toc" aria-label="Pasos">
-      <a href="#paso-1">1. La foto del año</a><a href="#paso-2">2. Del año al segundo</a><a href="#paso-3">3. El reloj</a><a href="#paso-4">4. ¿Dónde?</a><a href="#paso-5">5. El mapa</a><a href="#paso-6">6. Lo que no sabe</a><a href="#paso-7">7. Cada octubre</a><a href="#videos">Videos</a>
+      <a href="#paso-1">1. La foto del año</a><a href="#paso-2">2. Del año al segundo</a><a href="#paso-3">3. El reloj</a><a href="#paso-4">4. ¿Dónde?</a><a href="#paso-5">5. Los que parten</a><a href="#paso-6">6. Tres cifras</a><a href="#paso-7">7. El mapa</a><a href="#paso-8">8. Lo que no sabe</a><a href="#paso-9">9. Cada octubre</a><a href="#videos">Videos</a>
     </nav>
 
     <div class="step" id="paso-1"><span>1</span><div>
@@ -200,15 +208,34 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
     </div></div>
 
     <div class="step" id="paso-5"><span>5</span><div>
+      <h3>Los que parten: el segundo reloj</h3>
+      <p>El Anuario no publica cuántos católicos mueren cada año. Para estimarlo usamos un dato de la ONU: la tasa de mortalidad, que dice cuántas personas de cada 1.000 mueren en un año en cada región. Multiplicamos esa tasa por los católicos de cada continente:</p>
+      <div class="scroll"><table class="dt"><thead><tr><th>Continente</th><th>Católicos</th><th>Mueren de cada 1.000 al año</th><th>Fallecidos al año</th><th>Al día</th></tr></thead><tbody id="dtable"></tbody></table></div>
+      <p>En total, unos <b id="dyear">11</b> millones de católicos al año: uno cada <b id="devery">2,8</b> segundos. Europa tiene casi los mismos católicos que África, pero pierde más porque su gente es mayor: allí mueren 11 de cada 1.000 cada año, y en África menos de 8. En América la tasa es la de América Latina, donde vive la gran mayoría de los católicos del continente, un poco ajustada por la de Estados Unidos y Canadá.</p>
+      <p>Cada vez que este reloj suma uno, el mapa enciende una luz blanca que se apaga despacio, en el continente que sale de otra ruleta, repartida según esta tabla. Es un buen momento para decir: <i>Dale, Señor, el descanso eterno.</i></p>
+    </div></div>
+
+    <div class="step" id="paso-6"><span>6</span><div>
+      <h3>Tres cifras que no cuadran, y por qué lo decimos</h3>
+      <div class="calc">
+        <span><b>13.150.780</b><small>bautizos en 2023</small></span><span class="op">−</span>
+        <span><b id="dyear2">11.300.000</b><small>fallecidos al año (estimado)</small></span><span class="op">≠</span>
+        <span><b>16.690.000</b><small>crecimiento de la cuenta oficial</small></span>
+      </div>
+      <p>Si solo se sumaran bautizos y se restaran muertes, la Iglesia crecería unos dos millones al año. La cuenta oficial crece casi diecisiete. La diferencia sale de cómo se cuenta: cada diócesis informa su total de católicos, y ese total puede apoyarse en censos y en lo que conocen las parroquias, no solo en el libro de bautismos. El Anuario no detalla el método de cada diócesis. También cambia cada año el número de diócesis que responden: de más de 3.000, unas 140 no enviaron datos para el anuario de 2023.</p>
+      <p>Por eso el contador muestra los tres relojes por separado y no inventa un número para que cuadren. El grande de arriba sigue la cuenta oficial; los bautizos y los fallecidos dicen cuántas vidas empiezan y terminan en la fe.</p>
+    </div></div>
+
+    <div class="step" id="paso-7"><span>7</span><div>
       <h3>El mapa: puntos sobre los continentes</h3>
       <p>El mapa está dibujado con unos 2.000 puntos. Cada punto pertenece a un continente. Cuando la ruleta elige, por ejemplo, América, el contador toma al azar uno de los puntos de América y lo hace brillar.</p>
       <p>El continente sale de los datos. El punto exacto dentro del continente no: es ilustrativo. Un destello en Canadá no quiere decir que ese católico sea canadiense; quiere decir que es americano.</p>
     </div></div>
 
-    <div class="step" id="paso-6"><span>6</span><div>
+    <div class="step" id="paso-8"><span>8</span><div>
       <h3>Lo que el contador no sabe</h3>
       <ul class="limits">
-        <li><b>No cuenta bautismos uno por uno</b>Cuenta el crecimiento neto: los bautizados nuevos, niños y adultos, menos los católicos que fallecen. Los bautismos son más que el crecimiento.</li>
+        <li><b>No lee los libros en vivo</b>Ninguna parroquia avisa al instante. Los tres relojes reparten en el tiempo las cifras de un año completo.</li><li><b>Los bautizos no tienen mapa</b>Las cifras públicas dan los bautizos del mundo entero, no por continente. Por eso cuentan en la cifra de arriba, pero no se encienden en el mapa.</li><li><b>Las muertes son una estimación</b>Usa la mortalidad de toda la población de cada continente. Si los católicos fueran más jóvenes o más viejos que sus vecinos, la cifra cambiaría.</li>
         <li><b>Supone un ritmo parejo</b>En la realidad hay más bautismos en Pascua y en diciembre, y más los domingos. El contador reparte el año por igual, como el reloj del Censo.</li>
         <li><b>Mira hacia atrás</b>Usa el ritmo de 2023 a 2024 para los años siguientes. Si el crecimiento se acelera o se frena, el número se corrige cuando sale el nuevo Anuario.</li>
         <li><b>No sabe el país</b>Las cifras por país están en el Anuario impreso y en el Anuario digital, que es de suscripción. Con ellas se podría afinar la ruleta por país.</li>
@@ -217,7 +244,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
       </ul>
     </div></div>
 
-    <div class="step" id="paso-7"><span>7</span><div>
+    <div class="step" id="paso-9"><span>9</span><div>
       <h3>Cada octubre, la corrección</h3>
       <p>Cuando la agencia Fides publique las cifras nuevas, se cambian dos datos: el total en la fecha oficial y el crecimiento de cada continente. El reloj vuelve a partir de la cifra verdadera, y la diferencia entre lo que había proyectado y lo que salió nos dice qué tan bien acertó. Esa diferencia se publicará aquí cada año.</p>
     </div></div>
@@ -231,7 +258,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   </div>
 </section>
 
-<footer><div class="wrap">Fuentes: <a href="https://www.vaticannews.va/en/church/news/2026-10/fides-agency-2026-annual-church-statistics.html">Vatican News · Estadísticas Fides 2026</a> · <a href="https://www.vaticannews.va/en/vatican-city/news/2026-03/new-data-from-annuario-pontificio-2026-shows-catholics-growing.print.html">Anuario Pontificio 2026 y Annuarium Statisticum Ecclesiae 2024</a> · <a href="https://www.census.gov/about/history/bureau-history/census-innovations/data-collection/population-clock.html">Oficina del Censo de EE. UU. · cómo funciona su reloj de población</a> · oriens.today</div></footer>
+<footer><div class="wrap">Fuentes: <a href="https://www.vaticannews.va/en/church/news/2026-10/fides-agency-2026-annual-church-statistics.html">Vatican News · Estadísticas Fides 2026</a> · <a href="https://www.vaticannews.va/en/vatican-city/news/2026-03/new-data-from-annuario-pontificio-2026-shows-catholics-growing.print.html">Anuario Pontificio 2026 y Annuarium Statisticum Ecclesiae 2024</a> · <a href="https://www.census.gov/about/history/bureau-history/census-innovations/data-collection/population-clock.html">Oficina del Censo de EE. UU. · cómo funciona su reloj de población</a> · <a href="https://ourworldindata.org/grapher/crude-death-rate">ONU, World Population Prospects 2024 · tasa de mortalidad (Our World in Data)</a> · <a href="https://www.americamagazine.org/faith/2025/03/27/vatican-statistics-baptisms-communions-confirmations-250250">Bautizos de 2023 (America Magazine)</a> · oriens.today</div></footer>
 
 <script>
 {
@@ -244,9 +271,16 @@ const C=[
  {k:'oc',n:'Oceanía',g:239000,t:11055000,c:'#6fcfb3',b:[[114,153,-38,-14],[166,178,-46,-36],[141,150,-9,-4]]}
 ];
 const G=C.reduce((s,x)=>s+x.g,0), RATE=G/YEAR, MS=1/RATE;
+// Mortalidad bruta por 1.000 (ONU, World Population Prospects 2024, año 2023). América: ponderada entre América Latina (6,6) y Norteamérica (8,6).
+const CDR={af:7.659,am:6.85,eu:11.123,as:7.13,oc:6.866};
+C.forEach(c=>c.d=c.t*CDR[c.k]/1000);
+const DG=C.reduce((s,x)=>s+x.d,0), DRATE=DG/YEAR;
+const BAPT=13150780, BRATE=BAPT/YEAR; // bautizos de 2023, Anuario Estadístico de la Iglesia
 const fmt=n=>Math.floor(n).toLocaleString('es-CO');
 const $=id=>document.getElementById(id);
 $('every').textContent=(MS/1000).toLocaleString('es-CO',{maximumFractionDigits:1});
+const mil=n=>(n/1e6).toLocaleString('es-CO',{maximumFractionDigits:1});
+$('drows').innerHTML=C.map(c=>`<div class="row" style="--c:#f4efe6"><span class="n"><span class="dot" style="background:${c.c}"></span>${c.n}</span><span class="bar"><i style="width:${(c.d/Math.max(...C.map(x=>x.d))*100).toFixed(1)}%;background:${c.c};opacity:.55"></i></span><span class="num">${fmt(c.d/365.25)}<small>al día</small></span></div>`).join('');
 const totalAt=t=>TOTAL0+(t-BASE)*RATE;
 
 // map of dots
@@ -278,11 +312,25 @@ function event(){
  const t=document.createElement('span'); t.className='t'; t.textContent=hour.format(new Date());
  li.append(a,t); feed.prepend(li); while(feed.children.length>9)feed.lastChild.remove();
 }
+let shownD=Math.floor((Date.now()-BASE)*DRATE);
+function pickD(){let r=Math.random()*DG;for(const c of C){if((r-=c.d)<0)return c}return C[0]}
+function death(){
+ const c=pickD(), p=pts[c.k][Math.random()*pts[c.k].length|0];
+ const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+ g.innerHTML=`<circle class="fade" cx="${p[0]}" cy="${p[1]}" r="6" fill="#fff"/>`;
+ fx.appendChild(g); setTimeout(()=>g.remove(),3100);
+ const li=document.createElement('li');
+ const a=document.createElement('span'); a.textContent='† '+c.n;
+ const t=document.createElement('span'); t.className='t'; t.textContent=hour.format(new Date());
+ li.append(a,t); feed.prepend(li); while(feed.children.length>9)feed.lastChild.remove();
+}
 function tick(){
  const now=Date.now(), n=Math.floor(totalAt(now));
  if(n>shown){for(let i=0;i<Math.min(n-shown,3);i++)event(); shown=n;}
  $('total').textContent=fmt(n);
- $('sinceOpen').textContent=fmt((now-open)*RATE);
+ const nd=Math.floor((now-BASE)*DRATE); if(nd>shownD){for(let i=0;i<Math.min(nd-shownD,3);i++)death(); shownD=nd;}
+ $('baptToday').textContent=fmt((now-mid)*BRATE);
+ $('deathToday').textContent=fmt((now-mid)*DRATE);
  $('today').textContent=fmt((now-mid)*RATE);
 }
 // technical section
@@ -302,6 +350,8 @@ function spin(n){let last;for(let i=0;i<n;i++){const j=Math.random()*100|0;last=
 $('spin1').onclick=()=>spin(1);$('spin1000').onclick=()=>spin(1000);
 $('spin0').onclick=()=>{spins=0;for(const k in cnt)delete cnt[k];[...$('strip').children].forEach(x=>x.classList.remove('on'));drawTally()};
 drawTally();
+$('dtable').innerHTML=C.map(c=>`<tr><td>${c.n}</td><td>${mil(c.t)} M</td><td>${CDR[c.k].toLocaleString('es-CO',{maximumFractionDigits:1})}</td><td>${fmt(c.d)}</td><td>${fmt(c.d/365.25)}</td></tr>`).join('')+`<tr><td><b>Total</b></td><td>${mil(C.reduce((s,c)=>s+c.t,0))} M</td><td></td><td><b>${fmt(DG)}</b></td><td><b>${fmt(DG/365.25)}</b></td></tr>`;
+$('dyear').textContent=mil(DG); $('dyear2').textContent=fmt(DG); $('devery').textContent=(1/DRATE/1000).toLocaleString('es-CO',{maximumFractionDigits:1});
 setInterval(()=>{const s=(Date.now()-BASE)/1000;$('secs').textContent=fmt(s);$('result').textContent=fmt(totalAt(Date.now()))},200);
 const V=[
  ['s0YbcNaDeZo','¿Cuántos católicos hay en el mundo?','Noticias Caracol · 2 min','Una analista explica dónde están los católicos.'],
@@ -318,6 +368,14 @@ const V=[
 $('vids').innerHTML=V.map(([id,t,b,d])=>`<li><a href="https://www.youtube.com/watch?v=${id}"><b>${t}</b><small>${b}</small><br>${d}</a></li>`).join('');
 
 tick(); setInterval(tick,200);
+if(window.parent!==window){
+ document.documentElement.classList.add('framed');
+ const post=()=>parent.postMessage({oriens:'h',h:document.documentElement.scrollHeight},'*');
+ new ResizeObserver(post).observe(document.body); post();
+ document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';
+  if(h.startsWith('#')){e.preventDefault();const el=document.querySelector(h);if(el)parent.postMessage({oriens:'y',y:el.getBoundingClientRect().top+scrollY},'*')}
+  else a.target='_top'});
+}
 }
 </script>
 </body>
