@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-12",
+ "slug": "virgen-de-guadalupe",
+ "kind": "feast",
+ "image": "img/2026-12-12-virgen-de-guadalupe.jpg",
+ "available": true,
+ "es": {
+  "name": "Nuestra Señora de Guadalupe",
+  "title": "Madre de América",
+  "liturgy": "Fiesta",
+  "virtue": "Confianza de hijo",
+  "gesture": "Dile a alguien que está pasando un momento difícil lo que la Virgen le dijo a Juan Diego: «¿No estoy yo aquí, que soy tu madre?». Y reza por esa persona un avemaría.",
+  "prayer": "Virgen de Guadalupe, Madre morena del Tepeyac, tú le preguntaste a Juan Diego: «¿No estoy yo aquí, que soy tu madre?». Hoy te lo preguntas también a nosotros. Sí, Madre, aquí estás: en nuestras casas, en nuestros enfermos, en los que caminan solos de madrugada. Pon tus rosas donde hoy solo hay piedras. Cúbrenos con tu manto a todos los pueblos de América, y enséñanos a no tener miedo, porque nadie está huérfano si tú lo miras. Amén.",
+  "life": [
+   "En diciembre de 1531, diez años después de la caída de Tenochtitlan, la Virgen María se le apareció a Juan Diego, un indígena recién bautizado, en el cerro del Tepeyac, al norte de la actual Ciudad de México. Le habló en náhuatl, su lengua, y le pidió que el obispo le construyera allí una casa.",
+   "El obispo, fray Juan de Zumárraga, pidió una señal. El 12 de diciembre la Virgen mandó a Juan Diego a cortar flores en lo alto del cerro, donde en invierno solo hay piedras y espinos. Él las llevó en su tilma, y al desplegarla ante el obispo apareció en la tela la imagen que hoy se venera. Ese mismo día su tío, Juan Bernardino, que estaba moribundo, quedó sano.",
+   "La imagen es la de una joven morena, con las manos juntas, vestida de rosa y cubierta con un manto azul de estrellas, de pie sobre la luna y sostenida por un ángel. Para los indígenas era un códice que se podía leer: la que es más grande que el sol y la luna está rezando, porque hay alguien más grande que ella. Y la cinta oscura en su cintura era señal de una mujer que espera un hijo."
+  ],
+  "facts": [
+   "La tilma es de fibra de maguey, un tejido que suele deshacerse en unos veinte años. Lleva casi cinco siglos expuesta.",
+   "En 1921 estalló una bomba escondida en un arreglo de flores junto al altar. El crucifijo de bronce se dobló; la imagen quedó intacta. Ese crucifijo se conserva en la basílica.",
+   "Cada 12 de diciembre llegan al Tepeyac millones de peregrinos. Es el santuario mariano más visitado del mundo, y san Juan Pablo II extendió su fiesta a toda América en 1999."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "atribuido a Antonio Valeriano",
+   "quote": "¿No estoy yo aquí, que soy tu madre?",
+   "cite": "Palabras de la Virgen a Juan Diego, siglo XVI",
+   "note": "Juan Diego había dado un rodeo por el cerro para no encontrarse con ella: su tío se moría y él iba de prisa a buscar un sacerdote. Ella le salió al paso igual, y no le reprochó nada. Le dijo esto. La historia completa del relato está en la página de San Juan Diego, el 9 de diciembre."
+  },
+  "sources": [
+   {
+    "label": "Basílica de Guadalupe",
+    "url": "https://virgendeguadalupe.org.mx/"
+   },
+   {
+    "label": "San Juan Pablo II, Ecclesia in America, 11",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/recursos/la-virgen-de-guadalupe-1340"
+   }
+  ],
+  "nameNote": "Guadalupe es nombre de un río y de un santuario de Extremadura, en España. En el relato, la misma Virgen da ese nombre al tío de Juan Diego."
+ },
+ "en": {
+  "name": "Our Lady of Guadalupe",
+  "title": "Mother of the Americas",
+  "liturgy": "Feast",
+  "virtue": "A child's trust",
+  "gesture": "Tell someone who is going through a hard time what Our Lady told Juan Diego: “Am I not here, I who am your mother?” Then pray a Hail Mary for them.",
+  "prayer": "Our Lady of Guadalupe, dark-skinned Mother of Tepeyac, you asked Juan Diego: “Am I not here, I who am your mother?” Today you ask us too. Yes, Mother, you are here: in our homes, in our sick, in those who walk alone before dawn. Put your roses where today there are only stones. Cover all the peoples of the Americas with your mantle, and teach us not to be afraid, for no one is an orphan if you look at them. Amen.",
+  "life": [
+   "In December 1531, ten years after the fall of Tenochtitlan, the Virgin Mary appeared to Juan Diego, a newly baptized native man, on the hill of Tepeyac, north of today's Mexico City. She spoke to him in Nahuatl, his own language, and asked that the bishop build her a house there.",
+   "The bishop, Fray Juan de Zumárraga, asked for a sign. On December 12 Our Lady sent Juan Diego to gather flowers on the hilltop, where in winter there are only stones and thorns. He carried them in his tilma, and when he opened it before the bishop, the image venerated today appeared on the cloth. That same day his dying uncle, Juan Bernardino, was healed.",
+   "The image shows a young dark-skinned woman with folded hands, dressed in rose and wrapped in a star-covered blue mantle, standing on the moon and held up by an angel. For the native people it was a codex they could read: the one greater than the sun and moon is praying, because there is someone greater than her. And the dark ribbon at her waist marked a woman expecting a child."
+  ],
+  "facts": [
+   "The tilma is made of maguey fiber, a fabric that usually falls apart in about twenty years. It has been on display for almost five centuries.",
+   "In 1921 a bomb hidden in a flower arrangement exploded by the altar. A bronze crucifix was bent; the image was untouched. The crucifix is kept in the basilica.",
+   "Every December 12 millions of pilgrims come to Tepeyac. It is the most visited Marian shrine in the world, and Saint John Paul II extended her feast to all the Americas in 1999."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "attributed to Antonio Valeriano",
+   "quote": "Am I not here, I who am your mother?",
+   "cite": "Our Lady's words to Juan Diego, 16th century",
+   "note": "Juan Diego had taken a detour around the hill to avoid meeting her: his uncle was dying and he was hurrying to fetch a priest. She came to meet him anyway, without a word of reproach, and said this. The full story of the account is on Saint Juan Diego's page, December 9."
+  },
+  "nameNote": "Guadalupe is the name of a river and a shrine in Extremadura, Spain. In the account, Our Lady herself gives that name to Juan Diego's uncle.",
+  "sources": [
+   {
+    "label": "Basílica de Guadalupe",
+    "url": "https://virgendeguadalupe.org.mx/"
+   },
+   {
+    "label": "San Juan Pablo II, Ecclesia in America, 11",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/recursos/la-virgen-de-guadalupe-1340"
+   }
+  ]
+ },
+ "it": {
+  "name": "Nostra Signora di Guadalupe",
+  "title": "Madre delle Americhe",
+  "liturgy": "Festa",
+  "virtue": "Fiducia di figlio",
+  "gesture": "Di' a qualcuno che sta passando un momento difficile ciò che la Vergine disse a Juan Diego: «Non sono forse qui io, che sono tua madre?». E prega per lui un'Ave Maria.",
+  "prayer": "Vergine di Guadalupe, Madre bruna del Tepeyac, tu chiedesti a Juan Diego: «Non sono forse qui io, che sono tua madre?». Oggi lo chiedi anche a noi. Sì, Madre, tu sei qui: nelle nostre case, nei nostri malati, in chi cammina solo prima dell'alba. Metti le tue rose dove oggi ci sono solo pietre. Copri con il tuo manto tutti i popoli d'America e insegnaci a non avere paura, perché nessuno è orfano se tu lo guardi. Amen.",
+  "life": [
+   "Nel dicembre 1531, dieci anni dopo la caduta di Tenochtitlan, la Vergine Maria apparve a Juan Diego, un indigeno appena battezzato, sul colle del Tepeyac, a nord dell'odierna Città del Messico. Gli parlò in nahuatl, la sua lingua, e chiese che il vescovo le costruisse lì una casa.",
+   "Il vescovo, fra Juan de Zumárraga, chiese un segno. Il 12 dicembre la Vergine mandò Juan Diego a cogliere fiori in cima al colle, dove d'inverno ci sono solo pietre e spine. Lui li portò nella sua tilma, e quando la aprì davanti al vescovo vi apparve l'immagine venerata oggi. Lo stesso giorno lo zio, Juan Bernardino, che era moribondo, guarì.",
+   "L'immagine è quella di una giovane bruna, a mani giunte, vestita di rosa e avvolta in un manto azzurro stellato, in piedi sulla luna e sorretta da un angelo. Per gli indigeni era un codice da leggere: colei che è più grande del sole e della luna sta pregando, perché c'è qualcuno più grande di lei. E il nastro scuro alla vita indicava una donna in attesa di un figlio."
+  ],
+  "facts": [
+   "La tilma è di fibra di agave, un tessuto che di solito si disfa in una ventina d'anni. È esposta da quasi cinque secoli.",
+   "Nel 1921 esplose una bomba nascosta in un mazzo di fiori vicino all'altare. Il crocifisso di bronzo si piegò; l'immagine rimase intatta. Il crocifisso è conservato nella basilica.",
+   "Ogni 12 dicembre milioni di pellegrini arrivano al Tepeyac. È il santuario mariano più visitato del mondo, e san Giovanni Paolo II estese la sua festa a tutta l'America nel 1999."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "attribuito ad Antonio Valeriano",
+   "quote": "Non sono forse qui io, che sono tua madre?",
+   "cite": "Parole della Vergine a Juan Diego, XVI secolo",
+   "note": "Juan Diego aveva fatto il giro del colle per non incontrarla: lo zio stava morendo e lui correva a cercare un sacerdote. Lei gli venne incontro lo stesso, senza rimproveri, e gli disse questo. La storia completa del racconto è nella pagina di san Juan Diego, il 9 dicembre."
+  },
+  "nameNote": "Guadalupe è il nome di un fiume e di un santuario dell'Estremadura, in Spagna. Nel racconto è la Vergine stessa a dare quel nome allo zio di Juan Diego.",
+  "sources": [
+   {
+    "label": "Basílica de Guadalupe",
+    "url": "https://virgendeguadalupe.org.mx/"
+   },
+   {
+    "label": "San Juan Pablo II, Ecclesia in America, 11",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/recursos/la-virgen-de-guadalupe-1340"
+   }
+  ]
+ },
+ "pt": {
+  "name": "Nossa Senhora de Guadalupe",
+  "title": "Mãe da América",
+  "liturgy": "Festa",
+  "virtue": "Confiança de filho",
+  "gesture": "Diga a alguém que está passando por um momento difícil o que a Virgem disse a Juan Diego: «Não estou eu aqui, que sou tua mãe?». E reze por essa pessoa uma ave-maria.",
+  "prayer": "Virgem de Guadalupe, Mãe morena do Tepeyac, tu perguntaste a Juan Diego: «Não estou eu aqui, que sou tua mãe?». Hoje perguntas também a nós. Sim, Mãe, aqui estás: em nossas casas, em nossos doentes, nos que caminham sozinhos de madrugada. Põe tuas rosas onde hoje só há pedras. Cobre com teu manto todos os povos da América e ensina-nos a não ter medo, porque ninguém é órfão se tu o olhas. Amém.",
+  "life": [
+   "Em dezembro de 1531, dez anos depois da queda de Tenochtitlan, a Virgem Maria apareceu a Juan Diego, um indígena recém-batizado, no monte Tepeyac, ao norte da atual Cidade do México. Falou com ele em náuatle, sua língua, e pediu que o bispo lhe construísse ali uma casa.",
+   "O bispo, frei Juan de Zumárraga, pediu um sinal. Em 12 de dezembro a Virgem mandou Juan Diego colher flores no alto do monte, onde no inverno só há pedras e espinhos. Ele as levou em sua tilma e, ao abri-la diante do bispo, apareceu no tecido a imagem que hoje se venera. No mesmo dia seu tio, Juan Bernardino, que estava à morte, ficou curado.",
+   "A imagem é a de uma jovem morena, de mãos postas, vestida de rosa e coberta por um manto azul estrelado, de pé sobre a lua e sustentada por um anjo. Para os indígenas era um códice para ler: a que é maior que o sol e a lua está rezando, porque há alguém maior que ela. E a fita escura na cintura indicava uma mulher à espera de um filho."
+  ],
+  "facts": [
+   "A tilma é de fibra de agave, um tecido que costuma se desfazer em uns vinte anos. Está exposta há quase cinco séculos.",
+   "Em 1921 explodiu uma bomba escondida num arranjo de flores junto ao altar. O crucifixo de bronze entortou; a imagem ficou intacta. O crucifixo é conservado na basílica.",
+   "Todo 12 de dezembro milhões de peregrinos chegam ao Tepeyac. É o santuário mariano mais visitado do mundo, e são João Paulo II estendeu sua festa a toda a América em 1999."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "atribuído a Antonio Valeriano",
+   "quote": "Não estou eu aqui, que sou tua mãe?",
+   "cite": "Palavras da Virgem a Juan Diego, século XVI",
+   "note": "Juan Diego tinha dado a volta ao monte para não encontrá-la: o tio estava morrendo e ele corria em busca de um sacerdote. Ela lhe saiu ao encontro mesmo assim, sem censura, e disse isto. A história completa do relato está na página de são Juan Diego, em 9 de dezembro."
+  },
+  "nameNote": "Guadalupe é o nome de um rio e de um santuário da Estremadura, na Espanha. No relato, é a própria Virgem quem dá esse nome ao tio de Juan Diego.",
+  "sources": [
+   {
+    "label": "Basílica de Guadalupe",
+    "url": "https://virgendeguadalupe.org.mx/"
+   },
+   {
+    "label": "San Juan Pablo II, Ecclesia in America, 11",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/recursos/la-virgen-de-guadalupe-1340"
+   }
+  ]
+ },
+ "fr": {
+  "name": "Notre-Dame de Guadalupe",
+  "title": "Mère des Amériques",
+  "liturgy": "Fête",
+  "virtue": "Confiance d'enfant",
+  "gesture": "Dis à quelqu'un qui traverse un moment difficile ce que la Vierge a dit à Juan Diego : « Ne suis-je pas ici, moi qui suis ta mère ? ». Et prie pour lui un Je vous salue Marie.",
+  "prayer": "Vierge de Guadalupe, Mère au teint brun du Tepeyac, tu as demandé à Juan Diego : « Ne suis-je pas ici, moi qui suis ta mère ? ». Aujourd'hui tu nous le demandes aussi. Oui, Mère, tu es là : dans nos maisons, dans nos malades, en ceux qui marchent seuls avant l'aube. Mets tes roses là où il n'y a que des pierres. Couvre de ton manteau tous les peuples d'Amérique et apprends-nous à ne pas avoir peur, car personne n'est orphelin si tu le regardes. Amen.",
+  "life": [
+   "En décembre 1531, dix ans après la chute de Tenochtitlan, la Vierge Marie apparut à Juan Diego, un Indien tout juste baptisé, sur la colline du Tepeyac, au nord de l'actuelle Mexico. Elle lui parla en nahuatl, sa langue, et demanda que l'évêque lui bâtisse là une maison.",
+   "L'évêque, frère Juan de Zumárraga, demanda un signe. Le 12 décembre, la Vierge envoya Juan Diego cueillir des fleurs au sommet de la colline, où l'hiver il n'y a que pierres et épines. Il les porta dans sa tilma, et en l'ouvrant devant l'évêque apparut sur le tissu l'image vénérée aujourd'hui. Le même jour, son oncle mourant, Juan Bernardino, fut guéri.",
+   "L'image montre une jeune femme au teint brun, mains jointes, vêtue de rose et couverte d'un manteau bleu étoilé, debout sur la lune et portée par un ange. Pour les Indiens, c'était un codex à lire : celle qui est plus grande que le soleil et la lune prie, car il y a plus grand qu'elle. Et le ruban sombre à sa taille désignait une femme qui attend un enfant."
+  ],
+  "facts": [
+   "La tilma est en fibre d'agave, un tissu qui se défait d'ordinaire en une vingtaine d'années. Elle est exposée depuis presque cinq siècles.",
+   "En 1921, une bombe cachée dans un bouquet explosa près de l'autel. Le crucifix de bronze se tordit ; l'image resta intacte. Ce crucifix est conservé dans la basilique.",
+   "Chaque 12 décembre, des millions de pèlerins viennent au Tepeyac. C'est le sanctuaire marial le plus visité au monde, et saint Jean-Paul II étendit sa fête à toute l'Amérique en 1999."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "attribué à Antonio Valeriano",
+   "quote": "Ne suis-je pas ici, moi qui suis ta mère ?",
+   "cite": "Paroles de la Vierge à Juan Diego, XVIe siècle",
+   "note": "Juan Diego avait contourné la colline pour ne pas la rencontrer : son oncle mourait et il courait chercher un prêtre. Elle vint quand même à sa rencontre, sans reproche, et lui dit cela. Toute l'histoire du récit est sur la page de saint Juan Diego, le 9 décembre."
+  },
+  "nameNote": "Guadalupe est le nom d'une rivière et d'un sanctuaire d'Estrémadure, en Espagne. Dans le récit, c'est la Vierge elle-même qui donne ce nom à l'oncle de Juan Diego.",
+  "sources": [
+   {
+    "label": "Basílica de Guadalupe",
+    "url": "https://virgendeguadalupe.org.mx/"
+   },
+   {
+    "label": "San Juan Pablo II, Ecclesia in America, 11",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/recursos/la-virgen-de-guadalupe-1340"
+   }
+  ]
+ },
+ "de": {
+  "name": "Unsere Liebe Frau von Guadalupe",
+  "title": "Mutter Amerikas",
+  "liturgy": "Fest",
+  "virtue": "Kindliches Vertrauen",
+  "gesture": "Sag jemandem, der es gerade schwer hat, was die Jungfrau zu Juan Diego sagte: „Bin ich nicht hier, ich, die ich deine Mutter bin?“ Und bete für ihn ein Ave Maria.",
+  "prayer": "Jungfrau von Guadalupe, dunkelhäutige Mutter vom Tepeyac, du hast Juan Diego gefragt: „Bin ich nicht hier, ich, die ich deine Mutter bin?“ Heute fragst du auch uns. Ja, Mutter, du bist hier: in unseren Häusern, in unseren Kranken, bei denen, die vor Tagesanbruch allein unterwegs sind. Lege deine Rosen dorthin, wo heute nur Steine sind. Bedecke alle Völker Amerikas mit deinem Mantel und lehre uns, keine Angst zu haben, denn niemand ist verwaist, den du ansiehst. Amen.",
+  "life": [
+   "Im Dezember 1531, zehn Jahre nach dem Fall von Tenochtitlan, erschien die Jungfrau Maria Juan Diego, einem frisch getauften Indigenen, auf dem Hügel Tepeyac im Norden des heutigen Mexiko-Stadt. Sie sprach Nahuatl mit ihm, seine Sprache, und bat, dass der Bischof ihr dort ein Haus baue.",
+   "Der Bischof, Fray Juan de Zumárraga, verlangte ein Zeichen. Am 12. Dezember schickte die Jungfrau Juan Diego, auf dem Gipfel Blumen zu pflücken, wo im Winter nur Steine und Dornen sind. Er trug sie in seiner Tilma, und als er sie vor dem Bischof öffnete, erschien auf dem Stoff das Bild, das heute verehrt wird. Am selben Tag wurde sein sterbender Onkel Juan Bernardino gesund.",
+   "Das Bild zeigt eine junge, dunkelhäutige Frau mit gefalteten Händen, in Rosa gekleidet und in einen blauen Sternenmantel gehüllt, auf dem Mond stehend und von einem Engel getragen. Für die Indigenen war es ein Codex zum Lesen: Die, die größer ist als Sonne und Mond, betet, denn es gibt einen, der größer ist als sie. Und das dunkle Band an ihrer Taille zeigte eine Frau, die ein Kind erwartet."
+  ],
+  "facts": [
+   "Die Tilma ist aus Agavenfaser, einem Gewebe, das gewöhnlich nach etwa zwanzig Jahren zerfällt. Sie hängt seit fast fünf Jahrhunderten.",
+   "1921 explodierte eine in einem Blumengesteck versteckte Bombe neben dem Altar. Das Bronzekreuz verbog sich; das Bild blieb unversehrt. Das Kreuz wird in der Basilika aufbewahrt.",
+   "Jedes Jahr am 12. Dezember kommen Millionen Pilger zum Tepeyac. Es ist das meistbesuchte Marienheiligtum der Welt, und der heilige Johannes Paul II. dehnte ihr Fest 1999 auf ganz Amerika aus."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "Antonio Valeriano zugeschrieben",
+   "quote": "Bin ich nicht hier, ich, die ich deine Mutter bin?",
+   "cite": "Worte der Jungfrau an Juan Diego, 16. Jahrhundert",
+   "note": "Juan Diego war um den Hügel herumgegangen, um ihr nicht zu begegnen: Sein Onkel lag im Sterben, und er eilte, einen Priester zu holen. Sie kam ihm trotzdem entgegen, ohne Vorwurf, und sagte dies. Die ganze Geschichte des Berichts steht auf der Seite des heiligen Juan Diego, am 9. Dezember."
+  },
+  "nameNote": "Guadalupe ist der Name eines Flusses und eines Heiligtums in der Extremadura, in Spanien. Im Bericht gibt die Jungfrau selbst Juan Diegos Onkel diesen Namen.",
+  "sources": [
+   {
+    "label": "Basílica de Guadalupe",
+    "url": "https://virgendeguadalupe.org.mx/"
+   },
+   {
+    "label": "San Juan Pablo II, Ecclesia in America, 11",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/recursos/la-virgen-de-guadalupe-1340"
+   }
+  ]
+ },
+ "la": {
+  "name": "Beata Maria Virgo de Guadalupe",
+  "title": "Mater Americae",
+  "liturgy": "Festum",
+  "virtue": "Fiducia filii",
+  "gesture": "Dic alicui qui in angustiis versatur quod Virgo Ioanni Didaco dixit: «Nonne hic sum ego, quae mater tua sum?». Et pro eo Ave Maria ora.",
+  "prayer": "Virgo de Guadalupe, Mater fusca de Tepeyac, Ioannem Didacum interrogasti: «Nonne hic sum ego, quae mater tua sum?». Hodie idem nos quoque interrogas. Ita, Mater, hic es: in domibus nostris, in aegrotis nostris, in iis qui ante lucem soli ambulant. Rosas tuas pone ubi nunc sola sunt saxa. Omnes Americae populos pallio tuo tege, et doce nos non timere, quia nemo orphanus est quem tu aspicis. Amen.",
+  "life": [
+   "Mense Decembri anni 1531, decem annis post Tenochtitlan captam, Virgo Maria Ioanni Didaco, indigenae nuper baptizato, in colle Tepeyac apparuit. Lingua Nahuatl, ipsius lingua, cum eo locuta est, et petivit ut episcopus ibi domum sibi aedificaret.",
+   "Episcopus, frater Ioannes de Zumárraga, signum petivit. Die XII Decembris Virgo Ioannem Didacum misit ut flores in summo colle carperet, ubi hieme sola saxa et spinae sunt. Eos in tilma sua portavit, et cum eam coram episcopo explicuit, in panno apparuit imago quae hodie colitur. Eodem die patruus eius moribundus, Ioannes Bernardinus, sanatus est.",
+   "Imago iuvenem fuscam ostendit, manibus iunctis, roseo vestitam et pallio caeruleo stellato opertam, super lunam stantem et ab angelo sustentam. Indigenis codex erat legendus: quae sole et luna maior est orat, quia aliquis ea maior est. Et taenia obscura ad cingulum mulierem gravidam significabat."
+  ],
+  "facts": [
+   "Tilma ex fibra agavis contexta est, quae fere viginti annis dissolvi solet. Iam fere quinque saecula exponitur.",
+   "Anno 1921 bomba in floribus occulta prope altare displosa est. Crux aenea curvata est; imago illaesa mansit. Crux in basilica servatur.",
+   "Quotannis die XII Decembris peregrinorum milia milium ad Tepeyac veniunt. Sanctus Ioannes Paulus II anno 1999 festum eius toti Americae extendit."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "Antonio Valeriano tributum",
+   "quote": "Nonne hic sum ego, quae mater tua sum?",
+   "cite": "Verba Virginis ad Ioannem Didacum, saec. XVI",
+   "note": "Ioannes Didacus collem circumierat ne eam conveniret: patruus moriebatur et ipse sacerdotem quaerens festinabat. Illa tamen ei occurrit, sine ulla reprehensione, et haec dixit."
+  },
+  "nameNote": "Guadalupe nomen est fluminis et sanctuarii in Extremadura, in Hispania.",
+  "sources": [
+   {
+    "label": "Basílica de Guadalupe",
+    "url": "https://virgendeguadalupe.org.mx/"
+   },
+   {
+    "label": "San Juan Pablo II, Ecclesia in America, 11",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/recursos/la-virgen-de-guadalupe-1340"
+   }
+  ]
+ },
+ "names": {
+  "la": "Guadalupensis",
+  "es": "Guadalupe · Lupe · Lupita",
+  "it": "Guadalupe",
+  "pt": "Guadalupe",
+  "fr": "Guadalupe",
+  "en": "Guadalupe",
+  "de": "Guadalupe"
+ },
+ "feast": {
+  "es": "12 de diciembre",
+  "en": "December 12",
+  "it": "12 dicembre",
+  "pt": "12 de dezembro",
+  "fr": "12 décembre",
+  "de": "12. Dezember",
+  "la": "die XII Decembris"
+ },
+ "places": [
+  {
+   "lat": 39.452,
+   "lon": -5.327,
+   "year": "s. XIV",
+   "yearL": {
+    "es": "s. XIV",
+    "en": "14th c.",
+    "it": "XIV sec.",
+    "pt": "séc. XIV",
+    "fr": "XIVe s.",
+    "de": "14. Jh.",
+    "la": "saec. XIV"
+   },
+   "es": {
+    "place": "Guadalupe, Extremadura",
+    "note": "El santuario que dio el nombre, muy querido por los conquistadores."
+   },
+   "en": {
+    "place": "Guadalupe, Extremadura",
+    "note": "The shrine that gave the name, much loved by the conquistadors."
+   },
+   "it": {
+    "place": "Guadalupe, Estremadura",
+    "note": "Il santuario che diede il nome, molto caro ai conquistatori."
+   },
+   "pt": {
+    "place": "Guadalupe, Estremadura",
+    "note": "O santuário que deu o nome, muito querido pelos conquistadores."
+   },
+   "fr": {
+    "place": "Guadalupe, Estrémadure",
+    "note": "Le sanctuaire qui a donné le nom, très cher aux conquistadors."
+   },
+   "de": {
+    "place": "Guadalupe, Extremadura",
+    "note": "Das Heiligtum, das den Namen gab, den Konquistadoren sehr lieb."
+   },
+   "la": {
+    "place": "Guadalupe, Extremadura",
+    "note": "Sanctuarium unde nomen."
+   }
+  },
+  {
+   "lat": 19.484,
+   "lon": -99.117,
+   "year": "1531",
+   "es": {
+    "place": "Tepeyac",
+    "note": "Del 9 al 12 de diciembre, cuatro encuentros con Juan Diego. Allí está hoy la basílica."
+   },
+   "en": {
+    "place": "Tepeyac",
+    "note": "December 9 to 12, four meetings with Juan Diego. The basilica stands there today."
+   },
+   "it": {
+    "place": "Tepeyac",
+    "note": "Dal 9 al 12 dicembre, quattro incontri con Juan Diego. Oggi lì c'è la basilica."
+   },
+   "pt": {
+    "place": "Tepeyac",
+    "note": "De 9 a 12 de dezembro, quatro encontros com Juan Diego. Hoje ali está a basílica."
+   },
+   "fr": {
+    "place": "Tepeyac",
+    "note": "Du 9 au 12 décembre, quatre rencontres avec Juan Diego. La basilique s'y trouve aujourd'hui."
+   },
+   "de": {
+    "place": "Tepeyac",
+    "note": "Vom 9. bis 12. Dezember vier Begegnungen mit Juan Diego. Heute steht dort die Basilika."
+   },
+   "la": {
+    "place": "Tepeyac",
+    "note": "A die IX ad XII Decembris, quater cum Ioanne Didaco. Ibi nunc basilica."
+   }
+  }
+ ],
+ "nameStory": {
+  "es": [
+   "Guadalupe es el nombre de un río de Extremadura, en España, y del santuario de la Virgen que hay junto a él desde el siglo XIV. Muchos conquistadores eran de esa tierra y la conocían bien.",
+   "La palabra mezcla el árabe wadi, «río», con una segunda parte discutida: unos la leen como el latín lupus, «río de lobos»; otros, como un nombre árabe. Ninguna explicación está probada.",
+   "En el Nican Mopohua es la Virgen quien le dice al tío de Juan Diego que la llamen «la perfecta Virgen Santa María de Guadalupe». Algunos han buscado detrás una palabra náhuatl; la Iglesia conserva el nombre tal como lo recibió. En América se volvió nombre de mujer y de hombre, y se quiere como Lupe y Lupita."
+  ],
+  "en": [
+   "Guadalupe is the name of a river in Extremadura, Spain, and of the shrine of Our Lady beside it since the 14th century. Many conquistadors came from that region and knew it well.",
+   "The word joins the Arabic wadi, “river,” to a disputed second part: some read it as the Latin lupus, “river of wolves”; others as an Arabic name. No explanation is proven.",
+   "In the Nican Mopohua it is Our Lady who tells Juan Diego's uncle she is to be called “the perfect Virgin Holy Mary of Guadalupe.” Some have looked for a Nahuatl word behind it; the Church keeps the name as it was received. In the Americas it became a name for women and men, lovingly shortened to Lupe and Lupita."
+  ]
+ },
+ "nameSources": [
+  {
+   "label": "Real Monasterio de Guadalupe",
+   "url": "https://www.monasterioguadalupe.com/"
+  }
+ ]
+}
