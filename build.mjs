@@ -66,6 +66,8 @@ function drawing(s, L, link) {
     ? `<img src="${link(s.image)}" width="1200" height="1200" alt="${esc(c.name)}${noArt(s) ? '' : `, ${esc(T[L].drawingBy)} ${esc(cfg.artist)}`}">`
     : placeholderSvg(L, noArt(s));
 }
+// "imageNote": aviso visible bajo la imagen (p. ej. imagen de referencia mientras llega el dibujo de Consuelo).
+const imageNote = (s, L) => s.imageNote?.[L] ? `<p class="quiet img-note">${esc(s.imageNote[L])}</p>` : '';
 
 function layout({ L, pagePath, title, desc, body, alt, art = true }) {
   const link = linker(pagePath), t = T[L];
@@ -126,7 +128,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
     <p class="sunline" data-sunline data-at="${sunriseOf(s)}">${esc(t.sunOn(sunriseOf(s)))}</p>
     <p class="duskline" data-f="dusk">${esc(t.duskOn(sunsetOf(s)))}</p>
   </div>
-  <figure class="drawing" data-f="drawing">${drawing(s, L, link)}</figure>
+  <figure class="drawing" data-f="drawing">${drawing(s, L, link)}${imageNote(s, L)}</figure>
 </section>
 <section class="saint band">
   <${headingTag} class="saint-name" data-f="name">${esc(c.name)}</${headingTag}>
@@ -158,6 +160,7 @@ function hymnBlock(s, L) {
   if (!s.hymns?.length) return '';
   const t = T[L], br = x => esc(x).replace(/\n/g, '<br>');
   return `<section class="hymns band"><h2>${esc(s.hymnsIntro?.[L]?.title || t.hymnsTitle)}</h2><p class="lead">${esc(s.hymnsIntro?.[L]?.lead || t.hymnsLead)}</p>
+${s.playlist ? `<p><a class="playlist-link" href="https://www.youtube.com/playlist?list=${esc(s.playlist.id)}" rel="noopener">▶ ${esc(s.playlist.label[L])}</a></p>` : ''}
 ${s.hymns.map(h => `<article class="hymn">
   <h3 lang="${h.lang || 'la'}">${esc(h.title)}</h3><p class="hymn-sub">${esc(h.sub[L])}</p><p>${esc(h.note[L])}</p>
   ${h.latin ? `<div class="hymn-text${L === (h.lang || 'la') ? ' solo' : ''}">${h.latin.map((st, i) => `<p class="la" lang="${h.lang || 'la'}">${br(st)}</p>${L === (h.lang || 'la') ? '' : `<p class="tr">${br(h.tr[L][i])}</p>`}`).join('')}</div>` : ''}

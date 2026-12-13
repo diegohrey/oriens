@@ -1,0 +1,651 @@
+{
+ "date": "2026-12-13",
+ "slug": "santa-lucia",
+ "kind": "saint",
+ "image": "img/2026-12-13-santa-lucia.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
+  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
+  "it": "Immagine di riferimento in attesa del disegno di Consuelo de los Ríos.",
+  "pt": "Imagem de referência enquanto chega o desenho de Consuelo de los Ríos.",
+  "fr": "Image de référence en attendant le dessin de Consuelo de los Ríos.",
+  "de": "Referenzbild, bis die Zeichnung von Consuelo de los Ríos kommt.",
+  "la": "Imago ad exemplum, donec pictura Consuelo de los Ríos adveniat."
+ },
+ "es": {
+  "name": "Santa Lucía",
+  "title": "Virgen y mártir · III Domingo de Adviento",
+  "liturgy": "Domingo «Gaudete»",
+  "virtue": "Alegría que alumbra",
+  "gesture": "Visita o llama hoy a alguien que vive en la oscuridad: un enfermo, una persona ciega, alguien triste. Llévale un poco de luz: tu tiempo, una conversación, una vela encendida por él.",
+  "prayer": "Señor, hoy la Iglesia nos dice: «Alégrense, el Señor está cerca». Santa Lucía, tú que llevas la luz en el nombre, ruega por los que no ven: por los ciegos y por los que caminan sin esperanza. Danos ojos limpios para ver tu rostro en los demás y una alegría que no dependa de que todo salga bien. Amén.",
+  "life": [
+   "Lucía nació en Siracusa, en Sicilia, a finales del siglo III, en una familia cristiana y acomodada. Muy joven decidió consagrar su vida a Dios.",
+   "Según el relato antiguo de su martirio, su madre, Eutiquia, sufría una enfermedad larga. Las dos peregrinaron a Catania, a la tumba de santa Águeda, y la madre sanó. Lucía le pidió entonces repartir entre los pobres los bienes de su dote. El joven con quien la habían comprometido, al ver perdida la herencia, la denunció como cristiana.",
+   "Era la persecución de Diocleciano. Lucía murió mártir hacia el año 304. Su culto se extendió muy pronto: su nombre está en el Canon Romano de la misa, y la devoción popular la hizo patrona de los ojos y de los que no ven.",
+   "Este año su memoria coincide con el III Domingo de Adviento, el domingo «Gaudete», que tiene precedencia. Su nombre, que viene de «luz», acompaña bien un día en que la Iglesia enciende la tercera vela de la corona, la rosada, y repite con san Pablo: «Alégrense siempre en el Señor»."
+  ],
+  "facts": [
+   "Su nombre está en el Canon Romano, la Plegaria eucarística I, junto al de Águeda, Inés y Cecilia.",
+   "Antes del calendario gregoriano su fiesta caía cerca del solsticio de invierno, la noche más larga del año en el norte. De ahí el refrán «Por Santa Lucía, mengua la noche y crece el día».",
+   "En Suecia y en otros países nórdicos, cada 13 de diciembre una joven vestida de blanco, con una corona de velas, encabeza una procesión cantando en la oscuridad de la mañana. Sus reliquias se veneran en Venecia, en la iglesia de San Geremia."
+  ],
+  "book": {
+   "title": "Evangelii gaudium",
+   "author": "Francisco, 2013",
+   "quote": "La alegría del Evangelio llena el corazón y la vida entera…",
+   "cite": "Francisco, Evangelii gaudium, 1",
+   "note": "El domingo de la alegría pide un libro sobre la alegría. Francisco escribe que esa alegría nace del encuentro con Jesús y no depende de que todo salga bien. Abajo está el libro a fondo."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Santa Lucía",
+    "url": "https://www.vaticannews.va/es/santos/12/13/santa-lucia--virgen-y-martir.html"
+   },
+   {
+    "label": "Francisco, Evangelii gaudium (2013)",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   }
+  ],
+  "nameNote": "Lucía viene del latín lux, lucis, «luz»: el nombre de quien nace con la primera luz del día."
+ },
+ "en": {
+  "name": "Saint Lucy",
+  "title": "Virgin and martyr · Third Sunday of Advent",
+  "liturgy": "“Gaudete” Sunday",
+  "virtue": "Joy that gives light",
+  "gesture": "Visit or call someone who lives in darkness today: a sick person, someone blind, someone sad. Bring them a little light: your time, a conversation, a candle lit for them.",
+  "prayer": "Lord, today the Church tells us: “Rejoice, the Lord is near.” Saint Lucy, who carry light in your name, pray for those who cannot see: for the blind and for those who walk without hope. Give us clear eyes to see your face in others, and a joy that does not depend on everything going well. Amen.",
+  "life": [
+   "Lucy was born in Syracuse, Sicily, at the end of the third century, into a wealthy Christian family. While still very young she decided to consecrate her life to God.",
+   "According to the ancient account of her martyrdom, her mother, Eutychia, suffered a long illness. The two went on pilgrimage to Catania, to the tomb of Saint Agatha, and her mother was healed. Lucy then asked to give her dowry to the poor. The young man she had been promised to, seeing the inheritance lost, denounced her as a Christian.",
+   "It was the persecution of Diocletian. Lucy died a martyr around the year 304. Her cult spread quickly: her name is in the Roman Canon of the Mass, and popular devotion made her patron of the eyes and of those who cannot see.",
+   "This year her memorial falls on the Third Sunday of Advent, “Gaudete” Sunday, which takes precedence. Her name, which means “light,” suits a day when the Church lights the third, rose-colored candle of the wreath and repeats with Saint Paul: “Rejoice in the Lord always.”"
+  ],
+  "facts": [
+   "Her name is in the Roman Canon, Eucharistic Prayer I, together with Agatha, Agnes and Cecilia.",
+   "Before the Gregorian calendar her feast fell near the winter solstice, the longest night of the year in the north; hence the old saying that on Saint Lucy's day the night begins to shrink.",
+   "In Sweden and other Nordic countries, every December 13 a young woman dressed in white, wearing a crown of candles, leads a procession singing in the morning darkness. Her relics are venerated in Venice, in the church of San Geremia."
+  ],
+  "book": {
+   "title": "Evangelii gaudium",
+   "author": "Francis, 2013",
+   "quote": "The joy of the gospel fills the hearts and lives of all…",
+   "cite": "Francis, Evangelii gaudium, 1",
+   "note": "The Sunday of joy calls for a book about joy. Francis writes that this joy is born of meeting Jesus and does not depend on everything going well. The book in depth is below."
+  },
+  "nameNote": "Lucy comes from the Latin lux, lucis, “light”: a name for one born with the first light of day.",
+  "sources": [
+   {
+    "label": "Vatican News · Santa Lucía",
+    "url": "https://www.vaticannews.va/es/santos/12/13/santa-lucia--virgen-y-martir.html"
+   },
+   {
+    "label": "Francisco, Evangelii gaudium (2013)",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   }
+  ]
+ },
+ "it": {
+  "name": "Santa Lucia",
+  "title": "Vergine e martire · III Domenica di Avvento",
+  "liturgy": "Domenica «Gaudete»",
+  "virtue": "Gioia che illumina",
+  "gesture": "Visita o chiama oggi qualcuno che vive nel buio: un malato, una persona cieca, qualcuno triste. Portagli un po' di luce: il tuo tempo, una conversazione, una candela accesa per lui.",
+  "prayer": "Signore, oggi la Chiesa ci dice: «Rallegratevi, il Signore è vicino». Santa Lucia, che porti la luce nel nome, prega per chi non vede: per i ciechi e per chi cammina senza speranza. Donaci occhi puri per vedere il tuo volto negli altri e una gioia che non dipenda dal fatto che tutto vada bene. Amen.",
+  "life": [
+   "Lucia nacque a Siracusa, in Sicilia, alla fine del III secolo, in una famiglia cristiana e agiata. Giovanissima decise di consacrare la sua vita a Dio.",
+   "Secondo l'antico racconto del suo martirio, la madre Eutichia soffriva di una lunga malattia. Le due andarono in pellegrinaggio a Catania, alla tomba di sant'Agata, e la madre guarì. Lucia chiese allora di dare ai poveri i beni della sua dote. Il giovane a cui era stata promessa, vedendo persa l'eredità, la denunciò come cristiana.",
+   "Era la persecuzione di Diocleziano. Lucia morì martire verso l'anno 304. Il suo culto si diffuse presto: il suo nome è nel Canone Romano della messa, e la devozione popolare la fece patrona degli occhi e di chi non vede.",
+   "Quest'anno la sua memoria coincide con la III Domenica di Avvento, la domenica «Gaudete», che ha la precedenza. Il suo nome, che significa «luce», accompagna bene un giorno in cui la Chiesa accende la terza candela della corona, quella rosa, e ripete con san Paolo: «Rallegratevi sempre nel Signore»."
+  ],
+  "facts": [
+   "Il suo nome è nel Canone Romano, la Preghiera eucaristica I, insieme ad Agata, Agnese e Cecilia.",
+   "Prima del calendario gregoriano la sua festa cadeva vicino al solstizio d'inverno; da qui il detto «Santa Lucia, il giorno più corto che ci sia».",
+   "In Svezia e negli altri paesi nordici, ogni 13 dicembre una ragazza vestita di bianco, con una corona di candele, guida una processione cantando nel buio del mattino. Le sue reliquie si venerano a Venezia, nella chiesa di San Geremia."
+  ],
+  "book": {
+   "title": "Evangelii gaudium",
+   "author": "Francesco, 2013",
+   "quote": "La gioia del Vangelo riempie il cuore e la vita intera…",
+   "cite": "Francesco, Evangelii gaudium, 1",
+   "note": "La domenica della gioia chiede un libro sulla gioia. Francesco scrive che questa gioia nasce dall'incontro con Gesù e non dipende dal fatto che tutto vada bene."
+  },
+  "nameNote": "Lucia viene dal latino lux, lucis, «luce».",
+  "sources": [
+   {
+    "label": "Vatican News · Santa Lucía",
+    "url": "https://www.vaticannews.va/es/santos/12/13/santa-lucia--virgen-y-martir.html"
+   },
+   {
+    "label": "Francisco, Evangelii gaudium (2013)",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   }
+  ]
+ },
+ "pt": {
+  "name": "Santa Luzia",
+  "title": "Virgem e mártir · III Domingo do Advento",
+  "liturgy": "Domingo «Gaudete»",
+  "virtue": "Alegria que ilumina",
+  "gesture": "Visite ou ligue hoje para alguém que vive na escuridão: um doente, uma pessoa cega, alguém triste. Leve-lhe um pouco de luz: o seu tempo, uma conversa, uma vela acesa por ele.",
+  "prayer": "Senhor, hoje a Igreja nos diz: «Alegrai-vos, o Senhor está perto». Santa Luzia, que levas a luz no nome, roga pelos que não veem: pelos cegos e pelos que caminham sem esperança. Dá-nos olhos limpos para ver o teu rosto nos outros e uma alegria que não dependa de tudo dar certo. Amém.",
+  "life": [
+   "Luzia nasceu em Siracusa, na Sicília, no fim do século III, numa família cristã e abastada. Muito jovem decidiu consagrar a vida a Deus.",
+   "Segundo o antigo relato do seu martírio, a mãe, Eutíquia, sofria de uma longa doença. As duas peregrinaram a Catânia, ao túmulo de santa Águeda, e a mãe ficou curada. Luzia pediu então para dar aos pobres os bens do seu dote. O jovem a quem fora prometida, vendo perdida a herança, denunciou-a como cristã.",
+   "Era a perseguição de Diocleciano. Luzia morreu mártir por volta do ano 304. O seu culto espalhou-se cedo: o seu nome está no Cânon Romano da missa, e a devoção popular fê-la padroeira dos olhos e dos que não veem.",
+   "Este ano a sua memória coincide com o III Domingo do Advento, o domingo «Gaudete», que tem precedência. O seu nome, que significa «luz», acompanha bem um dia em que a Igreja acende a terceira vela da coroa, a cor-de-rosa, e repete com são Paulo: «Alegrai-vos sempre no Senhor»."
+  ],
+  "facts": [
+   "O seu nome está no Cânon Romano, a Oração eucarística I, com Águeda, Inês e Cecília.",
+   "Antes do calendário gregoriano a sua festa caía perto do solstício de inverno, a noite mais longa do ano no norte.",
+   "Na Suécia e noutros países nórdicos, cada 13 de dezembro uma jovem vestida de branco, com uma coroa de velas, conduz uma procissão cantando na escuridão da manhã. As suas relíquias veneram-se em Veneza, na igreja de San Geremia."
+  ],
+  "book": {
+   "title": "Evangelii gaudium",
+   "author": "Francisco, 2013",
+   "quote": "A alegria do Evangelho enche o coração e a vida inteira…",
+   "cite": "Francisco, Evangelii gaudium, 1",
+   "note": "O domingo da alegria pede um livro sobre a alegria. Francisco escreve que essa alegria nasce do encontro com Jesus e não depende de tudo dar certo."
+  },
+  "nameNote": "Luzia vem do latim lux, lucis, «luz».",
+  "sources": [
+   {
+    "label": "Vatican News · Santa Lucía",
+    "url": "https://www.vaticannews.va/es/santos/12/13/santa-lucia--virgen-y-martir.html"
+   },
+   {
+    "label": "Francisco, Evangelii gaudium (2013)",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   }
+  ]
+ },
+ "fr": {
+  "name": "Sainte Lucie",
+  "title": "Vierge et martyre · IIIe dimanche de l'Avent",
+  "liturgy": "Dimanche « Gaudete »",
+  "virtue": "Joie qui éclaire",
+  "gesture": "Rends visite ou téléphone aujourd'hui à quelqu'un qui vit dans l'obscurité : un malade, une personne aveugle, quelqu'un de triste. Apporte-lui un peu de lumière : ton temps, une conversation, une bougie allumée pour lui.",
+  "prayer": "Seigneur, aujourd'hui l'Église nous dit : « Réjouissez-vous, le Seigneur est proche. » Sainte Lucie, toi qui portes la lumière dans ton nom, prie pour ceux qui ne voient pas : pour les aveugles et pour ceux qui marchent sans espérance. Donne-nous des yeux purs pour voir ton visage dans les autres, et une joie qui ne dépende pas de ce que tout aille bien. Amen.",
+  "life": [
+   "Lucie naquit à Syracuse, en Sicile, à la fin du IIIe siècle, dans une famille chrétienne et aisée. Toute jeune, elle décida de consacrer sa vie à Dieu.",
+   "Selon l'ancien récit de son martyre, sa mère, Eutychie, souffrait d'une longue maladie. Toutes deux allèrent en pèlerinage à Catane, au tombeau de sainte Agathe, et la mère guérit. Lucie demanda alors de donner aux pauvres les biens de sa dot. Le jeune homme à qui on l'avait promise, voyant l'héritage perdu, la dénonça comme chrétienne.",
+   "C'était la persécution de Dioclétien. Lucie mourut martyre vers l'an 304. Son culte se répandit vite : son nom figure au Canon romain de la messe, et la dévotion populaire en fit la patronne des yeux et de ceux qui ne voient pas.",
+   "Cette année, sa mémoire tombe le IIIe dimanche de l'Avent, le dimanche « Gaudete », qui a la préséance. Son nom, qui signifie « lumière », accompagne bien un jour où l'Église allume la troisième bougie de la couronne, la rose, et répète avec saint Paul : « Soyez toujours dans la joie du Seigneur. »"
+  ],
+  "facts": [
+   "Son nom figure au Canon romain, la Prière eucharistique I, avec Agathe, Agnès et Cécile.",
+   "Avant le calendrier grégorien, sa fête tombait près du solstice d'hiver, la nuit la plus longue de l'année dans le nord.",
+   "En Suède et dans d'autres pays nordiques, chaque 13 décembre une jeune fille vêtue de blanc, couronnée de bougies, conduit une procession en chantant dans l'obscurité du matin. Ses reliques sont vénérées à Venise, en l'église San Geremia."
+  ],
+  "book": {
+   "title": "Evangelii gaudium",
+   "author": "François, 2013",
+   "quote": "La joie de l'Évangile remplit le cœur et toute la vie…",
+   "cite": "François, Evangelii gaudium, 1",
+   "note": "Le dimanche de la joie appelle un livre sur la joie. François écrit que cette joie naît de la rencontre avec Jésus et ne dépend pas de ce que tout aille bien."
+  },
+  "nameNote": "Lucie vient du latin lux, lucis, « lumière ».",
+  "sources": [
+   {
+    "label": "Vatican News · Santa Lucía",
+    "url": "https://www.vaticannews.va/es/santos/12/13/santa-lucia--virgen-y-martir.html"
+   },
+   {
+    "label": "Francisco, Evangelii gaudium (2013)",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   }
+  ]
+ },
+ "de": {
+  "name": "Heilige Lucia",
+  "title": "Jungfrau und Märtyrin · 3. Adventssonntag",
+  "liturgy": "Sonntag „Gaudete“",
+  "virtue": "Freude, die leuchtet",
+  "gesture": "Besuche oder ruf heute jemanden an, der im Dunkeln lebt: einen Kranken, einen blinden Menschen, jemanden, der traurig ist. Bring ihm ein wenig Licht: deine Zeit, ein Gespräch, eine Kerze, für ihn angezündet.",
+  "prayer": "Herr, heute sagt uns die Kirche: „Freut euch, der Herr ist nahe.“ Heilige Lucia, die du das Licht im Namen trägst, bitte für alle, die nicht sehen: für die Blinden und für die, die ohne Hoffnung gehen. Schenke uns reine Augen, um dein Gesicht in den anderen zu sehen, und eine Freude, die nicht davon abhängt, dass alles gut geht. Amen.",
+  "life": [
+   "Lucia wurde Ende des 3. Jahrhunderts in Syrakus auf Sizilien in einer wohlhabenden christlichen Familie geboren. Schon sehr jung beschloss sie, ihr Leben Gott zu weihen.",
+   "Nach dem alten Bericht ihres Martyriums litt ihre Mutter Eutychia an einer langen Krankheit. Beide pilgerten nach Catania zum Grab der heiligen Agatha, und die Mutter wurde gesund. Lucia bat darauf, ihre Mitgift den Armen zu geben. Der junge Mann, dem sie versprochen war, sah das Erbe verloren und zeigte sie als Christin an.",
+   "Es war die Verfolgung unter Diokletian. Lucia starb um das Jahr 304 als Märtyrin. Ihre Verehrung verbreitete sich schnell: Ihr Name steht im Römischen Messkanon, und die Volksfrömmigkeit machte sie zur Patronin der Augen und der Blinden.",
+   "Dieses Jahr fällt ihr Gedenktag auf den 3. Adventssonntag, den Sonntag „Gaudete“, der Vorrang hat. Ihr Name bedeutet „Licht“ und passt zu einem Tag, an dem die Kirche die dritte, rosa Kerze des Adventskranzes anzündet und mit Paulus sagt: „Freut euch im Herrn zu jeder Zeit.“"
+  ],
+  "facts": [
+   "Ihr Name steht im Römischen Kanon, dem Ersten Hochgebet, zusammen mit Agatha, Agnes und Cäcilia.",
+   "Vor dem gregorianischen Kalender fiel ihr Fest in die Nähe der Wintersonnenwende, der längsten Nacht des Jahres im Norden.",
+   "In Schweden und anderen nordischen Ländern führt jedes Jahr am 13. Dezember eine junge Frau in Weiß mit einer Kerzenkrone eine Prozession an, singend im Dunkel des Morgens. Ihre Reliquien werden in Venedig in der Kirche San Geremia verehrt."
+  ],
+  "book": {
+   "title": "Evangelii gaudium",
+   "author": "Franziskus, 2013",
+   "quote": "Die Freude des Evangeliums erfüllt das Herz und das gesamte Leben…",
+   "cite": "Franziskus, Evangelii gaudium, 1",
+   "note": "Der Sonntag der Freude verlangt ein Buch über die Freude. Franziskus schreibt, dass diese Freude aus der Begegnung mit Jesus kommt und nicht davon abhängt, dass alles gut geht."
+  },
+  "nameNote": "Lucia kommt vom lateinischen lux, lucis, „Licht“.",
+  "sources": [
+   {
+    "label": "Vatican News · Santa Lucía",
+    "url": "https://www.vaticannews.va/es/santos/12/13/santa-lucia--virgen-y-martir.html"
+   },
+   {
+    "label": "Francisco, Evangelii gaudium (2013)",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   }
+  ]
+ },
+ "la": {
+  "name": "Sancta Lucia",
+  "title": "Virgo et martyr · Dominica III Adventus",
+  "liturgy": "Dominica «Gaudete»",
+  "virtue": "Gaudium quod illuminat",
+  "gesture": "Hodie visita vel voca aliquem qui in tenebris vivit: aegrotum, caecum, tristem. Affer ei paulum lucis: tempus tuum, sermonem, candelam pro eo accensam.",
+  "prayer": "Domine, hodie Ecclesia nobis dicit: «Gaudete, Dominus prope est». Sancta Lucia, quae lucem in nomine portas, ora pro iis qui non vident: pro caecis et pro iis qui sine spe ambulant. Da nobis oculos mundos ut faciem tuam in aliis videamus, et gaudium quod non pendet ex eo quod omnia bene cedant. Amen.",
+  "life": [
+   "Lucia Syracusis in Sicilia nata est exeunte saeculo III, in familia Christiana et opulenta. Admodum iuvenis vitam suam Deo consecrare statuit.",
+   "Secundum antiquam passionem, mater eius Eutychia diu aegrotabat. Ambae Catinam ad sepulcrum sanctae Agathae peregrinatae sunt, et mater sanata est. Lucia dotem suam pauperibus dari petivit. Iuvenis cui desponsata erat, hereditate amissa, eam ut Christianam detulit.",
+   "Persecutio Diocletiani erat. Lucia circa annum 304 martyrio coronata est. Nomen eius in Canone Romano invenitur, et pietas popularis eam oculorum et caecorum patronam fecit.",
+   "Hoc anno memoria eius in Dominicam III Adventus, «Gaudete», incidit, quae praecedit. Nomen eius, quod «lucem» significat, diei convenit quo Ecclesia tertiam coronae candelam accendit et cum Paulo dicit: «Gaudete in Domino semper»."
+  ],
+  "facts": [
+   "Nomen eius in Canone Romano invenitur, cum Agatha, Agnete et Caecilia.",
+   "Ante calendarium Gregorianum festum eius prope solstitium hibernum cadebat.",
+   "In Suecia die XIII Decembris puella alba veste, corona candelarum ornata, processionem canendo ducit. Reliquiae eius Venetiis, in ecclesia Sancti Hieremiae, coluntur."
+  ],
+  "book": {
+   "title": "Evangelii gaudium",
+   "author": "Franciscus, 2013",
+   "quote": "Evangelii gaudium cor vitamque totam implet…",
+   "cite": "Franciscus, Evangelii gaudium, 1",
+   "note": "Dominica gaudii librum de gaudio postulat."
+  },
+  "nameNote": "Lucia a voce Latina lux, lucis venit.",
+  "sources": [
+   {
+    "label": "Vatican News · Santa Lucía",
+    "url": "https://www.vaticannews.va/es/santos/12/13/santa-lucia--virgen-y-martir.html"
+   },
+   {
+    "label": "Francisco, Evangelii gaudium (2013)",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   }
+  ]
+ },
+ "names": {
+  "la": "Lucia",
+  "es": "Lucía · Luz",
+  "it": "Lucia",
+  "pt": "Luzia · Lúcia",
+  "fr": "Lucie",
+  "en": "Lucy · Lucia",
+  "de": "Lucia · Luzia"
+ },
+ "feast": {
+  "es": "13 de diciembre",
+  "en": "December 13",
+  "it": "13 dicembre",
+  "pt": "13 de dezembro",
+  "fr": "13 décembre",
+  "de": "13. Dezember",
+  "la": "die XIII Decembris"
+ },
+ "places": [
+  {
+   "lat": 37.075,
+   "lon": 15.29,
+   "year": "c. 304",
+   "es": {
+    "place": "Siracusa",
+    "note": "Su ciudad natal, donde murió mártir. Allí está su catacumba."
+   },
+   "en": {
+    "place": "Syracuse",
+    "note": "Her home town, where she died a martyr. Her catacomb is there."
+   },
+   "it": {
+    "place": "Siracusa",
+    "note": "La sua città, dove morì martire. Lì c'è la sua catacomba."
+   },
+   "pt": {
+    "place": "Siracusa",
+    "note": "A sua cidade natal, onde morreu mártir."
+   },
+   "fr": {
+    "place": "Syracuse",
+    "note": "Sa ville natale, où elle mourut martyre."
+   },
+   "de": {
+    "place": "Syrakus",
+    "note": "Ihre Heimatstadt, wo sie als Märtyrin starb."
+   },
+   "la": {
+    "place": "Syracusae",
+    "note": "Patria eius, ubi martyrium passa est."
+   }
+  },
+  {
+   "lat": 37.507,
+   "lon": 15.087,
+   "year": "s. III",
+   "es": {
+    "place": "Catania",
+    "note": "La tumba de santa Águeda, adonde peregrinó con su madre."
+   },
+   "en": {
+    "place": "Catania",
+    "note": "Saint Agatha's tomb, where she went on pilgrimage with her mother."
+   },
+   "it": {
+    "place": "Catania",
+    "note": "La tomba di sant'Agata, dove andò pellegrina con la madre."
+   },
+   "pt": {
+    "place": "Catânia",
+    "note": "O túmulo de santa Águeda, onde peregrinou com a mãe."
+   },
+   "fr": {
+    "place": "Catane",
+    "note": "Le tombeau de sainte Agathe, où elle alla en pèlerinage avec sa mère."
+   },
+   "de": {
+    "place": "Catania",
+    "note": "Das Grab der heiligen Agatha, zu dem sie mit ihrer Mutter pilgerte."
+   },
+   "la": {
+    "place": "Catina",
+    "note": "Sepulcrum sanctae Agathae."
+   }
+  },
+  {
+   "lat": 45.443,
+   "lon": 12.322,
+   "year": "1863",
+   "yearL": {
+    "es": "desde 1863",
+    "en": "since 1863",
+    "it": "dal 1863",
+    "pt": "desde 1863",
+    "fr": "depuis 1863",
+    "de": "seit 1863",
+    "la": "ab anno 1863"
+   },
+   "es": {
+    "place": "Venecia",
+    "note": "Sus reliquias, en la iglesia de San Geremia."
+   },
+   "en": {
+    "place": "Venice",
+    "note": "Her relics, in the church of San Geremia."
+   },
+   "it": {
+    "place": "Venezia",
+    "note": "Le sue reliquie, nella chiesa di San Geremia."
+   },
+   "pt": {
+    "place": "Veneza",
+    "note": "As suas relíquias, na igreja de San Geremia."
+   },
+   "fr": {
+    "place": "Venise",
+    "note": "Ses reliques, en l'église San Geremia."
+   },
+   "de": {
+    "place": "Venedig",
+    "note": "Ihre Reliquien, in der Kirche San Geremia."
+   },
+   "la": {
+    "place": "Venetiae",
+    "note": "Reliquiae eius."
+   }
+  }
+ ],
+ "nameStory": {
+  "es": [
+   "Lucía viene del latín lux, lucis, «luz». Los romanos daban a veces el nombre Lucius o Lucia a quien nacía al amanecer, con la primera luz.",
+   "Por eso a santa Lucía se la pinta con una lámpara o con los ojos en un plato: la luz que entra por los ojos y la luz de la fe. En los países nórdicos su fiesta es la fiesta de la luz en el corazón del invierno.",
+   "En español hay formas cercanas: Luz, Lucila, Luciana. En portugués se dice Luzia; en francés, Lucie; en inglés, Lucy."
+  ],
+  "en": [
+   "Lucy comes from the Latin lux, lucis, “light.” The Romans sometimes gave the name Lucius or Lucia to a child born at dawn, with the first light.",
+   "That is why Saint Lucy is painted with a lamp, or with her eyes on a dish: the light that enters through the eyes and the light of faith. In the Nordic countries her feast is a feast of light in the heart of winter.",
+   "Related names include Lucia, Luz, Lucilla and Luciana."
+  ]
+ },
+ "hymnsIntro": {
+  "es": {
+   "title": "Música del domingo de la alegría",
+   "lead": "El canto de entrada de la misa de hoy, un villancico del Renacimiento y las velas de Santa Lucía en el norte de Europa."
+  },
+  "en": {
+   "title": "Music for the Sunday of joy",
+   "lead": "The entrance chant of today's Mass, a Renaissance carol and Saint Lucy's candles in northern Europe."
+  },
+  "it": {
+   "title": "Musica della domenica della gioia",
+   "lead": "Il canto d'ingresso della messa di oggi, un canto rinascimentale e le candele di santa Lucia nel nord Europa."
+  },
+  "pt": {
+   "title": "Música do domingo da alegria",
+   "lead": "O canto de entrada da missa de hoje, um cântico do Renascimento e as velas de santa Luzia no norte da Europa."
+  },
+  "fr": {
+   "title": "Musique du dimanche de la joie",
+   "lead": "Le chant d'entrée de la messe du jour, un chant de la Renaissance et les bougies de sainte Lucie dans le nord de l'Europe."
+  },
+  "de": {
+   "title": "Musik zum Sonntag der Freude",
+   "lead": "Der Eröffnungsgesang der heutigen Messe, ein Lied der Renaissance und die Kerzen der heiligen Lucia im Norden Europas."
+  },
+  "la": {
+   "title": "Musica dominicae gaudii",
+   "lead": "Introitus missae hodiernae, cantus saeculi XVI et candelae sanctae Luciae."
+  }
+ },
+ "playlist": {
+  "id": "PLKOoBEUwOvrI",
+  "label": {
+   "es": "Lista completa en YouTube: Santa Lucía y el domingo de la alegría",
+   "en": "Full YouTube playlist: Saint Lucy and the Sunday of joy",
+   "it": "Playlist completa su YouTube: santa Lucia e la domenica della gioia",
+   "pt": "Lista completa no YouTube: santa Luzia e o domingo da alegria",
+   "fr": "Liste complète sur YouTube : sainte Lucie et le dimanche de la joie",
+   "de": "Ganze YouTube-Playlist: Heilige Lucia und der Sonntag der Freude",
+   "la": "Index integer in YouTube"
+  }
+ },
+ "hymns": [
+  {
+   "title": "Gaudete in Domino semper",
+   "lang": "la",
+   "sub": {
+    "es": "Introito gregoriano del III Domingo de Adviento",
+    "en": "Gregorian introit for the Third Sunday of Advent",
+    "it": "Introito gregoriano della III domenica di Avvento",
+    "pt": "Intróito gregoriano do III Domingo do Advento",
+    "fr": "Introït grégorien du IIIe dimanche de l'Avent",
+    "de": "Gregorianischer Introitus zum 3. Adventssonntag",
+    "la": "Introitus Gregorianus Dominicae III Adventus"
+   },
+   "note": {
+    "es": "Es el canto con el que empieza hoy la misa en todo el mundo, y el que le da nombre al domingo. Las palabras son de san Pablo a los filipenses.",
+    "en": "This is the chant that opens today's Mass all over the world, and it gives the Sunday its name. The words are Saint Paul's, to the Philippians.",
+    "it": "È il canto con cui oggi comincia la messa in tutto il mondo, e dà il nome alla domenica. Le parole sono di san Paolo ai Filippesi.",
+    "pt": "É o canto com que hoje começa a missa em todo o mundo, e que dá nome ao domingo. As palavras são de são Paulo aos Filipenses.",
+    "fr": "C'est le chant qui ouvre aujourd'hui la messe dans le monde entier et qui donne son nom au dimanche. Les paroles sont de saint Paul aux Philippiens.",
+    "de": "Mit diesem Gesang beginnt heute überall die Messe, und er gibt dem Sonntag seinen Namen. Die Worte stammen von Paulus an die Philipper.",
+    "la": "Hic cantus missam hodie ubique incipit et dominicae nomen dat. Verba sunt sancti Pauli ad Philippenses."
+   },
+   "latin": [
+    "Gaudete in Domino semper:\niterum dico, gaudete.\nModestia vestra nota sit omnibus hominibus:\nDominus prope est."
+   ],
+   "tr": {
+    "es": [
+     "Alégrense siempre en el Señor;\nse lo repito, alégrense.\nQue su bondad sea conocida por todos:\nel Señor está cerca."
+    ],
+    "en": [
+     "Rejoice in the Lord always;\nagain I say, rejoice.\nLet your kindness be known to all:\nthe Lord is near."
+    ],
+    "it": [
+     "Rallegratevi sempre nel Signore,\nve lo ripeto: rallegratevi.\nLa vostra amabilità sia nota a tutti:\nil Signore è vicino."
+    ],
+    "pt": [
+     "Alegrai-vos sempre no Senhor;\nnovamente vos digo: alegrai-vos.\nSeja a vossa bondade conhecida de todos:\no Senhor está perto."
+    ],
+    "fr": [
+     "Soyez toujours dans la joie du Seigneur ;\nje le redis : soyez dans la joie.\nQue votre bonté soit connue de tous :\nle Seigneur est proche."
+    ],
+    "de": [
+     "Freut euch im Herrn zu jeder Zeit!\nNoch einmal sage ich: Freut euch!\nEure Güte werde allen Menschen bekannt:\nDer Herr ist nahe."
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Graduale Project",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=fh-s8GgB8q8"
+    }
+   ]
+  },
+  {
+   "title": "Gaudete, Christus est natus",
+   "lang": "la",
+   "sub": {
+    "es": "Piae Cantiones, 1582",
+    "en": "Piae Cantiones, 1582",
+    "it": "Piae Cantiones, 1582",
+    "pt": "Piae Cantiones, 1582",
+    "fr": "Piae Cantiones, 1582",
+    "de": "Piae Cantiones, 1582",
+    "la": "Piae Cantiones, 1582"
+   },
+   "note": {
+    "es": "Un villancico que se cantaba en las escuelas de Finlandia y Suecia hace más de cuatro siglos. Con la misma palabra del introito, «Gaudete», adelanta la alegría de la Navidad.",
+    "en": "A carol sung in the schools of Finland and Sweden more than four centuries ago. With the same word as the introit, “Gaudete,” it anticipates the joy of Christmas.",
+    "it": "Un canto delle scuole di Finlandia e Svezia di oltre quattro secoli fa. Con la stessa parola dell'introito, «Gaudete», anticipa la gioia del Natale.",
+    "pt": "Um cântico das escolas da Finlândia e da Suécia de há mais de quatro séculos. Com a mesma palavra do intróito, «Gaudete», antecipa a alegria do Natal.",
+    "fr": "Un chant des écoles de Finlande et de Suède d'il y a plus de quatre siècles. Avec le même mot que l'introït, « Gaudete », il annonce la joie de Noël.",
+    "de": "Ein Lied aus den Schulen Finnlands und Schwedens, über vier Jahrhunderte alt. Mit demselben Wort wie der Introitus, „Gaudete“, nimmt es die Weihnachtsfreude vorweg.",
+    "la": "Cantus scholarum Finniae et Sueciae ante quattuor saecula."
+   },
+   "listen": [
+    {
+     "by": "Calgary Renaissance Singers & Players",
+     "kind": {
+      "es": "coro y conjunto renacentista",
+      "en": "Renaissance choir and consort",
+      "it": "coro e ensemble rinascimentale",
+      "pt": "coro e conjunto renascentista",
+      "fr": "chœur et ensemble Renaissance",
+      "de": "Renaissance-Chor und Ensemble",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=Idx9SfT7J8g"
+    }
+   ]
+  },
+  {
+   "title": "Sankta Lucia",
+   "lang": "sv",
+   "sub": {
+    "es": "La procesión de las velas, Suecia",
+    "en": "The candle procession, Sweden",
+    "it": "La processione delle candele, Svezia",
+    "pt": "A procissão das velas, Suécia",
+    "fr": "La procession des bougies, Suède",
+    "de": "Die Lichterprozession, Schweden",
+    "la": "Processio candelarum, Suecia"
+   },
+   "note": {
+    "es": "Cada 13 de diciembre, antes del amanecer, en Suecia una joven con una corona de velas encabeza un coro vestido de blanco. Es la fiesta de la luz en la noche más larga.",
+    "en": "Every December 13, before dawn, a young woman crowned with candles leads a choir dressed in white across Sweden. It is the feast of light in the longest night.",
+    "it": "Ogni 13 dicembre, prima dell'alba, in Svezia una ragazza con una corona di candele guida un coro vestito di bianco.",
+    "pt": "Cada 13 de dezembro, antes do amanhecer, na Suécia uma jovem com uma coroa de velas conduz um coro vestido de branco.",
+    "fr": "Chaque 13 décembre, avant l'aube, en Suède une jeune fille couronnée de bougies conduit un chœur vêtu de blanc.",
+    "de": "Jeden 13. Dezember führt in Schweden vor Sonnenaufgang eine junge Frau mit Kerzenkrone einen weiß gekleideten Chor an.",
+    "la": "Die XIII Decembris ante auroram puella candelis coronata chorum ducit."
+   },
+   "listen": [
+    {
+     "by": "Visby, Suecia",
+     "kind": {
+      "es": "la Lucía de 2025, completa",
+      "en": "the 2025 Lucia, complete",
+      "it": "la Lucia del 2025, completa",
+      "pt": "a Lúcia de 2025, completa",
+      "fr": "la Lucie 2025, complète",
+      "de": "Lucia 2025, vollständig",
+      "la": "Lucia 2025"
+     },
+     "url": "https://www.youtube.com/watch?v=QVc5rAzMQCs"
+    },
+    {
+     "by": "Procesión de Santa Lucía",
+     "kind": {
+      "es": "2 minutos",
+      "en": "2 minutes",
+      "it": "2 minuti",
+      "pt": "2 minutos",
+      "fr": "2 minutes",
+      "de": "2 Minuten",
+      "la": "2 minuta"
+     },
+     "url": "https://www.youtube.com/watch?v=i2-Q_ObdE-4"
+    }
+   ]
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Vaticano · Evangelii gaudium, texto completo",
+    "lang": "es",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   },
+   {
+    "label": "Vatican · Evangelii gaudium, full text",
+    "lang": "en",
+    "url": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+   },
+   {
+    "label": "EWTN · Evangelii gaudium, hoja de ruta del pontificado (video)",
+    "lang": "es",
+    "url": "https://www.youtube.com/watch?v=6_Exa7VtYnU"
+   }
+  ],
+  "es": {
+   "title": "Evangelii gaudium, a fondo",
+   "paras": [
+    "Evangelii gaudium, «La alegría del Evangelio», es la primera exhortación apostólica del papa Francisco. La firmó el 24 de noviembre de 2013, en la solemnidad de Cristo Rey, al cerrar el Año de la Fe, y recoge lo que habían trabajado los obispos en el Sínodo sobre la nueva evangelización.",
+    "Empieza así: «La alegría del Evangelio llena el corazón y la vida entera de los que se encuentran con Jesús». Todo el libro sale de esa frase. La alegría cristiana no es optimismo ni buen genio: es el fruto de un encuentro. Por eso Francisco lamenta que haya cristianos cuya vida parece «una Cuaresma sin Pascua», y advierte con humor que un evangelizador no debería tener «permanentemente cara de funeral».",
+    "De esa alegría nace una Iglesia «en salida». Francisco inventa un verbo, «primerear»: tomar la iniciativa, salir al encuentro sin esperar a que los demás lleguen. Y escribe una de sus frases más recordadas: prefiere una Iglesia «accidentada, herida y manchada por salir a la calle» antes que una Iglesia enferma por encerrarse en sus seguridades.",
+    "El libro tiene cinco capítulos. Habla de la conversión de las estructuras de la Iglesia, de las tentaciones de los que trabajan en ella, de cómo preparar una homilía, del lugar de los pobres en el centro del Evangelio y del diálogo con todos. Termina con una oración a María, «estrella de la nueva evangelización».",
+    "Por qué hoy: el III Domingo de Adviento es el domingo de la alegría. La alegría que propone Francisco no depende de que todo salga bien, sino de saberse amado. Es la misma luz que llevaba Lucía en el nombre.",
+    "Para leer hoy: los primeros 18 números, la introducción, se leen en media hora. Si tienes poco tiempo, lee solo el número 1 y el 6, y pregúntate dónde está hoy tu alegría."
+   ]
+  },
+  "en": {
+   "title": "Evangelii gaudium, in depth",
+   "paras": [
+    "Evangelii gaudium, “The Joy of the Gospel,” is Pope Francis's first apostolic exhortation. He signed it on November 24, 2013, the Solemnity of Christ the King, closing the Year of Faith; it gathers the work of the bishops at the Synod on the new evangelization.",
+    "It opens: “The joy of the gospel fills the hearts and lives of all who encounter Jesus.” The whole book flows from that sentence. Christian joy is not optimism or good temper; it is the fruit of an encounter. So Francis laments Christians whose lives seem like “Lent without Easter,” and warns with humor that an evangelizer should not look as if they have just come back from a funeral.",
+    "From that joy comes a Church that “goes forth.” Francis coins a verb, primerear: to take the initiative, to go out to meet others without waiting for them to come. And he writes one of his best-remembered lines: he prefers a Church that is “bruised, hurting and dirty because it has been out on the streets” to a Church made sick by clinging to its own security.",
+    "The book has five chapters: the conversion of the Church's structures, the temptations of pastoral workers, how to prepare a homily, the place of the poor at the heart of the Gospel, and dialogue with everyone. It ends with a prayer to Mary, “Star of the new evangelization.”",
+    "Why today: the Third Sunday of Advent is the Sunday of joy. The joy Francis proposes does not depend on everything going well, but on knowing oneself loved. It is the same light Lucy carried in her name.",
+    "To read today: the first 18 paragraphs, the introduction, take half an hour. If you have little time, read only paragraphs 1 and 6, and ask yourself where your joy is today."
+   ]
+  }
+ }
+}
