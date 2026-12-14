@@ -250,3 +250,7 @@ T.sw = {
 };
 
 export const EXTRA = ['pl', 'tl', 'sw'];
+
+// Saludo del día (rota por static/saludos.json).
+const GL = { es: 'Saludo de hoy', en: 'Today’s greeting', it: 'Il saluto di oggi', pt: 'A saudação de hoje', fr: 'Le salut du jour', de: 'Gruß des Tages', la: 'Salutatio hodierna', pl: 'Dzisiejsze pozdrowienie', tl: 'Pagbati ngayong araw', sw: 'Salamu ya leo' };
+for (const [L, v] of Object.entries(GL)) if (T[L]) T[L].greetingLabel = v;

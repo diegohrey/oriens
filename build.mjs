@@ -14,6 +14,12 @@ const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
 const Sun = globalThis.OriensSun;
 const GEO = JSON.parse(fs.readFileSync(path.join(ROOT, 'geo/world.json'), 'utf8'));
 const WORLD = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/world.json'), 'utf8'));
+// Saludo del día en una lengua distinta cada día (static/saludos.json).
+const SALUDOS = JSON.parse(fs.readFileSync(path.join(ROOT, 'static/saludos.json'), 'utf8'));
+function saludo(date) {
+  const n = Math.round((Date.parse(date) - Date.parse(SALUDOS.start)) / 864e5);
+  const l = SALUDOS.list; return n < 0 ? null : l[n % l.length];
+}
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ymd = s => s.split('-').map(Number);
@@ -147,6 +153,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   return `<section class="sky" data-sky data-date="${s.date}">
   <div class="sky-text">
     ${ficha ? `<p class="vow">${esc(t.vow)}</p>` : ''}
+    ${(g => g ? `<p class="greeting"><span class="quiet">${esc(t.greetingLabel)}:</span> <strong lang="${g.code}">${esc(g.am)}</strong> <span class="quiet">· ${esc(g.lang)}</span></p>` : '')(saludo(s.date))}
     <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span><span data-f="liturgy">${c.liturgy ? `, ${esc(c.liturgy)}` : ''}</span></p>
     <p class="sunline" data-sunline data-at="${sunriseOf(s)}">${esc(t.sunOn(sunriseOf(s)))}</p>
     <p class="duskline" data-f="dusk">${esc(t.duskOn(sunsetOf(s)))}</p>
