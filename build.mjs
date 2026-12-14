@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { T } from './i18n.mjs';
+import { EXTRA } from './i18n_more.mjs';
 import './assets/sun.js';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
@@ -22,6 +23,28 @@ const saints = fs.readdirSync(path.join(ROOT, 'content/saints')).filter(f => f.e
 const MUSIC_FILE = path.join(ROOT, 'content/music.json');
 const MUSIC = fs.existsSync(MUSIC_FILE) ? JSON.parse(fs.readFileSync(MUSIC_FILE, 'utf8')) : {};
 for (const s of saints) if (!s.hymns?.length && MUSIC[s.date]?.length) s.hymns = MUSIC[s.date];
+// Polaco, tagalo y suajili: lo traducido viene de content/saints-extra-langs.json;
+// lo que aún no está traducido se muestra en inglés con un aviso (s._fb[L]).
+const XL_FILE = path.join(ROOT, 'content/saints-extra-langs.json');
+const XL = fs.existsSync(XL_FILE) ? JSON.parse(fs.readFileSync(XL_FILE, 'utf8')) : {};
+const isLangDict = o => o && typeof o === 'object' && !Array.isArray(o) && 'en' in o && ('es' in o || 'de' in o);
+function fillLangs(o, skip = new Set(['bookDeep'])) {
+  if (Array.isArray(o)) { o.forEach(x => fillLangs(x, skip)); return o; }
+  if (!o || typeof o !== 'object') return o;
+  if (isLangDict(o)) for (const L of EXTRA) if (!(L in o)) o[L] = o.en;
+  for (const [k, v] of Object.entries(o)) if (!skip.has(k) && !EXTRA.includes(k)) fillLangs(v, skip);
+  return o;
+}
+for (const s of saints) {
+  s._fb = {};
+  for (const L of EXTRA) {
+    const x = XL[s.slug]?.[L] || {};
+    s[L] = { ...s.en, ...x, book: { ...s.en.book, ...(x.book || {}) } };
+    if (!x.life) s._fb[L] = true;
+  }
+  fillLangs(s);
+}
+fillLangs(MUSIC);
 // "art": false en el JSON = día sin dibujo de Consuelo: no se muestra nada sobre la obra ni su autoría.
 const noArt = s => s.art === false;
 const hasImg = s => s.image && fs.existsSync(path.join(ROOT, s.image));
@@ -42,7 +65,7 @@ const sunsetOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunset
 const P = {
   home: L => `${L}/`, saint: (L, s) => `${L}/santos/${s.slug}/`, calendar: L => `${L}/santoral/`,
   portraits: L => `${L}/retratos/`, about: L => `${L}/sobre/`,
-  world: L => `${L}/${{ es: 'mundo', pt: 'mundo', it: 'mondo', fr: 'monde', de: 'welt', la: 'orbis' }[L] || 'world'}/`
+  world: L => `${L}/${{ es: 'mundo', pt: 'mundo', it: 'mondo', fr: 'monde', de: 'welt', la: 'orbis', pl: 'swiat', tl: 'mundo', sw: 'dunia' }[L] || 'world'}/`
 };
 function linker(fromPath) {
   const depth = fromPath.split('/').filter(Boolean).length;
@@ -392,6 +415,7 @@ for (const L of cfg.languages) {
     const body = `${saintHero(s, L, link, { ficha: false })}
 <article class="life band">
   <h2>${isMystery(s) ? t.story : t.life}</h2>
+  ${s._fb?.[L] ? `<p class="quiet">${esc(t.fallbackNote)}</p>` : ''}
   ${c.life.map(p => `<p>${esc(p)}</p>`).join('')}
   <h2>${t.facts}</h2>
   <ul class="facts">${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>

@@ -15,7 +15,10 @@
     "pt",
     "fr",
     "de",
-    "la"
+    "la",
+    "pl",
+    "tl",
+    "sw"
   ],
   "plannedLanguages": [],
   "defaultLanguage": "es",
@@ -27,7 +30,10 @@
       "pt": "100 USD",
       "fr": "100 USD",
       "de": "100 USD",
-      "la": "100 USD"
+      "la": "100 USD",
+      "pl": "100 USD",
+      "tl": "100 USD",
+      "sw": "100 USD"
     },
     "print": {
       "es": "35.000 COP",
@@ -36,7 +42,10 @@
       "pt": "10 USD",
       "fr": "10 USD",
       "de": "10 USD",
-      "la": "10 USD"
+      "la": "10 USD",
+      "pl": "10 USD",
+      "tl": "10 USD",
+      "sw": "10 USD"
     },
     "portrait": {
       "es": "desde 900.000 COP",
@@ -45,7 +54,10 @@
       "pt": "a partir de 250 USD",
       "fr": "à partir de 250 USD",
       "de": "ab 250 USD",
-      "la": "a 250 USD"
+      "la": "a 250 USD",
+      "pl": "from 250 USD",
+      "tl": "from 250 USD",
+      "sw": "from 250 USD"
     }
   },
   "kofi": "https://ko-fi.com/orienstoday",
