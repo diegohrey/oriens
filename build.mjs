@@ -15,6 +15,7 @@ const Sun = globalThis.OriensSun;
 const GEO = JSON.parse(fs.readFileSync(path.join(ROOT, 'geo/world.json'), 'utf8'));
 const WORLD = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/world.json'), 'utf8'));
 // Saludo del día en una lengua distinta cada día (static/saludos.json).
+const NOVENA = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/novena.json'), 'utf8'));
 const SALUDOS = JSON.parse(fs.readFileSync(path.join(ROOT, 'static/saludos.json'), 'utf8'));
 function saludo(date) {
   const n = Math.round((Date.parse(date) - Date.parse(SALUDOS.start)) / 864e5);
@@ -154,6 +155,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   <div class="sky-text">
     ${ficha ? `<p class="vow">${esc(t.vow)}</p>` : ''}
     ${(g => g ? `<p class="greeting"><span class="quiet">${esc(t.greetingLabel)}:</span> <strong lang="${g.code}">${esc(g.am)}</strong> <span class="quiet">· ${esc(g.lang)}</span></p>` : '')(saludo(s.date))}
+    ${(d => d ? `<p class="novena-link"><a href="${link('es/novena/')}#dia-${d.n}">🕯️ Novena de Aguinaldos · día ${d.n} · 7:00 p. m.</a></p>` : '')(NOVENA.days.find(d => d.date === s.date))}
     <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span><span data-f="liturgy">${c.liturgy ? `, ${esc(c.liturgy)}` : ''}</span></p>
     <p class="sunline" data-sunline data-at="${sunriseOf(s)}">${esc(t.sunOn(sunriseOf(s)))}</p>
     <p class="duskline" data-f="dusk">${esc(t.duskOn(sunsetOf(s)))}</p>
@@ -467,6 +469,30 @@ ${saintsMap(L, link)}`;
 <p class="price">${esc(cfg.prices.portrait[L])}</p>
 <a class="btn btn-sun" href="${wa(t.wa.portrait)}">${t.portraitsCta}</a></section>`;
     write(pagePath, layout({ L, pagePath, title: `${t.portraitsTitle} · Oriens`, desc: t.portraitsLead, body, alt: x => P.portraits(x) }));
+  }
+
+  // Novena de Aguinaldos (texto tradicional, en español).
+  if (L === 'es') {
+    const pagePath = 'es/novena/', link = linker(pagePath), N = NOVENA;
+    const paras = a => a.map(x => `<p>${esc(x)}</p>`).join('');
+    const block = (b, id) => `<section class="band prose novena-part" id="${id}"><h2>${esc(b.title)}</h2>${paras(b.text)}${b.after ? `<p class="quiet"><em>${esc(b.after)}</em></p>` : ''}</section>`;
+    const lines = x => esc(x).replace(/\n/g, '<br>');
+    const gozos = `<section class="band prose novena-part" id="gozos"><h2>${esc(N.gozos.title)}</h2><p class="quiet">${esc(N.gozos.intro)}</p><p class="refrain"><strong>${lines(N.gozos.refrain)}</strong></p>${N.gozos.stanzas.map(st => `<p>${lines(st)}</p><p class="refrain quiet"><em>Dulce Jesús mío…</em></p>`).join('')}<p><strong>${lines(N.gozos.end)}</strong></p></section>`;
+    const days = N.days.map(d => `<details class="novena-day" id="dia-${d.n}" data-date="${d.date}"><summary><strong>Día ${d.n}</strong> · ${esc(dateLabel({ date: d.date }, 'es'))} · ${esc(d.theme)}</summary>${paras(d.text)}</details>`).join('');
+    const tabs = N.days.map(d => `<a href="#dia-${d.n}" data-day="${d.n}">${d.n}</a>`).join('');
+    const pl = N.playlist ? `<p><a class="playlist-link" href="https://www.youtube.com/playlist?list=${esc(N.playlist.id)}" rel="noopener">▶ ${esc(N.playlist.label)}</a></p>` : '';
+    const body = `<section class="band page-head"><h1>Novena de Aguinaldos</h1><p class="lead">Del 16 al 24 de diciembre, cada noche a las 7, rezamos juntos desde Bucaramanga. Reúne a los tuyos, enciende una vela junto al pesebre y sigue el orden de abajo.</p><nav class="novena-tabs" aria-label="Días de la novena">${tabs}</nav></section>
+<section class="band prose"><ol class="novena-order"><li>En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</li><li><a href="#todos">Oración para todos los días</a></li><li><a href="#consideracion">Consideración del día</a></li><li><a href="#virgen">Oración a la Santísima Virgen</a></li><li><a href="#jose">Oración a san José</a></li><li><a href="#gozos">Gozos</a></li><li><a href="#nino">Oración al Niño Jesús</a></li><li><a href="#villancicos">Villancicos</a></li></ol></section>
+${block(N.todos, 'todos')}
+<section class="band prose novena-part" id="consideracion"><h2>Consideración del día</h2><p class="quiet">Se abre sola la del día de hoy. Toca otro día para leerlo.</p>${days}</section>
+${block(N.virgen, 'virgen')}
+${block(N.jose, 'jose')}
+${gozos}
+${block(N.nino, 'nino')}
+<section class="band prose novena-part" id="villancicos"><h2>Villancicos</h2><p>Tutaina, Los peces en el río, A la nanita nana, Antón tiruriruriru, El burrito sabanero, Noche de paz… Al final de cada noche se cantan los villancicos de siempre.</p>${pl}</section>
+<section class="band prose"><p class="quiet">${esc(N.source)}</p></section>
+<script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'America/Bogota'});var d=document.querySelector('.novena-day[data-date="'+t+'"]')||document.querySelector('.novena-day');if(d)d.open=true;var h=location.hash.match(/dia-(\d)/);if(h){var e=document.getElementById('dia-'+h[1]);if(e){e.open=true}}document.querySelectorAll('.novena-tabs a').forEach(function(a){a.addEventListener('click',function(){var e=document.getElementById('dia-'+a.dataset.day);if(e)e.open=true})})})();</script>`;
+    write(pagePath, layout({ L, pagePath, title: 'Novena de Aguinaldos · Oriens', desc: 'La Novena de Aguinaldos completa, del 16 al 24 de diciembre: oraciones, consideración de cada día, gozos y villancicos.', body, alt: () => pagePath }));
   }
 
   // Quiénes somos.

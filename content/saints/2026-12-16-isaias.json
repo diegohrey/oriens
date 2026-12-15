@@ -1,0 +1,705 @@
+{
+ "date": "2026-12-16",
+ "slug": "isaias",
+ "kind": "saint",
+ "image": "img/2026-12-16-isaias.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
+  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
+  "it": "Immagine di riferimento in attesa del disegno di Consuelo de los Ríos.",
+  "pt": "Imagem de referência enquanto chega o desenho de Consuelo de los Ríos.",
+  "fr": "Image de référence en attendant le dessin de Consuelo de los Ríos.",
+  "de": "Referenzbild, bis die Zeichnung von Consuelo de los Ríos kommt.",
+  "la": "Imago ad exemplum, donec pictura Consuelo de los Ríos adveniat."
+ },
+ "es": {
+  "name": "El profeta Isaías",
+  "title": "El profeta del Adviento · Comienza la Novena de Aguinaldos",
+  "liturgy": "Feria de Adviento",
+  "virtue": "Esperar la luz",
+  "gesture": "Esta noche, a las 7, reúne a los tuyos junto al pesebre, enciende una vela y empieza la Novena. Si estás solo, rézala con nosotros.",
+  "prayer": "Profeta Isaías, tú anunciaste: «El pueblo que caminaba en tinieblas vio una gran luz». Señor, hoy empezamos la Novena y te esperamos como se espera el amanecer. Ilumina a quien camina a oscuras, consuela a tu pueblo y prepara en nuestra casa un pesebre para ti. Ven, Señor Jesús, no tardes. Amén.",
+  "life": [
+   "Isaías, hijo de Amós, vivió en Jerusalén en el siglo VIII antes de Cristo. Hacia el año 740, «el año de la muerte del rey Ozías», tuvo una visión del Señor en el templo: los serafines cantaban «Santo, santo, santo», y uno de ellos tocó sus labios con una brasa. Isaías respondió: «Aquí estoy, envíame».",
+   "Fue profeta durante unos cuarenta años, en tiempos de los reyes Jotam, Ajaz y Ezequías, cuando Asiria amenazaba a Jerusalén. Habló a los reyes con valentía: les pedía confiar en Dios y no en las alianzas, y defender al huérfano y a la viuda.",
+   "Sus palabras se volvieron el corazón del Adviento: «La virgen está encinta y dará a luz un hijo, y le pondrá por nombre Emmanuel» (7,14); «El pueblo que caminaba en tinieblas vio una gran luz… porque un niño nos ha nacido» (9,1-5); «Brotará un retoño del tronco de Jesé» (11,1); «Consuelen, consuelen a mi pueblo… preparen en el desierto un camino al Señor» (40,1-3).",
+   "El libro que lleva su nombre reúne su predicación y la de discípulos posteriores. Una tradición antigua dice que murió mártir bajo el rey Manasés. Los evangelios lo citan más que a ningún otro profeta, y hoy, primer día de la Novena, la Iglesia lo lee en la misa: «Yo soy el Señor, y no hay otro»."
+  ],
+  "facts": [
+   "El Nuevo Testamento cita a Isaías más que a cualquier otro profeta; por eso los Padres de la Iglesia lo llamaron «el quinto evangelista».",
+   "En Qumrán, junto al mar Muerto, apareció en 1947 un rollo completo de Isaías escrito hacia el año 125 antes de Cristo: es el manuscrito bíblico completo más antiguo que se conoce.",
+   "El «Santo, santo, santo» que cantamos en cada misa viene de la visión de Isaías en el templo (Is 6,3). Hoy la Iglesia recuerda también a santa Adelaida, emperatriz que fue prisionera y nunca dejó de esperar."
+  ],
+  "book": {
+   "title": "Novena de Aguinaldos",
+   "author": "Fray Fernando de Jesús Larrea, 1784 · madre María Ignacia",
+   "quote": "¡Oh lumbre de Oriente, sol de eternos rayos, que entre las tinieblas tu esplendor veamos!",
+   "cite": "Gozos de la Novena",
+   "note": "Esta noche, a las 7, empieza la Novena. Uno de sus gozos llama a Jesús «lumbre de Oriente»: es la antífona «O Oriens» de la que toma su nombre este proyecto, y repite lo que anunció Isaías: el pueblo que caminaba en tinieblas vio una gran luz. El texto completo, día por día, está en oriens.today/es/novena."
+  },
+  "sources": [
+   {
+    "label": "Biblia · Isaías 9 y 45 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Isaías viene del hebreo Yesha'yahu, «el Señor salva»: el mismo sentido que el nombre de Jesús."
+ },
+ "en": {
+  "name": "The prophet Isaiah",
+  "title": "The prophet of Advent · The Novena of Aguinaldos begins",
+  "liturgy": "Advent weekday",
+  "virtue": "Waiting for the light",
+  "gesture": "Tonight at 7, gather your family by the nativity scene, light a candle and begin the Novena. If you are alone, pray it with us.",
+  "prayer": "Prophet Isaiah, you announced: “The people who walked in darkness have seen a great light.” Lord, today we begin the Novena and wait for you as one waits for the dawn. Give light to those who walk in darkness, comfort your people, and prepare in our home a manger for you. Come, Lord Jesus, do not delay. Amen.",
+  "life": [
+   "Isaiah, son of Amoz, lived in Jerusalem in the 8th century BC. Around 740, “in the year King Uzziah died,” he saw the Lord in the temple: the seraphim sang “Holy, holy, holy,” and one of them touched his lips with a burning coal. Isaiah answered: “Here I am, send me.”",
+   "He was a prophet for some forty years, under kings Jotham, Ahaz and Hezekiah, while Assyria threatened Jerusalem. He spoke boldly to kings: trust God, not alliances, and defend the orphan and the widow.",
+   "His words became the heart of Advent: “The virgin shall conceive and bear a son, and shall call his name Emmanuel” (7:14); “The people who walked in darkness have seen a great light… for to us a child is born” (9:1-5); “A shoot shall come forth from the stump of Jesse” (11:1); “Comfort, comfort my people… in the wilderness prepare the way of the Lord” (40:1-3).",
+   "The book that bears his name gathers his preaching and that of later disciples. An ancient tradition says he died a martyr under King Manasseh. The Gospels quote him more than any other prophet, and today, the first day of the Novena, the Church reads him at Mass: “I am the Lord, and there is no other.”"
+  ],
+  "facts": [
+   "The New Testament quotes Isaiah more than any other prophet; the Church Fathers called him “the fifth evangelist.”",
+   "At Qumran, by the Dead Sea, a complete scroll of Isaiah written around 125 BC was found in 1947: the oldest complete biblical manuscript known.",
+   "The “Holy, holy, holy” we sing at every Mass comes from Isaiah's vision in the temple (Is 6:3). Today the Church also remembers Saint Adelaide, an empress who was imprisoned and never stopped hoping."
+  ],
+  "book": {
+   "title": "The Novena of Aguinaldos",
+   "author": "Fray Fernando de Jesús Larrea, 1784 · Mother María Ignacia",
+   "quote": "O light of the East, sun of eternal rays, may we see your splendour in the darkness!",
+   "cite": "Gozos of the Novena",
+   "note": "Tonight at 7 the Novena begins. One of its gozos calls Jesus “light of the East”: the “O Oriens” antiphon that gives this project its name, echoing Isaiah: the people who walked in darkness have seen a great light. The full text, day by day, is at oriens.today/es/novena."
+  },
+  "sources": [
+   {
+    "label": "Biblia · Isaías 9 y 45 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Isaiah comes from the Hebrew Yesha'yahu, “the Lord saves”: the same meaning as the name Jesus."
+ },
+ "it": {
+  "name": "Il profeta Isaia",
+  "title": "Il profeta dell'Avvento · Comincia la Novena degli Aguinaldos",
+  "liturgy": "Feria di Avvento",
+  "virtue": "Attendere la luce",
+  "gesture": "Stasera alle 7 riunisci i tuoi accanto al presepe, accendi una candela e comincia la Novena.",
+  "prayer": "Profeta Isaia, tu hai annunciato: «Il popolo che camminava nelle tenebre vide una grande luce». Signore, oggi cominciamo la Novena e ti attendiamo come si attende l'alba. Illumina chi cammina nel buio, consola il tuo popolo e prepara nella nostra casa un presepe per te. Vieni, Signore Gesù, non tardare. Amen.",
+  "life": [
+   "Isaia, figlio di Amoz, visse a Gerusalemme nell'VIII secolo a.C. Verso il 740 ebbe nel tempio la visione dei serafini che cantavano «Santo, santo, santo», e rispose: «Eccomi, manda me».",
+   "Fu profeta per circa quarant'anni sotto i re Iotam, Acaz ed Ezechia, chiedendo di confidare in Dio e di difendere l'orfano e la vedova.",
+   "Le sue parole sono il cuore dell'Avvento: l'Emmanuele (7,14), la grande luce e il bambino nato per noi (9,1-5), il germoglio di Iesse (11,1), «Consolate il mio popolo» (40,1).",
+   "Una tradizione antica dice che morì martire sotto il re Manasse. I vangeli lo citano più di ogni altro profeta."
+  ],
+  "facts": [
+   "Il Nuovo Testamento cita Isaia più di ogni altro profeta.",
+   "A Qumran fu trovato nel 1947 un rotolo completo di Isaia del 125 a.C. circa.",
+   "Il «Santo, santo, santo» della messa viene dalla visione di Isaia (Is 6,3)."
+  ],
+  "book": {
+   "title": "Novena degli Aguinaldos",
+   "author": "Fra Fernando de Jesús Larrea, 1784",
+   "quote": "O luce d'Oriente, sole dai raggi eterni, che tra le tenebre vediamo il tuo splendore!",
+   "cite": "Gozos della Novena",
+   "note": "Stasera alle 7 comincia la Novena. Uno dei suoi gozos chiama Gesù «luce d'Oriente»: l'antifona «O Oriens», che dà il nome a questo progetto."
+  },
+  "sources": [
+   {
+    "label": "Biblia · Isaías 9 y 45 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Isaia viene dall'ebraico Yesha'yahu, «il Signore salva»."
+ },
+ "pt": {
+  "name": "O profeta Isaías",
+  "title": "O profeta do Advento · Começa a Novena dos Aguinaldos",
+  "liturgy": "Féria do Advento",
+  "virtue": "Esperar a luz",
+  "gesture": "Esta noite, às 7, reúna os seus junto ao presépio, acenda uma vela e comece a Novena.",
+  "prayer": "Profeta Isaías, tu anunciaste: «O povo que andava nas trevas viu uma grande luz». Senhor, hoje começamos a Novena e esperamos-te como se espera o amanhecer. Ilumina quem caminha às escuras, consola o teu povo e prepara em nossa casa um presépio para ti. Vem, Senhor Jesus, não tardes. Amém.",
+  "life": [
+   "Isaías, filho de Amós, viveu em Jerusalém no século VIII a.C. Por volta de 740 teve no templo a visão dos serafins que cantavam «Santo, santo, santo», e respondeu: «Eis-me aqui, envia-me».",
+   "Foi profeta durante cerca de quarenta anos, sob os reis Joatão, Acaz e Ezequias.",
+   "As suas palavras são o coração do Advento: o Emanuel (7,14), a grande luz e o menino que nos nasceu (9,1-5), o rebento de Jessé (11,1), «Consolai o meu povo» (40,1).",
+   "Uma tradição antiga diz que morreu mártir sob o rei Manassés."
+  ],
+  "facts": [
+   "O Novo Testamento cita Isaías mais do que qualquer outro profeta.",
+   "Em Qumran foi encontrado em 1947 um rolo completo de Isaías de cerca de 125 a.C.",
+   "O «Santo, santo, santo» da missa vem da visão de Isaías (Is 6,3)."
+  ],
+  "book": {
+   "title": "Novena dos Aguinaldos",
+   "author": "Frei Fernando de Jesús Larrea, 1784",
+   "quote": "Ó luz do Oriente, sol de eternos raios, que entre as trevas vejamos teu esplendor!",
+   "cite": "Gozos da Novena",
+   "note": "Esta noite, às 7, começa a Novena. Um dos seus gozos chama Jesus «luz do Oriente»: a antífona «O Oriens», que dá nome a este projeto."
+  },
+  "sources": [
+   {
+    "label": "Biblia · Isaías 9 y 45 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Isaías vem do hebraico Yesha'yahu, «o Senhor salva»."
+ },
+ "fr": {
+  "name": "Le prophète Isaïe",
+  "title": "Le prophète de l'Avent · La Neuvaine des Aguinaldos commence",
+  "liturgy": "Férie de l'Avent",
+  "virtue": "Attendre la lumière",
+  "gesture": "Ce soir à 7 h, rassemble les tiens près de la crèche, allume une bougie et commence la Neuvaine.",
+  "prayer": "Prophète Isaïe, tu as annoncé : « Le peuple qui marchait dans les ténèbres a vu une grande lumière. » Seigneur, aujourd'hui nous commençons la Neuvaine et nous t'attendons comme on attend l'aurore. Éclaire ceux qui marchent dans la nuit, console ton peuple et prépare dans notre maison une crèche pour toi. Viens, Seigneur Jésus, ne tarde pas. Amen.",
+  "life": [
+   "Isaïe, fils d'Amos, vécut à Jérusalem au VIIIe siècle av. J.-C. Vers 740, il vit dans le temple les séraphins chanter « Saint, saint, saint » et répondit : « Me voici, envoie-moi. »",
+   "Il fut prophète pendant une quarantaine d'années, sous les rois Yotam, Achaz et Ézéchias.",
+   "Ses paroles sont le cœur de l'Avent : l'Emmanuel (7,14), la grande lumière et l'enfant qui nous est né (9,1-5), le rejeton de Jessé (11,1), « Consolez mon peuple » (40,1).",
+   "Une tradition ancienne dit qu'il mourut martyr sous le roi Manassé."
+  ],
+  "facts": [
+   "Le Nouveau Testament cite Isaïe plus que tout autre prophète.",
+   "À Qumrân, on a trouvé en 1947 un rouleau complet d'Isaïe d'environ 125 av. J.-C.",
+   "Le « Saint, saint, saint » de la messe vient de la vision d'Isaïe (Is 6,3)."
+  ],
+  "book": {
+   "title": "Neuvaine des Aguinaldos",
+   "author": "Frère Fernando de Jesús Larrea, 1784",
+   "quote": "Ô lumière d'Orient, soleil aux rayons éternels, que nous voyions ta splendeur dans les ténèbres !",
+   "cite": "Gozos de la Neuvaine",
+   "note": "Ce soir à 7 h commence la Neuvaine. L'un de ses gozos appelle Jésus « lumière d'Orient » : l'antienne « O Oriens », qui donne son nom à ce projet."
+  },
+  "sources": [
+   {
+    "label": "Biblia · Isaías 9 y 45 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Isaïe vient de l'hébreu Yesha'yahu, « le Seigneur sauve »."
+ },
+ "de": {
+  "name": "Der Prophet Jesaja",
+  "title": "Der Prophet des Advents · Die Aguinaldo-Novene beginnt",
+  "liturgy": "Adventswochentag",
+  "virtue": "Auf das Licht warten",
+  "gesture": "Versammle heute Abend um 7 die Deinen an der Krippe, zünde eine Kerze an und beginne die Novene.",
+  "prayer": "Prophet Jesaja, du hast verkündet: „Das Volk, das im Dunkel lebt, sieht ein helles Licht.“ Herr, heute beginnen wir die Novene und erwarten dich, wie man den Morgen erwartet. Erleuchte, die im Dunkeln gehen, tröste dein Volk und bereite in unserem Haus eine Krippe für dich. Komm, Herr Jesus, zögere nicht. Amen.",
+  "life": [
+   "Jesaja, Sohn des Amoz, lebte im 8. Jahrhundert v. Chr. in Jerusalem. Um 740 sah er im Tempel die Serafim „Heilig, heilig, heilig“ singen und antwortete: „Hier bin ich, sende mich!“",
+   "Er wirkte etwa vierzig Jahre unter den Königen Jotam, Ahas und Hiskija.",
+   "Seine Worte sind das Herz des Advents: Immanuel (7,14), das helle Licht und das Kind, das uns geboren ist (9,1-5), der Spross aus Isais Stumpf (11,1), „Tröstet mein Volk“ (40,1).",
+   "Nach alter Überlieferung starb er als Märtyrer unter König Manasse."
+  ],
+  "facts": [
+   "Das Neue Testament zitiert Jesaja häufiger als jeden anderen Propheten.",
+   "In Qumran fand man 1947 eine vollständige Jesajarolle von etwa 125 v. Chr.",
+   "Das „Heilig, heilig, heilig“ der Messe stammt aus Jesajas Vision (Jes 6,3)."
+  ],
+  "book": {
+   "title": "Aguinaldo-Novene",
+   "author": "Fray Fernando de Jesús Larrea, 1784",
+   "quote": "O Licht des Ostens, Sonne ewiger Strahlen, lass uns in der Finsternis deinen Glanz sehen!",
+   "cite": "Gozos der Novene",
+   "note": "Heute Abend um 7 beginnt die Novene. Einer ihrer Gozos nennt Jesus „Licht des Ostens“: die Antiphon „O Oriens“, die diesem Projekt den Namen gibt."
+  },
+  "sources": [
+   {
+    "label": "Biblia · Isaías 9 y 45 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Jesaja kommt vom hebräischen Jeschajahu, „der Herr rettet“."
+ },
+ "la": {
+  "name": "Isaias propheta",
+  "title": "Propheta Adventus · Incipit Novena",
+  "liturgy": "Feria Adventus",
+  "virtue": "Lucem exspectare",
+  "gesture": "Hac vespera hora septima ad praesepe convenite et Novenam incipite.",
+  "prayer": "Isaia propheta, tu annuntiasti: «Populus qui ambulabat in tenebris vidit lucem magnam». Domine, hodie Novenam incipimus et te exspectamus sicut aurora exspectatur. Illumina ambulantes in tenebris, consolare populum tuum, et para in domo nostra praesepe tibi. Veni, Domine Iesu, noli tardare. Amen.",
+  "life": [
+   "Isaias, filius Amos, saeculo VIII ante Christum Hierosolymis vixit.",
+   "Propheta fuit sub regibus Ioatham, Achaz et Ezechia.",
+   "Verba eius cor Adventus sunt: Emmanuel (7,14), lux magna (9,1), virga de radice Iesse (11,1).",
+   "Traditio dicit eum sub Manasse martyrium passum esse."
+  ],
+  "facts": [
+   "Novum Testamentum Isaiam saepius quam ceteros prophetas citat.",
+   "Volumen Isaiae Qumrani anno 1947 inventum est.",
+   "«Sanctus, sanctus, sanctus» ex visione Isaiae (Is 6,3)."
+  ],
+  "book": {
+   "title": "Novena ad Aguinaldos",
+   "author": "Fernandus a Iesu Larrea, 1784",
+   "quote": "O Oriens, splendor lucis aeternae!",
+   "cite": "Antiphona «O Oriens»",
+   "note": "Hac vespera Novena incipit; antiphona «O Oriens» nomen huic incepto dat."
+  },
+  "sources": [
+   {
+    "label": "Biblia · Isaías 9 y 45 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Isaias ab Hebraico Yesha'yahu, «Dominus salvat»."
+ },
+ "names": {
+  "la": "Isaias",
+  "es": "Isaías",
+  "it": "Isaia",
+  "pt": "Isaías",
+  "fr": "Isaïe",
+  "en": "Isaiah",
+  "de": "Jesaja"
+ },
+ "feast": {
+  "es": "Profeta · Adviento",
+  "en": "Prophet · Advent",
+  "it": "Profeta · Avvento",
+  "pt": "Profeta · Advento",
+  "fr": "Prophète · Avent",
+  "de": "Prophet · Advent",
+  "la": "Propheta · Adventus"
+ },
+ "places": [
+  {
+   "lat": 31.778,
+   "lon": 35.235,
+   "year": "c. 740–700 a. C.",
+   "es": {
+    "place": "Jerusalén",
+    "note": "Su visión en el templo y su predicación a los reyes de Judá."
+   },
+   "en": {
+    "place": "Jerusalén",
+    "note": "His vision in the temple and his preaching to the kings of Judah."
+   },
+   "it": {
+    "place": "Jerusalén",
+    "note": "His vision in the temple and his preaching to the kings of Judah."
+   },
+   "pt": {
+    "place": "Jerusalén",
+    "note": "His vision in the temple and his preaching to the kings of Judah."
+   },
+   "fr": {
+    "place": "Jerusalén",
+    "note": "His vision in the temple and his preaching to the kings of Judah."
+   },
+   "de": {
+    "place": "Jerusalén",
+    "note": "His vision in the temple and his preaching to the kings of Judah."
+   },
+   "la": {
+    "place": "Jerusalén",
+    "note": "His vision in the temple and his preaching to the kings of Judah."
+   }
+  },
+  {
+   "lat": 31.717,
+   "lon": 35.459,
+   "year": "1947",
+   "es": {
+    "place": "Qumrán",
+    "note": "Donde apareció el gran rollo de Isaías, del siglo II a. C."
+   },
+   "en": {
+    "place": "Qumrán",
+    "note": "Where the great Isaiah scroll, from the 2nd century BC, was found."
+   },
+   "it": {
+    "place": "Qumrán",
+    "note": "Where the great Isaiah scroll, from the 2nd century BC, was found."
+   },
+   "pt": {
+    "place": "Qumrán",
+    "note": "Where the great Isaiah scroll, from the 2nd century BC, was found."
+   },
+   "fr": {
+    "place": "Qumrán",
+    "note": "Where the great Isaiah scroll, from the 2nd century BC, was found."
+   },
+   "de": {
+    "place": "Qumrán",
+    "note": "Where the great Isaiah scroll, from the 2nd century BC, was found."
+   },
+   "la": {
+    "place": "Qumrán",
+    "note": "Where the great Isaiah scroll, from the 2nd century BC, was found."
+   }
+  }
+ ],
+ "nameStory": {
+  "es": [
+   "Isaías viene del hebreo Yesha'yahu: «Yah» (el Señor) y «yesha» (salvación). Significa «el Señor salva», lo mismo que Jesús (Yeshua) y que Josué.",
+   "En latín es Isaias; en italiano, Isaia; en francés, Isaïe; en inglés, Isaiah; en alemán, Jesaja."
+  ],
+  "en": [
+   "Isaiah comes from the Hebrew Yesha'yahu: “Yah” (the Lord) and “yesha” (salvation). It means “the Lord saves,” like Jesus (Yeshua) and Joshua."
+  ]
+ },
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Oriens · La Novena de Aguinaldos completa, día por día",
+    "lang": "es",
+    "url": "https://oriens.today/es/novena/"
+   },
+   {
+    "label": "Historia Crítica · El contexto de la Novena para el Aguinaldo (1784), artículo académico",
+    "lang": "es",
+    "url": "https://dialnet.unirioja.es/descarga/articulo/4351420.pdf"
+   }
+  ],
+  "es": {
+   "title": "La Novena de Aguinaldos, a fondo",
+   "paras": [
+    "Quién la escribió. El autor fue fray Fernando de Jesús Larrea, franciscano nacido en Quito, predicador en lo que hoy son Ecuador y Colombia. La escribió a petición de Clemencia de Jesús Caycedo, fundadora en Santafé de Bogotá del colegio de La Enseñanza, de la Compañía de María, para que sus alumnas se prepararan a la Navidad.",
+    "Cómo nació y cómo llegó hasta hoy. La primera edición conocida se imprimió en Santafé en 1784 con el título de «Novena para el Aguinaldo». Cien años después, la madre María Ignacia, Bertilda Samper, religiosa de La Enseñanza, retocó el texto y le añadió los gozos que hoy se cantan en todas las casas de Colombia.",
+    "La idea central. Nueve noches que acompañan a María y a José camino de Belén, una por cada mes que el Niño estuvo en el seno de su madre. Las consideraciones empiezan antes del tiempo, con el Verbo en el seno del Padre, y terminan la noche del 24 en la gruta, cuando nace Jesús.",
+    "Cómo está hecha. Cada noche: la oración para todos los días («Benignísimo Dios de infinita caridad»), la consideración del día, la oración a la Virgen, la oración a san José, los gozos, la oración al Niño Jesús y los villancicos. Al final se reparten los «aguinaldos», los regalos de la temporada.",
+    "Los gozos y el nombre de Oriens. Las estrofas de los gozos siguen las grandes antífonas «Oh» que la Iglesia canta antes de Navidad: Sabiduría, Adonai, Raíz de Jesé, Llave de David, Sol de Oriente, Rey de las naciones, Emmanuel. La quinta, «¡Oh lumbre de Oriente, sol de eternos rayos!», es la antífona «O Oriens» que da nombre a este proyecto.",
+    "Por qué hoy. Isaías anunció casi todo lo que la Novena canta: la virgen que da a luz al Emmanuel, la gran luz para el pueblo que camina en tinieblas, el retoño de Jesé, el camino preparado en el desierto. Rezar la Novena es rezar a Isaías cumplido.",
+    "Para hoy. A las 7 de la noche, el día primero: el Verbo, que vivía feliz en el seno del Padre, decide hacerse niño para buscarnos. Todo el texto está en oriens.today/es/novena."
+   ]
+  },
+  "en": {
+   "title": "The Novena of Aguinaldos, in depth",
+   "paras": [
+    "Who wrote it. Its author was Fray Fernando de Jesús Larrea, a Franciscan born in Quito and a preacher in what are now Ecuador and Colombia. He wrote it at the request of Clemencia de Jesús Caycedo, founder of the school of La Enseñanza in Santafé de Bogotá, so her pupils could prepare for Christmas.",
+    "How it began and lasted. The first known edition was printed in Santafé in 1784 as the “Novena para el Aguinaldo.” A century later Mother María Ignacia, Bertilda Samper, a sister of La Enseñanza, retouched the text and added the gozos still sung in every Colombian home.",
+    "The central idea. Nine nights walking with Mary and Joseph towards Bethlehem, one for each month the Child spent in his mother's womb. The considerations begin before time, with the Word in the Father's bosom, and end on the night of the 24th in the cave, when Jesus is born.",
+    "How it is built. Each night: the prayer for every day, the day's consideration, the prayer to the Virgin, the prayer to Saint Joseph, the gozos, the prayer to the Child Jesus and the carols. At the end, the “aguinaldos,” the season's gifts, are shared.",
+    "The gozos and the name Oriens. The stanzas follow the great “O” antiphons sung before Christmas: Wisdom, Adonai, Root of Jesse, Key of David, Dayspring, King of the nations, Emmanuel. The fifth, “O light of the East, sun of eternal rays,” is the “O Oriens” antiphon that gives this project its name.",
+    "Why today. Isaiah announced almost everything the Novena sings: the virgin who bears Emmanuel, the great light for the people in darkness, the shoot of Jesse, the way prepared in the desert. Praying the Novena is praying Isaiah fulfilled.",
+    "For today. At 7 pm, the first day: the Word, living in joy in the Father's bosom, decides to become a child to seek us. The full text is at oriens.today/es/novena."
+   ]
+  }
+ },
+ "playlist": {
+  "id": "PLaFQVPqA9m5w",
+  "label": {
+   "es": "Lista en YouTube: Novena de Aguinaldos · Gozos y villancicos para cada noche",
+   "en": "YouTube playlist: Novena of Aguinaldos · Gozos and carols for each night",
+   "it": "Playlist su YouTube: Novena · gozos e canti",
+   "pt": "Lista no YouTube: Novena · gozos e cânticos",
+   "fr": "Liste YouTube : Neuvaine · gozos et chants",
+   "de": "YouTube-Playlist: Novene · Gozos und Lieder",
+   "la": "Index in YouTube"
+  }
+ },
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de Isaías y de la Novena",
+   "lead": "La antífona que da nombre a Oriens, el Mesías de Händel con las palabras de Isaías, y los gozos y villancicos que esta noche se cantan en Colombia."
+  },
+  "en": {
+   "title": "The music of Isaiah and the Novena",
+   "lead": "The antiphon that gives Oriens its name, Handel's Messiah with Isaiah's words, and the gozos and carols sung tonight in Colombia."
+  },
+  "it": {
+   "title": "La musica di Isaia e della Novena",
+   "lead": "L'antifona che dà il nome a Oriens, il Messia di Händel e i canti della Novena colombiana."
+  },
+  "pt": {
+   "title": "A música de Isaías e da Novena",
+   "lead": "A antífona que dá nome a Oriens, o Messias de Händel e os cânticos da Novena colombiana."
+  },
+  "fr": {
+   "title": "La musique d'Isaïe et de la Neuvaine",
+   "lead": "L'antienne qui donne son nom à Oriens, le Messie de Haendel et les chants de la Neuvaine colombienne."
+  },
+  "de": {
+   "title": "Die Musik Jesajas und der Novene",
+   "lead": "Die Antiphon, die Oriens den Namen gibt, Händels Messias und die Lieder der kolumbianischen Novene."
+  },
+  "la": {
+   "title": "Musica Isaiae et Novenae",
+   "lead": "Antiphona «O Oriens» et cantica Novenae."
+  }
+ },
+ "hymns": [
+  {
+   "title": "O Oriens",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona «Oh» del 21 de diciembre · canto gregoriano",
+    "en": "“O” antiphon for December 21 · Gregorian chant",
+    "it": "Antifona «O» del 21 dicembre",
+    "pt": "Antífona «Ó» de 21 de dezembro",
+    "fr": "Antienne « Ô » du 21 décembre",
+    "de": "O-Antiphon vom 21. Dezember",
+    "la": "Antiphona «O» diei XXI Decembris"
+   },
+   "note": {
+    "es": "Es la antífona que da nombre a este proyecto: «Oriens», el sol que nace. La Iglesia la canta en vísperas el 21 de diciembre, y los gozos de la Novena la traducen así: «¡Oh lumbre de Oriente, sol de eternos rayos!». Sus palabras vienen de Isaías 9,1.",
+    "en": "The antiphon that gives this project its name: “Oriens,” the rising sun. The Church sings it at Vespers on December 21, and the Novena's gozos render it: “O light of the East, sun of eternal rays!” Its words come from Isaiah 9:1.",
+    "it": "L'antifona che dà il nome a questo progetto: «Oriens», il sole che sorge. Le parole vengono da Isaia 9,1.",
+    "pt": "A antífona que dá nome a este projeto: «Oriens», o sol nascente. As palavras vêm de Isaías 9,1.",
+    "fr": "L'antienne qui donne son nom à ce projet : « Oriens », le soleil levant. Ses mots viennent d'Isaïe 9,1.",
+    "de": "Die Antiphon, die diesem Projekt den Namen gibt: „Oriens“, die aufgehende Sonne. Ihre Worte stammen aus Jesaja 9,1.",
+    "la": "Antiphona unde nomen Oriens."
+   },
+   "latin": [
+    "O Oriens,\nsplendor lucis aeternae\net sol iustitiae:\nveni, et illumina\nsedentes in tenebris\net umbra mortis."
+   ],
+   "tr": {
+    "es": [
+     "Oh Sol que naces de lo alto,\nresplandor de la luz eterna\ny sol de justicia:\nven a iluminar\na los que viven en tinieblas\ny en sombra de muerte."
+    ],
+    "en": [
+     "O Dayspring,\nsplendour of light eternal\nand sun of justice:\ncome and enlighten\nthose who sit in darkness\nand the shadow of death."
+    ],
+    "it": [
+     "O Astro che sorgi,\nsplendore della luce eterna\ne sole di giustizia:\nvieni, illumina\nchi giace nelle tenebre\ne nell'ombra di morte."
+    ],
+    "pt": [
+     "Ó Sol nascente,\nesplendor da luz eterna\ne sol de justiça:\nvem iluminar\nos que jazem nas trevas\ne na sombra da morte."
+    ],
+    "fr": [
+     "Ô Soleil levant,\nsplendeur de la lumière éternelle\net soleil de justice :\nviens illuminer\nceux qui sont assis dans les ténèbres\net l'ombre de la mort."
+    ],
+    "de": [
+     "O Morgenstern,\nGlanz des unversehrten Lichtes\nund Sonne der Gerechtigkeit:\nkomm und erleuchte,\ndie da sitzen in Finsternis\nund im Schatten des Todes."
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Dominican student brothers, Oxford",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=HAUzuw1l-7U"
+    },
+    {
+     "by": "Cantarte Regensburg",
+     "kind": {
+      "es": "con partitura",
+      "en": "with score",
+      "it": "con spartito",
+      "pt": "com partitura",
+      "fr": "avec partition",
+      "de": "mit Noten",
+      "la": "cum notis"
+     },
+     "url": "https://www.youtube.com/watch?v=1BsZH7e27Dg"
+    }
+   ]
+  },
+  {
+   "title": "For unto us a child is born",
+   "lang": "en",
+   "sub": {
+    "es": "G. F. Händel, El Mesías, 1741 · Isaías 9,5",
+    "en": "G. F. Handel, Messiah, 1741 · Isaiah 9:6",
+    "it": "G. F. Händel, Il Messia, 1741",
+    "pt": "G. F. Händel, O Messias, 1741",
+    "fr": "G. F. Haendel, Le Messie, 1741",
+    "de": "G. F. Händel, Der Messias, 1741",
+    "la": "G. F. Händel, Messias"
+   },
+   "note": {
+    "es": "Händel puso en música, casi palabra por palabra, la profecía de Isaías: «Porque un niño nos ha nacido… y se llamará Admirable, Consejero, Dios fuerte, Príncipe de la paz». El coro estalla de alegría en cada uno de esos nombres.",
+    "en": "Handel set Isaiah's prophecy almost word for word: “For unto us a child is born… and his name shall be called Wonderful, Counsellor, the mighty God, the Prince of Peace.” The choir bursts out at each of those names.",
+    "it": "Händel mise in musica la profezia di Isaia: «Un bambino è nato per noi».",
+    "pt": "Händel musicou a profecia de Isaías: «Um menino nasceu para nós».",
+    "fr": "Haendel a mis en musique la prophétie d'Isaïe : « Un enfant nous est né ».",
+    "de": "Händel vertonte Jesajas Weissagung: „Uns ist ein Kind geboren.“",
+    "la": "Händel prophetiam Isaiae in musicam vertit."
+   },
+   "listen": [
+    {
+     "by": "London Symphony Orchestra · Sir Colin Davis",
+     "kind": {
+      "es": "coro y orquesta",
+      "en": "choir and orchestra",
+      "it": "coro e orchestra",
+      "pt": "coro e orquestra",
+      "fr": "chœur et orchestre",
+      "de": "Chor und Orchester",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=MS3vpAWW2Zc"
+    },
+    {
+     "by": "Monteverdi Choir · John Eliot Gardiner",
+     "kind": {
+      "es": "coro y orquesta barroca",
+      "en": "choir and baroque orchestra",
+      "it": "coro e orchestra barocca",
+      "pt": "coro e orquestra barroca",
+      "fr": "chœur et orchestre baroque",
+      "de": "Chor und Barockorchester",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=-2ECQlEIT20"
+    }
+   ]
+  },
+  {
+   "title": "Gozos de la Novena",
+   "lang": "es",
+   "sub": {
+    "es": "«Dulce Jesús mío» y «Ven a nuestras almas»",
+    "en": "“Dulce Jesús mío” and “Ven a nuestras almas”",
+    "it": "«Dulce Jesús mío» e «Ven a nuestras almas»",
+    "pt": "«Dulce Jesús mío» e «Ven a nuestras almas»",
+    "fr": "« Dulce Jesús mío » et « Ven a nuestras almas »",
+    "de": "„Dulce Jesús mío“ und „Ven a nuestras almas“",
+    "la": "Gozos"
+   },
+   "note": {
+    "es": "Las dos melodías con las que en Colombia se cantan los gozos cada noche de la Novena. El texto completo de los gozos está en oriens.today/es/novena.",
+    "en": "The two tunes Colombians use to sing the gozos each night of the Novena. The full text is at oriens.today/es/novena.",
+    "it": "Le due melodie con cui in Colombia si cantano i gozos.",
+    "pt": "As duas melodias com que na Colômbia se cantam os gozos.",
+    "fr": "Les deux airs avec lesquels on chante les gozos en Colombie.",
+    "de": "Die zwei Melodien, mit denen man in Kolumbien die Gozos singt.",
+    "la": "Cantus Columbiani."
+   },
+   "listen": [
+    {
+     "by": "Fuentes Kids",
+     "kind": {
+      "es": "Ven a nuestras almas",
+      "en": "Ven a nuestras almas",
+      "it": "Ven a nuestras almas",
+      "pt": "Ven a nuestras almas",
+      "fr": "Ven a nuestras almas",
+      "de": "Ven a nuestras almas",
+      "la": "Ven a nuestras almas"
+     },
+     "url": "https://www.youtube.com/watch?v=3QRCOx0nUcs"
+    },
+    {
+     "by": "Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "Dulce Jesús mío",
+      "en": "Dulce Jesús mío",
+      "it": "Dulce Jesús mío",
+      "pt": "Dulce Jesús mío",
+      "fr": "Dulce Jesús mío",
+      "de": "Dulce Jesús mío",
+      "la": "Dulce Jesús mío"
+     },
+     "url": "https://www.youtube.com/watch?v=FedA9fdjwy4"
+    }
+   ]
+  },
+  {
+   "title": "Villancicos de la Novena",
+   "lang": "es",
+   "sub": {
+    "es": "Tutaina · Los peces en el río · Antón · A la nanita nana",
+    "en": "Tutaina · Los peces en el río · Antón · A la nanita nana",
+    "it": "Tutaina · Los peces en el río · Antón · A la nanita nana",
+    "pt": "Tutaina · Los peces en el río · Antón · A la nanita nana",
+    "fr": "Tutaina · Los peces en el río · Antón · A la nanita nana",
+    "de": "Tutaina · Los peces en el río · Antón · A la nanita nana",
+    "la": "Villancici"
+   },
+   "note": {
+    "es": "Los villancicos de siempre, en las grabaciones clásicas de Los Niños Cantores de Navidad de Discos Fuentes, que suenan en las novenas colombianas desde hace décadas.",
+    "en": "The carols of always, in the classic Discos Fuentes recordings by Los Niños Cantores de Navidad, heard at Colombian novenas for decades.",
+    "it": "I canti di sempre, nelle registrazioni classiche colombiane.",
+    "pt": "Os cânticos de sempre, nas gravações clássicas colombianas.",
+    "fr": "Les chants de toujours, dans les enregistrements colombiens classiques.",
+    "de": "Die Lieder von immer, in den klassischen kolumbianischen Aufnahmen.",
+    "la": "Cantica Columbiana."
+   },
+   "listen": [
+    {
+     "by": "Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "Tutaina",
+      "en": "Tutaina",
+      "it": "Tutaina",
+      "pt": "Tutaina",
+      "fr": "Tutaina",
+      "de": "Tutaina",
+      "la": "Tutaina"
+     },
+     "url": "https://www.youtube.com/watch?v=0LkaKKh1RCg"
+    },
+    {
+     "by": "Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "Los peces en el río",
+      "en": "Los peces en el río",
+      "it": "Los peces en el río",
+      "pt": "Los peces en el río",
+      "fr": "Los peces en el río",
+      "de": "Los peces en el río",
+      "la": "Los peces en el río"
+     },
+     "url": "https://www.youtube.com/watch?v=goZ6wIKE58Q"
+    },
+    {
+     "by": "Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "Antón",
+      "en": "Antón",
+      "it": "Antón",
+      "pt": "Antón",
+      "fr": "Antón",
+      "de": "Antón",
+      "la": "Antón"
+     },
+     "url": "https://www.youtube.com/watch?v=9GJNw4hXNhk"
+    },
+    {
+     "by": "Orquesta Sinfónica y Coro JMJ",
+     "kind": {
+      "es": "A la nanita nana",
+      "en": "A la nanita nana",
+      "it": "A la nanita nana",
+      "pt": "A la nanita nana",
+      "fr": "A la nanita nana",
+      "de": "A la nanita nana",
+      "la": "A la nanita nana"
+     },
+     "url": "https://www.youtube.com/watch?v=xaRKPoZ9NYg"
+    }
+   ]
+  }
+ ]
+}

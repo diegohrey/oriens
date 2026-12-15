@@ -303,5 +303,31 @@
    "prayer": "Mtakatifu Yohane Mbatizaji, sauti ya mtu aliaye nyikani, uliandaa njia ya Bwana na ukamwonyesha alipokuja. Njoo, Bwana Yesu, usikawie. Uiandae mioyo yetu kama nyumba inavyoandaliwa kwa mgeni mpendwa: mlango wazi, taa imewashwa, na nafasi mezani. Ondoa kinachozuia, nyoosha kilichopotoka, na ufanye siku hii itusogeze karibu nawe kidogo zaidi. Amina.",
    "gesture": "Leo nyoosha njia iliyopotoka: omba msamaha, lipa unachodaiwa, au fanya kazi yako ya leo vizuri na kwa uaminifu."
   }
+ },
+ "isaias": {
+  "pl": {
+   "name": "Prorok Izajasz",
+   "title": "Prorok Adwentu · Zaczyna się Nowenna Aguinaldos",
+   "liturgy": "Dzień powszedni Adwentu",
+   "virtue": "Czekać na światło",
+   "prayer": "Proroku Izajaszu, zapowiedziałeś: „Naród kroczący w ciemnościach ujrzał światłość wielką”. Panie, dziś zaczynamy Nowennę i czekamy na Ciebie, jak czeka się na świt. Oświeć tych, którzy idą w ciemności, pociesz swój lud i przygotuj w naszym domu żłóbek dla Ciebie. Przyjdź, Panie Jezu, nie zwlekaj. Amen.",
+   "gesture": "Dziś wieczorem o 19:00 zbierz bliskich przy żłóbku, zapal świecę i rozpocznij Nowennę."
+  },
+  "tl": {
+   "name": "Ang propetang Isaias",
+   "title": "Propeta ng Adbiyento · Nagsisimula ang Nobena",
+   "liturgy": "Karaniwang araw ng Adbiyento",
+   "virtue": "Hintayin ang liwanag",
+   "prayer": "Propetang Isaias, ipinahayag mo: “Ang bayang lumalakad sa kadiliman ay nakakita ng dakilang liwanag.” Panginoon, sinisimulan namin ngayon ang Nobena at hinihintay ka namin gaya ng paghihintay sa bukang-liwayway. Liwanagan mo ang mga lumalakad sa dilim, aliwin mo ang iyong bayan, at ihanda mo sa aming tahanan ang isang sabsaban para sa iyo. Halina, Panginoong Hesus, huwag kang magtagal. Amen.",
+   "gesture": "Ngayong gabi, alas-7, tipunin ang pamilya sa tabi ng belen, magsindi ng kandila at simulan ang Nobena."
+  },
+  "sw": {
+   "name": "Nabii Isaya",
+   "title": "Nabii wa Majilio · Novena inaanza",
+   "liturgy": "Siku ya kawaida ya Majilio",
+   "virtue": "Kuungoja mwanga",
+   "prayer": "Nabii Isaya, ulitangaza: “Watu waliokwenda gizani wameona nuru kuu.” Bwana, leo tunaanza Novena na tunakungoja kama tunavyongoja mapambazuko. Uwaangazie wanaotembea gizani, uwafariji watu wako, na uandae nyumbani mwetu hori kwa ajili yako. Njoo, Bwana Yesu, usikawie. Amina.",
+   "gesture": "Usiku huu saa moja, wakusanye wapendwa wako karibu na pango la Noeli, washa mshumaa na uanze Novena."
+  }
  }
 }
