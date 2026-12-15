@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-15",
+ "slug": "san-juan-bautista",
+ "kind": "saint",
+ "image": "img/2026-12-15-san-juan-bautista.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
+  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
+  "it": "Immagine di riferimento in attesa del disegno di Consuelo de los Ríos.",
+  "pt": "Imagem de referência enquanto chega o desenho de Consuelo de los Ríos.",
+  "fr": "Image de référence en attendant le dessin de Consuelo de los Ríos.",
+  "de": "Referenzbild, bis die Zeichnung von Consuelo de los Ríos kommt.",
+  "la": "Imago ad exemplum, donec pictura Consuelo de los Ríos adveniat."
+ },
+ "es": {
+  "name": "San Juan Bautista",
+  "title": "El que prepara el camino · Martes de Adviento",
+  "liturgy": "Feria de Adviento",
+  "virtue": "Preparar el camino",
+  "gesture": "Endereza hoy un camino torcido: pide perdón, paga lo que debes o haz bien y sin trampas tu trabajo de hoy.",
+  "prayer": "San Juan Bautista, voz que grita en el desierto, tú preparaste el camino del Señor y supiste señalarlo cuando llegó. Ven, Señor Jesús, no tardes. Prepara nuestro corazón como se prepara una casa para una visita querida: con la puerta abierta, la luz encendida y un lugar en la mesa. Quita lo que estorba, endereza lo torcido, y haz que este día nos acerque un poco más a ti. Amén.",
+  "life": [
+   "Juan era hijo del sacerdote Zacarías y de Isabel, la pariente de María. Nació cuando sus padres ya eran ancianos, en un pueblo de las montañas de Judea que la tradición sitúa en Ain Karem, cerca de Jerusalén.",
+   "Vivió en el desierto, vestido con piel de camello, y junto al río Jordán llamaba a la conversión: «Preparen el camino del Señor, enderecen sus senderos». Bautizaba en el río a quienes reconocían sus pecados. A los soldados y a los cobradores de impuestos no les pidió dejar su oficio, sino hacerlo con justicia.",
+   "Bautizó a Jesús en el Jordán y lo señaló a sus discípulos: «Este es el Cordero de Dios». Y se hizo a un lado: «Es necesario que él crezca y que yo disminuya».",
+   "Por decirle la verdad al rey Herodes Antipas, fue encarcelado en la fortaleza de Maqueronte y allí murió degollado. En Adviento la Iglesia lo escucha cada año; en el Evangelio de hoy Jesús recuerda que «vino Juan por el camino de la justicia» y que los publicanos y las prostitutas le creyeron."
+  ],
+  "facts": [
+   "Después de Jesús y de María, es el único santo cuyo nacimiento celebra la Iglesia: el 24 de junio. Su muerte se recuerda el 29 de agosto.",
+   "Jesús dijo de él que entre los nacidos de mujer no hay nadie más grande que Juan (Lc 7,28).",
+   "Hoy el Martirologio recuerda también a santa María Crucificada Di Rosa, la joven de Brescia que en 1836 entró al hospital del cólera a cuidar enfermos: otra que dijo sí con las obras."
+  ],
+  "book": {
+   "title": "Introducción a la vida devota",
+   "author": "San Francisco de Sales, 1609",
+   "quote": "La devoción no estorba a ninguna vocación: la embellece.",
+   "cite": "Idea de la parte I, capítulo 3 (en palabras propias)",
+   "note": "Juan no mandó a los soldados ni a los cobradores de impuestos a dejar su oficio: les pidió hacerlo con justicia. Siglos después, San Francisco de Sales escribió lo mismo para una señora casada: la santidad cabe en la vida de todos los días."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día, Mt 21,28-32",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   },
+   {
+    "label": "Biblia · Lucas 3,1-18",
+    "url": "https://www.vatican.va/archive/ESL0506/__PVR.HTM"
+   }
+  ],
+  "nameNote": "Juan viene del hebreo Yohanan, «Dios es misericordioso». Bautista, del griego baptistés, «el que sumerge»."
+ },
+ "en": {
+  "name": "Saint John the Baptist",
+  "title": "The one who prepares the way · Advent Tuesday",
+  "liturgy": "Advent weekday",
+  "virtue": "Preparing the way",
+  "gesture": "Straighten a crooked path today: ask for forgiveness, pay what you owe, or do today's work well and honestly.",
+  "prayer": "Saint John the Baptist, voice crying in the wilderness, you prepared the way of the Lord and knew how to point to him when he came. Come, Lord Jesus, do not delay. Prepare our hearts as one prepares a house for a dear visitor: the door open, the light on, and a place at the table. Take away what is in the way, straighten what is crooked, and let this day bring us a little closer to you. Amen.",
+  "life": [
+   "John was the son of the priest Zechariah and of Elizabeth, Mary's kinswoman. He was born when his parents were already old, in a hill town of Judea that tradition places at Ein Karem, near Jerusalem.",
+   "He lived in the desert, dressed in camel hair, and by the river Jordan he called people to conversion: “Prepare the way of the Lord, make his paths straight.” He baptized in the river those who confessed their sins. He did not ask soldiers and tax collectors to give up their work, but to do it justly.",
+   "He baptized Jesus in the Jordan and pointed him out to his disciples: “Behold the Lamb of God.” And he stepped aside: “He must increase, and I must decrease.”",
+   "For telling King Herod Antipas the truth, he was imprisoned in the fortress of Machaerus and beheaded there. Every Advent the Church listens to him; in today's Gospel Jesus recalls that “John came to you in the way of righteousness,” and that tax collectors and prostitutes believed him."
+  ],
+  "facts": [
+   "After Jesus and Mary, he is the only saint whose birth the Church celebrates: June 24. His death is remembered on August 29.",
+   "Jesus said that among those born of women no one is greater than John (Luke 7:28).",
+   "Today the Martyrology also remembers Saint Mary Crucified Di Rosa, the young woman of Brescia who in 1836 went into the cholera hospital to nurse the sick: another who said yes with deeds."
+  ],
+  "book": {
+   "title": "Introduction to the Devout Life",
+   "author": "Saint Francis de Sales, 1609",
+   "quote": "Devotion spoils no vocation: it adorns it.",
+   "cite": "Idea from Part I, chapter 3 (in our words)",
+   "note": "John did not tell the soldiers or the tax collectors to quit their jobs: he asked them to do them justly. Centuries later Saint Francis de Sales wrote the same for a married woman: holiness fits into everyday life."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día, Mt 21,28-32",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   },
+   {
+    "label": "Biblia · Lucas 3,1-18",
+    "url": "https://www.vatican.va/archive/ESL0506/__PVR.HTM"
+   }
+  ],
+  "nameNote": "John comes from the Hebrew Yohanan, “God is gracious.” Baptist, from the Greek baptistés, “the one who immerses.”"
+ },
+ "it": {
+  "name": "San Giovanni Battista",
+  "title": "Colui che prepara la via · Martedì di Avvento",
+  "liturgy": "Feria di Avvento",
+  "virtue": "Preparare la via",
+  "gesture": "Raddrizza oggi una strada storta: chiedi perdono, paga ciò che devi o fai bene e onestamente il tuo lavoro.",
+  "prayer": "San Giovanni Battista, voce che grida nel deserto, tu hai preparato la via del Signore e hai saputo indicarlo quando è venuto. Vieni, Signore Gesù, non tardare. Prepara il nostro cuore come si prepara una casa per un ospite caro: la porta aperta, la luce accesa e un posto a tavola. Togli ciò che ingombra, raddrizza ciò che è storto, e fa' che questo giorno ci avvicini un po' di più a te. Amen.",
+  "life": [
+   "Giovanni era figlio del sacerdote Zaccaria e di Elisabetta, parente di Maria. Nacque quando i genitori erano già anziani, in un villaggio della Giudea che la tradizione pone ad Ain Karem.",
+   "Visse nel deserto e presso il Giordano chiamava alla conversione: «Preparate la via del Signore». Ai soldati e ai pubblicani non chiese di lasciare il mestiere, ma di esercitarlo con giustizia.",
+   "Battezzò Gesù e lo indicò: «Ecco l'Agnello di Dio». «Lui deve crescere, io diminuire».",
+   "Per aver detto la verità a Erode Antipa fu imprigionato a Macheronte e decapitato. Nel Vangelo di oggi Gesù ricorda che «è venuto Giovanni nella via della giustizia»."
+  ],
+  "facts": [
+   "Dopo Gesù e Maria, è l'unico santo di cui si celebra la nascita: il 24 giugno.",
+   "Gesù disse che tra i nati di donna non c'è nessuno più grande di Giovanni (Lc 7,28).",
+   "Oggi il Martirologio ricorda anche santa Maria Crocifissa Di Rosa, che nel 1836 curò i malati di colera a Brescia."
+  ],
+  "book": {
+   "title": "Filotea. Introduzione alla vita devota",
+   "author": "San Francesco di Sales, 1609",
+   "quote": "La devozione non guasta alcuna vocazione: la abbellisce.",
+   "cite": "Idea della parte I, capitolo 3",
+   "note": "Giovanni non disse ai soldati né ai pubblicani di lasciare il loro mestiere: chiese loro di farlo con giustizia. Secoli dopo san Francesco di Sales scrisse lo stesso: la santità sta nella vita di ogni giorno."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día, Mt 21,28-32",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   },
+   {
+    "label": "Biblia · Lucas 3,1-18",
+    "url": "https://www.vatican.va/archive/ESL0506/__PVR.HTM"
+   }
+  ],
+  "nameNote": "Giovanni viene dall'ebraico Yohanan, «Dio è misericordioso»; Battista, dal greco baptistés."
+ },
+ "pt": {
+  "name": "São João Batista",
+  "title": "Aquele que prepara o caminho · Terça-feira do Advento",
+  "liturgy": "Féria do Advento",
+  "virtue": "Preparar o caminho",
+  "gesture": "Endireite hoje um caminho torto: peça perdão, pague o que deve ou faça bem e honestamente o seu trabalho.",
+  "prayer": "São João Batista, voz que clama no deserto, tu preparaste o caminho do Senhor e soubeste apontá-lo quando chegou. Vem, Senhor Jesus, não tardes. Prepara o nosso coração como se prepara uma casa para uma visita querida: a porta aberta, a luz acesa e um lugar à mesa. Tira o que estorva, endireita o que está torto, e faz que este dia nos aproxime um pouco mais de ti. Amém.",
+  "life": [
+   "João era filho do sacerdote Zacarias e de Isabel, parente de Maria. Nasceu quando os pais já eram idosos, numa aldeia da Judeia que a tradição situa em Ain Karem.",
+   "Viveu no deserto e junto ao Jordão chamava à conversão: «Preparai o caminho do Senhor». Aos soldados e cobradores de impostos não pediu que deixassem o ofício, mas que o fizessem com justiça.",
+   "Batizou Jesus e apontou-o: «Eis o Cordeiro de Deus». «É preciso que ele cresça e eu diminua».",
+   "Por dizer a verdade a Herodes Antipas, foi preso em Maqueronte e decapitado. No Evangelho de hoje Jesus lembra que «veio João pelo caminho da justiça»."
+  ],
+  "facts": [
+   "Depois de Jesus e de Maria, é o único santo cujo nascimento a Igreja celebra: 24 de junho.",
+   "Jesus disse que entre os nascidos de mulher não há ninguém maior do que João (Lc 7,28).",
+   "Hoje o Martirológio recorda também santa Maria Crucificada Di Rosa, que em 1836 cuidou dos doentes de cólera em Bréscia."
+  ],
+  "book": {
+   "title": "Introdução à vida devota",
+   "author": "São Francisco de Sales, 1609",
+   "quote": "A devoção não estraga nenhuma vocação: embeleza-a.",
+   "cite": "Ideia da parte I, capítulo 3",
+   "note": "João não mandou os soldados nem os cobradores de impostos deixarem o seu ofício: pediu-lhes que o fizessem com justiça. Séculos depois, São Francisco de Sales escreveu o mesmo: a santidade cabe na vida de todos os dias."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día, Mt 21,28-32",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   },
+   {
+    "label": "Biblia · Lucas 3,1-18",
+    "url": "https://www.vatican.va/archive/ESL0506/__PVR.HTM"
+   }
+  ],
+  "nameNote": "João vem do hebraico Yohanan, «Deus é misericordioso»; Batista, do grego baptistés."
+ },
+ "fr": {
+  "name": "Saint Jean-Baptiste",
+  "title": "Celui qui prépare le chemin · Mardi de l'Avent",
+  "liturgy": "Férie de l'Avent",
+  "virtue": "Préparer le chemin",
+  "gesture": "Redresse aujourd'hui un chemin tortueux : demande pardon, paie ce que tu dois ou fais bien et honnêtement ton travail.",
+  "prayer": "Saint Jean-Baptiste, voix qui crie dans le désert, tu as préparé le chemin du Seigneur et tu as su le désigner quand il est venu. Viens, Seigneur Jésus, ne tarde pas. Prépare notre cœur comme on prépare une maison pour un hôte cher : la porte ouverte, la lumière allumée et une place à table. Ôte ce qui encombre, redresse ce qui est tordu, et fais que ce jour nous rapproche un peu plus de toi. Amen.",
+  "life": [
+   "Jean était le fils du prêtre Zacharie et d'Élisabeth, parente de Marie. Il naquit quand ses parents étaient déjà âgés, dans un village de Judée que la tradition situe à Aïn Karem.",
+   "Il vécut au désert et, au bord du Jourdain, appelait à la conversion : « Préparez le chemin du Seigneur. » Aux soldats et aux collecteurs d'impôts, il ne demanda pas de quitter leur métier, mais de l'exercer avec justice.",
+   "Il baptisa Jésus et le désigna : « Voici l'Agneau de Dieu. » « Il faut qu'il grandisse et que moi je diminue. »",
+   "Pour avoir dit la vérité au roi Hérode Antipas, il fut emprisonné à Machéronte et décapité. Dans l'Évangile du jour, Jésus rappelle que « Jean est venu à vous sur le chemin de la justice »."
+  ],
+  "facts": [
+   "Après Jésus et Marie, il est le seul saint dont l'Église fête la naissance : le 24 juin.",
+   "Jésus a dit que parmi les enfants des femmes, nul n'est plus grand que Jean (Lc 7,28).",
+   "Le Martyrologe rappelle aussi aujourd'hui sainte Marie-Crucifiée Di Rosa, qui soigna les malades du choléra à Brescia en 1836."
+  ],
+  "book": {
+   "title": "Introduction à la vie dévote",
+   "author": "Saint François de Sales, 1609",
+   "quote": "La dévotion ne gâte aucune vocation : elle l'embellit.",
+   "cite": "Idée de la partie I, chapitre 3",
+   "note": "Jean n'a pas demandé aux soldats ni aux collecteurs d'impôts de quitter leur métier : il leur a demandé de l'exercer avec justice. Des siècles plus tard, saint François de Sales écrivit la même chose : la sainteté tient dans la vie de tous les jours."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día, Mt 21,28-32",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   },
+   {
+    "label": "Biblia · Lucas 3,1-18",
+    "url": "https://www.vatican.va/archive/ESL0506/__PVR.HTM"
+   }
+  ],
+  "nameNote": "Jean vient de l'hébreu Yohanan, « Dieu fait grâce » ; Baptiste, du grec baptistès."
+ },
+ "de": {
+  "name": "Heiliger Johannes der Täufer",
+  "title": "Der den Weg bereitet · Dienstag im Advent",
+  "liturgy": "Adventswochentag",
+  "virtue": "Den Weg bereiten",
+  "gesture": "Mach heute einen krummen Weg gerade: bitte um Verzeihung, bezahle, was du schuldest, oder tu deine Arbeit gut und ehrlich.",
+  "prayer": "Heiliger Johannes der Täufer, Stimme, die in der Wüste ruft, du hast dem Herrn den Weg bereitet und auf ihn gezeigt, als er kam. Komm, Herr Jesus, zögere nicht. Bereite unser Herz, wie man ein Haus für einen lieben Gast bereitet: die Tür offen, das Licht an und ein Platz am Tisch. Nimm weg, was im Weg steht, mach gerade, was krumm ist, und lass diesen Tag uns dir ein wenig näher bringen. Amen.",
+  "life": [
+   "Johannes war der Sohn des Priesters Zacharias und der Elisabet, einer Verwandten Marias. Er kam zur Welt, als seine Eltern schon alt waren, in einem Ort im Bergland Judäas, den die Überlieferung in Ein Karem sieht.",
+   "Er lebte in der Wüste und rief am Jordan zur Umkehr: „Bereitet den Weg des Herrn!“ Soldaten und Zöllner forderte er nicht auf, ihren Beruf aufzugeben, sondern ihn gerecht auszuüben.",
+   "Er taufte Jesus und zeigte auf ihn: „Seht, das Lamm Gottes.“ „Er muss wachsen, ich aber muss kleiner werden.“",
+   "Weil er König Herodes Antipas die Wahrheit sagte, wurde er in der Festung Machärus gefangen und enthauptet. Im heutigen Evangelium erinnert Jesus daran, dass „Johannes auf dem Weg der Gerechtigkeit zu euch kam“."
+  ],
+  "facts": [
+   "Nach Jesus und Maria ist er der einzige Heilige, dessen Geburt die Kirche feiert: am 24. Juni.",
+   "Jesus sagte, unter den von einer Frau Geborenen gebe es keinen Größeren als Johannes (Lk 7,28).",
+   "Heute gedenkt das Martyrologium auch der heiligen Maria Crocifissa Di Rosa, die 1836 in Brescia Cholerakranke pflegte."
+  ],
+  "book": {
+   "title": "Anleitung zum frommen Leben (Philothea)",
+   "author": "Franz von Sales, 1609",
+   "quote": "Die Frömmigkeit verdirbt keinen Beruf: sie macht ihn schöner.",
+   "cite": "Gedanke aus Teil I, Kapitel 3",
+   "note": "Johannes schickte Soldaten und Zöllner nicht aus ihrem Beruf: Er bat sie, ihn gerecht auszuüben. Jahrhunderte später schrieb Franz von Sales dasselbe: Heiligkeit hat im Alltag Platz."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día, Mt 21,28-32",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   },
+   {
+    "label": "Biblia · Lucas 3,1-18",
+    "url": "https://www.vatican.va/archive/ESL0506/__PVR.HTM"
+   }
+  ],
+  "nameNote": "Johannes kommt vom hebräischen Jehochanan, „Gott ist gnädig“; Täufer, griechisch baptistés."
+ },
+ "la": {
+  "name": "Sanctus Ioannes Baptista",
+  "title": "Qui viam parat · Feria III Adventus",
+  "liturgy": "Feria Adventus",
+  "virtue": "Viam parare",
+  "gesture": "Hodie viam pravam dirige: veniam pete, solve quod debes, aut opus tuum bene et honeste fac.",
+  "prayer": "Sancte Ioannes Baptista, vox clamantis in deserto, tu viam Domini parasti eumque venientem ostendisti. Veni, Domine Iesu, noli tardare. Para cor nostrum sicut domus paratur caro hospiti: ianua aperta, lumine accenso, loco in mensa. Tolle quod obstat, dirige quod pravum est, et fac ut hic dies nos tibi paulo propius adducat. Amen.",
+  "life": [
+   "Ioannes, filius Zachariae sacerdotis et Elisabeth, natus est cum parentes iam senes essent.",
+   "In deserto vixit et ad Iordanem paenitentiam praedicabat: «Parate viam Domini».",
+   "Iesum baptizavit eumque ostendit: «Ecce Agnus Dei». «Illum oportet crescere, me autem minui».",
+   "Herodi Antipae veritatem dicens, Machaerunte incarceratus et decollatus est."
+  ],
+  "facts": [
+   "Post Iesum et Mariam, solus sanctus cuius nativitas celebratur: die XXIV Iunii.",
+   "Inter natos mulierum non surrexit maior Ioanne Baptista (Mt 11,11).",
+   "Hodie etiam memoratur sancta Maria Crucifixa Di Rosa."
+  ],
+  "book": {
+   "title": "Introductio ad vitam devotam",
+   "author": "Sanctus Franciscus Salesius, 1609",
+   "quote": "Devotio nullam vocationem corrumpit, sed ornat.",
+   "cite": "Ex parte I, capite 3",
+   "note": "Ioannes milites et publicanos non iussit officium relinquere, sed iuste agere."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día, Mt 21,28-32",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   },
+   {
+    "label": "Biblia · Lucas 3,1-18",
+    "url": "https://www.vatican.va/archive/ESL0506/__PVR.HTM"
+   }
+  ],
+  "nameNote": "Ioannes ab Hebraico Yohanan, «Deus misericors est»."
+ },
+ "names": {
+  "la": "Ioannes Baptista",
+  "es": "Juan Bautista",
+  "it": "Giovanni Battista",
+  "pt": "João Batista",
+  "fr": "Jean-Baptiste",
+  "en": "John the Baptist",
+  "de": "Johannes der Täufer"
+ },
+ "feast": {
+  "es": "Natividad, 24 de junio · Martirio, 29 de agosto",
+  "en": "Nativity, June 24 · Martyrdom, August 29",
+  "it": "Natività, 24 giugno · Martirio, 29 agosto",
+  "pt": "Natividade, 24 de junho · Martírio, 29 de agosto",
+  "fr": "Nativité, 24 juin · Martyre, 29 août",
+  "de": "Geburt, 24. Juni · Enthauptung, 29. August",
+  "la": "Nativitas, XXIV Iunii · Passio, XXIX Augusti"
+ },
+ "places": [
+  {
+   "lat": 31.768,
+   "lon": 35.161,
+   "year": "s. I a. C.",
+   "es": {
+    "place": "Ain Karem",
+    "note": "Donde la tradición sitúa su nacimiento y la visita de María a Isabel."
+   },
+   "en": {
+    "place": "Ain Karem",
+    "note": "Where tradition places his birth and Mary's visit to Elizabeth."
+   },
+   "it": {
+    "place": "Ain Karem",
+    "note": "Where tradition places his birth and Mary's visit to Elizabeth."
+   },
+   "pt": {
+    "place": "Ain Karem",
+    "note": "Where tradition places his birth and Mary's visit to Elizabeth."
+   },
+   "fr": {
+    "place": "Ain Karem",
+    "note": "Where tradition places his birth and Mary's visit to Elizabeth."
+   },
+   "de": {
+    "place": "Ain Karem",
+    "note": "Where tradition places his birth and Mary's visit to Elizabeth."
+   },
+   "la": {
+    "place": "Ain Karem",
+    "note": "Where tradition places his birth and Mary's visit to Elizabeth."
+   }
+  },
+  {
+   "lat": 31.837,
+   "lon": 35.551,
+   "year": "c. 28",
+   "es": {
+    "place": "Río Jordán · Betania",
+    "note": "Allí predicaba y bautizó a Jesús."
+   },
+   "en": {
+    "place": "Río Jordán · Betania",
+    "note": "There he preached and baptized Jesus."
+   },
+   "it": {
+    "place": "Río Jordán · Betania",
+    "note": "There he preached and baptized Jesus."
+   },
+   "pt": {
+    "place": "Río Jordán · Betania",
+    "note": "There he preached and baptized Jesus."
+   },
+   "fr": {
+    "place": "Río Jordán · Betania",
+    "note": "There he preached and baptized Jesus."
+   },
+   "de": {
+    "place": "Río Jordán · Betania",
+    "note": "There he preached and baptized Jesus."
+   },
+   "la": {
+    "place": "Río Jordán · Betania",
+    "note": "There he preached and baptized Jesus."
+   }
+  },
+  {
+   "lat": 31.561,
+   "lon": 35.625,
+   "year": "c. 29",
+   "es": {
+    "place": "Maqueronte",
+    "note": "La fortaleza de Herodes donde fue encarcelado y murió."
+   },
+   "en": {
+    "place": "Maqueronte",
+    "note": "Herod's fortress where he was imprisoned and died."
+   },
+   "it": {
+    "place": "Maqueronte",
+    "note": "Herod's fortress where he was imprisoned and died."
+   },
+   "pt": {
+    "place": "Maqueronte",
+    "note": "Herod's fortress where he was imprisoned and died."
+   },
+   "fr": {
+    "place": "Maqueronte",
+    "note": "Herod's fortress where he was imprisoned and died."
+   },
+   "de": {
+    "place": "Maqueronte",
+    "note": "Herod's fortress where he was imprisoned and died."
+   },
+   "la": {
+    "place": "Maqueronte",
+    "note": "Herod's fortress where he was imprisoned and died."
+   }
+  }
+ ],
+ "nameStory": {
+  "es": [
+   "Juan viene del hebreo Yohanan, «Dios es misericordioso». Sus vecinos querían llamarlo Zacarías, como su padre; Isabel dijo «se llamará Juan», y Zacarías, que había quedado mudo, lo escribió en una tablilla (Lc 1,59-64).",
+   "Bautista viene del griego baptistés, «el que sumerge»: el que bautizaba en el Jordán.",
+   "Es uno de los nombres más extendidos del mundo cristiano: Juan, Juana, Giovanni, Jean, John, Johannes, Ivan, Hans, Jan, Sean."
+  ],
+  "en": [
+   "John comes from the Hebrew Yohanan, “God is gracious.” The neighbours wanted to call him Zechariah, like his father; Elizabeth said “he shall be called John,” and Zechariah, who had been struck mute, wrote it on a tablet (Luke 1:59-64).",
+   "Baptist comes from the Greek baptistés, “the one who immerses.”"
+  ]
+ },
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Biblioteca Virtual Miguel de Cervantes · Introducción a la vida devota",
+    "lang": "es",
+    "url": "https://www.cervantesvirtual.com/portales/felix_maria_de_samaniego/obra/introduccion-a-la-vida-devota/"
+   },
+   {
+    "label": "CCEL · Introduction to the Devout Life (full text)",
+    "lang": "en",
+    "url": "https://www.ccel.org/ccel/desales/devout_life"
+   }
+  ],
+  "es": {
+   "title": "Introducción a la vida devota, a fondo",
+   "paras": [
+    "San Francisco de Sales, obispo de Ginebra, publicó este libro en 1609. Nació de las cartas que escribía a una señora casada, a quien en el libro llama Filotea, «la que ama a Dios». Ella quería ser santa sin dejar su casa, su marido ni sus deberes.",
+    "La gran idea del libro es que la santidad no es solo para monjes. Cada uno vive la devoción según su estado: la madre, el obrero, el soldado, el comerciante. Una devoción que estorba los deberes de casa o del trabajo no es verdadera devoción.",
+    "Usa imágenes sencillas. Compara al alma devota con la abeja, que saca miel de las flores sin dañarlas: así la devoción no daña ninguna vocación, sino que la hace más bella. Y da consejos prácticos: un rato de oración por la mañana, el examen de la noche, tratar a los demás con dulzura.",
+    "Por qué hoy: cuando la gente le preguntaba a Juan el Bautista «¿qué tenemos que hacer?», no los mandó al desierto. A los cobradores de impuestos les dijo que no cobraran de más, y a los soldados, que no abusaran de nadie (Lc 3,10-14). Preparar el camino del Señor empieza en el propio oficio.",
+    "Para leer hoy: los primeros capítulos de la parte I, que explican qué es la devoción, se leen en un cuarto de hora."
+   ]
+  },
+  "en": {
+   "title": "Introduction to the Devout Life, in depth",
+   "paras": [
+    "Saint Francis de Sales, bishop of Geneva, published this book in 1609. It grew out of letters to a married woman whom the book calls Philothea, “one who loves God.” She wanted to be holy without leaving her home, her husband or her duties.",
+    "The book's great idea is that holiness is not only for monks. Each person lives devotion according to their state: the mother, the worker, the soldier, the merchant. A devotion that gets in the way of one's duties is not true devotion.",
+    "He uses simple images. He compares the devout soul to the bee, which draws honey from flowers without harming them: devotion harms no vocation, but makes it more beautiful.",
+    "Why today: when people asked John the Baptist “what shall we do?”, he did not send them to the desert. He told tax collectors not to collect more than was due, and soldiers not to abuse anyone (Luke 3:10-14). Preparing the way of the Lord begins in one's own work.",
+    "To read today: the first chapters of Part I, on what devotion is, take a quarter of an hour."
+   ]
+  }
+ }
+}
