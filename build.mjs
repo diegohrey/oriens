@@ -34,6 +34,14 @@ function saludo(date) {
   const n = Math.round((Date.parse(date) - Date.parse(SALUDOS.start)) / 864e5);
   const l = SALUDOS.list; return n < 0 ? null : l[n % l.length];
 }
+// Palabra del día: va con el saludo; la palabra i se dice en la lengua del saludo i (content/vocab.json).
+const VOCAB = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/vocab.json'), 'utf8'));
+function palabra(date) {
+  const n = Math.round((Date.parse(date) - Date.parse(VOCAB.start)) / 864e5);
+  if (n < 0) return null;
+  const w = VOCAB.words[n % VOCAB.words.length], g = saludo(date);
+  return { w, g, word: w.day || w[g.code], pron: w.pron };
+}
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ymd = s => s.split('-').map(Number);
@@ -192,6 +200,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
     <p class="masthead" data-f="edition">${esc(editionLabel(s.date, L))}</p>
     ${ficha ? `<p class="vow">${esc(t.vow)}</p>` : ''}
     ${(g => g ? `<p class="greeting"><span class="quiet">${esc(t.greetingLabel)}:</span> <strong lang="${g.code}">${esc(g.am)}</strong> <span class="quiet">· ${esc(g.lang)}</span></p>` : '')(saludo(s.date))}
+    ${(p => p ? `<p class="greeting wotd"><span class="quiet">${esc(t.wotdLabel)}:</span> <strong lang="${p.g.code}">${esc(p.word)}</strong>${p.pron && p.g.code !== L ? ` <span class="quiet">(${esc(p.pron)})</span>` : ''} <span class="quiet">· ${esc(p.g.lang)}</span>${(p.w[L] || p.w.en) !== p.word ? ` = <em>${esc(p.w[L] || p.w.en)}</em>` : ''}${L === 'es' || L === 'en' ? ` <span class="quiet">— ${esc(L === 'es' ? p.w.root : '')}${L === 'es' ? ', ' : ''}${esc(L === 'es' ? p.w.mean : p.w.mean_en)}</span>` : ''} <a class="wotd-play" href="${link('es/juegos/')}">${esc(t.wotdPlay)} →</a></p>` : '')(palabra(s.date))}
     ${(d => d ? `<p class="novena-link"><a href="${link(novenaPath(L))}#dia-${d.n}">🕯️ ${esc(novenaOf(L).ui.heroLink.replace('{n}', d.n))}</a></p>` : '')(NOVENA.days.find(d => d.date === s.date))}
     <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span></p>
     <p class="litline" data-f="lit">${litLine(s.date, L, s)}</p>
@@ -209,7 +218,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
 </section>`;
 }
 // Su nombre en las siete lenguas de Oriens.
-const NAME_ORDER = ['la', 'es', 'it', 'pt', 'fr', 'en', 'de'];
+const NAME_ORDER = ['la', 'es', 'it', 'pt', 'fr', 'en', 'de', 'pl', 'tl', 'sw'];
 function nameRows(s, L) {
   return NAME_ORDER.filter(k => s.names?.[k]).map(k => [T[L].langLabels[k], s.names[k]]);
 }
@@ -593,6 +602,37 @@ ${block(N.nino, 'nino')}
 <section class="band prose"><p class="quiet">${esc(N.source)}</p>${U.feedback ? `<p class="quiet">${esc(U.feedback)} <a href="${wa(U.feedbackMsg + ' ')}">${esc(U.feedbackCta)}</a></p>` : ''}</section>
 <script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'America/Bogota'});var d=document.querySelector('.novena-day[data-date="'+t+'"]')||document.querySelector('.novena-day');if(d)d.open=true;var h=location.hash.match(/dia-(\d)/);if(h){var e=document.getElementById('dia-'+h[1]);if(e){e.open=true}}document.querySelectorAll('.novena-tabs a').forEach(function(a){a.addEventListener('click',function(){var e=document.getElementById('dia-'+a.dataset.day);if(e)e.open=true})})})();</script>`;
     write(pagePath, layout({ L, pagePath, title: `${U.title} · Oriens`, desc: U.desc, body, alt: x => novenaPath(x) }));
+  }
+
+  // Juegos de palabras de la fe (por ahora la página es en español; el juego deja escoger el idioma).
+  if (L === 'es') {
+    const pagePath = 'es/juegos/', link = linker(pagePath);
+    const LN = { la: 'latín', grc: 'griego', en: 'inglés', it: 'italiano', pt: 'portugués', fr: 'francés', de: 'alemán', pl: 'polaco', tl: 'tagalo', sw: 'suajili' };
+    const data = VOCAB.words.map(w => { const o = { root: w.root, mean: w.mean, grcT: w.grcT }; for (const k of ['es', ...Object.keys(LN)]) o[k] = w[k]; return o; });
+    const today = palabra(new Date().toISOString().slice(0, 10));
+    const body = `<section class="band page-head"><h1>Juegos de la fe</h1><p class="lead">Las palabras más importantes del Credo, en diez idiomas y en sus lenguas raíz, el latín y el griego. Cada día una sale junto al saludo; aquí puedes jugar con todas.</p></section>
+<section class="band game" id="parejas"><h2>Parejas</h2><p class="quiet">Voltea dos cartas: une cada palabra en español con la misma palabra en otro idioma.</p>
+<p><label>Idioma: <select class="lang-select" id="pj-lang">${Object.entries(LN).map(([k, v]) => `<option value="${k}"${k === 'la' ? ' selected' : ''}>${v}</option>`).join('')}</select></label> <button type="button" class="btn" id="pj-new">Nueva ronda</button> <span class="quiet" id="pj-score"></span></p>
+<div class="pj-grid" id="pj-grid"></div></section>
+<section class="band game" id="origen"><h2>¿De dónde viene?</h2><p class="quiet">Cada palabra de la fe guarda una historia. Lee la pista y escoge la palabra.</p>
+<div class="og-card"><p class="og-q" id="og-q"></p><div class="og-opts" id="og-opts"></div><div class="og-a" id="og-a" hidden></div><p><button type="button" class="btn" id="og-next" hidden>Otra</button> <span class="quiet" id="og-score"></span></p></div></section>
+<section class="band prose"><h2>Las 40 palabras</h2><div class="vocab-table-wrap"><table class="vocab-table"><thead><tr><th>español</th><th>latín</th><th>griego</th>${['en', 'it', 'pt', 'fr', 'de', 'pl', 'tl', 'sw'].map(k => `<th>${LN[k]}</th>`).join('')}</tr></thead><tbody>${VOCAB.words.map(w => `<tr><th>${esc(w.es)}</th><td lang="la">${esc(w.la)}</td><td lang="grc">${esc(w.grc)}<br><span class="quiet">${esc(w.grcT)}</span></td>${['en', 'it', 'pt', 'fr', 'de', 'pl', 'tl', 'sw'].map(k => `<td lang="${k}">${esc(w[k])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+<p class="quiet">Si hablas alguno de estos idiomas y ves algo por corregir, <a href="${wa('Hola, una corrección para los juegos de palabras de Oriens: ')}">escríbenos</a>.</p></section>
+<script>(function(){var V=${JSON.stringify(data).replace(/</g, '\\u003c')};
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var g=document.getElementById('pj-grid'),sel=document.getElementById('pj-lang'),sc=document.getElementById('pj-score'),open=[],done=0,tries=0,lock=false;
+function round(){var L=sel.value,ws=sh(V).slice(0,6),cards=[];ws.forEach(function(w,i){cards.push({i:i,t:w.es,l:'es'});cards.push({i:i,t:w[L]+(L==='grc'?' · '+w.grcT:''),l:L})});g.innerHTML='';open=[];done=0;tries=0;sc.textContent='';
+sh(cards).forEach(function(c){var b=document.createElement('button');b.type='button';b.className='pj-card';b.dataset.i=c.i;b.innerHTML='<span class="pj-back">☀</span><span class="pj-face" lang="'+c.l+'"></span>';b.querySelector('.pj-face').textContent=c.t;b.onclick=function(){flip(b)};g.appendChild(b)})}
+function flip(b){if(lock||b.classList.contains('is-up'))return;b.classList.add('is-up');open.push(b);if(open.length<2)return;tries++;var a=open[0],c=open[1];open=[];
+if(a.dataset.i===c.dataset.i){a.classList.add('is-ok');c.classList.add('is-ok');done++;sc.textContent=done===6?'¡Completo en '+tries+' intentos!':done+' de 6'}else{lock=true;setTimeout(function(){a.classList.remove('is-up');c.classList.remove('is-up');lock=false},900)}}
+sel.onchange=round;document.getElementById('pj-new').onclick=round;round();
+var q=document.getElementById('og-q'),op=document.getElementById('og-opts'),an=document.getElementById('og-a'),nx=document.getElementById('og-next'),os=document.getElementById('og-score'),ok=0,n=0;
+function ask(){var ws=sh(V).slice(0,4),w=ws[0];q.innerHTML='';q.textContent='Viene del '+w.root+': '+w.mean+'. ¿Qué palabra es?';op.innerHTML='';an.hidden=true;nx.hidden=true;
+sh(ws).forEach(function(x){var b=document.createElement('button');b.type='button';b.className='btn og-opt';b.textContent=x.es;b.onclick=function(){if(!an.hidden)return;n++;var good=x===w;if(good)ok++;b.classList.add(good?'is-ok':'is-no');
+[].forEach.call(op.children,function(c){if(c.textContent===w.es)c.classList.add('is-ok')});
+an.innerHTML='<p><strong>'+(good?'¡Así es!':'Era «'+w.es+'».')+'</strong></p><p class="og-langs"></p>';an.querySelector('.og-langs').textContent=['la','grc','en','it','pt','fr','de','pl','tl','sw'].map(function(k){return w[k]}).join(' · ');an.hidden=false;nx.hidden=false;os.textContent=ok+' de '+n};op.appendChild(b)})}
+nx.onclick=ask;ask()})();</script>`;
+    write(pagePath, layout({ L, pagePath, title: 'Juegos de la fe · Oriens', desc: 'Las palabras más importantes del Credo en diez idiomas, con su origen latino y griego: Parejas y ¿De dónde viene?', body, alt: () => pagePath }));
   }
 
   // Quiénes somos.
