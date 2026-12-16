@@ -492,10 +492,11 @@ ${noArt(s) ? '' : obraBlock(s, L)}
     const months = []; for (let [y, m] = first.split('-').map(Number); y < ey || (y === ey && m <= em); m === 12 ? (m = 1, y++) : m++) months.push([y, m]);
     const LA_MONTHS_N = ['Ianuarius', 'Februarius', 'Martius', 'Aprilis', 'Maius', 'Iunius', 'Iulius', 'Augustus', 'September', 'October', 'November', 'December'];
     const monthName = (y, m) => L === 'la' ? `${LA_MONTHS_N[m - 1]} ${y}` : (x => x.charAt(0).toUpperCase() + x.slice(1))(new Intl.DateTimeFormat(t.locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, 1))));
-    const wdNames = L === 'la' ? ['F. II', 'F. III', 'F. IV', 'F. V', 'F. VI', 'Sab.', 'Dom.']
-      : [1, 2, 3, 4, 5, 6, 7].map(d => new Intl.DateTimeFormat(t.locale, { weekday: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2024, 0, d))));
+    // La semana empieza en domingo, el día del Señor (7 de enero de 2024 fue domingo).
+    const wdNames = L === 'la' ? ['Dom.', 'F. II', 'F. III', 'F. IV', 'F. V', 'F. VI', 'Sab.']
+      : [7, 8, 9, 10, 11, 12, 13].map(d => new Intl.DateTimeFormat(t.locale, { weekday: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2024, 0, d))));
     const grid = months.map(([y, m]) => {
-      const days = new Date(Date.UTC(y, m, 0)).getUTCDate(), lead = (new Date(Date.UTC(y, m - 1, 1)).getUTCDay() + 6) % 7;
+      const days = new Date(Date.UTC(y, m, 0)).getUTCDate(), lead = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
       const seasonsIn = [];
       const cells = Array.from({ length: days }, (_, i) => {
         const iso = `${y}-${String(m).padStart(2, '0')}-${String(i + 1).padStart(2, '0')}`, s = byDate.get(iso), x = litOf(iso, L, s);
@@ -506,7 +507,7 @@ ${noArt(s) ? '' : obraBlock(s, L)}
         const name = s ? `<a class="d-name" href="${link(P.saint(L, s))}">${esc(s[L].name)}</a>` : '';
         const title = `${dateLabel({ date: iso }, L)} · ${x.text} · ${lt.colorWord} ${x.colorName}`;
         return `<li class="day lc-${x.color}${x.sunday ? ' is-sun' : ''}${s ? ' has-saint' : ''}${x.special ? ' is-special' : ''}" data-date="${iso}" title="${esc(title)}">
-  <span class="d-head"><span class="d-num">${i + 1}</span><span class="d-wd">${esc(wdNames[(new Date(Date.UTC(y, m - 1, i + 1)).getUTCDay() + 6) % 7])}</span>${num ? `<span class="d-ed">${esc(num)}</span>` : ''}</span>
+  <span class="d-head"><span class="d-num">${i + 1}</span><span class="d-wd">${esc(wdNames[new Date(Date.UTC(y, m - 1, i + 1)).getUTCDay()])}</span>${num ? `<span class="d-ed">${esc(num)}</span>` : ''}</span>
   ${th}${name}${lit}</li>`;
       }).join('');
       const chips = seasonsIn.map(k => `<span class="season-chip">${icon(k)}${esc(lt.seasons[k])}</span>`).join('');
