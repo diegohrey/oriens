@@ -5,14 +5,26 @@
   "desc": "Cała Novena de Aguinaldos, od 16 do 24 grudnia: modlitwy, rozważanie na każdy dzień, gozos i kolędy.",
   "tabs": "Dni nowenny",
   "day": "Dzień",
-  "order": ["W imię Ojca i Syna, i Ducha Świętego. Amen.", "Modlitwa na każdy dzień", "Rozważanie na dziś", "Modlitwa do Najświętszej Maryi Panny", "Modlitwa do świętego Józefa", "Gozos (radości)", "Modlitwa do Dzieciątka Jezus", "Kolędy"],
+  "order": [
+   "W imię Ojca i Syna, i Ducha Świętego. Amen.",
+   "Modlitwa na każdy dzień",
+   "Rozważanie na dziś",
+   "Modlitwa do Najświętszej Maryi Panny",
+   "Modlitwa do świętego Józefa",
+   "Gozos (radości)",
+   "Modlitwa do Dzieciątka Jezus",
+   "Kolędy"
+  ],
   "consideration": "Rozważanie na dziś",
   "considerationNote": "Dzisiejsze otwiera się samo. Dotknij innego dnia, aby go przeczytać.",
   "villancicos": "Kolędy",
   "villancicosText": "Każdy wieczór kończy się znanymi kolędami: w Kolumbii Tutaina, Los peces en el río, El burrito sabanero…; w Polsce Bóg się rodzi i Wśród nocnej ciszy, a wszędzie Cicha noc.",
   "heroLink": "Nowenna przed Bożym Narodzeniem · dzień {n} · 19:00 w Kolumbii",
   "refrainShort": "Słodki mój Jezu…",
-  "playlist": "Posłuchaj na YouTube: gozos i kolędy na każdy wieczór"
+  "playlist": "Posłuchaj na YouTube: gozos i kolędy na każdy wieczór",
+  "feedback": "To tłumaczenie jest nowe. Jeśli modlisz się po polsku i zauważysz błąd lub niezręczne sformułowanie, daj nam znać: pomoże to wszystkim, którzy modlą się z nami.",
+  "feedbackCta": "Zgłoś poprawkę przez WhatsApp",
+  "feedbackMsg": "Dzień dobry, Oriens, znalazłem możliwą poprawkę w polskiej nowennie:"
  },
  "source": "Tradycyjny tekst brata Fernanda de Jesús Larrei (pierwsze wydanie, Santafé, 1784), opracowany pod koniec XIX wieku przez matkę Maríę Ignacię (Bertildę Samper), która dodała gozos. Przekład polski: Oriens.",
  "todos": {

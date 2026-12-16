@@ -5,14 +5,26 @@
   "desc": "The complete Novena de Aguinaldos, December 16 to 24: prayers, the reflection for each day, the gozos and carols.",
   "tabs": "Days of the novena",
   "day": "Day",
-  "order": ["In the name of the Father, and of the Son, and of the Holy Spirit. Amen.", "Prayer for every day", "Reflection for the day", "Prayer to the Blessed Virgin", "Prayer to Saint Joseph", "Gozos (joys)", "Prayer to the Child Jesus", "Carols"],
+  "order": [
+   "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+   "Prayer for every day",
+   "Reflection for the day",
+   "Prayer to the Blessed Virgin",
+   "Prayer to Saint Joseph",
+   "Gozos (joys)",
+   "Prayer to the Child Jesus",
+   "Carols"
+  ],
   "consideration": "Reflection for the day",
   "considerationNote": "Today’s opens by itself. Tap another day to read it.",
   "villancicos": "Carols",
   "villancicosText": "Each night ends with the carols everyone knows: in Colombia, Tutaina, Los peces en el río, A la nanita nana, El burrito sabanero… and, everywhere, Silent Night.",
   "heroLink": "Christmas Novena · day {n} · 7 p.m. Colombia time",
   "refrainShort": "Sweet Jesus of mine…",
-  "playlist": "Listen on YouTube: gozos and carols for each night"
+  "playlist": "Listen on YouTube: gozos and carols for each night",
+  "feedback": "This translation is new. If you pray in English and spot a mistake or a clumsy phrase, please tell us: it helps everyone who prays with us.",
+  "feedbackCta": "Send a correction on WhatsApp",
+  "feedbackMsg": "Hello Oriens, I found a possible correction in the English novena:"
  },
  "source": "Traditional text by Fray Fernando de Jesús Larrea (first edition, Santafé, 1784), adapted at the end of the 19th century by Mother María Ignacia (Bertilda Samper), who added the gozos. English translation by Oriens.",
  "todos": {

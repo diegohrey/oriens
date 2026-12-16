@@ -5,14 +5,26 @@
   "desc": "La Novena de Aguinaldos complète, du 16 au 24 décembre : prières, méditation de chaque jour, gozos et chants de Noël.",
   "tabs": "Jours de la neuvaine",
   "day": "Jour",
-  "order": ["Au nom du Père, et du Fils, et du Saint-Esprit. Amen.", "Prière pour tous les jours", "Méditation du jour", "Prière à la Très Sainte Vierge", "Prière à saint Joseph", "Gozos (joies)", "Prière à l’Enfant Jésus", "Chants de Noël"],
+  "order": [
+   "Au nom du Père, et du Fils, et du Saint-Esprit. Amen.",
+   "Prière pour tous les jours",
+   "Méditation du jour",
+   "Prière à la Très Sainte Vierge",
+   "Prière à saint Joseph",
+   "Gozos (joies)",
+   "Prière à l’Enfant Jésus",
+   "Chants de Noël"
+  ],
   "consideration": "Méditation du jour",
   "considerationNote": "Celle d’aujourd’hui s’ouvre toute seule. Touchez un autre jour pour le lire.",
   "villancicos": "Chants de Noël",
   "villancicosText": "Chaque soir se termine par les chants de toujours : en Colombie, Tutaina, Los peces en el río, El burrito sabanero… ; en France, Il est né le divin Enfant, et partout Douce nuit.",
   "heroLink": "Neuvaine de Noël · jour {n} · 19 h en Colombie",
   "refrainShort": "Doux Jésus…",
-  "playlist": "Écoutez-les sur YouTube : gozos et chants pour chaque soir"
+  "playlist": "Écoutez-les sur YouTube : gozos et chants pour chaque soir",
+  "feedback": "Cette traduction est nouvelle. Si vous priez en français et remarquez une erreur ou une tournure maladroite, dites-le-nous : cela aide tous ceux qui prient avec nous.",
+  "feedbackCta": "Signaler une correction sur WhatsApp",
+  "feedbackMsg": "Bonjour Oriens, j’ai trouvé une correction possible dans la neuvaine en français :"
  },
  "source": "Texte traditionnel de frère Fernando de Jesús Larrea (première édition, Santafé, 1784), adapté à la fin du XIXe siècle par mère María Ignacia (Bertilda Samper), qui ajouta les gozos. Traduction française d’Oriens.",
  "todos": {

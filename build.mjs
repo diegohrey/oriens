@@ -560,7 +560,7 @@ ${saintsMap(L, link)}
     const tabs = N.days.map(d => `<a href="#dia-${d.n}" data-day="${d.n}">${d.n}</a>`).join('');
     const pl = N.playlist ? `<p><a class="playlist-link" href="https://www.youtube.com/playlist?list=${esc(N.playlist.id)}" rel="noopener">▶ ${esc(U.playlist || N.playlist.label)}</a></p>` : '';
     const ids = ['', 'todos', 'consideracion', 'virgen', 'jose', 'gozos', 'nino', 'villancicos'];
-    const body = `<section class="band page-head"><h1>${esc(U.title)}</h1><p class="lead">${esc(U.lead)}</p><nav class="novena-tabs" aria-label="${esc(U.tabs)}">${tabs}</nav></section>
+    const body = `<section class="band page-head"><h1>${esc(U.title)}</h1><p class="lead">${esc(U.lead)}</p>${U.feedback ? `<p class="translation-note">${esc(U.feedback)} <a href="${wa(U.feedbackMsg + ' ')}">${esc(U.feedbackCta)}</a></p>` : ''}<nav class="novena-tabs" aria-label="${esc(U.tabs)}">${tabs}</nav></section>
 <section class="band prose"><ol class="novena-order">${U.order.map((x, i) => `<li>${i ? `<a href="#${ids[i]}">${esc(x)}</a>` : esc(x)}</li>`).join('')}</ol></section>
 ${block(N.todos, 'todos')}
 <section class="band prose novena-part" id="consideracion"><h2>${esc(U.consideration)}</h2><p class="quiet">${esc(U.considerationNote)}</p>${days}</section>
@@ -569,7 +569,7 @@ ${block(N.jose, 'jose')}
 ${gozos}
 ${block(N.nino, 'nino')}
 <section class="band prose novena-part" id="villancicos"><h2>${esc(U.villancicos)}</h2><p>${esc(U.villancicosText)}</p>${pl}</section>
-<section class="band prose"><p class="quiet">${esc(N.source)}</p></section>
+<section class="band prose"><p class="quiet">${esc(N.source)}</p>${U.feedback ? `<p class="quiet">${esc(U.feedback)} <a href="${wa(U.feedbackMsg + ' ')}">${esc(U.feedbackCta)}</a></p>` : ''}</section>
 <script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'America/Bogota'});var d=document.querySelector('.novena-day[data-date="'+t+'"]')||document.querySelector('.novena-day');if(d)d.open=true;var h=location.hash.match(/dia-(\d)/);if(h){var e=document.getElementById('dia-'+h[1]);if(e){e.open=true}}document.querySelectorAll('.novena-tabs a').forEach(function(a){a.addEventListener('click',function(){var e=document.getElementById('dia-'+a.dataset.day);if(e)e.open=true})})})();</script>`;
     write(pagePath, layout({ L, pagePath, title: `${U.title} · Oriens`, desc: U.desc, body, alt: x => novenaPath(x) }));
   }

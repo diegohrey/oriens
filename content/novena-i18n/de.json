@@ -5,14 +5,26 @@
   "desc": "Die vollständige Novena de Aguinaldos vom 16. bis 24. Dezember: Gebete, Betrachtung für jeden Tag, Gozos und Weihnachtslieder.",
   "tabs": "Tage der Novene",
   "day": "Tag",
-  "order": ["Im Namen des Vaters und des Sohnes und des Heiligen Geistes. Amen.", "Gebet für alle Tage", "Betrachtung des Tages", "Gebet zur seligsten Jungfrau", "Gebet zum heiligen Josef", "Gozos (Freuden)", "Gebet zum Jesuskind", "Weihnachtslieder"],
+  "order": [
+   "Im Namen des Vaters und des Sohnes und des Heiligen Geistes. Amen.",
+   "Gebet für alle Tage",
+   "Betrachtung des Tages",
+   "Gebet zur seligsten Jungfrau",
+   "Gebet zum heiligen Josef",
+   "Gozos (Freuden)",
+   "Gebet zum Jesuskind",
+   "Weihnachtslieder"
+  ],
   "consideration": "Betrachtung des Tages",
   "considerationNote": "Die Betrachtung von heute öffnet sich von selbst. Tippe auf einen anderen Tag, um ihn zu lesen.",
   "villancicos": "Weihnachtslieder",
   "villancicosText": "Jeder Abend schließt mit den vertrauten Liedern: in Kolumbien Tutaina, Los peces en el río, El burrito sabanero…; bei uns Es ist ein Ros entsprungen, und überall Stille Nacht.",
   "heroLink": "Weihnachtsnovene · Tag {n} · 19 Uhr in Kolumbien",
   "refrainShort": "Süßer Jesus mein…",
-  "playlist": "Auf YouTube hören: Gozos und Lieder für jeden Abend"
+  "playlist": "Auf YouTube hören: Gozos und Lieder für jeden Abend",
+  "feedback": "Diese Übersetzung ist neu. Wenn Sie auf Deutsch beten und einen Fehler oder eine holprige Wendung finden, sagen Sie es uns bitte: Das hilft allen, die mit uns beten.",
+  "feedbackCta": "Korrektur per WhatsApp senden",
+  "feedbackMsg": "Hallo Oriens, ich habe eine mögliche Korrektur in der deutschen Novene gefunden:"
  },
  "source": "Überlieferter Text von Fray Fernando de Jesús Larrea (Erstausgabe, Santafé, 1784), Ende des 19. Jahrhunderts bearbeitet von Mutter María Ignacia (Bertilda Samper), die die Gozos hinzufügte. Deutsche Übersetzung von Oriens.",
  "todos": {

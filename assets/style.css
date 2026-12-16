@@ -295,3 +295,4 @@ h2 { font-size: 26px }
   .d-thumb { grid-area: t; width: 64px } .d-name { grid-area: n; font-size: 18px; align-self: end } .d-lit { grid-area: l }
   .lit-legend { grid-template-columns: 1fr }
 }
+.translation-note { max-width: 62ch; font-size: 16px; color: var(--quiet); border-inline-start: 2px solid var(--gold); padding: 4px 0 4px 14px; margin: 0 0 1.2em }

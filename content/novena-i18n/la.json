@@ -5,14 +5,26 @@
   "desc": "Novena de Aguinaldos integra, a die XVI ad diem XXIV Decembris: preces, consideratio uniuscuiusque diei, gaudia et cantica natalicia.",
   "tabs": "Dies novenae",
   "day": "Dies",
-  "order": ["In nomine Patris, et Filii, et Spiritus Sancti. Amen.", "Oratio pro omnibus diebus", "Consideratio diei", "Oratio ad Beatissimam Virginem", "Oratio ad Sanctum Ioseph", "Gaudia (Gozos)", "Oratio ad Iesum Infantem", "Cantica natalicia"],
+  "order": [
+   "In nomine Patris, et Filii, et Spiritus Sancti. Amen.",
+   "Oratio pro omnibus diebus",
+   "Consideratio diei",
+   "Oratio ad Beatissimam Virginem",
+   "Oratio ad Sanctum Ioseph",
+   "Gaudia (Gozos)",
+   "Oratio ad Iesum Infantem",
+   "Cantica natalicia"
+  ],
   "consideration": "Consideratio diei",
   "considerationNote": "Consideratio hodierna sponte aperitur. Alium diem tange ut legas.",
   "villancicos": "Cantica natalicia",
   "villancicosText": "Singulae vesperae canticis consuetis clauduntur: in Columbia Tutaina, Los peces en el río, El burrito sabanero…; ubique vero Adeste fideles et Stille Nacht.",
   "heroLink": "Novena Nativitatis · dies {n} · hora VII vespertina in Columbia",
   "refrainShort": "Dulcis Iesu mi…",
-  "playlist": "Audi in YouTube: gaudia et cantica pro singulis vesperis"
+  "playlist": "Audi in YouTube: gaudia et cantica pro singulis vesperis",
+  "feedback": "Haec versio nova est. Si Latine oras et errorem vel locutionem minus aptam invenis, quaesumus, nobis indica: omnibus qui nobiscum orant prodest.",
+  "feedbackCta": "Emendationem per WhatsApp mitte",
+  "feedbackMsg": "Salve, Oriens, emendationem fortasse in novena Latina inveni:"
  },
  "source": "Textus traditus fratris Ferdinandi a Iesu Larrea (prima editio, Santafé, 1784), saeculo XIX exeunte a matre Maria Ignatia (Bertilda Samper) accommodatus, quae gaudia addidit. Versio Latina ab Oriens facta.",
  "todos": {

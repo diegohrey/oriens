@@ -5,14 +5,26 @@
   "desc": "Novena de Aguinaldos kamili, kuanzia tarehe 16 hadi 24 Desemba: sala, tafakari ya kila siku, gozos na nyimbo za Noeli.",
   "tabs": "Siku za novena",
   "day": "Siku",
-  "order": ["Kwa jina la Baba, na la Mwana, na la Roho Mtakatifu. Amina.", "Sala ya kila siku", "Tafakari ya siku", "Sala kwa Bikira Maria Mtakatifu", "Sala kwa Mtakatifu Yosefu", "Gozos (furaha)", "Sala kwa Mtoto Yesu", "Nyimbo za Noeli"],
+  "order": [
+   "Kwa jina la Baba, na la Mwana, na la Roho Mtakatifu. Amina.",
+   "Sala ya kila siku",
+   "Tafakari ya siku",
+   "Sala kwa Bikira Maria Mtakatifu",
+   "Sala kwa Mtakatifu Yosefu",
+   "Gozos (furaha)",
+   "Sala kwa Mtoto Yesu",
+   "Nyimbo za Noeli"
+  ],
   "consideration": "Tafakari ya siku",
   "considerationNote": "Tafakari ya leo hufunguka yenyewe. Gusa siku nyingine kuisoma.",
   "villancicos": "Nyimbo za Noeli",
   "villancicosText": "Kila jioni huhitimishwa kwa nyimbo zinazojulikana: huko Kolombia, Tutaina, Los peces en el río, El burrito sabanero…; na kila mahali, Usiku Mtakatifu (Silent Night).",
   "heroLink": "Novena ya Noeli · siku {n} · saa 1 usiku Kolombia",
   "refrainShort": "Yesu wangu mtamu…",
-  "playlist": "Sikiliza YouTube: gozos na nyimbo za kila jioni"
+  "playlist": "Sikiliza YouTube: gozos na nyimbo za kila jioni",
+  "feedback": "Tafsiri hii ni mpya. Ikiwa unasali kwa Kiswahili na ukaona kosa au msemo usio wa kawaida, tafadhali tuambie: inawasaidia wote wanaosali pamoja nasi.",
+  "feedbackCta": "Tuma marekebisho kwa WhatsApp",
+  "feedbackMsg": "Habari, Oriens, nimepata marekebisho yanayowezekana katika novena ya Kiswahili:"
  },
  "source": "Maandishi ya mapokeo ya Fray Fernando de Jesús Larrea (toleo la kwanza, Santafé, 1784), yaliyorekebishwa mwishoni mwa karne ya 19 na Mama María Ignacia (Bertilda Samper), aliyeongeza gozos. Tafsiri ya Kiswahili ya Oriens.",
  "todos": {

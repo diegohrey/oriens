@@ -5,14 +5,26 @@
   "desc": "Ang buong Novena de Aguinaldos, mula Disyembre 16 hanggang 24: mga panalangin, pagninilay sa bawat araw, gozos at mga awiting pamasko.",
   "tabs": "Mga araw ng nobena",
   "day": "Araw",
-  "order": ["Sa ngalan ng Ama, at ng Anak, at ng Espiritu Santo. Amen.", "Panalangin sa bawat araw", "Pagninilay sa araw na ito", "Panalangin sa Mahal na Birhen", "Panalangin kay San Jose", "Gozos (mga galak)", "Panalangin sa Batang Hesus", "Mga awiting pamasko"],
+  "order": [
+   "Sa ngalan ng Ama, at ng Anak, at ng Espiritu Santo. Amen.",
+   "Panalangin sa bawat araw",
+   "Pagninilay sa araw na ito",
+   "Panalangin sa Mahal na Birhen",
+   "Panalangin kay San Jose",
+   "Gozos (mga galak)",
+   "Panalangin sa Batang Hesus",
+   "Mga awiting pamasko"
+  ],
   "consideration": "Pagninilay sa araw na ito",
   "considerationNote": "Kusang bumubukas ang pagninilay ngayong araw. Pindutin ang ibang araw para basahin ito.",
   "villancicos": "Mga awiting pamasko",
   "villancicosText": "Nagtatapos ang bawat gabi sa mga nakagisnang awit: sa Colombia, Tutaina, Los peces en el río, El burrito sabanero…; sa Pilipinas, Ang Pasko ay Sumapit, at saanman, Payapang Daigdig at Silent Night.",
   "heroLink": "Nobena ng Pasko · araw {n} · ika-7 ng gabi sa Colombia",
   "refrainShort": "Matamis kong Hesus…",
-  "playlist": "Pakinggan sa YouTube: gozos at mga awit sa bawat gabi"
+  "playlist": "Pakinggan sa YouTube: gozos at mga awit sa bawat gabi",
+  "feedback": "Bago ang saling ito. Kung nagdarasal ka sa Tagalog at may napansin kang mali o di-natural na pananalita, pakisabi sa amin: makatutulong ito sa lahat ng nagdarasal kasama namin.",
+  "feedbackCta": "Magpadala ng pagtatama sa WhatsApp",
+  "feedbackMsg": "Kumusta, Oriens, may nakita akong maaaring itama sa nobena sa Tagalog:"
  },
  "source": "Tradisyonal na teksto ni Fray Fernando de Jesús Larrea (unang edisyon, Santafé, 1784), na inangkop sa pagtatapos ng ika-19 na siglo ni Madre María Ignacia (Bertilda Samper), na nagdagdag ng gozos. Salin sa Tagalog ng Oriens.",
  "todos": {

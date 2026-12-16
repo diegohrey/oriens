@@ -5,14 +5,26 @@
   "desc": "A Novena de Aguinaldos completa, de 16 a 24 de dezembro: orações, consideração de cada dia, gozos e cânticos de Natal.",
   "tabs": "Dias da novena",
   "day": "Dia",
-  "order": ["Em nome do Pai e do Filho e do Espírito Santo. Amém.", "Oração para todos os dias", "Consideração do dia", "Oração à Santíssima Virgem", "Oração a São José", "Gozos", "Oração ao Menino Jesus", "Cânticos de Natal"],
+  "order": [
+   "Em nome do Pai e do Filho e do Espírito Santo. Amém.",
+   "Oração para todos os dias",
+   "Consideração do dia",
+   "Oração à Santíssima Virgem",
+   "Oração a São José",
+   "Gozos",
+   "Oração ao Menino Jesus",
+   "Cânticos de Natal"
+  ],
   "consideration": "Consideração do dia",
   "considerationNote": "A de hoje se abre sozinha. Toque em outro dia para lê-lo.",
   "villancicos": "Cânticos de Natal",
   "villancicosText": "Cada noite termina com os cânticos de sempre: na Colômbia, Tutaina, Los peces en el río, El burrito sabanero…; e em toda parte, Noite Feliz.",
   "heroLink": "Novena de Natal · dia {n} · 19h na Colômbia",
   "refrainShort": "Doce Jesus meu…",
-  "playlist": "Ouça no YouTube: gozos e cânticos para cada noite"
+  "playlist": "Ouça no YouTube: gozos e cânticos para cada noite",
+  "feedback": "Esta tradução é nova. Se você reza em português e encontrar um erro ou uma expressão estranha, conte-nos: isso ajuda todos os que rezam conosco.",
+  "feedbackCta": "Enviar uma correção pelo WhatsApp",
+  "feedbackMsg": "Olá, Oriens, encontrei uma possível correção na novena em português:"
  },
  "source": "Texto tradicional de frei Fernando de Jesús Larrea (primeira edição, Santafé, 1784), adaptado no fim do século XIX pela madre María Ignacia (Bertilda Samper), que acrescentou os gozos. Tradução portuguesa de Oriens.",
  "todos": {

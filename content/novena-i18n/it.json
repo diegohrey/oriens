@@ -5,14 +5,26 @@
   "desc": "La Novena de Aguinaldos completa, dal 16 al 24 dicembre: preghiere, meditazione di ogni giorno, gozos e canti natalizi.",
   "tabs": "Giorni della novena",
   "day": "Giorno",
-  "order": ["Nel nome del Padre e del Figlio e dello Spirito Santo. Amen.", "Preghiera per tutti i giorni", "Meditazione del giorno", "Preghiera alla Santissima Vergine", "Preghiera a san Giuseppe", "Gozos (gaudi)", "Preghiera a Gesù Bambino", "Canti natalizi"],
+  "order": [
+   "Nel nome del Padre e del Figlio e dello Spirito Santo. Amen.",
+   "Preghiera per tutti i giorni",
+   "Meditazione del giorno",
+   "Preghiera alla Santissima Vergine",
+   "Preghiera a san Giuseppe",
+   "Gozos (gaudi)",
+   "Preghiera a Gesù Bambino",
+   "Canti natalizi"
+  ],
   "consideration": "Meditazione del giorno",
   "considerationNote": "Quella di oggi si apre da sola. Tocca un altro giorno per leggerlo.",
   "villancicos": "Canti natalizi",
   "villancicosText": "Ogni sera si chiude con i canti di sempre: in Colombia Tutaina, Los peces en el río, El burrito sabanero…; in Italia Tu scendi dalle stelle, e ovunque Astro del ciel.",
   "heroLink": "Novena di Natale · giorno {n} · ore 19 in Colombia",
   "refrainShort": "Dolce Gesù mio…",
-  "playlist": "Ascoltali su YouTube: gozos e canti per ogni sera"
+  "playlist": "Ascoltali su YouTube: gozos e canti per ogni sera",
+  "feedback": "Questa traduzione è nuova. Se preghi in italiano e trovi un errore o un’espressione poco felice, faccelo sapere: aiuta tutti quelli che pregano con noi.",
+  "feedbackCta": "Segnala una correzione su WhatsApp",
+  "feedbackMsg": "Ciao Oriens, ho trovato una possibile correzione nella novena in italiano:"
  },
  "source": "Testo tradizionale di fra Fernando de Jesús Larrea (prima edizione, Santafé, 1784), adattato alla fine dell’Ottocento dalla madre María Ignacia (Bertilda Samper), che aggiunse i gozos. Traduzione italiana di Oriens.",
  "todos": {
