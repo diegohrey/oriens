@@ -256,7 +256,7 @@ const GL = { es: 'Saludo de hoy', en: 'Today’s greeting', it: 'Il saluto di og
 for (const [L, v] of Object.entries(GL)) if (T[L]) T[L].greetingLabel = v;
 
 // Palabra del día.
-const WL = { es: ['Palabra del día', 'Jugar'], en: ['Word of the day', 'Play'], it: ['Parola del giorno', 'Gioca'], pt: ['Palavra do dia', 'Jogar'], fr: ['Mot du jour', 'Jouer'], de: ['Wort des Tages', 'Spielen'], la: ['Verbum diei', 'Lude'], pl: ['Słowo dnia', 'Zagraj'], tl: ['Salita ng araw', 'Maglaro'], sw: ['Neno la siku', 'Cheza'] };
+const WL = { es: ['Palabra del día', 'Dios en idiomas'], en: ['Word of the day', 'God in languages'], it: ['Parola del giorno', 'Dio nelle lingue'], pt: ['Palavra do dia', 'Deus nas línguas'], fr: ['Mot du jour', 'Dieu dans les langues'], de: ['Wort des Tages', 'Gott in den Sprachen'], la: ['Verbum diei', 'Deus in linguis'], pl: ['Słowo dnia', 'Bóg w językach'], tl: ['Salita ng araw', 'Diyos sa mga wika'], sw: ['Neno la siku', 'Mungu katika lugha'] };
 for (const [L, v] of Object.entries(WL)) if (T[L]) { T[L].wotdLabel = v[0]; T[L].wotdPlay = v[1]; }
 
 // Invitación a corregir las lenguas.

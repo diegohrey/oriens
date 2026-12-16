@@ -203,7 +203,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
     <p class="masthead" data-f="edition">${esc(editionLabel(s.date, L))}</p>
     ${ficha ? `<p class="vow">${esc(t.vow)}</p>` : ''}
     ${(g => g ? `<p class="greeting"><span class="quiet">${esc(t.greetingLabel)}:</span> <strong lang="${g.code}">${esc(g.am)}</strong> <span class="quiet">· ${esc(g.lang)}</span></p>` : '')(saludo(s.date))}
-    ${(p => p ? `<p class="greeting wotd"><span class="quiet">${esc(t.wotdLabel)}:</span> <strong lang="${p.g.code}">${esc(p.word)}</strong>${p.pron && p.g.code !== L ? ` <span class="quiet">(${esc(p.pron)})</span>` : ''} <span class="quiet">· ${esc(p.g.lang)}</span>${(p.w[L] || p.w.en) !== p.word ? ` = <em>${esc(p.w[L] || p.w.en)}</em>` : ''}${L === 'es' || L === 'en' ? ` <span class="quiet">— ${esc(L === 'es' ? p.w.root : '')}${L === 'es' ? ', ' : ''}${esc(L === 'es' ? p.w.mean : p.w.mean_en)}</span>` : ''} <a class="wotd-play" href="${link('es/juegos/')}">${esc(t.wotdPlay)} →</a></p>${helpLang(L, `${p.g.lang}: ${p.g.am} / ${p.word} — `)}` : '')(palabra(s.date))}
+    ${(p => p ? `<p class="greeting wotd"><span class="quiet">${esc(t.wotdLabel)}:</span> <strong lang="${p.g.code}">${esc(p.word)}</strong>${p.pron && p.g.code !== L ? ` <span class="quiet">(${esc(p.pron)})</span>` : ''} <span class="quiet">· ${esc(p.g.lang)}</span>${(p.w[L] || p.w.en) !== p.word ? ` = <em>${esc(p.w[L] || p.w.en)}</em>` : ''}${L === 'es' || L === 'en' ? ` <span class="quiet">— ${esc(L === 'es' ? p.w.root : '')}${L === 'es' ? ', ' : ''}${esc(L === 'es' ? p.w.mean : p.w.mean_en)}</span>` : ''} <a class="wotd-play" href="${link('es/dios-en-idiomas/')}">${esc(t.wotdPlay)} →</a></p>${helpLang(L, `${p.g.lang}: ${p.g.am} / ${p.word} — `)}` : '')(palabra(s.date))}
     ${(d => d ? `<p class="novena-link"><a href="${link(novenaPath(L))}#dia-${d.n}">🕯️ ${esc(novenaOf(L).ui.heroLink.replace('{n}', d.n))}</a></p>` : '')(NOVENA.days.find(d => d.date === s.date))}
     <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span></p>
     <p class="litline" data-f="lit">${litLine(s.date, L, s)}</p>
@@ -610,18 +610,18 @@ ${block(N.nino, 'nino')}
 
   // Juegos de palabras de la fe (por ahora la página es en español; el juego deja escoger el idioma).
   if (L === 'es') {
-    const pagePath = 'es/juegos/', link = linker(pagePath);
+    const pagePath = 'es/dios-en-idiomas/', link = linker(pagePath);
     const LN = { la: 'latín', grc: 'griego', en: 'inglés', it: 'italiano', pt: 'portugués', fr: 'francés', de: 'alemán', pl: 'polaco', tl: 'tagalo', sw: 'suajili' };
     const data = VOCAB.words.map(w => { const o = { root: w.root, mean: w.mean, grcT: w.grcT }; for (const k of ['es', ...Object.keys(LN)]) o[k] = w[k]; return o; });
     const today = palabra(new Date().toISOString().slice(0, 10));
-    const body = `<section class="band page-head"><h1>Juegos de la fe</h1><p class="lead">Las palabras más importantes del Credo, en diez idiomas y en sus lenguas raíz, el latín y el griego. Cada día una sale junto al saludo; aquí puedes jugar con todas.</p></section>
+    const body = `<section class="band page-head"><h1>Dios en idiomas</h1><p class="lead">Las palabras más importantes de la fe, del Credo a la Eucaristía, en diez idiomas y en sus lenguas raíz, el latín y el griego. Cada día una sale junto al saludo; aquí puedes jugar y aprenderlas todas.</p></section>
 <section class="band game" id="parejas"><h2>Parejas</h2><p class="quiet">Voltea dos cartas: une cada palabra en español con la misma palabra en otro idioma.</p>
 <p><label>Idioma: <select class="lang-select" id="pj-lang">${Object.entries(LN).map(([k, v]) => `<option value="${k}"${k === 'la' ? ' selected' : ''}>${v}</option>`).join('')}</select></label> <button type="button" class="btn" id="pj-new">Nueva ronda</button> <span class="quiet" id="pj-score"></span></p>
 <div class="pj-grid" id="pj-grid"></div></section>
 <section class="band game" id="origen"><h2>¿De dónde viene?</h2><p class="quiet">Cada palabra de la fe guarda una historia. Lee la pista y escoge la palabra.</p>
 <div class="og-card"><p class="og-q" id="og-q"></p><div class="og-opts" id="og-opts"></div><div class="og-a" id="og-a" hidden></div><p><button type="button" class="btn" id="og-next" hidden>Otra</button> <span class="quiet" id="og-score"></span></p></div></section>
 <section class="band prose"><h2>Las 40 palabras</h2><div class="vocab-table-wrap"><table class="vocab-table"><thead><tr><th>español</th><th>latín</th><th>griego</th>${['en', 'it', 'pt', 'fr', 'de', 'pl', 'tl', 'sw'].map(k => `<th>${LN[k]}</th>`).join('')}</tr></thead><tbody>${VOCAB.words.map(w => `<tr><th>${esc(w.es)}</th><td lang="la">${esc(w.la)}</td><td lang="grc">${esc(w.grc)}<br><span class="quiet">${esc(w.grcT)}</span></td>${['en', 'it', 'pt', 'fr', 'de', 'pl', 'tl', 'sw'].map(k => `<td lang="${k}">${esc(w[k])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
-${helpLang('es', 'Juegos de la fe — ')}</section>
+${helpLang('es', 'Dios en idiomas — ')}</section>
 <script>(function(){var V=${JSON.stringify(data).replace(/</g, '\\u003c')};
 function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 var g=document.getElementById('pj-grid'),sel=document.getElementById('pj-lang'),sc=document.getElementById('pj-score'),open=[],done=0,tries=0,lock=false;
@@ -636,7 +636,8 @@ sh(ws).forEach(function(x){var b=document.createElement('button');b.type='button
 [].forEach.call(op.children,function(c){if(c.textContent===w.es)c.classList.add('is-ok')});
 an.innerHTML='<p><strong>'+(good?'¡Así es!':'Era «'+w.es+'».')+'</strong></p><p class="og-langs"></p>';an.querySelector('.og-langs').textContent=['la','grc','en','it','pt','fr','de','pl','tl','sw'].map(function(k){return w[k]}).join(' · ');an.hidden=false;nx.hidden=false;os.textContent=ok+' de '+n};op.appendChild(b)})}
 nx.onclick=ask;ask()})();</script>`;
-    write(pagePath, layout({ L, pagePath, title: 'Juegos de la fe · Oriens', desc: 'Las palabras más importantes del Credo en diez idiomas, con su origen latino y griego: Parejas y ¿De dónde viene?', body, alt: () => pagePath }));
+    write(pagePath, layout({ L, pagePath, title: 'Dios en idiomas · Oriens', desc: 'Las palabras más importantes del Credo en diez idiomas, con su origen latino y griego: Parejas y ¿De dónde viene?', body, alt: () => pagePath }));
+    write('es/juegos/', `<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Dios en idiomas · Oriens</title><link rel="canonical" href="../dios-en-idiomas/"><meta http-equiv="refresh" content="0; url=../dios-en-idiomas/"><a href="../dios-en-idiomas/">Dios en idiomas</a></html>`);
   }
 
   // Quiénes somos.
