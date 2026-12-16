@@ -335,3 +335,4 @@ h2 { font-size: 26px }
 .vocab-table-wrap { overflow-x: auto; }
 .vocab-table { border-collapse: collapse; font-size: .9rem; min-width: 900px; }
 .vocab-table th, .vocab-table td { padding: .35rem .5rem; border-bottom: 1px solid rgba(40,50,90,.12); text-align: left; vertical-align: top; }
+.help-lang { font-size: .85rem; margin-top: .3rem; }
