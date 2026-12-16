@@ -1,535 +1,536 @@
 {
-  "date": "2026-12-06",
-  "slug": "san-nicolas-de-bari",
-  "rank": "optional",
-  "color": "white",
-  "image": "img/2026-12-06-san-nicolas-de-bari.jpg",
-  "available": true,
+ "date": "2026-12-06",
+ "slug": "san-nicolas-de-bari",
+ "rank": "optional",
+ "color": "white",
+ "image": "img/2026-12-06-san-nicolas-de-bari.jpg",
+ "available": true,
+ "es": {
+  "name": "San Nicolás de Bari",
+  "title": "Obispo de Mira",
+  "liturgy": "II Domingo de Adviento",
+  "virtue": "Dar sin que se note",
+  "gesture": "Haz hoy un regalo o una ayuda en silencio, sin decir que fuiste tú.",
+  "prayer": "San Nicolás, pastor generoso, enséñanos a dar sin buscar que nos vean. Que este día, que empieza con el sol, sea ocasión de alegrar a alguien en silencio. Cuida a los niños, a los que viajan y a los que no tienen. Amén.",
+  "life": [
+   "Nicolás nació en Patara, en la antigua Licia (hoy Turquía), hacia finales del siglo III, en una familia cristiana acomodada. Heredó una fortuna y la fue repartiendo entre los pobres.",
+   "Fue elegido obispo de Mira. En la persecución de Diocleciano estuvo preso, y una vez libre participó en el Concilio de Nicea, el año 325, donde se proclamó la fe que hoy rezamos en el Credo.",
+   "Murió un 6 de diciembre, a mediados del siglo IV. En 1087 sus restos fueron llevados a Bari, en Italia, y por eso en Occidente lo llamamos San Nicolás de Bari."
+  ],
+  "facts": [
+   "Su historia más conocida: dejó en secreto el dinero para la dote de tres hermanas pobres. De ahí nace la tradición de los regalos que, con los siglos, se volvió Santa Claus.",
+   "Es patrono de los niños, de los marineros y de los viajeros.",
+   "Se le han dedicado más de dos mil iglesias en el mundo."
+  ],
+  "book": {
+   "title": "La Encarnación del Verbo",
+   "author": "San Atanasio de Alejandría",
+   "quote": "El Verbo se hizo hombre para que nosotros fuéramos divinizados.",
+   "cite": "Capítulo 54",
+   "note": "Atanasio fue el gran defensor de la fe del Concilio de Nicea, el mismo al que asistió San Nicolás. En este libro breve explica por qué Dios se hizo hombre: una lectura perfecta para el Adviento."
+  },
+  "sources": [
+   {
+    "label": "Vatican News",
+    "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900"
+   },
+   {
+    "label": "Catholic.net",
+    "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html"
+   }
+  ],
+  "nameNote": "Del griego Nikólaos: «victoria del pueblo». En español tuvo también forma femenina, Nicolasa, hoy casi olvidada."
+ },
+ "en": {
+  "name": "Saint Nicholas of Myra",
+  "title": "Bishop of Myra",
+  "liturgy": "Second Sunday of Advent",
+  "virtue": "Giving without being seen",
+  "gesture": "Today, give a gift or a helping hand quietly, without saying it was you.",
+  "prayer": "Saint Nicholas, generous shepherd, teach us to give without seeking to be seen. May this day, which begins with the sun, be a chance to bring joy to someone in silence. Watch over children, travelers and those in need. Amen.",
+  "life": [
+   "Nicholas was born in Patara, in ancient Lycia (today's Turkey), toward the end of the third century, to a well-off Christian family. He inherited a fortune and gave it away to the poor.",
+   "He was chosen bishop of Myra. He was imprisoned during the persecution of Diocletian and, once freed, took part in the Council of Nicaea in 325, where the faith we still pray in the Creed was proclaimed.",
+   "He died on a December 6 in the mid-fourth century. In 1087 his relics were taken to Bari, Italy, which is why the West also calls him Saint Nicholas of Bari."
+  ],
+  "facts": [
+   "His best-known story: he secretly left the dowry money for three poor sisters. That is the root of the gift-giving tradition that, over the centuries, became Santa Claus.",
+   "He is the patron saint of children, sailors and travelers.",
+   "More than two thousand churches around the world are dedicated to him."
+  ],
+  "book": {
+   "title": "On the Incarnation",
+   "author": "Saint Athanasius of Alexandria",
+   "quote": "He became man so that we might become God.",
+   "cite": "Chapter 54",
+   "note": "Athanasius was the great defender of the faith of the Council of Nicaea, the council Saint Nicholas attended. This short book explains why God became man: a fitting read for Advent."
+  },
+  "sources": [
+   {
+    "label": "Vatican News",
+    "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html"
+   },
+   {
+    "label": "ACI Prensa",
+    "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900"
+   },
+   {
+    "label": "Catholic.net",
+    "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html"
+   }
+  ],
+  "nameNote": "From the Greek Nikólaos, “victory of the people.” Spanish once had a feminine form too, Nicolasa, now almost forgotten."
+ },
+ "names": {
+  "la": "Nicolaus",
+  "es": "Nicolás · Nicolasa",
+  "it": "Nicola · Niccolò · Nicoletta",
+  "pt": "Nicolau",
+  "fr": "Nicolas · Nicole",
+  "en": "Nicholas",
+  "de": "Nikolaus"
+ },
+ "places": [
+  {
+   "lat": 36.262,
+   "lon": 29.316,
+   "year": "c. 270",
+   "es": {
+    "place": "Pátara",
+    "note": "Nace en una familia cristiana de Licia."
+   },
+   "en": {
+    "place": "Patara",
+    "note": "Born to a Christian family in Lycia."
+   },
+   "label": "below",
+   "it": {
+    "place": "Patara",
+    "note": "Nasce in una famiglia cristiana della Licia."
+   },
+   "pt": {
+    "place": "Pátara",
+    "note": "Nasce numa família cristã da Lícia."
+   },
+   "fr": {
+    "place": "Patara",
+    "note": "Il naît dans une famille chrétienne de Lycie."
+   },
+   "de": {
+    "place": "Patara",
+    "note": "Geboren in einer christlichen Familie in Lykien."
+   },
+   "la": {
+    "place": "Patara",
+    "note": "In familia Christiana Lyciae nascitur."
+   }
+  },
+  {
+   "lat": 36.259,
+   "lon": 29.985,
+   "year": "s. IV",
+   "es": {
+    "place": "Mira",
+    "note": "Es obispo de su pueblo y ayuda en secreto a los pobres."
+   },
+   "en": {
+    "place": "Myra",
+    "note": "Bishop of his people; he helps the poor in secret."
+   },
+   "it": {
+    "place": "Mira",
+    "note": "È vescovo del suo popolo e aiuta i poveri in segreto."
+   },
+   "pt": {
+    "place": "Mira",
+    "note": "É bispo do seu povo e ajuda os pobres em segredo."
+   },
+   "yearL": {
+    "en": "4th c.",
+    "it": "sec. IV",
+    "pt": "séc. IV",
+    "fr": "IVᵉ s.",
+    "de": "4. Jh.",
+    "la": "saec. IV"
+   },
+   "fr": {
+    "place": "Myre",
+    "note": "Il est évêque de son peuple et aide les pauvres en secret."
+   },
+   "de": {
+    "place": "Myra",
+    "note": "Bischof seines Volkes, hilft heimlich den Armen."
+   },
+   "la": {
+    "place": "Myra",
+    "note": "Episcopus populi sui est et pauperes clam adiuvat."
+   }
+  },
+  {
+   "lat": 40.429,
+   "lon": 29.721,
+   "year": "325",
+   "es": {
+    "place": "Nicea",
+    "note": "Según la tradición, participa en el primer concilio."
+   },
+   "en": {
+    "place": "Nicaea",
+    "note": "By tradition, he takes part in the first council."
+   },
+   "it": {
+    "place": "Nicea",
+    "note": "Secondo la tradizione, partecipa al primo concilio."
+   },
+   "pt": {
+    "place": "Niceia",
+    "note": "Segundo a tradição, participa do primeiro concílio."
+   },
+   "fr": {
+    "place": "Nicée",
+    "note": "Selon la tradition, il participe au premier concile."
+   },
+   "de": {
+    "place": "Nizäa",
+    "note": "Nach der Überlieferung nimmt er am ersten Konzil teil."
+   },
+   "la": {
+    "place": "Nicaea",
+    "note": "Secundum traditionem primo concilio interest."
+   }
+  },
+  {
+   "lat": 41.117,
+   "lon": 16.871,
+   "year": "1087",
+   "es": {
+    "place": "Bari",
+    "note": "Sus reliquias llegan por mar y allí se veneran hasta hoy."
+   },
+   "en": {
+    "place": "Bari",
+    "note": "His relics arrive by sea and are venerated there to this day."
+   },
+   "it": {
+    "place": "Bari",
+    "note": "Le sue reliquie arrivano dal mare e lì sono venerate ancora oggi."
+   },
+   "pt": {
+    "place": "Bari",
+    "note": "As suas relíquias chegam pelo mar e ali são veneradas até hoje."
+   },
+   "fr": {
+    "place": "Bari",
+    "note": "Ses reliques arrivent par la mer et y sont vénérées jusqu'à aujourd'hui."
+   },
+   "de": {
+    "place": "Bari",
+    "note": "Seine Reliquien kommen übers Meer und werden dort bis heute verehrt."
+   },
+   "la": {
+    "place": "Barium",
+    "note": "Reliquiae eius mari advehuntur et ibi usque hodie venerantur."
+   }
+  }
+ ],
+ "it": {
+  "name": "San Nicola di Bari",
+  "title": "Vescovo di Mira",
+  "liturgy": "II Domenica di Avvento",
+  "virtue": "Donare senza farsi notare",
+  "gesture": "Fai oggi un regalo o un aiuto in silenzio, senza dire che sei stato tu.",
+  "prayer": "San Nicola, pastore generoso, insegnaci a donare senza cercare di essere visti. Che questo giorno, che comincia con il sole, sia occasione per rallegrare qualcuno in silenzio. Proteggi i bambini, chi viaggia e chi non ha nulla. Amen.",
+  "life": [
+   "Nicola nacque a Patara, nell'antica Licia (oggi Turchia), verso la fine del III secolo, in una famiglia cristiana benestante. Ereditò una fortuna e la distribuì ai poveri.",
+   "Fu eletto vescovo di Mira. Durante la persecuzione di Diocleziano fu imprigionato e, una volta libero, partecipò al Concilio di Nicea, nel 325, dove fu proclamata la fede che oggi preghiamo nel Credo.",
+   "Morì un 6 dicembre, verso la metà del IV secolo. Nel 1087 le sue reliquie furono portate a Bari, in Italia, e per questo in Occidente lo chiamiamo San Nicola di Bari."
+  ],
+  "facts": [
+   "La sua storia più nota: lasciò in segreto il denaro per la dote di tre sorelle povere. Da lì nasce la tradizione dei doni che, nei secoli, è diventata Babbo Natale.",
+   "È patrono dei bambini, dei marinai e dei viaggiatori.",
+   "Gli sono state dedicate più di duemila chiese nel mondo."
+  ],
+  "book": {
+   "title": "L'incarnazione del Verbo",
+   "author": "Sant'Atanasio di Alessandria",
+   "quote": "Il Verbo si fece uomo perché noi fossimo divinizzati.",
+   "cite": "Capitolo 54",
+   "note": "Atanasio fu il grande difensore della fede del Concilio di Nicea, lo stesso a cui partecipò San Nicola. In questo breve libro spiega perché Dio si è fatto uomo: una lettura perfetta per l'Avvento."
+  },
+  "sources": [
+   {
+    "label": "Vatican News",
+    "url": "https://www.vaticannews.va/it/santo-del-giorno/12/06/san-nicola-di-bari--vescovo-di-mira.html"
+   }
+  ],
+  "nameNote": "Dal greco Nikólaos: «vittoria del popolo». In Italia ha tante forme, Nicola, Niccolò, Nicoletta, e a Bari è ancora un nome di famiglia."
+ },
+ "pt": {
+  "name": "São Nicolau",
+  "title": "Bispo de Mira",
+  "liturgy": "II Domingo do Advento",
+  "virtue": "Dar sem que se perceba",
+  "gesture": "Dê hoje um presente ou uma ajuda em silêncio, sem dizer que foi você.",
+  "prayer": "São Nicolau, pastor generoso, ensina-nos a dar sem procurar ser vistos. Que este dia, que começa com o sol, seja ocasião de alegrar alguém em silêncio. Cuida das crianças, de quem viaja e de quem não tem nada. Amém.",
+  "life": [
+   "Nicolau nasceu em Pátara, na antiga Lícia (hoje Turquia), por volta do fim do século III, numa família cristã abastada. Herdou uma fortuna e foi repartindo-a entre os pobres.",
+   "Foi eleito bispo de Mira. Na perseguição de Diocleciano esteve preso e, uma vez livre, participou do Concílio de Niceia, no ano 325, onde foi proclamada a fé que hoje rezamos no Credo.",
+   "Morreu num 6 de dezembro, em meados do século IV. Em 1087 as suas relíquias foram levadas para Bari, na Itália, onde são veneradas até hoje."
+  ],
+  "facts": [
+   "A sua história mais conhecida: deixou em segredo o dinheiro para o dote de três irmãs pobres. Daí nasce a tradição dos presentes que, com os séculos, se tornou o Papai Noel.",
+   "É padroeiro das crianças, dos marinheiros e dos viajantes.",
+   "Mais de duas mil igrejas no mundo lhe foram dedicadas."
+  ],
+  "book": {
+   "title": "A Encarnação do Verbo",
+   "author": "Santo Atanásio de Alexandria",
+   "quote": "O Verbo se fez homem para que nós fôssemos divinizados.",
+   "cite": "Capítulo 54",
+   "note": "Atanásio foi o grande defensor da fé do Concílio de Niceia, o mesmo de que participou São Nicolau. Neste livro breve explica por que Deus se fez homem: uma leitura perfeita para o Advento."
+  },
+  "sources": [
+   {
+    "label": "Vatican News",
+    "url": "https://www.vaticannews.va/pt/santo-do-dia/12/06/s--nicolau-de-bari--bispo-de-mira.html"
+   }
+  ],
+  "nameNote": "Do grego Nikólaos: «vitória do povo». Em português ficou Nicolau, nome que hoje quase não se dá."
+ },
+ "fr": {
+  "name": "Saint Nicolas",
+  "title": "Évêque de Myre",
+  "liturgy": "IIᵉ dimanche de l'Avent",
+  "virtue": "Donner sans se faire remarquer",
+  "gesture": "Faites aujourd'hui un cadeau ou rendez un service en silence, sans dire que c'est vous.",
+  "prayer": "Saint Nicolas, pasteur généreux, apprends-nous à donner sans chercher à être vus. Que cette journée, qui commence avec le soleil, soit l'occasion de réjouir quelqu'un en silence. Protège les enfants, ceux qui voyagent et ceux qui n'ont rien. Amen.",
+  "life": [
+   "Nicolas naquit à Patara, dans l'ancienne Lycie (aujourd'hui la Turquie), vers la fin du IIIᵉ siècle, dans une famille chrétienne aisée. Il hérita d'une fortune et la distribua aux pauvres.",
+   "Il fut élu évêque de Myre. Pendant la persécution de Dioclétien, il fut emprisonné ; une fois libéré, il participa au concile de Nicée, en 325, où fut proclamée la foi que nous prions aujourd'hui dans le Credo.",
+   "Il mourut un 6 décembre, vers le milieu du IVᵉ siècle. En 1087, ses reliques furent transportées à Bari, en Italie, où elles sont vénérées encore aujourd'hui."
+  ],
+  "facts": [
+   "Son histoire la plus connue : il déposa en secret l'argent de la dot de trois sœurs pauvres. De là vient la tradition des cadeaux qui, au fil des siècles, est devenue le Père Noël.",
+   "Il est le patron des enfants, des marins et des voyageurs, et de la Lorraine.",
+   "Plus de deux mille églises lui sont dédiées dans le monde."
+  ],
+  "book": {
+   "title": "Sur l'Incarnation du Verbe",
+   "author": "Saint Athanase d'Alexandrie",
+   "quote": "Le Verbe s'est fait homme pour que nous soyons divinisés.",
+   "cite": "Chapitre 54",
+   "note": "Athanase fut le grand défenseur de la foi du concile de Nicée, celui-là même auquel assista saint Nicolas. Dans ce petit livre, il explique pourquoi Dieu s'est fait homme : une lecture parfaite pour l'Avent."
+  },
+  "sources": [
+   {
+    "label": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/saint-du-jour/12/06/saint-nicolas-de-bari--eveque-de-myre.html"
+   }
+  ],
+  "nameNote": "Du grec Nikólaos : « victoire du peuple ». En français, il a aussi donné le féminin Nicole."
+ },
+ "de": {
+  "name": "Heiliger Nikolaus",
+  "title": "Bischof von Myra",
+  "liturgy": "Zweiter Adventssonntag",
+  "virtue": "Geben, ohne aufzufallen",
+  "gesture": "Machen Sie heute jemandem still ein Geschenk oder helfen Sie, ohne zu sagen, dass Sie es waren.",
+  "prayer": "Heiliger Nikolaus, großherziger Hirte, lehre uns zu geben, ohne gesehen werden zu wollen. Lass diesen Tag, der mit der Sonne beginnt, eine Gelegenheit sein, jemandem im Stillen Freude zu machen. Behüte die Kinder, die Reisenden und alle, die nichts haben. Amen.",
+  "life": [
+   "Nikolaus wurde gegen Ende des 3. Jahrhunderts in Patara im antiken Lykien (heute Türkei) in einer wohlhabenden christlichen Familie geboren. Er erbte ein Vermögen und verteilte es an die Armen.",
+   "Er wurde zum Bischof von Myra gewählt. In der Verfolgung unter Diokletian war er im Gefängnis; danach nahm er am Konzil von Nizäa im Jahr 325 teil, wo der Glaube verkündet wurde, den wir heute im Credo beten.",
+   "Er starb an einem 6. Dezember um die Mitte des 4. Jahrhunderts. 1087 wurden seine Reliquien nach Bari in Italien gebracht, wo sie bis heute verehrt werden."
+  ],
+  "facts": [
+   "Seine bekannteste Geschichte: Er legte heimlich das Geld für die Mitgift dreier armer Schwestern ins Haus. Daraus entstand der Brauch der Geschenke, aus dem im Lauf der Jahrhunderte der Weihnachtsmann wurde.",
+   "Er ist Patron der Kinder, der Seeleute und der Reisenden.",
+   "Ihm sind weltweit mehr als zweitausend Kirchen geweiht."
+  ],
+  "book": {
+   "title": "Über die Menschwerdung des Logos",
+   "author": "Heiliger Athanasius von Alexandrien",
+   "quote": "Das Wort wurde Mensch, damit wir vergöttlicht würden.",
+   "cite": "Kapitel 54",
+   "note": "Athanasius war der große Verteidiger des Glaubens von Nizäa, des Konzils, an dem auch der heilige Nikolaus teilnahm. In diesem kurzen Buch erklärt er, warum Gott Mensch wurde: eine ideale Lektüre für den Advent."
+  },
+  "sources": [
+   {
+    "label": "Vatican News",
+    "url": "https://www.vaticannews.va/de/tagesheiliger/12/06/heiliger-nikolaus-von-myra.html"
+   }
+  ],
+  "nameNote": "Vom griechischen Nikólaos: „Sieg des Volkes“. Im Deutschen leben davon auch Klaus und Niklas."
+ },
+ "feast": {
+  "es": "6 de diciembre",
+  "en": "December 6",
+  "it": "6 dicembre",
+  "pt": "6 de dezembro",
+  "fr": "6 décembre",
+  "de": "6. Dezember",
+  "la": "die VI Decembris"
+ },
+ "nameStory": {
+  "es": [
+   "Nicolás viene del griego Νικόλαος (Nikólaos), que une νίκη (níke), «victoria», y λαός (laós), «pueblo»: «la victoria del pueblo». Laós era la gente común, el pueblo llano; de la misma raíz viene la palabra «laico».",
+   "El nombre se extendió por toda la cristiandad gracias al obispo de Mira. Dio Nicola y Niccolò en Italia, Nicolau en Portugal y Brasil, Nicolas y su femenino Nicole en Francia, Nikolaus en Alemania y Nikolái en Rusia. De la forma neerlandesa Sinterklaas nació en el siglo XIX la figura de Santa Claus.",
+   "En español tuvo también la forma femenina Nicolasa, hoy casi olvidada. Cinco papas llevaron el nombre de Nicolás."
+  ],
+  "en": [
+   "Nicholas comes from the Greek Νικόλαος (Nikolaos), joining νίκη (nike), “victory”, and λαός (laos), “people”: “victory of the people”. Laos meant ordinary folk, the common people; the word “lay” (as in laity) comes from the same root.",
+   "The name spread through all of Christendom thanks to the bishop of Myra. It became Nicola and Niccolò in Italy, Nicolau in Portugal and Brazil, Nicolas and the feminine Nicole in France, Nikolaus in Germany and Nikolai in Russia. From the Dutch form Sinterklaas came, in the 19th century, the figure of Santa Claus.",
+   "Spanish also had a feminine form, Nicolasa, now almost forgotten. Five popes have borne the name Nicholas."
+  ],
+  "it": [
+   "Nicola viene dal greco Νικόλαος (Nikólaos), che unisce νίκη (níke), «vittoria», e λαός (laós), «popolo»: «vittoria del popolo». Laós era la gente comune; dalla stessa radice viene la parola «laico».",
+   "Il nome si diffuse in tutta la cristianità grazie al vescovo di Mira. In Italia diede Nicola e Niccolò, e il femminile Nicoletta; in Portogallo e Brasile Nicolau, in Francia Nicolas e Nicole, in Germania Nikolaus, in Russia Nikolaj. Dalla forma olandese Sinterklaas nacque, nell'Ottocento, la figura di Santa Claus.",
+   "Cinque papi hanno portato il nome di Nicola. A Bari, dove riposano le sue reliquie, è ancora un nome di famiglia."
+  ],
+  "pt": [
+   "Nicolau vem do grego Νικόλαος (Nikólaos), que une νίκη (níke), «vitória», e λαός (laós), «povo»: «a vitória do povo». Laós era a gente comum; da mesma raiz vem a palavra «leigo».",
+   "O nome espalhou-se por toda a cristandade graças ao bispo de Mira. Deu Nicola e Niccolò na Itália, Nicolau em Portugal e no Brasil, Nicolas e o feminino Nicole na França, Nikolaus na Alemanha e Nikolai na Rússia. Da forma holandesa Sinterklaas nasceu, no século XIX, a figura do Papai Noel.",
+   "Cinco papas usaram o nome de Nicolau."
+  ],
+  "fr": [
+   "Nicolas vient du grec Νικόλαος (Nikólaos), qui unit νίκη (níkê), « victoire », et λαός (laós), « peuple » : « la victoire du peuple ». Laós désignait les gens ordinaires ; le mot « laïc » vient de la même racine.",
+   "Le nom s'est répandu dans toute la chrétienté grâce à l'évêque de Myre. Il a donné Nicola et Niccolò en Italie, Nicolau au Portugal et au Brésil, Nicolas et son féminin Nicole en France, Nikolaus en Allemagne et Nikolaï en Russie. De la forme néerlandaise Sinterklaas est né, au XIXᵉ siècle, le personnage de Santa Claus, notre Père Noël.",
+   "Cinq papes ont porté le nom de Nicolas. En Lorraine, dont il est le patron, la Saint-Nicolas se fête encore le 6 décembre."
+  ],
+  "de": [
+   "Nikolaus kommt vom griechischen Νικόλαος (Nikólaos), zusammengesetzt aus νίκη (níkē), „Sieg“, und λαός (laós), „Volk“: „Sieg des Volkes“. Laós bezeichnete das einfache Volk; vom selben Stamm kommt das Wort „Laie“.",
+   "Der Name verbreitete sich dank des Bischofs von Myra in der ganzen Christenheit: Nicola und Niccolò in Italien, Nicolau in Portugal und Brasilien, Nicolas und weiblich Nicole in Frankreich, Nikolai in Russland. Im Deutschen gibt es dazu die Kurzformen Klaus und Niklas. Aus der niederländischen Form Sinterklaas entstand im 19. Jahrhundert die Figur des Santa Claus.",
+   "Fünf Päpste trugen den Namen Nikolaus. Am Vorabend des 6. Dezember stellen Kinder in Deutschland bis heute ihre Stiefel vor die Tür."
+  ],
+  "la": [
+   "Nicolaus e Graeco Νικόλαος (Nikólaos) venit, quod coniungit νίκη (níke), «victoria», et λαός (laós), «populus»: «victoria populi». Laós erat vulgus, homines communes; ex eadem radice venit vocabulum «laicus».",
+   "Nomen per totam Christianitatem propagatum est gratia episcopi Myrensis: Nicola et Niccolò in Italia, Nicolás in Hispania, Nicolau in Lusitania et Brasilia, Nicolas et Nicole in Gallia, Nikolaus in Germania. E forma Batava Sinterklaas saeculo undevicesimo figura Santa Claus orta est.",
+   "Quinque summi pontifices nomen Nicolai gesserunt."
+  ]
+ },
+ "nameSources": [
+  {
+   "label": "Behind the Name: Nicholas",
+   "url": "https://www.behindthename.com/name/nicholas"
+  },
+  {
+   "label": "Etimologías de Chile: Nicolás",
+   "url": "https://etimologias.dechile.net/?Nicola.s"
+  }
+ ],
+ "la": {
+  "name": "Sanctus Nicolaus",
+  "title": "Episcopus Myrensis",
+  "liturgy": "Dominica II Adventus",
+  "virtue": "Dare ita ut non animadvertatur",
+  "gesture": "Hodie donum da vel auxilium praesta in silentio, nec dicas te id fecisse.",
+  "prayer": "Sancte Nicolae, pastor liberalis, doce nos dare non quaerentes videri. Hic dies, qui cum sole incipit, occasio sit aliquem in silentio laetificandi. Custodi pueros, peregrinantes et eos qui nihil habent. Amen.",
+  "life": [
+   "Nicolaus natus est Patarae in antiqua Lycia (hodie Turcia), circa finem saeculi tertii, in familia Christiana opulenta. Hereditatem accepit eamque pauperibus distribuit.",
+   "Episcopus Myrensis electus est. In persecutione Diocletiani in carcerem coniectus est; liberatus, Concilio Nicaeno anno 325 interfuit, ubi fides proclamata est quam hodie in Symbolo oramus.",
+   "Die sexto Decembris obiit, medio fere saeculo quarto. Anno 1087 reliquiae eius Barium in Italiam translatae sunt, ubi usque hodie venerantur."
+  ],
+  "facts": [
+   "Notissima eius historia: pecuniam pro dote trium sororum pauperum clam reliquit. Hinc orta est consuetudo donorum, quae saeculorum decursu in Santa Claus mutata est.",
+   "Patronus est puerorum, nautarum et peregrinantium.",
+   "Plus quam bis mille ecclesiae in orbe ei dedicatae sunt."
+  ],
+  "book": {
+   "title": "De Incarnatione Verbi",
+   "author": "Sanctus Athanasius Alexandrinus",
+   "quote": "Ipse enim homo factus est, ut nos dii efficeremur.",
+   "cite": "Caput 54",
+   "note": "Athanasius magnus defensor fuit fidei Concilii Nicaeni, cui et sanctus Nicolaus interfuit. Hoc brevi libro explicat cur Deus homo factus sit: lectio Adventui aptissima."
+  },
+  "sources": [
+   {
+    "label": "Vatican News",
+    "url": "https://www.vaticannews.va/it/santo-del-giorno/12/06/san-nicola-di-bari--vescovo-di-mira.html"
+   }
+  ],
+  "nameNote": "E Graeco Nikólaos: «victoria populi»."
+ },
+ "bookDeep": {
+  "links": [
+   {
+    "label": "New Advent · On the Incarnation of the Word",
+    "lang": "en",
+    "url": "https://www.newadvent.org/fathers/2802.htm"
+   }
+  ],
   "es": {
-    "name": "San Nicolás de Bari",
-    "title": "Obispo de Mira",
-    "liturgy": "II Domingo de Adviento",
-    "virtue": "Dar sin que se note",
-    "gesture": "Haz hoy un regalo o una ayuda en silencio, sin decir que fuiste tú.",
-    "prayer": "San Nicolás, pastor generoso, enséñanos a dar sin buscar que nos vean. Que este día, que empieza con el sol, sea ocasión de alegrar a alguien en silencio. Cuida a los niños, a los que viajan y a los que no tienen. Amén.",
-    "life": [
-      "Nicolás nació en Patara, en la antigua Licia (hoy Turquía), hacia finales del siglo III, en una familia cristiana acomodada. Heredó una fortuna y la fue repartiendo entre los pobres.",
-      "Fue elegido obispo de Mira. En la persecución de Diocleciano estuvo preso, y una vez libre participó en el Concilio de Nicea, el año 325, donde se proclamó la fe que hoy rezamos en el Credo.",
-      "Murió un 6 de diciembre, a mediados del siglo IV. En 1087 sus restos fueron llevados a Bari, en Italia, y por eso en Occidente lo llamamos San Nicolás de Bari."
-    ],
-    "facts": [
-      "Su historia más conocida: dejó en secreto el dinero para la dote de tres hermanas pobres. De ahí nace la tradición de los regalos que, con los siglos, se volvió Santa Claus.",
-      "Es patrono de los niños, de los marineros y de los viajeros.",
-      "Se le han dedicado más de dos mil iglesias en el mundo."
-    ],
-    "book": {
-      "title": "La Encarnación del Verbo",
-      "author": "San Atanasio de Alejandría",
-      "quote": "El Verbo se hizo hombre para que nosotros fuéramos divinizados.",
-      "cite": "Capítulo 54",
-      "note": "Atanasio fue el gran defensor de la fe del Concilio de Nicea, el mismo al que asistió San Nicolás. En este libro breve explica por qué Dios se hizo hombre: una lectura perfecta para el Adviento."
-    },
-    "sources": [
-      {
-        "label": "Vatican News",
-        "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html"
-      },
-      {
-        "label": "ACI Prensa",
-        "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900"
-      },
-      {
-        "label": "Catholic.net",
-        "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html"
-      }
-    ],
-    "nameNote": "Del griego Nikólaos: «victoria del pueblo». En español tuvo también forma femenina, Nicolasa, hoy casi olvidada."
+   "title": "La Encarnación del Verbo, a fondo",
+   "paras": [
+    "Atanasio la escribió joven, entre los años 318 y 337 (los estudiosos discuten la fecha), como segunda parte de una obra doble que empieza con el tratado Contra los paganos. Son 57 capítulos breves dirigidos a un mundo todavía pagano.",
+    "Responde a la pregunta más honda de la Navidad: ¿por qué Dios se hizo hombre? Para vencer la muerte desde dentro, tomando un cuerpo mortal, y para devolver al ser humano la imagen de Dios que había perdido. Es la fe que el Concilio de Nicea, en el que estuvo San Nicolás, proclamó en el Credo.",
+    "Para leer hoy: los capítulos 8 a 10, donde el Verbo toma un cuerpo para salvar al hombre de la muerte, y el capítulo 54, con la frase del libro del día.",
+    "Cómo leerla: es corta y se lee en una semana de Adviento. En español está en la colección Biblioteca de Patrística de Ciudad Nueva; en inglés, gratis en New Advent. La edición inglesa de 1944 lleva una introducción famosa de C. S. Lewis, que invita a leer a los antiguos."
+   ]
   },
   "en": {
-    "name": "Saint Nicholas of Myra",
-    "title": "Bishop of Myra",
-    "liturgy": "Second Sunday of Advent",
-    "virtue": "Giving without being seen",
-    "gesture": "Today, give a gift or a helping hand quietly, without saying it was you.",
-    "prayer": "Saint Nicholas, generous shepherd, teach us to give without seeking to be seen. May this day, which begins with the sun, be a chance to bring joy to someone in silence. Watch over children, travelers and those in need. Amen.",
-    "life": [
-      "Nicholas was born in Patara, in ancient Lycia (today's Turkey), toward the end of the third century, to a well-off Christian family. He inherited a fortune and gave it away to the poor.",
-      "He was chosen bishop of Myra. He was imprisoned during the persecution of Diocletian and, once freed, took part in the Council of Nicaea in 325, where the faith we still pray in the Creed was proclaimed.",
-      "He died on a December 6 in the mid-fourth century. In 1087 his relics were taken to Bari, Italy, which is why the West also calls him Saint Nicholas of Bari."
-    ],
-    "facts": [
-      "His best-known story: he secretly left the dowry money for three poor sisters. That is the root of the gift-giving tradition that, over the centuries, became Santa Claus.",
-      "He is the patron saint of children, sailors and travelers.",
-      "More than two thousand churches around the world are dedicated to him."
-    ],
-    "book": {
-      "title": "On the Incarnation",
-      "author": "Saint Athanasius of Alexandria",
-      "quote": "He became man so that we might become God.",
-      "cite": "Chapter 54",
-      "note": "Athanasius was the great defender of the faith of the Council of Nicaea, the council Saint Nicholas attended. This short book explains why God became man: a fitting read for Advent."
-    },
-    "sources": [
-      {
-        "label": "Vatican News",
-        "url": "https://vaticannews.va/es/santos/12/06/s--nicolas-de-bari--obispo-de-mira.html"
-      },
-      {
-        "label": "ACI Prensa",
-        "url": "https://www.aciprensa.com/noticias/hoy-se-celebra-a-san-nicolas-patrono-de-los-ninos-marineros-y-viajeros-66900"
-      },
-      {
-        "label": "Catholic.net",
-        "url": "https://www.es.catholic.net/op/articulos/815/cat/1084/de-san-nicolas-a-santa-claus.html"
-      }
-    ],
-    "nameNote": "From the Greek Nikólaos, “victory of the people.” Spanish once had a feminine form too, Nicolasa, now almost forgotten."
+   "title": "On the Incarnation, in depth",
+   "paras": [
+    "Athanasius wrote it as a young man, between 318 and 337 (scholars debate the date), as the second part of a double work that begins with Against the Pagans. It has 57 short chapters addressed to a world that was still pagan.",
+    "It answers the deepest question of Christmas: why did God become man? To defeat death from within, by taking a mortal body, and to give back to the human being the image of God that had been lost. It is the faith that the Council of Nicaea, attended by Saint Nicholas, proclaimed in the Creed.",
+    "To read today: chapters 8 to 10, where the Word takes a body to save man from death, and chapter 54, with the line of the day.",
+    "How to read it: it is short and can be read in one week of Advent. It is free on New Advent. The 1944 English edition carries a famous introduction by C. S. Lewis inviting readers to read old books."
+   ]
   },
-  "names": {
-    "la": "Nicolaus",
-    "es": "Nicolás · Nicolasa",
-    "it": "Nicola · Niccolò · Nicoletta",
-    "pt": "Nicolau",
-    "fr": "Nicolas · Nicole",
-    "en": "Nicholas",
-    "de": "Nikolaus"
-  },
-  "places": [
-    {
-      "lat": 36.262,
-      "lon": 29.316,
-      "year": "c. 270",
-      "es": {
-        "place": "Pátara",
-        "note": "Nace en una familia cristiana de Licia."
-      },
-      "en": {
-        "place": "Patara",
-        "note": "Born to a Christian family in Lycia."
-      },
-      "label": "below",
-      "it": {
-        "place": "Patara",
-        "note": "Nasce in una famiglia cristiana della Licia."
-      },
-      "pt": {
-        "place": "Pátara",
-        "note": "Nasce numa família cristã da Lícia."
-      },
-      "fr": {
-        "place": "Patara",
-        "note": "Il naît dans une famille chrétienne de Lycie."
-      },
-      "de": {
-        "place": "Patara",
-        "note": "Geboren in einer christlichen Familie in Lykien."
-      },
-      "la": {
-        "place": "Patara",
-        "note": "In familia Christiana Lyciae nascitur."
-      }
-    },
-    {
-      "lat": 36.259,
-      "lon": 29.985,
-      "year": "s. IV",
-      "es": {
-        "place": "Mira",
-        "note": "Es obispo de su pueblo y ayuda en secreto a los pobres."
-      },
-      "en": {
-        "place": "Myra",
-        "note": "Bishop of his people; he helps the poor in secret."
-      },
-      "it": {
-        "place": "Mira",
-        "note": "È vescovo del suo popolo e aiuta i poveri in segreto."
-      },
-      "pt": {
-        "place": "Mira",
-        "note": "É bispo do seu povo e ajuda os pobres em segredo."
-      },
-      "yearL": {
-        "en": "4th c.",
-        "it": "sec. IV",
-        "pt": "séc. IV",
-        "fr": "IVᵉ s.",
-        "de": "4. Jh.",
-        "la": "saec. IV"
-      },
-      "fr": {
-        "place": "Myre",
-        "note": "Il est évêque de son peuple et aide les pauvres en secret."
-      },
-      "de": {
-        "place": "Myra",
-        "note": "Bischof seines Volkes, hilft heimlich den Armen."
-      },
-      "la": {
-        "place": "Myra",
-        "note": "Episcopus populi sui est et pauperes clam adiuvat."
-      }
-    },
-    {
-      "lat": 40.429,
-      "lon": 29.721,
-      "year": "325",
-      "es": {
-        "place": "Nicea",
-        "note": "Según la tradición, participa en el primer concilio."
-      },
-      "en": {
-        "place": "Nicaea",
-        "note": "By tradition, he takes part in the first council."
-      },
-      "it": {
-        "place": "Nicea",
-        "note": "Secondo la tradizione, partecipa al primo concilio."
-      },
-      "pt": {
-        "place": "Niceia",
-        "note": "Segundo a tradição, participa do primeiro concílio."
-      },
-      "fr": {
-        "place": "Nicée",
-        "note": "Selon la tradition, il participe au premier concile."
-      },
-      "de": {
-        "place": "Nizäa",
-        "note": "Nach der Überlieferung nimmt er am ersten Konzil teil."
-      },
-      "la": {
-        "place": "Nicaea",
-        "note": "Secundum traditionem primo concilio interest."
-      }
-    },
-    {
-      "lat": 41.117,
-      "lon": 16.871,
-      "year": "1087",
-      "es": {
-        "place": "Bari",
-        "note": "Sus reliquias llegan por mar y allí se veneran hasta hoy."
-      },
-      "en": {
-        "place": "Bari",
-        "note": "His relics arrive by sea and are venerated there to this day."
-      },
-      "it": {
-        "place": "Bari",
-        "note": "Le sue reliquie arrivano dal mare e lì sono venerate ancora oggi."
-      },
-      "pt": {
-        "place": "Bari",
-        "note": "As suas relíquias chegam pelo mar e ali são veneradas até hoje."
-      },
-      "fr": {
-        "place": "Bari",
-        "note": "Ses reliques arrivent par la mer et y sont vénérées jusqu'à aujourd'hui."
-      },
-      "de": {
-        "place": "Bari",
-        "note": "Seine Reliquien kommen übers Meer und werden dort bis heute verehrt."
-      },
-      "la": {
-        "place": "Barium",
-        "note": "Reliquiae eius mari advehuntur et ibi usque hodie venerantur."
-      }
-    }
-  ],
   "it": {
-    "name": "San Nicola di Bari",
-    "title": "Vescovo di Mira",
-    "liturgy": "II Domenica di Avvento",
-    "virtue": "Donare senza farsi notare",
-    "gesture": "Fai oggi un regalo o un aiuto in silenzio, senza dire che sei stato tu.",
-    "prayer": "San Nicola, pastore generoso, insegnaci a donare senza cercare di essere visti. Che questo giorno, che comincia con il sole, sia occasione per rallegrare qualcuno in silenzio. Proteggi i bambini, chi viaggia e chi non ha nulla. Amen.",
-    "life": [
-      "Nicola nacque a Patara, nell'antica Licia (oggi Turchia), verso la fine del III secolo, in una famiglia cristiana benestante. Ereditò una fortuna e la distribuì ai poveri.",
-      "Fu eletto vescovo di Mira. Durante la persecuzione di Diocleziano fu imprigionato e, una volta libero, partecipò al Concilio di Nicea, nel 325, dove fu proclamata la fede che oggi preghiamo nel Credo.",
-      "Morì un 6 dicembre, verso la metà del IV secolo. Nel 1087 le sue reliquie furono portate a Bari, in Italia, e per questo in Occidente lo chiamiamo San Nicola di Bari."
-    ],
-    "facts": [
-      "La sua storia più nota: lasciò in segreto il denaro per la dote di tre sorelle povere. Da lì nasce la tradizione dei doni che, nei secoli, è diventata Babbo Natale.",
-      "È patrono dei bambini, dei marinai e dei viaggiatori.",
-      "Gli sono state dedicate più di duemila chiese nel mondo."
-    ],
-    "book": {
-      "title": "L'incarnazione del Verbo",
-      "author": "Sant'Atanasio di Alessandria",
-      "quote": "Il Verbo si fece uomo perché noi fossimo divinizzati.",
-      "cite": "Capitolo 54",
-      "note": "Atanasio fu il grande difensore della fede del Concilio di Nicea, lo stesso a cui partecipò San Nicola. In questo breve libro spiega perché Dio si è fatto uomo: una lettura perfetta per l'Avvento."
-    },
-    "sources": [
-      {
-        "label": "Vatican News",
-        "url": "https://www.vaticannews.va/it/santo-del-giorno/12/06/san-nicola-di-bari--vescovo-di-mira.html"
-      }
-    ],
-    "nameNote": "Dal greco Nikólaos: «vittoria del popolo». In Italia ha tante forme, Nicola, Niccolò, Nicoletta, e a Bari è ancora un nome di famiglia."
+   "title": "L'incarnazione del Verbo, in profondità",
+   "paras": [
+    "Atanasio la scrisse da giovane, tra il 318 e il 337 (gli studiosi discutono la data), come seconda parte di un'opera doppia che inizia con il trattato Contro i pagani. Sono 57 brevi capitoli rivolti a un mondo ancora pagano.",
+    "Risponde alla domanda più profonda del Natale: perché Dio si è fatto uomo? Per vincere la morte dall'interno, prendendo un corpo mortale, e per restituire all'uomo l'immagine di Dio che aveva perduto. È la fede che il Concilio di Nicea, al quale partecipò San Nicola, proclamò nel Credo.",
+    "Da leggere oggi: i capitoli 8-10, dove il Verbo prende un corpo per salvare l'uomo dalla morte, e il capitolo 54, con la frase del libro del giorno.",
+    "Come leggerla: è breve e si legge in una settimana d'Avvento. In italiano c'è l'edizione di Città Nuova nella collana Testi patristici."
+   ]
   },
   "pt": {
-    "name": "São Nicolau",
-    "title": "Bispo de Mira",
-    "liturgy": "II Domingo do Advento",
-    "virtue": "Dar sem que se perceba",
-    "gesture": "Dê hoje um presente ou uma ajuda em silêncio, sem dizer que foi você.",
-    "prayer": "São Nicolau, pastor generoso, ensina-nos a dar sem procurar ser vistos. Que este dia, que começa com o sol, seja ocasião de alegrar alguém em silêncio. Cuida das crianças, de quem viaja e de quem não tem nada. Amém.",
-    "life": [
-      "Nicolau nasceu em Pátara, na antiga Lícia (hoje Turquia), por volta do fim do século III, numa família cristã abastada. Herdou uma fortuna e foi repartindo-a entre os pobres.",
-      "Foi eleito bispo de Mira. Na perseguição de Diocleciano esteve preso e, uma vez livre, participou do Concílio de Niceia, no ano 325, onde foi proclamada a fé que hoje rezamos no Credo.",
-      "Morreu num 6 de dezembro, em meados do século IV. Em 1087 as suas relíquias foram levadas para Bari, na Itália, onde são veneradas até hoje."
-    ],
-    "facts": [
-      "A sua história mais conhecida: deixou em segredo o dinheiro para o dote de três irmãs pobres. Daí nasce a tradição dos presentes que, com os séculos, se tornou o Papai Noel.",
-      "É padroeiro das crianças, dos marinheiros e dos viajantes.",
-      "Mais de duas mil igrejas no mundo lhe foram dedicadas."
-    ],
-    "book": {
-      "title": "A Encarnação do Verbo",
-      "author": "Santo Atanásio de Alexandria",
-      "quote": "O Verbo se fez homem para que nós fôssemos divinizados.",
-      "cite": "Capítulo 54",
-      "note": "Atanásio foi o grande defensor da fé do Concílio de Niceia, o mesmo de que participou São Nicolau. Neste livro breve explica por que Deus se fez homem: uma leitura perfeita para o Advento."
-    },
-    "sources": [
-      {
-        "label": "Vatican News",
-        "url": "https://www.vaticannews.va/pt/santo-do-dia/12/06/s--nicolau-de-bari--bispo-de-mira.html"
-      }
-    ],
-    "nameNote": "Do grego Nikólaos: «vitória do povo». Em português ficou Nicolau, nome que hoje quase não se dá."
+   "title": "A Encarnação do Verbo, a fundo",
+   "paras": [
+    "Atanásio escreveu-a jovem, entre 318 e 337 (os estudiosos discutem a data), como segunda parte de uma obra dupla que começa com o tratado Contra os pagãos. São 57 capítulos breves dirigidos a um mundo ainda pagão.",
+    "Responde à pergunta mais profunda do Natal: por que Deus se fez homem? Para vencer a morte por dentro, assumindo um corpo mortal, e para devolver ao ser humano a imagem de Deus que tinha perdido. É a fé que o Concílio de Niceia, do qual participou São Nicolau, proclamou no Credo.",
+    "Para ler hoje: os capítulos 8 a 10, onde o Verbo assume um corpo para salvar o homem da morte, e o capítulo 54, com a frase do livro do dia.",
+    "Como lê-la: é curta e lê-se numa semana do Advento. Em português há a edição da Paulus, na coleção Patrística."
+   ]
   },
   "fr": {
-    "name": "Saint Nicolas",
-    "title": "Évêque de Myre",
-    "liturgy": "IIᵉ dimanche de l'Avent",
-    "virtue": "Donner sans se faire remarquer",
-    "gesture": "Faites aujourd'hui un cadeau ou rendez un service en silence, sans dire que c'est vous.",
-    "prayer": "Saint Nicolas, pasteur généreux, apprends-nous à donner sans chercher à être vus. Que cette journée, qui commence avec le soleil, soit l'occasion de réjouir quelqu'un en silence. Protège les enfants, ceux qui voyagent et ceux qui n'ont rien. Amen.",
-    "life": [
-      "Nicolas naquit à Patara, dans l'ancienne Lycie (aujourd'hui la Turquie), vers la fin du IIIᵉ siècle, dans une famille chrétienne aisée. Il hérita d'une fortune et la distribua aux pauvres.",
-      "Il fut élu évêque de Myre. Pendant la persécution de Dioclétien, il fut emprisonné ; une fois libéré, il participa au concile de Nicée, en 325, où fut proclamée la foi que nous prions aujourd'hui dans le Credo.",
-      "Il mourut un 6 décembre, vers le milieu du IVᵉ siècle. En 1087, ses reliques furent transportées à Bari, en Italie, où elles sont vénérées encore aujourd'hui."
-    ],
-    "facts": [
-      "Son histoire la plus connue : il déposa en secret l'argent de la dot de trois sœurs pauvres. De là vient la tradition des cadeaux qui, au fil des siècles, est devenue le Père Noël.",
-      "Il est le patron des enfants, des marins et des voyageurs, et de la Lorraine.",
-      "Plus de deux mille églises lui sont dédiées dans le monde."
-    ],
-    "book": {
-      "title": "Sur l'Incarnation du Verbe",
-      "author": "Saint Athanase d'Alexandrie",
-      "quote": "Le Verbe s'est fait homme pour que nous soyons divinisés.",
-      "cite": "Chapitre 54",
-      "note": "Athanase fut le grand défenseur de la foi du concile de Nicée, celui-là même auquel assista saint Nicolas. Dans ce petit livre, il explique pourquoi Dieu s'est fait homme : une lecture parfaite pour l'Avent."
-    },
-    "sources": [
-      {
-        "label": "Vatican News",
-        "url": "https://www.vaticannews.va/fr/saint-du-jour/12/06/saint-nicolas-de-bari--eveque-de-myre.html"
-      }
-    ],
-    "nameNote": "Du grec Nikólaos : « victoire du peuple ». En français, il a aussi donné le féminin Nicole."
+   "title": "Sur l'Incarnation du Verbe, en profondeur",
+   "paras": [
+    "Athanase l'écrivit jeune, entre 318 et 337 (les spécialistes discutent la date), comme seconde partie d'une œuvre double qui commence par le traité Contre les païens. Ce sont 57 courts chapitres adressés à un monde encore païen.",
+    "Il répond à la question la plus profonde de Noël : pourquoi Dieu s'est-il fait homme ? Pour vaincre la mort de l'intérieur, en prenant un corps mortel, et pour rendre à l'être humain l'image de Dieu qu'il avait perdue. C'est la foi que le concile de Nicée, auquel participa saint Nicolas, proclama dans le Credo.",
+    "À lire aujourd'hui : les chapitres 8 à 10, où le Verbe prend un corps pour sauver l'homme de la mort, et le chapitre 54, avec la phrase du livre du jour.",
+    "Comment le lire : il est court et se lit en une semaine d'Avent. L'édition de référence en français est celle des Sources chrétiennes (n° 199), au Cerf."
+   ]
   },
   "de": {
-    "name": "Heiliger Nikolaus",
-    "title": "Bischof von Myra",
-    "liturgy": "Zweiter Adventssonntag",
-    "virtue": "Geben, ohne aufzufallen",
-    "gesture": "Machen Sie heute jemandem still ein Geschenk oder helfen Sie, ohne zu sagen, dass Sie es waren.",
-    "prayer": "Heiliger Nikolaus, großherziger Hirte, lehre uns zu geben, ohne gesehen werden zu wollen. Lass diesen Tag, der mit der Sonne beginnt, eine Gelegenheit sein, jemandem im Stillen Freude zu machen. Behüte die Kinder, die Reisenden und alle, die nichts haben. Amen.",
-    "life": [
-      "Nikolaus wurde gegen Ende des 3. Jahrhunderts in Patara im antiken Lykien (heute Türkei) in einer wohlhabenden christlichen Familie geboren. Er erbte ein Vermögen und verteilte es an die Armen.",
-      "Er wurde zum Bischof von Myra gewählt. In der Verfolgung unter Diokletian war er im Gefängnis; danach nahm er am Konzil von Nizäa im Jahr 325 teil, wo der Glaube verkündet wurde, den wir heute im Credo beten.",
-      "Er starb an einem 6. Dezember um die Mitte des 4. Jahrhunderts. 1087 wurden seine Reliquien nach Bari in Italien gebracht, wo sie bis heute verehrt werden."
-    ],
-    "facts": [
-      "Seine bekannteste Geschichte: Er legte heimlich das Geld für die Mitgift dreier armer Schwestern ins Haus. Daraus entstand der Brauch der Geschenke, aus dem im Lauf der Jahrhunderte der Weihnachtsmann wurde.",
-      "Er ist Patron der Kinder, der Seeleute und der Reisenden.",
-      "Ihm sind weltweit mehr als zweitausend Kirchen geweiht."
-    ],
-    "book": {
-      "title": "Über die Menschwerdung des Logos",
-      "author": "Heiliger Athanasius von Alexandrien",
-      "quote": "Das Wort wurde Mensch, damit wir vergöttlicht würden.",
-      "cite": "Kapitel 54",
-      "note": "Athanasius war der große Verteidiger des Glaubens von Nizäa, des Konzils, an dem auch der heilige Nikolaus teilnahm. In diesem kurzen Buch erklärt er, warum Gott Mensch wurde: eine ideale Lektüre für den Advent."
-    },
-    "sources": [
-      {
-        "label": "Vatican News",
-        "url": "https://www.vaticannews.va/de/tagesheiliger/12/06/heiliger-nikolaus-von-myra.html"
-      }
-    ],
-    "nameNote": "Vom griechischen Nikólaos: „Sieg des Volkes“. Im Deutschen leben davon auch Klaus und Niklas."
+   "title": "Über die Menschwerdung, vertieft",
+   "paras": [
+    "Athanasius schrieb das Werk als junger Mann, zwischen 318 und 337 (die Datierung ist umstritten), als zweiten Teil eines Doppelwerks, das mit der Schrift Gegen die Heiden beginnt. Es sind 57 kurze Kapitel an eine noch heidnische Welt.",
+    "Es beantwortet die tiefste Frage von Weihnachten: Warum ist Gott Mensch geworden? Um den Tod von innen zu besiegen, indem er einen sterblichen Leib annahm, und um dem Menschen das verlorene Bild Gottes zurückzugeben. Es ist der Glaube, den das Konzil von Nizäa, an dem der heilige Nikolaus teilnahm, im Credo verkündete.",
+    "Für heute: die Kapitel 8 bis 10, in denen das Wort einen Leib annimmt, um den Menschen vom Tod zu retten, und Kapitel 54 mit dem Satz des Tages.",
+    "Wie man es liest: Es ist kurz und lässt sich in einer Adventswoche lesen. Die englische Ausgabe von 1944 trägt eine berühmte Einleitung von C. S. Lewis, der dazu einlädt, die Alten zu lesen."
+   ]
   },
-  "feast": {
-    "es": "6 de diciembre",
-    "en": "December 6",
-    "it": "6 dicembre",
-    "pt": "6 de dezembro",
-    "fr": "6 décembre",
-    "de": "6. Dezember",
-    "la": "die VI Decembris"
-  },
-  "nameStory": {
-    "es": [
-      "Nicolás viene del griego Νικόλαος (Nikólaos), que une νίκη (níke), «victoria», y λαός (laós), «pueblo»: «la victoria del pueblo». Laós era la gente común, el pueblo llano; de la misma raíz viene la palabra «laico».",
-      "El nombre se extendió por toda la cristiandad gracias al obispo de Mira. Dio Nicola y Niccolò en Italia, Nicolau en Portugal y Brasil, Nicolas y su femenino Nicole en Francia, Nikolaus en Alemania y Nikolái en Rusia. De la forma neerlandesa Sinterklaas nació en el siglo XIX la figura de Santa Claus.",
-      "En español tuvo también la forma femenina Nicolasa, hoy casi olvidada. Cinco papas llevaron el nombre de Nicolás."
-    ],
-    "en": [
-      "Nicholas comes from the Greek Νικόλαος (Nikolaos), joining νίκη (nike), “victory”, and λαός (laos), “people”: “victory of the people”. Laos meant ordinary folk, the common people; the word “lay” (as in laity) comes from the same root.",
-      "The name spread through all of Christendom thanks to the bishop of Myra. It became Nicola and Niccolò in Italy, Nicolau in Portugal and Brazil, Nicolas and the feminine Nicole in France, Nikolaus in Germany and Nikolai in Russia. From the Dutch form Sinterklaas came, in the 19th century, the figure of Santa Claus.",
-      "Spanish also had a feminine form, Nicolasa, now almost forgotten. Five popes have borne the name Nicholas."
-    ],
-    "it": [
-      "Nicola viene dal greco Νικόλαος (Nikólaos), che unisce νίκη (níke), «vittoria», e λαός (laós), «popolo»: «vittoria del popolo». Laós era la gente comune; dalla stessa radice viene la parola «laico».",
-      "Il nome si diffuse in tutta la cristianità grazie al vescovo di Mira. In Italia diede Nicola e Niccolò, e il femminile Nicoletta; in Portogallo e Brasile Nicolau, in Francia Nicolas e Nicole, in Germania Nikolaus, in Russia Nikolaj. Dalla forma olandese Sinterklaas nacque, nell'Ottocento, la figura di Santa Claus.",
-      "Cinque papi hanno portato il nome di Nicola. A Bari, dove riposano le sue reliquie, è ancora un nome di famiglia."
-    ],
-    "pt": [
-      "Nicolau vem do grego Νικόλαος (Nikólaos), que une νίκη (níke), «vitória», e λαός (laós), «povo»: «a vitória do povo». Laós era a gente comum; da mesma raiz vem a palavra «leigo».",
-      "O nome espalhou-se por toda a cristandade graças ao bispo de Mira. Deu Nicola e Niccolò na Itália, Nicolau em Portugal e no Brasil, Nicolas e o feminino Nicole na França, Nikolaus na Alemanha e Nikolai na Rússia. Da forma holandesa Sinterklaas nasceu, no século XIX, a figura do Papai Noel.",
-      "Cinco papas usaram o nome de Nicolau."
-    ],
-    "fr": [
-      "Nicolas vient du grec Νικόλαος (Nikólaos), qui unit νίκη (níkê), « victoire », et λαός (laós), « peuple » : « la victoire du peuple ». Laós désignait les gens ordinaires ; le mot « laïc » vient de la même racine.",
-      "Le nom s'est répandu dans toute la chrétienté grâce à l'évêque de Myre. Il a donné Nicola et Niccolò en Italie, Nicolau au Portugal et au Brésil, Nicolas et son féminin Nicole en France, Nikolaus en Allemagne et Nikolaï en Russie. De la forme néerlandaise Sinterklaas est né, au XIXᵉ siècle, le personnage de Santa Claus, notre Père Noël.",
-      "Cinq papes ont porté le nom de Nicolas. En Lorraine, dont il est le patron, la Saint-Nicolas se fête encore le 6 décembre."
-    ],
-    "de": [
-      "Nikolaus kommt vom griechischen Νικόλαος (Nikólaos), zusammengesetzt aus νίκη (níkē), „Sieg“, und λαός (laós), „Volk“: „Sieg des Volkes“. Laós bezeichnete das einfache Volk; vom selben Stamm kommt das Wort „Laie“.",
-      "Der Name verbreitete sich dank des Bischofs von Myra in der ganzen Christenheit: Nicola und Niccolò in Italien, Nicolau in Portugal und Brasilien, Nicolas und weiblich Nicole in Frankreich, Nikolai in Russland. Im Deutschen gibt es dazu die Kurzformen Klaus und Niklas. Aus der niederländischen Form Sinterklaas entstand im 19. Jahrhundert die Figur des Santa Claus.",
-      "Fünf Päpste trugen den Namen Nikolaus. Am Vorabend des 6. Dezember stellen Kinder in Deutschland bis heute ihre Stiefel vor die Tür."
-    ],
-    "la": [
-      "Nicolaus e Graeco Νικόλαος (Nikólaos) venit, quod coniungit νίκη (níke), «victoria», et λαός (laós), «populus»: «victoria populi». Laós erat vulgus, homines communes; ex eadem radice venit vocabulum «laicus».",
-      "Nomen per totam Christianitatem propagatum est gratia episcopi Myrensis: Nicola et Niccolò in Italia, Nicolás in Hispania, Nicolau in Lusitania et Brasilia, Nicolas et Nicole in Gallia, Nikolaus in Germania. E forma Batava Sinterklaas saeculo undevicesimo figura Santa Claus orta est.",
-      "Quinque summi pontifices nomen Nicolai gesserunt."
-    ]
-  },
-  "nameSources": [
-    {
-      "label": "Behind the Name: Nicholas",
-      "url": "https://www.behindthename.com/name/nicholas"
-    },
-    {
-      "label": "Etimologías de Chile: Nicolás",
-      "url": "https://etimologias.dechile.net/?Nicola.s"
-    }
-  ],
   "la": {
-    "name": "Sanctus Nicolaus",
-    "title": "Episcopus Myrensis",
-    "liturgy": "Dominica II Adventus",
-    "virtue": "Dare ita ut non animadvertatur",
-    "gesture": "Hodie donum da vel auxilium praesta in silentio, nec dicas te id fecisse.",
-    "prayer": "Sancte Nicolae, pastor liberalis, doce nos dare non quaerentes videri. Hic dies, qui cum sole incipit, occasio sit aliquem in silentio laetificandi. Custodi pueros, peregrinantes et eos qui nihil habent. Amen.",
-    "life": [
-      "Nicolaus natus est Patarae in antiqua Lycia (hodie Turcia), circa finem saeculi tertii, in familia Christiana opulenta. Hereditatem accepit eamque pauperibus distribuit.",
-      "Episcopus Myrensis electus est. In persecutione Diocletiani in carcerem coniectus est; liberatus, Concilio Nicaeno anno 325 interfuit, ubi fides proclamata est quam hodie in Symbolo oramus.",
-      "Die sexto Decembris obiit, medio fere saeculo quarto. Anno 1087 reliquiae eius Barium in Italiam translatae sunt, ubi usque hodie venerantur."
-    ],
-    "facts": [
-      "Notissima eius historia: pecuniam pro dote trium sororum pauperum clam reliquit. Hinc orta est consuetudo donorum, quae saeculorum decursu in Santa Claus mutata est.",
-      "Patronus est puerorum, nautarum et peregrinantium.",
-      "Plus quam bis mille ecclesiae in orbe ei dedicatae sunt."
-    ],
-    "book": {
-      "title": "De Incarnatione Verbi",
-      "author": "Sanctus Athanasius Alexandrinus",
-      "quote": "Ipse enim homo factus est, ut nos dii efficeremur.",
-      "cite": "Caput 54",
-      "note": "Athanasius magnus defensor fuit fidei Concilii Nicaeni, cui et sanctus Nicolaus interfuit. Hoc brevi libro explicat cur Deus homo factus sit: lectio Adventui aptissima."
-    },
-    "sources": [
-      {
-        "label": "Vatican News",
-        "url": "https://www.vaticannews.va/it/santo-del-giorno/12/06/san-nicola-di-bari--vescovo-di-mira.html"
-      }
-    ],
-    "nameNote": "E Graeco Nikólaos: «victoria populi»."
+   "title": "De Incarnatione Verbi, altius",
+   "paras": [
+    "Athanasius iuvenis id scripsit, inter annos 318 et 337 (de tempore disputant docti), ut alteram partem operis duplicis quod a tractatu Contra gentes incipit. Sunt capita brevia 57 ad mundum adhuc paganum directa.",
+    "Respondet altissimae Nativitatis quaestioni: cur Deus homo factus est? Ut mortem ab intus vinceret, corpus mortale assumens, et ut homini imaginem Dei amissam redderet. Haec est fides quam Concilium Nicaenum, cui sanctus Nicolaus interfuit, in Symbolo proclamavit.",
+    "Hodie legenda: capita 8–10, ubi Verbum corpus assumit ut hominem a morte salvet, et caput 54, cum sententia libri diei.",
+    "Quomodo legatur: breve est et una Adventus hebdomade legitur. Graece scriptum est; versio Anglica gratis praesto est apud New Advent."
+   ]
   },
-  "bookDeep": {
-    "links": [
-      {
-        "label": "New Advent · On the Incarnation of the Word",
-        "lang": "en",
-        "url": "https://www.newadvent.org/fathers/2802.htm"
-      }
-    ],
-    "es": {
-      "title": "La Encarnación del Verbo, a fondo",
-      "paras": [
-        "Atanasio la escribió joven, entre los años 318 y 337 (los estudiosos discuten la fecha), como segunda parte de una obra doble que empieza con el tratado Contra los paganos. Son 57 capítulos breves dirigidos a un mundo todavía pagano.",
-        "Responde a la pregunta más honda de la Navidad: ¿por qué Dios se hizo hombre? Para vencer la muerte desde dentro, tomando un cuerpo mortal, y para devolver al ser humano la imagen de Dios que había perdido. Es la fe que el Concilio de Nicea, en el que estuvo San Nicolás, proclamó en el Credo.",
-        "Para leer hoy: los capítulos 8 a 10, donde el Verbo toma un cuerpo para salvar al hombre de la muerte, y el capítulo 54, con la frase del libro del día.",
-        "Cómo leerla: es corta y se lee en una semana de Adviento. En español está en la colección Biblioteca de Patrística de Ciudad Nueva; en inglés, gratis en New Advent. La edición inglesa de 1944 lleva una introducción famosa de C. S. Lewis, que invita a leer a los antiguos."
-      ]
-    },
-    "en": {
-      "title": "On the Incarnation, in depth",
-      "paras": [
-        "Athanasius wrote it as a young man, between 318 and 337 (scholars debate the date), as the second part of a double work that begins with Against the Pagans. It has 57 short chapters addressed to a world that was still pagan.",
-        "It answers the deepest question of Christmas: why did God become man? To defeat death from within, by taking a mortal body, and to give back to the human being the image of God that had been lost. It is the faith that the Council of Nicaea, attended by Saint Nicholas, proclaimed in the Creed.",
-        "To read today: chapters 8 to 10, where the Word takes a body to save man from death, and chapter 54, with the line of the day.",
-        "How to read it: it is short and can be read in one week of Advent. It is free on New Advent. The 1944 English edition carries a famous introduction by C. S. Lewis inviting readers to read old books."
-      ]
-    },
-    "it": {
-      "title": "L'incarnazione del Verbo, in profondità",
-      "paras": [
-        "Atanasio la scrisse da giovane, tra il 318 e il 337 (gli studiosi discutono la data), come seconda parte di un'opera doppia che inizia con il trattato Contro i pagani. Sono 57 brevi capitoli rivolti a un mondo ancora pagano.",
-        "Risponde alla domanda più profonda del Natale: perché Dio si è fatto uomo? Per vincere la morte dall'interno, prendendo un corpo mortale, e per restituire all'uomo l'immagine di Dio che aveva perduto. È la fede che il Concilio di Nicea, al quale partecipò San Nicola, proclamò nel Credo.",
-        "Da leggere oggi: i capitoli 8-10, dove il Verbo prende un corpo per salvare l'uomo dalla morte, e il capitolo 54, con la frase del libro del giorno.",
-        "Come leggerla: è breve e si legge in una settimana d'Avvento. In italiano c'è l'edizione di Città Nuova nella collana Testi patristici."
-      ]
-    },
-    "pt": {
-      "title": "A Encarnação do Verbo, a fundo",
-      "paras": [
-        "Atanásio escreveu-a jovem, entre 318 e 337 (os estudiosos discutem a data), como segunda parte de uma obra dupla que começa com o tratado Contra os pagãos. São 57 capítulos breves dirigidos a um mundo ainda pagão.",
-        "Responde à pergunta mais profunda do Natal: por que Deus se fez homem? Para vencer a morte por dentro, assumindo um corpo mortal, e para devolver ao ser humano a imagem de Deus que tinha perdido. É a fé que o Concílio de Niceia, do qual participou São Nicolau, proclamou no Credo.",
-        "Para ler hoje: os capítulos 8 a 10, onde o Verbo assume um corpo para salvar o homem da morte, e o capítulo 54, com a frase do livro do dia.",
-        "Como lê-la: é curta e lê-se numa semana do Advento. Em português há a edição da Paulus, na coleção Patrística."
-      ]
-    },
-    "fr": {
-      "title": "Sur l'Incarnation du Verbe, en profondeur",
-      "paras": [
-        "Athanase l'écrivit jeune, entre 318 et 337 (les spécialistes discutent la date), comme seconde partie d'une œuvre double qui commence par le traité Contre les païens. Ce sont 57 courts chapitres adressés à un monde encore païen.",
-        "Il répond à la question la plus profonde de Noël : pourquoi Dieu s'est-il fait homme ? Pour vaincre la mort de l'intérieur, en prenant un corps mortel, et pour rendre à l'être humain l'image de Dieu qu'il avait perdue. C'est la foi que le concile de Nicée, auquel participa saint Nicolas, proclama dans le Credo.",
-        "À lire aujourd'hui : les chapitres 8 à 10, où le Verbe prend un corps pour sauver l'homme de la mort, et le chapitre 54, avec la phrase du livre du jour.",
-        "Comment le lire : il est court et se lit en une semaine d'Avent. L'édition de référence en français est celle des Sources chrétiennes (n° 199), au Cerf."
-      ]
-    },
-    "de": {
-      "title": "Über die Menschwerdung, vertieft",
-      "paras": [
-        "Athanasius schrieb das Werk als junger Mann, zwischen 318 und 337 (die Datierung ist umstritten), als zweiten Teil eines Doppelwerks, das mit der Schrift Gegen die Heiden beginnt. Es sind 57 kurze Kapitel an eine noch heidnische Welt.",
-        "Es beantwortet die tiefste Frage von Weihnachten: Warum ist Gott Mensch geworden? Um den Tod von innen zu besiegen, indem er einen sterblichen Leib annahm, und um dem Menschen das verlorene Bild Gottes zurückzugeben. Es ist der Glaube, den das Konzil von Nizäa, an dem der heilige Nikolaus teilnahm, im Credo verkündete.",
-        "Für heute: die Kapitel 8 bis 10, in denen das Wort einen Leib annimmt, um den Menschen vom Tod zu retten, und Kapitel 54 mit dem Satz des Tages.",
-        "Wie man es liest: Es ist kurz und lässt sich in einer Adventswoche lesen. Die englische Ausgabe von 1944 trägt eine berühmte Einleitung von C. S. Lewis, der dazu einlädt, die Alten zu lesen."
-      ]
-    },
-    "la": {
-      "title": "De Incarnatione Verbi, altius",
-      "paras": [
-        "Athanasius iuvenis id scripsit, inter annos 318 et 337 (de tempore disputant docti), ut alteram partem operis duplicis quod a tractatu Contra gentes incipit. Sunt capita brevia 57 ad mundum adhuc paganum directa.",
-        "Respondet altissimae Nativitatis quaestioni: cur Deus homo factus est? Ut mortem ab intus vinceret, corpus mortale assumens, et ut homini imaginem Dei amissam redderet. Haec est fides quam Concilium Nicaenum, cui sanctus Nicolaus interfuit, in Symbolo proclamavit.",
-        "Hodie legenda: capita 8–10, ubi Verbum corpus assumit ut hominem a morte salvet, et caput 54, cum sententia libri diei.",
-        "Quomodo legatur: breve est et una Adventus hebdomade legitur. Graece scriptum est; versio Anglica gratis praesto est apud New Advent."
-      ]
-    },
-    "audio": [
-      {
-        "lang": "en",
-        "url": "https://archive.org/details/on_the_incarnation_2206_librivox",
-        "label": "On the Incarnation (Robertson translation), LibriVox"
-      }
-    ]
-  }
+  "audio": [
+   {
+    "lang": "en",
+    "url": "https://archive.org/details/on_the_incarnation_2206_librivox",
+    "label": "On the Incarnation (Robertson translation), LibriVox"
+   }
+  ]
+ },
+ "era": "antigua"
 }

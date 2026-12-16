@@ -342,21 +342,41 @@ const DETAIL = (() => {
 })();
 const inDetail = p => { const [x, y] = project([p.lon, p.lat]); return x >= DETAIL.x && x <= DETAIL.x + DETAIL.w && y >= DETAIL.y && y <= DETAIL.y + DETAIL.h; };
 
+// Épocas de la historia de la Iglesia, para colorear el camino de los santos.
+const ERAS = [
+  { k: 'biblica', to: 100, color: '#e8b46a', range: '– 100' },
+  { k: 'antigua', to: 590, color: '#ff7a66', range: '100–590' },
+  { k: 'media', to: 1517, color: '#6fd3a8', range: '590–1517' },
+  { k: 'moderna', to: 1789, color: '#b9a2ff', range: '1517–1789' },
+  { k: 'contemporanea', to: 1e9, color: '#ffd84d', range: '1789 –' }];
+const ROMAN_V = { I: 1, V: 5, X: 10, L: 50, C: 100 };
+function yearOf(y = '') {
+  y = String(y); const bc = /a\.\s*C\./.test(y);
+  const n = y.match(/\d{1,4}/); if (n) return bc ? -+n[0] : +n[0];
+  const r = y.match(/s\.\s*([IVXLC]+)/); if (!r) return null;
+  const v = [...r[1]].reduce((a, c, i, arr) => a + (ROMAN_V[c] < (ROMAN_V[arr[i + 1]] || 0) ? -ROMAN_V[c] : ROMAN_V[c]), 0);
+  return bc ? -(v * 100 - 50) : v * 100 - 50;
+}
+const eraOf = s => ERAS.find(e => e.k === s.era) || ERAS.find(e => (yearOf(s.places?.[0]?.year) ?? 2000) < e.to);
+
 function saintsMap(L, link) {
-  const t = T[L].world, withPlaces = saints.filter(s => s.places?.length);
+  const t = T[L].world, ER = T[L].eras || T.en.eras, era = s => eraOf(s);
+  const withPlaces = saints.filter(s => s.places?.length).sort((a, b) => ERAS.indexOf(era(a)) - ERAS.indexOf(era(b)) || (yearOf(a.places[0].year) ?? 0) - (yearOf(b.places[0].year) ?? 0));
   const routes = (k, labels) => withPlaces.map((s, i) => {
     const dots = s.places.map(p => { const [x, y] = pt(p); return `<circle cx="${x}" cy="${y}" r="${(3.2 / k).toFixed(2)}"><title>${esc(p[L].place)}, ${esc(p.yearL?.[L] || p.year)}</title></circle>`; }).join('');
-    return `<g class="route" data-saint="${s.slug}" style="--i:${i}"><path d="${routeD(s.places)}" pathLength="1" stroke-width="${(2 / k).toFixed(2)}"/>${dots}</g>`;
+    return `<g class="route" data-saint="${s.slug}" data-era="${era(s).k}" style="--i:${i};--era:${era(s).color}"><path d="${routeD(s.places)}" pathLength="1" stroke-width="${(2 / k).toFixed(2)}"/>${dots}</g>`;
   }).join('') + (labels ? `<g class="place-labels">${[...new Map(withPlaces.flatMap(s => s.places).filter(inDetail).map(p => [p[L].place, p])).values()]
     .map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y + (p.label === 'below' ? 15 : -7) / k).toFixed(1)}" font-size="${(13 / k).toFixed(2)}">${esc(p[L].place)}</text>`; }).join('')}</g>` : '');
   // En el mapa grande solo llevan nombre los lugares fuera del recuadro de detalle (campo `short` en el JSON del santo).
   const far = `<g class="place-labels">${withPlaces.flatMap(s => s.places).filter(p => p.short && !inDetail(p)).map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y - 10).toFixed(1)}" font-size="17">${esc(p.short)}</text>`; }).join('')}</g>`;
   const k = 430 / DETAIL.w; // la vista de detalle se ve a unos 430 px de ancho
   const vb = [DETAIL.x, DETAIL.y, DETAIL.w, DETAIL.h].map(n => n.toFixed(1)).join(' ');
-  const legend = withPlaces.map(s => `<li data-saint="${s.slug}"><a href="${link(P.saint(L, s))}">${esc(s[L].name)}</a>
+  const eraKey = `<div class="era-key" role="group" aria-label="${esc(ER.title)}"><p class="era-title">${esc(ER.title)}</p><button type="button" class="era-btn is-on" data-era="">${esc(ER.all)}</button>${ERAS.filter(e => withPlaces.some(s => era(s) === e)).map(e => `<button type="button" class="era-btn" data-era="${e.k}" style="--era:${e.color}"><span class="era-dot" aria-hidden="true"></span>${esc(ER.names[ERAS.indexOf(e)])} <span class="quiet">${e.range}</span></button>`).join('')}<p class="quiet era-note">${esc(ER.note)}</p></div>`;
+  const legend = withPlaces.map(s => `<li data-saint="${s.slug}" data-era="${era(s).k}" style="--era:${era(s).color}"><span class="era-dot" aria-hidden="true"></span><a href="${link(P.saint(L, s))}">${esc(s[L].name)}</a> <span class="quiet era-tag">${esc(ER.names[ERAS.indexOf(era(s))])}</span>
     <ol>${s.places.map(p => `<li><span class="place">${esc(p[L].place)}</span>, ${esc((p.yearL?.[L] || p.year).replace(/\.$/, ''))}. ${esc(p[L].note)}</li>`).join('')}</ol></li>`).join('');
   return `<section class="band map-band">
   <h2>${t.mapTitle}</h2><p class="lead">${esc(t.mapLead)}</p>
+  ${eraKey}
   <div class="maps" data-f="map">
     <figure class="chart world"><svg viewBox="0 0 ${GEO.w} ${GEO.h}" role="img" aria-label="${esc(t.mapLabel)}">
       <defs><path id="land" d="${GEO.land}"/></defs>
@@ -368,6 +388,7 @@ function saintsMap(L, link) {
       ${routes(k, true)}</svg><figcaption>${esc(t.detail)}</figcaption></figure>
   </div>
   <ol class="legend">${legend}</ol>
+<script>(function(){var b=document.querySelectorAll('.era-btn');b.forEach(function(x){x.addEventListener('click',function(){var e=x.dataset.era;b.forEach(function(y){y.classList.toggle('is-on',y===x)});document.querySelectorAll('.maps').forEach(function(m){if(e)m.dataset.era=e;else delete m.dataset.era});document.querySelectorAll('.route,.legend > li').forEach(function(r){r.classList.toggle('era-off',!!e&&r.dataset.era!==e)})})})})();</script>
 </section>`;
 }
 

@@ -1,596 +1,597 @@
 {
-  "date": "2026-12-09",
-  "slug": "san-juan-diego",
-  "rank": "optional",
-  "color": "white",
-  "image": "img/2026-12-09-san-juan-diego.jpg",
-  "available": false,
-  "art": false,
+ "date": "2026-12-09",
+ "slug": "san-juan-diego",
+ "rank": "optional",
+ "color": "white",
+ "image": "img/2026-12-09-san-juan-diego.jpg",
+ "available": false,
+ "art": false,
+ "es": {
+  "name": "San Juan Diego",
+  "audio": "audio/2026-12-09-san-juan-diego.m4a",
+  "title": "Vidente de la Virgen de Guadalupe",
+  "liturgy": "",
+  "virtue": "Decir sí desde lo pequeño",
+  "gesture": "Aprende el nombre de alguien a quien ves todos los días y nunca le has preguntado cómo se llama. Salúdalo por su nombre.",
+  "prayer": "San Juan Diego, tú te sentías pequeño y la Virgen te llamó por tu nombre. Enséñanos a no escondernos detrás de lo poco que somos. Que al salir el sol oigamos a María llamarnos, y llevemos a otros las flores que Dios pone en nuestras manos. Amén.",
+  "life": [
+   "Juan Diego nació, según la tradición, en 1474 en Cuauhtitlán, cerca de la actual Ciudad de México, y se llamó Cuauhtlatoatzin, «águila que habla». Ya adulto conoció a los primeros franciscanos y se bautizó junto con su esposa, María Lucía, que murió en 1529.",
+   "En la madrugada del 9 de diciembre de 1531 iba de camino a Tlatelolco cuando, en el cerro del Tepeyac, oyó que lo llamaban por su nombre. Era la Virgen María. Le pidió que fuera donde el obispo, fray Juan de Zumárraga, a solicitarle un templo en ese lugar.",
+   "El obispo le pidió una señal. El 12 de diciembre Juan Diego llevó en su tilma flores frescas cortadas en pleno invierno; al soltarlas, apareció en la tela la imagen de la Virgen. Desde entonces vivió junto a la ermita, cuidándola y recibiendo a los peregrinos, hasta su muerte en 1548."
+  ],
+  "facts": [
+   "Es el primer santo indígena de América. San Juan Pablo II lo canonizó en México el 31 de julio de 2002.",
+   "Se sintió tan poca cosa que le rogó a la Virgen que enviara a alguien importante. Ella le respondió que tenía muchos mensajeros, pero que tenía que ser él.",
+   "Abrazó el Evangelio «sin renunciar a su identidad indígena», dijo el papa que lo canonizó."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "atribuido a Antonio Valeriano",
+   "quote": "Soy mecapal, soy parihuela, soy cola, soy ala.",
+   "cite": "Palabras de Juan Diego, siglo XVI",
+   "note": "El mecapal es la faja con que los cargadores llevan el peso desde la frente. Así se ve Juan Diego ante la Virgen: uno que carga y obedece. Y a ese lo elige. El relato fue escrito en náhuatl, su lengua."
+  },
+  "sources": [
+   {
+    "label": "Vatican.va",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
+   },
+   {
+    "label": "San Juan Pablo II, homilía de canonización",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
+   },
+   {
+    "label": "ACI Prensa, Nican Mopohua",
+    "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
+   }
+  ],
+  "nameNote": "Juan viene del hebreo: «Dios es misericordioso». Antes de bautizarse se llamó Cuauhtlatoatzin, en náhuatl «águila que habla»: un nombre hermoso que casi nadie recuerda."
+ },
+ "en": {
+  "name": "Saint Juan Diego",
+  "title": "Visionary of Our Lady of Guadalupe",
+  "liturgy": "",
+  "virtue": "Saying yes from littleness",
+  "gesture": "Learn the name of someone you see every day and have never asked. Greet them by name.",
+  "prayer": "Saint Juan Diego, you felt small, and Our Lady called you by name. Teach us not to hide behind how little we are. As the sun rises, may we hear Mary calling us, and carry to others the flowers God places in our hands. Amen.",
+  "life": [
+   "According to tradition Juan Diego was born in 1474 in Cuauhtitlán, near today’s Mexico City, and was named Cuauhtlatoatzin, “the eagle that speaks.” As a grown man he met the first Franciscans and was baptized with his wife, María Lucía, who died in 1529.",
+   "Before dawn on December 9, 1531, he was walking to Tlatelolco when, on the hill of Tepeyac, he heard someone call his name. It was the Virgin Mary. She asked him to go to the bishop, Fray Juan de Zumárraga, and request a church in that place.",
+   "The bishop asked for a sign. On December 12 Juan Diego brought in his tilma fresh flowers cut in the middle of winter; when he let them fall, the image of Our Lady appeared on the cloth. From then on he lived beside the chapel, caring for it and welcoming pilgrims, until his death in 1548."
+  ],
+  "facts": [
+   "He is the first Indigenous saint of the Americas. Saint John Paul II canonized him in Mexico on July 31, 2002.",
+   "He felt so unimportant that he begged Our Lady to send someone else. She answered that she had many messengers, but it had to be him.",
+   "He embraced the Gospel “without giving up his Indigenous identity,” said the pope who canonized him."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "attributed to Antonio Valeriano",
+   "quote": "I am a carrying strap, a burden frame, a tail, a wing.",
+   "cite": "Words of Juan Diego, 16th century",
+   "note": "Porters carried their loads with a strap across the forehead. That is how Juan Diego sees himself before Our Lady: one who carries and obeys. And he is the one she chooses. The account was written in Nahuatl, his own language."
+  },
+  "sources": [
+   {
+    "label": "Vatican.va",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
+   },
+   {
+    "label": "San Juan Pablo II, homilía de canonización",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
+   },
+   {
+    "label": "ACI Prensa, Nican Mopohua",
+    "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
+   }
+  ],
+  "nameNote": "Juan comes from Hebrew: “God is gracious.” Before his baptism he was Cuauhtlatoatzin, Nahuatl for “the eagle that speaks”: a beautiful name almost no one remembers."
+ },
+ "it": {
+  "name": "San Juan Diego",
+  "title": "Veggente della Madonna di Guadalupe",
+  "liturgy": "",
+  "virtue": "Dire sì a partire dalla piccolezza",
+  "gesture": "Impara il nome di qualcuno che vedi ogni giorno e a cui non l'hai mai chiesto. Salutalo per nome.",
+  "prayer": "San Juan Diego, ti sentivi piccolo e la Vergine ti chiamò per nome. Insegnaci a non nasconderci dietro il poco che siamo. Al sorgere del sole, fa' che sentiamo Maria che ci chiama e portiamo agli altri i fiori che Dio mette nelle nostre mani. Amen.",
+  "life": [
+   "Secondo la tradizione Juan Diego nacque nel 1474 a Cuauhtitlán, vicino all'odierna Città del Messico, e si chiamò Cuauhtlatoatzin, «aquila che parla». Da adulto conobbe i primi francescani e fu battezzato con la moglie, María Lucía, che morì nel 1529.",
+   "Prima dell'alba del 9 dicembre 1531 andava verso Tlatelolco quando, sul colle del Tepeyac, si sentì chiamare per nome. Era la Vergine Maria. Gli chiese di andare dal vescovo, fra Juan de Zumárraga, a domandare una chiesa in quel luogo.",
+   "Il vescovo chiese un segno. Il 12 dicembre Juan Diego portò nella sua tilma fiori freschi colti in pieno inverno; quando li lasciò cadere, sulla stoffa apparve l'immagine della Vergine. Da allora visse accanto alla cappella, custodendola e accogliendo i pellegrini, fino alla morte nel 1548."
+  ],
+  "facts": [
+   "È il primo santo indigeno d'America. San Giovanni Paolo II lo canonizzò in Messico il 31 luglio 2002.",
+   "Si sentiva così poca cosa che pregò la Vergine di mandare qualcuno d'importante. Lei rispose che aveva molti messaggeri, ma che doveva essere lui.",
+   "Abbracciò il Vangelo «senza rinunciare alla sua identità indigena», disse il papa che lo canonizzò."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "attribuito ad Antonio Valeriano",
+   "quote": "Sono una cinghia da portatore, una barella, una coda, un'ala.",
+   "cite": "Parole di Juan Diego, XVI secolo",
+   "note": "I portatori reggevano il carico con una cinghia sulla fronte. Così si vede Juan Diego davanti alla Vergine: uno che porta e obbedisce. Ed è lui che lei sceglie. Il racconto fu scritto in nahuatl, la sua lingua."
+  },
+  "sources": [
+   {
+    "label": "Vatican.va",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
+   },
+   {
+    "label": "San Juan Pablo II, homilía de canonización",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
+   },
+   {
+    "label": "ACI Prensa, Nican Mopohua",
+    "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
+   }
+  ],
+  "nameNote": "Giovanni viene dall'ebraico: «Dio è misericordioso». Prima del battesimo si chiamava Cuauhtlatoatzin, in nahuatl «aquila che parla»: un nome bello che quasi nessuno ricorda."
+ },
+ "pt": {
+  "name": "São João Diogo",
+  "title": "Vidente de Nossa Senhora de Guadalupe",
+  "liturgy": "",
+  "virtue": "Dizer sim a partir da pequenez",
+  "gesture": "Aprenda o nome de alguém que você vê todos os dias e a quem nunca perguntou. Cumprimente-o pelo nome.",
+  "prayer": "São João Diogo, tu te sentias pequeno e a Virgem te chamou pelo nome. Ensina-nos a não nos escondermos atrás do pouco que somos. Que, ao nascer do sol, ouçamos Maria chamar-nos e levemos aos outros as flores que Deus põe em nossas mãos. Amém.",
+  "life": [
+   "Segundo a tradição, João Diogo nasceu em 1474 em Cuauhtitlán, perto da atual Cidade do México, e chamou-se Cuauhtlatoatzin, «águia que fala». Já adulto, conheceu os primeiros franciscanos e foi batizado com a esposa, María Lucía, que morreu em 1529.",
+   "Na madrugada de 9 de dezembro de 1531 ia a caminho de Tlatelolco quando, na colina do Tepeyac, ouviu que o chamavam pelo nome. Era a Virgem Maria. Ela pediu-lhe que fosse ao bispo, frei Juan de Zumárraga, solicitar um templo naquele lugar.",
+   "O bispo pediu um sinal. Em 12 de dezembro João Diogo levou na sua tilma flores frescas colhidas em pleno inverno; ao soltá-las, apareceu no tecido a imagem da Virgem. Desde então viveu junto à ermida, cuidando dela e acolhendo os peregrinos, até a morte, em 1548."
+  ],
+  "facts": [
+   "É o primeiro santo indígena da América. São João Paulo II canonizou-o no México em 31 de julho de 2002.",
+   "Sentia-se tão pouca coisa que pediu à Virgem que enviasse alguém importante. Ela respondeu que tinha muitos mensageiros, mas que tinha de ser ele.",
+   "Abraçou o Evangelho «sem renunciar à sua identidade indígena», disse o papa que o canonizou."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "atribuído a Antonio Valeriano",
+   "quote": "Sou correia de carregador, sou padiola, sou cauda, sou asa.",
+   "cite": "Palavras de João Diogo, século XVI",
+   "note": "Os carregadores levavam o peso com uma correia na testa. Assim se vê João Diogo diante da Virgem: alguém que carrega e obedece. E é ele que ela escolhe. O relato foi escrito em náuatle, a sua língua."
+  },
+  "sources": [
+   {
+    "label": "Vatican.va",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
+   },
+   {
+    "label": "San Juan Pablo II, homilía de canonización",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
+   },
+   {
+    "label": "ACI Prensa, Nican Mopohua",
+    "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
+   }
+  ],
+  "nameNote": "João vem do hebraico: «Deus é misericordioso». Antes do batismo chamava-se Cuauhtlatoatzin, em náuatle «águia que fala»: um nome belo que quase ninguém recorda."
+ },
+ "fr": {
+  "name": "Saint Juan Diego",
+  "title": "Voyant de Notre-Dame de Guadalupe",
+  "liturgy": "",
+  "virtue": "Dire oui depuis sa petitesse",
+  "gesture": "Apprends le prénom de quelqu'un que tu vois chaque jour sans jamais le lui avoir demandé. Salue-le par son nom.",
+  "prayer": "Saint Juan Diego, tu te sentais petit et la Vierge t'appela par ton nom. Apprends-nous à ne pas nous cacher derrière le peu que nous sommes. Au lever du soleil, fais-nous entendre Marie qui nous appelle, et porter aux autres les fleurs que Dieu met dans nos mains. Amen.",
+  "life": [
+   "Selon la tradition, Juan Diego naquit en 1474 à Cuauhtitlán, près de l'actuelle Mexico, et reçut le nom de Cuauhtlatoatzin, « l'aigle qui parle ». Adulte, il connut les premiers franciscains et fut baptisé avec son épouse, María Lucía, qui mourut en 1529.",
+   "Avant l'aube du 9 décembre 1531, il marchait vers Tlatelolco quand, sur la colline du Tepeyac, il entendit qu'on l'appelait par son nom. C'était la Vierge Marie. Elle lui demanda d'aller trouver l'évêque, frère Juan de Zumárraga, pour obtenir une église en ce lieu.",
+   "L'évêque demanda un signe. Le 12 décembre, Juan Diego apporta dans sa tilma des fleurs fraîches cueillies en plein hiver ; quand il les laissa tomber, l'image de la Vierge apparut sur l'étoffe. Dès lors il vécut près de la chapelle, en prit soin et accueillit les pèlerins jusqu'à sa mort en 1548."
+  ],
+  "facts": [
+   "Il est le premier saint autochtone d'Amérique. Saint Jean-Paul II l'a canonisé au Mexique le 31 juillet 2002.",
+   "Il se sentait si peu de chose qu'il supplia la Vierge d'envoyer quelqu'un d'important. Elle répondit qu'elle avait beaucoup de messagers, mais qu'il fallait que ce soit lui.",
+   "Il embrassa l'Évangile « sans renoncer à son identité indigène », dit le pape qui le canonisa."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "attribué à Antonio Valeriano",
+   "quote": "Je suis une sangle de porteur, un brancard, une queue, une aile.",
+   "cite": "Paroles de Juan Diego, XVIᵉ siècle",
+   "note": "Les porteurs soutenaient leur charge avec une sangle sur le front. C'est ainsi que Juan Diego se voit devant la Vierge : quelqu'un qui porte et obéit. Et c'est lui qu'elle choisit. Le récit fut écrit en nahuatl, sa langue."
+  },
+  "sources": [
+   {
+    "label": "Vatican.va",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
+   },
+   {
+    "label": "San Juan Pablo II, homilía de canonización",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
+   },
+   {
+    "label": "ACI Prensa, Nican Mopohua",
+    "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
+   }
+  ],
+  "nameNote": "Jean vient de l'hébreu : « Dieu fait grâce ». Avant son baptême il s'appelait Cuauhtlatoatzin, en nahuatl « l'aigle qui parle » : un beau nom dont presque personne ne se souvient."
+ },
+ "de": {
+  "name": "Heiliger Juan Diego",
+  "title": "Seher Unserer Lieben Frau von Guadalupe",
+  "liturgy": "",
+  "virtue": "Ja sagen aus der Kleinheit",
+  "gesture": "Lerne den Namen eines Menschen, den du jeden Tag siehst und nie danach gefragt hast. Grüße ihn mit seinem Namen.",
+  "prayer": "Heiliger Juan Diego, du fühltest dich klein, und die Jungfrau rief dich beim Namen. Lehre uns, uns nicht hinter unserer Kleinheit zu verstecken. Lass uns bei Sonnenaufgang hören, wie Maria uns ruft, und den anderen die Blumen bringen, die Gott in unsere Hände legt. Amen.",
+  "life": [
+   "Der Überlieferung nach wurde Juan Diego 1474 in Cuauhtitlán geboren, nahe dem heutigen Mexiko-Stadt, und hieß Cuauhtlatoatzin, „der sprechende Adler“. Als Erwachsener lernte er die ersten Franziskaner kennen und ließ sich mit seiner Frau María Lucía taufen, die 1529 starb.",
+   "Vor Tagesanbruch des 9. Dezember 1531 ging er nach Tlatelolco, als er auf dem Hügel Tepeyac seinen Namen rufen hörte. Es war die Jungfrau Maria. Sie bat ihn, zum Bischof Juan de Zumárraga zu gehen und an diesem Ort um eine Kirche zu bitten.",
+   "Der Bischof verlangte ein Zeichen. Am 12. Dezember brachte Juan Diego in seiner Tilma frische Blumen, mitten im Winter gepflückt; als er sie fallen ließ, erschien auf dem Stoff das Bild der Jungfrau. Von da an lebte er neben der Kapelle, pflegte sie und empfing die Pilger bis zu seinem Tod 1548."
+  ],
+  "facts": [
+   "Er ist der erste indigene Heilige Amerikas. Der heilige Johannes Paul II. sprach ihn am 31. Juli 2002 in Mexiko heilig.",
+   "Er fühlte sich so gering, dass er die Jungfrau bat, jemand Wichtigeren zu schicken. Sie antwortete, sie habe viele Boten, doch er müsse es sein.",
+   "Er nahm das Evangelium an, „ohne auf seine indigene Identität zu verzichten“, sagte der Papst, der ihn heiligsprach."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "Antonio Valeriano zugeschrieben",
+   "quote": "Ich bin ein Tragriemen, eine Trage, ein Schwanz, ein Flügel.",
+   "cite": "Worte von Juan Diego, 16. Jahrhundert",
+   "note": "Die Träger hielten ihre Last mit einem Riemen über der Stirn. So sieht sich Juan Diego vor der Jungfrau: einer, der trägt und gehorcht. Und gerade ihn erwählt sie. Der Bericht wurde auf Nahuatl geschrieben, in seiner Sprache."
+  },
+  "sources": [
+   {
+    "label": "Vatican.va",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
+   },
+   {
+    "label": "San Juan Pablo II, homilía de canonización",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
+   },
+   {
+    "label": "ACI Prensa, Nican Mopohua",
+    "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
+   }
+  ],
+  "nameNote": "Johannes kommt aus dem Hebräischen: „Gott ist gnädig“. Vor der Taufe hieß er Cuauhtlatoatzin, auf Nahuatl „der sprechende Adler“: ein schöner Name, an den sich kaum jemand erinnert."
+ },
+ "la": {
+  "name": "Sanctus Ioannes Didacus",
+  "title": "Cui Virgo Guadalupensis apparuit",
+  "liturgy": "",
+  "virtue": "E parvitate consentire",
+  "gesture": "Nomen disce alicuius quem cotidie vides neque umquam rogavisti. Eum nomine saluta.",
+  "prayer": "Sancte Ioannes Didace, tu te parvum sentiebas et Virgo te nomine vocavit. Doce nos post parvitatem nostram non latere. Sole oriente, Mariam nos vocantem audiamus, et flores quos Deus in manibus nostris ponit aliis feramus. Amen.",
+  "life": [
+   "Ioannes Didacus, ut traditur, anno 1474 in oppido Cuauhtitlan prope urbem Mexicum natus est et Cuauhtlatoatzin, id est «aquila loquens», vocatus. Iam adultus primos Franciscanos cognovit et cum uxore Maria Lucia, quae anno 1529 mortua est, baptismum recepit.",
+   "Ante lucem diei IX Decembris anni 1531 Tlatelolcum ibat, cum in colle Tepeyac se nomine vocari audivit. Virgo Maria erat. Iussit eum episcopum Ioannem de Zumárraga adire et templum eo loco petere.",
+   "Episcopus signum petivit. Die XII Decembris Ioannes Didacus in pallio suo flores recentes media hieme collectos tulit; quibus demissis, imago Virginis in panno apparuit. Exinde iuxta sacellum vixit, quod curabat peregrinosque excipiebat, usque ad mortem anno 1548."
+  ],
+  "facts": [
+   "Primus est sanctus ex indigenis Americae. Sanctus Ioannes Paulus II eum in Mexico die XXXI Iulii anni 2002 in sanctorum numerum rettulit.",
+   "Tam parvum se aestimabat ut Virginem rogaret ut alium graviorem mitteret. Illa respondit sibi multos esse nuntios, sed ipsum ire oportere.",
+   "Evangelium amplexus est neque tamen indolem gentis suae reliquit, ut dixit papa qui eum sanctum declaravit."
+  ],
+  "book": {
+   "title": "Nican Mopohua",
+   "author": "Antonio Valeriano tributum",
+   "quote": "Lorum baiuli sum, feretrum sum, cauda sum, ala sum.",
+   "cite": "Verba Ioannis Didaci, saeculo XVI",
+   "note": "Baiuli onera loro circa frontem ligato portabant. Sic se Ioannes Didacus coram Virgine videt: qui portat et oboedit. Eum ipsum illa eligit. Narratio Nahuatlice, lingua eius, scripta est."
+  },
+  "sources": [
+   {
+    "label": "Vatican.va",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
+   },
+   {
+    "label": "San Juan Pablo II, homilía de canonización",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
+   },
+   {
+    "label": "ACI Prensa, Nican Mopohua",
+    "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
+   }
+  ],
+  "nameNote": "Ioannes ex Hebraico: «Deus misericors est». Ante baptismum Cuauhtlatoatzin vocabatur, id est Nahuatlice «aquila loquens»: nomen pulchrum, cuius fere nemo meminit."
+ },
+ "names": {
+  "la": "Ioannes Didacus",
+  "es": "Juan Diego",
+  "it": "Giovanni Diego",
+  "pt": "João Diogo",
+  "fr": "Jean Diego",
+  "en": "John · Juan Diego",
+  "de": "Johannes Didakus"
+ },
+ "feast": {
+  "es": "9 de diciembre",
+  "en": "December 9",
+  "it": "9 dicembre",
+  "pt": "9 de dezembro",
+  "fr": "9 décembre",
+  "de": "9. Dezember",
+  "la": "die IX Decembris"
+ },
+ "places": [
+  {
+   "lat": 19.67,
+   "lon": -99.17,
+   "year": "1474",
+   "es": {
+    "place": "Cuauhtitlán (México)",
+    "note": "Nace, según la tradición, con el nombre de Cuauhtlatoatzin."
+   },
+   "en": {
+    "place": "Cuauhtitlán (Mexico)",
+    "note": "Born, according to tradition, with the name Cuauhtlatoatzin."
+   },
+   "it": {
+    "place": "Cuauhtitlán (Messico)",
+    "note": "Nasce, secondo la tradizione, con il nome di Cuauhtlatoatzin."
+   },
+   "pt": {
+    "place": "Cuauhtitlán (México)",
+    "note": "Nasce, segundo a tradição, com o nome de Cuauhtlatoatzin."
+   },
+   "fr": {
+    "place": "Cuauhtitlán (Mexique)",
+    "note": "Il naît, selon la tradition, sous le nom de Cuauhtlatoatzin."
+   },
+   "de": {
+    "place": "Cuauhtitlán (Mexiko)",
+    "note": "Geboren, der Überlieferung nach, mit dem Namen Cuauhtlatoatzin."
+   },
+   "la": {
+    "place": "Cuauhtitlán (Mexicum)",
+    "note": "Nascitur, ut traditur, nomine Cuauhtlatoatzin."
+   }
+  },
+  {
+   "lat": 19.485,
+   "lon": -99.117,
+   "year": "1531",
+   "es": {
+    "place": "Tepeyac (México)",
+    "note": "Ve a la Virgen; vive allí hasta su muerte en 1548."
+   },
+   "en": {
+    "place": "Tepeyac (Mexico)",
+    "note": "He sees Our Lady, and lives there until his death in 1548."
+   },
+   "it": {
+    "place": "Tepeyac (Messico)",
+    "note": "Vede la Vergine; vi abita fino alla morte nel 1548."
+   },
+   "pt": {
+    "place": "Tepeyac (México)",
+    "note": "Vê a Virgem; vive ali até a morte, em 1548."
+   },
+   "fr": {
+    "place": "Tepeyac (Mexique)",
+    "note": "Il voit la Vierge ; il y vit jusqu'à sa mort en 1548."
+   },
+   "de": {
+    "place": "Tepeyac (Mexiko)",
+    "note": "Er sieht die Jungfrau und lebt dort bis zu seinem Tod 1548."
+   },
+   "la": {
+    "place": "Tepeyac (Mexicum)",
+    "note": "Virginem videt; ibi usque ad mortem anno 1548 vivit."
+   },
+   "short": "Tepeyac"
+  }
+ ],
+ "nameStory": {
+  "es": [
+   "Juan viene del hebreo Yohanán, «Dios es misericordioso». Es el nombre del Bautista y del discípulo amado, y quizá el más repetido en la historia cristiana.",
+   "El origen de Diego se discute. En los documentos medievales se latinizó como Didacus; unos lo ven como forma corta de Santiago y otros lo acercan al griego didaché, «enseñanza». En portugués dio Diogo, y en catalán, Dídac, hoy poco frecuente.",
+   "Antes de ser Juan Diego se llamó Cuauhtlatoatzin, en náhuatl «águila que habla». La Virgen, cuenta el relato, lo llamó con diminutivos de cariño."
+  ],
+  "en": [
+   "Juan, like John, comes from the Hebrew Yohanan, “God is gracious.” It is the name of the Baptist and of the beloved disciple, and perhaps the most repeated in Christian history.",
+   "The origin of Diego is debated. Medieval documents Latinized it as Didacus; some see it as a short form of Santiago, others link it to the Greek didache, “teaching.” It gave Diogo in Portuguese and, in Catalan, Dídac, rare today.",
+   "Before he was Juan Diego he was Cuauhtlatoatzin, Nahuatl for “the eagle that speaks.” Our Lady, the account says, called him with tender diminutives."
+  ],
+  "it": [
+   "Giovanni viene dall'ebraico Yohanan, «Dio è misericordioso». È il nome del Battista e del discepolo amato, forse il più ripetuto nella storia cristiana.",
+   "L'origine di Diego è discussa. Nei documenti medievali fu latinizzato in Didacus; alcuni lo considerano una forma breve di Santiago, altri lo accostano al greco didaché, «insegnamento». In portoghese diede Diogo e in catalano Dídac, oggi raro.",
+   "Prima di essere Juan Diego si chiamava Cuauhtlatoatzin, in nahuatl «aquila che parla». La Vergine, dice il racconto, lo chiamò con diminutivi affettuosi."
+  ],
+  "pt": [
+   "João vem do hebraico Yohanan, «Deus é misericordioso». É o nome do Batista e do discípulo amado, talvez o mais repetido da história cristã.",
+   "A origem de Diogo é discutida. Nos documentos medievais latinizou-se como Didacus; uns veem-no como forma curta de Santiago, outros aproximam-no do grego didaché, «ensinamento». Em castelhano é Diego e em catalão Dídac, hoje raro.",
+   "Antes de ser João Diogo chamou-se Cuauhtlatoatzin, em náuatle «águia que fala». A Virgem, conta o relato, chamou-o com diminutivos de carinho."
+  ],
+  "fr": [
+   "Jean vient de l'hébreu Yohanan, « Dieu fait grâce ». C'est le nom du Baptiste et du disciple bien-aimé, peut-être le plus répété de l'histoire chrétienne.",
+   "L'origine de Diego est discutée. Les documents médiévaux le latinisent en Didacus ; certains y voient une forme courte de Santiago, d'autres le rapprochent du grec didaché, « enseignement ». Il donna Diogo en portugais et Dídac en catalan, rare aujourd'hui.",
+   "Avant d'être Juan Diego, il s'appelait Cuauhtlatoatzin, en nahuatl « l'aigle qui parle ». La Vierge, dit le récit, l'appela par de tendres diminutifs."
+  ],
+  "de": [
+   "Johannes kommt vom hebräischen Jochanan, „Gott ist gnädig“. So hießen der Täufer und der geliebte Jünger; es ist vielleicht der häufigste Name der christlichen Geschichte.",
+   "Die Herkunft von Diego ist umstritten. In mittelalterlichen Urkunden wurde er zu Didacus latinisiert; manche halten ihn für eine Kurzform von Santiago, andere verbinden ihn mit dem griechischen didaché, „Lehre“. Im Portugiesischen wurde daraus Diogo, im Katalanischen das heute seltene Dídac.",
+   "Bevor er Juan Diego hieß, war er Cuauhtlatoatzin, auf Nahuatl „der sprechende Adler“. Die Jungfrau, so der Bericht, rief ihn mit zärtlichen Koseformen."
+  ],
+  "la": [
+   "Ioannes ex Hebraico Yohanan venit, «Deus misericors est». Nomen est Baptistae et discipuli dilecti, fortasse in historia Christiana frequentissimum.",
+   "De origine nominis Didaci disputatur. In chartis mediae aetatis Didacus scribitur; alii formam breviorem nominis Santiago putant, alii ad Graecum didaché, «doctrinam», referunt. Lusitane Diogo, Catalaunice Dídac, hodie rarum.",
+   "Antequam Ioannes Didacus esset, Cuauhtlatoatzin vocabatur, Nahuatlice «aquila loquens». Virgo, ut narratur, eum blandis nominibus appellavit."
+  ]
+ },
+ "nameSources": [
+  {
+   "label": "Behind the Name: Diego",
+   "url": "https://www.behindthename.com/name/diego"
+  },
+  {
+   "label": "Vatican.va: Juan Diego Cuauhtlatoatzin",
+   "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "ACI Prensa · Nican Mopohua, el relato",
+    "lang": "es",
+    "url": "https://www.aciprensa.com/juanpabloii/viajes/mexico/nican.htm"
+   },
+   {
+    "label": "Basílica de Guadalupe · El relato en varias lenguas",
+    "lang": "es",
+    "url": "https://virgendeguadalupe.org.mx/el-relato/"
+   },
+   {
+    "label": "D. K. Jordan, UCSD · Nican Mopohua (náhuatl + English)",
+    "lang": "en",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/nican/NicanMopohua.html"
+   }
+  ],
   "es": {
-    "name": "San Juan Diego",
-    "audio": "audio/2026-12-09-san-juan-diego.m4a",
-    "title": "Vidente de la Virgen de Guadalupe",
-    "liturgy": "",
-    "virtue": "Decir sí desde lo pequeño",
-    "gesture": "Aprende el nombre de alguien a quien ves todos los días y nunca le has preguntado cómo se llama. Salúdalo por su nombre.",
-    "prayer": "San Juan Diego, tú te sentías pequeño y la Virgen te llamó por tu nombre. Enséñanos a no escondernos detrás de lo poco que somos. Que al salir el sol oigamos a María llamarnos, y llevemos a otros las flores que Dios pone en nuestras manos. Amén.",
-    "life": [
-      "Juan Diego nació, según la tradición, en 1474 en Cuauhtitlán, cerca de la actual Ciudad de México, y se llamó Cuauhtlatoatzin, «águila que habla». Ya adulto conoció a los primeros franciscanos y se bautizó junto con su esposa, María Lucía, que murió en 1529.",
-      "En la madrugada del 9 de diciembre de 1531 iba de camino a Tlatelolco cuando, en el cerro del Tepeyac, oyó que lo llamaban por su nombre. Era la Virgen María. Le pidió que fuera donde el obispo, fray Juan de Zumárraga, a solicitarle un templo en ese lugar.",
-      "El obispo le pidió una señal. El 12 de diciembre Juan Diego llevó en su tilma flores frescas cortadas en pleno invierno; al soltarlas, apareció en la tela la imagen de la Virgen. Desde entonces vivió junto a la ermita, cuidándola y recibiendo a los peregrinos, hasta su muerte en 1548."
-    ],
-    "facts": [
-      "Es el primer santo indígena de América. San Juan Pablo II lo canonizó en México el 31 de julio de 2002.",
-      "Se sintió tan poca cosa que le rogó a la Virgen que enviara a alguien importante. Ella le respondió que tenía muchos mensajeros, pero que tenía que ser él.",
-      "Abrazó el Evangelio «sin renunciar a su identidad indígena», dijo el papa que lo canonizó."
-    ],
-    "book": {
-      "title": "Nican Mopohua",
-      "author": "atribuido a Antonio Valeriano",
-      "quote": "Soy mecapal, soy parihuela, soy cola, soy ala.",
-      "cite": "Palabras de Juan Diego, siglo XVI",
-      "note": "El mecapal es la faja con que los cargadores llevan el peso desde la frente. Así se ve Juan Diego ante la Virgen: uno que carga y obedece. Y a ese lo elige. El relato fue escrito en náhuatl, su lengua."
-    },
-    "sources": [
-      {
-        "label": "Vatican.va",
-        "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
-      },
-      {
-        "label": "San Juan Pablo II, homilía de canonización",
-        "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
-      },
-      {
-        "label": "ACI Prensa, Nican Mopohua",
-        "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
-      }
-    ],
-    "nameNote": "Juan viene del hebreo: «Dios es misericordioso». Antes de bautizarse se llamó Cuauhtlatoatzin, en náhuatl «águila que habla»: un nombre hermoso que casi nadie recuerda."
+   "title": "Nican Mopohua, a fondo",
+   "paras": [
+    "Nican mopohua son las dos primeras palabras del texto y quieren decir «aquí se narra». Es el relato en náhuatl de las apariciones de Guadalupe: 218 versículos en las ediciones modernas, y una de las cumbres de la literatura en esa lengua.",
+    "Ocurre al amanecer. Juan Diego llega al Tepeyac cuando «ya amanecía», oye cantos y mira hacia lo alto del cerro, «del lado de donde sale el sol». De allí lo llaman. Y cuando se acerca, el vestido de la Señora «relucía como el sol». Es, palabra por palabra, una página de Oriens.",
+    "Empieza con cantos y termina con flores, y no es casualidad. Para los nahuas, «flor y canto» era la poesía, y la poesía, la única manera de decir algo verdadero en esta tierra. Por eso Juan Diego, al oír los pájaros, se pregunta si ha llegado a «la tierra de las flores», el paraíso de sus abuelos. El Evangelio le habló con las imágenes que él ya amaba.",
+    "Son cuatro encuentros con la Virgen en cuatro días. El sábado 9, al alba, ella le da el encargo. Esa tarde él vuelve derrotado y pide que mande a otro. El martes 12, con su tío enfermo, da un rodeo para no encontrársela, y ella le sale al paso. Luego vienen las flores, la tilma y la imagen.",
+    "¿Quién lo escribió? La tradición, y muchos estudiosos mexicanos como Miguel León-Portilla, señalan a Antonio Valeriano, sabio nahua formado en el colegio de Tlatelolco, gobernador de México y colaborador de fray Bernardino de Sahagún, hacia 1556. Lo publicó Luis Lasso de la Vega en 1649, como obra suya, y otros historiadores piensan que de verdad lo fue. La copia más antigua que se conoce está en la Biblioteca Pública de Nueva York.",
+    "Para leer hoy: los dos encuentros del sábado, hasta que Juan Diego dice «soy mecapal, soy parihuela, soy cola, soy ala» y la Virgen le responde. Lo demás, guárdalo para el 12. Se lee en media hora, y mejor en voz alta."
+   ]
   },
   "en": {
-    "name": "Saint Juan Diego",
-    "title": "Visionary of Our Lady of Guadalupe",
-    "liturgy": "",
-    "virtue": "Saying yes from littleness",
-    "gesture": "Learn the name of someone you see every day and have never asked. Greet them by name.",
-    "prayer": "Saint Juan Diego, you felt small, and Our Lady called you by name. Teach us not to hide behind how little we are. As the sun rises, may we hear Mary calling us, and carry to others the flowers God places in our hands. Amen.",
-    "life": [
-      "According to tradition Juan Diego was born in 1474 in Cuauhtitlán, near today’s Mexico City, and was named Cuauhtlatoatzin, “the eagle that speaks.” As a grown man he met the first Franciscans and was baptized with his wife, María Lucía, who died in 1529.",
-      "Before dawn on December 9, 1531, he was walking to Tlatelolco when, on the hill of Tepeyac, he heard someone call his name. It was the Virgin Mary. She asked him to go to the bishop, Fray Juan de Zumárraga, and request a church in that place.",
-      "The bishop asked for a sign. On December 12 Juan Diego brought in his tilma fresh flowers cut in the middle of winter; when he let them fall, the image of Our Lady appeared on the cloth. From then on he lived beside the chapel, caring for it and welcoming pilgrims, until his death in 1548."
-    ],
-    "facts": [
-      "He is the first Indigenous saint of the Americas. Saint John Paul II canonized him in Mexico on July 31, 2002.",
-      "He felt so unimportant that he begged Our Lady to send someone else. She answered that she had many messengers, but it had to be him.",
-      "He embraced the Gospel “without giving up his Indigenous identity,” said the pope who canonized him."
-    ],
-    "book": {
-      "title": "Nican Mopohua",
-      "author": "attributed to Antonio Valeriano",
-      "quote": "I am a carrying strap, a burden frame, a tail, a wing.",
-      "cite": "Words of Juan Diego, 16th century",
-      "note": "Porters carried their loads with a strap across the forehead. That is how Juan Diego sees himself before Our Lady: one who carries and obeys. And he is the one she chooses. The account was written in Nahuatl, his own language."
-    },
-    "sources": [
-      {
-        "label": "Vatican.va",
-        "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
-      },
-      {
-        "label": "San Juan Pablo II, homilía de canonización",
-        "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
-      },
-      {
-        "label": "ACI Prensa, Nican Mopohua",
-        "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
-      }
-    ],
-    "nameNote": "Juan comes from Hebrew: “God is gracious.” Before his baptism he was Cuauhtlatoatzin, Nahuatl for “the eagle that speaks”: a beautiful name almost no one remembers."
+   "title": "Nican Mopohua, in depth",
+   "paras": [
+    "Nican mopohua are the first two words of the text and mean “here it is told.” It is the Nahuatl account of the apparitions of Guadalupe: 218 verses in modern editions, and one of the summits of literature in that language.",
+    "It happens at sunrise. Juan Diego reaches Tepeyac as day is breaking, hears singing and looks up the hill, toward the side where the sun rises. From there he is called. And when he draws near, the Lady’s dress shines like the sun. It is, word for word, a page of Oriens.",
+    "It begins with songs and ends with flowers, and not by chance. For the Nahuas, “flower and song” meant poetry, and poetry was the only way to say something true on this earth. That is why Juan Diego, hearing the birds, wonders if he has reached the land of flowers, the paradise of his forebears. The Gospel spoke to him in images he already loved.",
+    "There are four meetings with Our Lady in four days. On Saturday the 9th, at dawn, she gives him his errand. That evening he returns defeated and asks her to send another. On Tuesday the 12th, his uncle being ill, he takes a detour to avoid her, and she comes out to meet him. Then come the flowers, the tilma and the image.",
+    "Who wrote it? Tradition, and many Mexican scholars such as Miguel León-Portilla, point to Antonio Valeriano, a Nahua scholar trained at the college of Tlatelolco, governor of Mexico and collaborator of Fray Bernardino de Sahagún, around 1556. Luis Lasso de la Vega published it in 1649 as his own work, and other historians think it truly was. The oldest known copy is in the New York Public Library.",
+    "To read today: the two Saturday meetings, up to where Juan Diego says “I am a carrying strap, a burden frame, a tail, a wing” and Our Lady answers. Keep the rest for the 12th. It takes half an hour, and is best read aloud."
+   ]
   },
   "it": {
-    "name": "San Juan Diego",
-    "title": "Veggente della Madonna di Guadalupe",
-    "liturgy": "",
-    "virtue": "Dire sì a partire dalla piccolezza",
-    "gesture": "Impara il nome di qualcuno che vedi ogni giorno e a cui non l'hai mai chiesto. Salutalo per nome.",
-    "prayer": "San Juan Diego, ti sentivi piccolo e la Vergine ti chiamò per nome. Insegnaci a non nasconderci dietro il poco che siamo. Al sorgere del sole, fa' che sentiamo Maria che ci chiama e portiamo agli altri i fiori che Dio mette nelle nostre mani. Amen.",
-    "life": [
-      "Secondo la tradizione Juan Diego nacque nel 1474 a Cuauhtitlán, vicino all'odierna Città del Messico, e si chiamò Cuauhtlatoatzin, «aquila che parla». Da adulto conobbe i primi francescani e fu battezzato con la moglie, María Lucía, che morì nel 1529.",
-      "Prima dell'alba del 9 dicembre 1531 andava verso Tlatelolco quando, sul colle del Tepeyac, si sentì chiamare per nome. Era la Vergine Maria. Gli chiese di andare dal vescovo, fra Juan de Zumárraga, a domandare una chiesa in quel luogo.",
-      "Il vescovo chiese un segno. Il 12 dicembre Juan Diego portò nella sua tilma fiori freschi colti in pieno inverno; quando li lasciò cadere, sulla stoffa apparve l'immagine della Vergine. Da allora visse accanto alla cappella, custodendola e accogliendo i pellegrini, fino alla morte nel 1548."
-    ],
-    "facts": [
-      "È il primo santo indigeno d'America. San Giovanni Paolo II lo canonizzò in Messico il 31 luglio 2002.",
-      "Si sentiva così poca cosa che pregò la Vergine di mandare qualcuno d'importante. Lei rispose che aveva molti messaggeri, ma che doveva essere lui.",
-      "Abbracciò il Vangelo «senza rinunciare alla sua identità indigena», disse il papa che lo canonizzò."
-    ],
-    "book": {
-      "title": "Nican Mopohua",
-      "author": "attribuito ad Antonio Valeriano",
-      "quote": "Sono una cinghia da portatore, una barella, una coda, un'ala.",
-      "cite": "Parole di Juan Diego, XVI secolo",
-      "note": "I portatori reggevano il carico con una cinghia sulla fronte. Così si vede Juan Diego davanti alla Vergine: uno che porta e obbedisce. Ed è lui che lei sceglie. Il racconto fu scritto in nahuatl, la sua lingua."
-    },
-    "sources": [
-      {
-        "label": "Vatican.va",
-        "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
-      },
-      {
-        "label": "San Juan Pablo II, homilía de canonización",
-        "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
-      },
-      {
-        "label": "ACI Prensa, Nican Mopohua",
-        "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
-      }
-    ],
-    "nameNote": "Giovanni viene dall'ebraico: «Dio è misericordioso». Prima del battesimo si chiamava Cuauhtlatoatzin, in nahuatl «aquila che parla»: un nome bello che quasi nessuno ricorda."
+   "title": "Nican Mopohua, in profondità",
+   "paras": [
+    "Nican mopohua sono le prime due parole del testo e significano «qui si narra». È il racconto in nahuatl delle apparizioni di Guadalupe: 218 versetti nelle edizioni moderne, e una delle vette della letteratura in quella lingua.",
+    "Accade all'alba. Juan Diego giunge al Tepeyac mentre si fa giorno, sente dei canti e guarda verso la cima del colle, dalla parte dove sorge il sole. Di là lo chiamano. E quando si avvicina, la veste della Signora risplende come il sole. È, parola per parola, una pagina di Oriens.",
+    "Comincia con i canti e finisce con i fiori, e non a caso. Per i nahua «fiore e canto» era la poesia, e la poesia l'unico modo di dire qualcosa di vero su questa terra. Perciò Juan Diego, sentendo gli uccelli, si chiede se è giunto alla terra dei fiori, il paradiso dei suoi avi. Il Vangelo gli parlò con le immagini che già amava.",
+    "Sono quattro incontri con la Vergine in quattro giorni. Sabato 9, all'alba, lei gli affida l'incarico. Quella sera lui torna sconfitto e chiede di mandare un altro. Martedì 12, con lo zio malato, fa un giro per non incontrarla, e lei gli viene incontro. Poi vengono i fiori, la tilma e l'immagine.",
+    "Chi lo scrisse? La tradizione, e molti studiosi messicani come Miguel León-Portilla, indicano Antonio Valeriano, dotto nahua formato nel collegio di Tlatelolco, governatore di Messico e collaboratore di fra Bernardino de Sahagún, verso il 1556. Luis Lasso de la Vega lo pubblicò nel 1649 come opera propria, e altri storici pensano che lo fosse davvero. La copia più antica conosciuta è nella Biblioteca Pubblica di New York.",
+    "Da leggere oggi: i due incontri del sabato, fino a quando Juan Diego si paragona a una cinghia, a una coda, a un'ala, e la Vergine gli risponde. Il resto conservalo per il 12. Basta mezz'ora, meglio ad alta voce."
+   ]
   },
   "pt": {
-    "name": "São João Diogo",
-    "title": "Vidente de Nossa Senhora de Guadalupe",
-    "liturgy": "",
-    "virtue": "Dizer sim a partir da pequenez",
-    "gesture": "Aprenda o nome de alguém que você vê todos os dias e a quem nunca perguntou. Cumprimente-o pelo nome.",
-    "prayer": "São João Diogo, tu te sentias pequeno e a Virgem te chamou pelo nome. Ensina-nos a não nos escondermos atrás do pouco que somos. Que, ao nascer do sol, ouçamos Maria chamar-nos e levemos aos outros as flores que Deus põe em nossas mãos. Amém.",
-    "life": [
-      "Segundo a tradição, João Diogo nasceu em 1474 em Cuauhtitlán, perto da atual Cidade do México, e chamou-se Cuauhtlatoatzin, «águia que fala». Já adulto, conheceu os primeiros franciscanos e foi batizado com a esposa, María Lucía, que morreu em 1529.",
-      "Na madrugada de 9 de dezembro de 1531 ia a caminho de Tlatelolco quando, na colina do Tepeyac, ouviu que o chamavam pelo nome. Era a Virgem Maria. Ela pediu-lhe que fosse ao bispo, frei Juan de Zumárraga, solicitar um templo naquele lugar.",
-      "O bispo pediu um sinal. Em 12 de dezembro João Diogo levou na sua tilma flores frescas colhidas em pleno inverno; ao soltá-las, apareceu no tecido a imagem da Virgem. Desde então viveu junto à ermida, cuidando dela e acolhendo os peregrinos, até a morte, em 1548."
-    ],
-    "facts": [
-      "É o primeiro santo indígena da América. São João Paulo II canonizou-o no México em 31 de julho de 2002.",
-      "Sentia-se tão pouca coisa que pediu à Virgem que enviasse alguém importante. Ela respondeu que tinha muitos mensageiros, mas que tinha de ser ele.",
-      "Abraçou o Evangelho «sem renunciar à sua identidade indígena», disse o papa que o canonizou."
-    ],
-    "book": {
-      "title": "Nican Mopohua",
-      "author": "atribuído a Antonio Valeriano",
-      "quote": "Sou correia de carregador, sou padiola, sou cauda, sou asa.",
-      "cite": "Palavras de João Diogo, século XVI",
-      "note": "Os carregadores levavam o peso com uma correia na testa. Assim se vê João Diogo diante da Virgem: alguém que carrega e obedece. E é ele que ela escolhe. O relato foi escrito em náuatle, a sua língua."
-    },
-    "sources": [
-      {
-        "label": "Vatican.va",
-        "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
-      },
-      {
-        "label": "San Juan Pablo II, homilía de canonización",
-        "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
-      },
-      {
-        "label": "ACI Prensa, Nican Mopohua",
-        "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
-      }
-    ],
-    "nameNote": "João vem do hebraico: «Deus é misericordioso». Antes do batismo chamava-se Cuauhtlatoatzin, em náuatle «águia que fala»: um nome belo que quase ninguém recorda."
+   "title": "Nican Mopohua, a fundo",
+   "paras": [
+    "Nican mopohua são as duas primeiras palavras do texto e querem dizer «aqui se narra». É o relato em náuatle das aparições de Guadalupe: 218 versículos nas edições modernas, e um dos cumes da literatura nessa língua.",
+    "Acontece ao amanhecer. João Diogo chega ao Tepeyac quando o dia já clareava, ouve cantos e olha para o alto da colina, do lado de onde nasce o sol. Dali o chamam. E, quando se aproxima, o vestido da Senhora reluz como o sol. É, palavra por palavra, uma página de Oriens.",
+    "Começa com cantos e termina com flores, e não por acaso. Para os nauas, «flor e canto» era a poesia, e a poesia, a única maneira de dizer algo verdadeiro nesta terra. Por isso João Diogo, ao ouvir os pássaros, pergunta-se se chegou à terra das flores, o paraíso de seus avós. O Evangelho falou-lhe com as imagens que ele já amava.",
+    "São quatro encontros com a Virgem em quatro dias. No sábado 9, ao alvorecer, ela dá-lhe o encargo. Nessa tarde ele volta derrotado e pede que mande outro. Na terça-feira 12, com o tio doente, faz um desvio para não a encontrar, e ela sai ao seu encontro. Depois vêm as flores, a tilma e a imagem.",
+    "Quem o escreveu? A tradição, e muitos estudiosos mexicanos como Miguel León-Portilla, apontam Antonio Valeriano, sábio naua formado no colégio de Tlatelolco, governador do México e colaborador de frei Bernardino de Sahagún, por volta de 1556. Luis Lasso de la Vega publicou-o em 1649 como obra sua, e outros historiadores pensam que de fato o foi. A cópia mais antiga que se conhece está na Biblioteca Pública de Nova York.",
+    "Para ler hoje: os dois encontros do sábado, até João Diogo se comparar a uma correia, a uma cauda, a uma asa, e a Virgem lhe responder. O resto, guarde para o dia 12. Lê-se em meia hora, e melhor em voz alta."
+   ]
   },
   "fr": {
-    "name": "Saint Juan Diego",
-    "title": "Voyant de Notre-Dame de Guadalupe",
-    "liturgy": "",
-    "virtue": "Dire oui depuis sa petitesse",
-    "gesture": "Apprends le prénom de quelqu'un que tu vois chaque jour sans jamais le lui avoir demandé. Salue-le par son nom.",
-    "prayer": "Saint Juan Diego, tu te sentais petit et la Vierge t'appela par ton nom. Apprends-nous à ne pas nous cacher derrière le peu que nous sommes. Au lever du soleil, fais-nous entendre Marie qui nous appelle, et porter aux autres les fleurs que Dieu met dans nos mains. Amen.",
-    "life": [
-      "Selon la tradition, Juan Diego naquit en 1474 à Cuauhtitlán, près de l'actuelle Mexico, et reçut le nom de Cuauhtlatoatzin, « l'aigle qui parle ». Adulte, il connut les premiers franciscains et fut baptisé avec son épouse, María Lucía, qui mourut en 1529.",
-      "Avant l'aube du 9 décembre 1531, il marchait vers Tlatelolco quand, sur la colline du Tepeyac, il entendit qu'on l'appelait par son nom. C'était la Vierge Marie. Elle lui demanda d'aller trouver l'évêque, frère Juan de Zumárraga, pour obtenir une église en ce lieu.",
-      "L'évêque demanda un signe. Le 12 décembre, Juan Diego apporta dans sa tilma des fleurs fraîches cueillies en plein hiver ; quand il les laissa tomber, l'image de la Vierge apparut sur l'étoffe. Dès lors il vécut près de la chapelle, en prit soin et accueillit les pèlerins jusqu'à sa mort en 1548."
-    ],
-    "facts": [
-      "Il est le premier saint autochtone d'Amérique. Saint Jean-Paul II l'a canonisé au Mexique le 31 juillet 2002.",
-      "Il se sentait si peu de chose qu'il supplia la Vierge d'envoyer quelqu'un d'important. Elle répondit qu'elle avait beaucoup de messagers, mais qu'il fallait que ce soit lui.",
-      "Il embrassa l'Évangile « sans renoncer à son identité indigène », dit le pape qui le canonisa."
-    ],
-    "book": {
-      "title": "Nican Mopohua",
-      "author": "attribué à Antonio Valeriano",
-      "quote": "Je suis une sangle de porteur, un brancard, une queue, une aile.",
-      "cite": "Paroles de Juan Diego, XVIᵉ siècle",
-      "note": "Les porteurs soutenaient leur charge avec une sangle sur le front. C'est ainsi que Juan Diego se voit devant la Vierge : quelqu'un qui porte et obéit. Et c'est lui qu'elle choisit. Le récit fut écrit en nahuatl, sa langue."
-    },
-    "sources": [
-      {
-        "label": "Vatican.va",
-        "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
-      },
-      {
-        "label": "San Juan Pablo II, homilía de canonización",
-        "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
-      },
-      {
-        "label": "ACI Prensa, Nican Mopohua",
-        "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
-      }
-    ],
-    "nameNote": "Jean vient de l'hébreu : « Dieu fait grâce ». Avant son baptême il s'appelait Cuauhtlatoatzin, en nahuatl « l'aigle qui parle » : un beau nom dont presque personne ne se souvient."
+   "title": "Nican Mopohua, en profondeur",
+   "paras": [
+    "Nican mopohua sont les deux premiers mots du texte et signifient « ici l'on raconte ». C'est le récit en nahuatl des apparitions de Guadalupe : 218 versets dans les éditions modernes, et l'un des sommets de la littérature dans cette langue.",
+    "Tout se passe à l'aube. Juan Diego arrive au Tepeyac quand le jour se lève, entend des chants et regarde vers le haut de la colline, du côté où se lève le soleil. C'est de là qu'on l'appelle. Et quand il s'approche, la robe de la Dame resplendit comme le soleil. C'est, mot pour mot, une page d'Oriens.",
+    "Il commence par des chants et finit par des fleurs, et ce n'est pas un hasard. Pour les Nahuas, « fleur et chant » désignait la poésie, et la poésie était la seule manière de dire quelque chose de vrai sur cette terre. C'est pourquoi Juan Diego, en entendant les oiseaux, se demande s'il est arrivé à la terre des fleurs, le paradis de ses aïeux. L'Évangile lui parla avec les images qu'il aimait déjà.",
+    "Il y a quatre rencontres avec la Vierge en quatre jours. Le samedi 9, à l'aube, elle lui confie sa mission. Le soir, il revient vaincu et demande qu'elle envoie un autre. Le mardi 12, son oncle étant malade, il fait un détour pour l'éviter, et elle vient à sa rencontre. Puis viennent les fleurs, la tilma et l'image.",
+    "Qui l'a écrit ? La tradition, et bien des savants mexicains comme Miguel León-Portilla, désignent Antonio Valeriano, lettré nahua formé au collège de Tlatelolco, gouverneur de Mexico et collaborateur de frère Bernardino de Sahagún, vers 1556. Luis Lasso de la Vega le publia en 1649 comme son œuvre, et d'autres historiens pensent qu'elle l'était vraiment. La plus ancienne copie connue est à la Bibliothèque publique de New York.",
+    "À lire aujourd'hui : les deux rencontres du samedi, jusqu'au moment où Juan Diego se compare à une sangle, à une queue, à une aile, et où la Vierge lui répond. Garde le reste pour le 12. Une demi-heure suffit, de préférence à voix haute."
+   ]
   },
   "de": {
-    "name": "Heiliger Juan Diego",
-    "title": "Seher Unserer Lieben Frau von Guadalupe",
-    "liturgy": "",
-    "virtue": "Ja sagen aus der Kleinheit",
-    "gesture": "Lerne den Namen eines Menschen, den du jeden Tag siehst und nie danach gefragt hast. Grüße ihn mit seinem Namen.",
-    "prayer": "Heiliger Juan Diego, du fühltest dich klein, und die Jungfrau rief dich beim Namen. Lehre uns, uns nicht hinter unserer Kleinheit zu verstecken. Lass uns bei Sonnenaufgang hören, wie Maria uns ruft, und den anderen die Blumen bringen, die Gott in unsere Hände legt. Amen.",
-    "life": [
-      "Der Überlieferung nach wurde Juan Diego 1474 in Cuauhtitlán geboren, nahe dem heutigen Mexiko-Stadt, und hieß Cuauhtlatoatzin, „der sprechende Adler“. Als Erwachsener lernte er die ersten Franziskaner kennen und ließ sich mit seiner Frau María Lucía taufen, die 1529 starb.",
-      "Vor Tagesanbruch des 9. Dezember 1531 ging er nach Tlatelolco, als er auf dem Hügel Tepeyac seinen Namen rufen hörte. Es war die Jungfrau Maria. Sie bat ihn, zum Bischof Juan de Zumárraga zu gehen und an diesem Ort um eine Kirche zu bitten.",
-      "Der Bischof verlangte ein Zeichen. Am 12. Dezember brachte Juan Diego in seiner Tilma frische Blumen, mitten im Winter gepflückt; als er sie fallen ließ, erschien auf dem Stoff das Bild der Jungfrau. Von da an lebte er neben der Kapelle, pflegte sie und empfing die Pilger bis zu seinem Tod 1548."
-    ],
-    "facts": [
-      "Er ist der erste indigene Heilige Amerikas. Der heilige Johannes Paul II. sprach ihn am 31. Juli 2002 in Mexiko heilig.",
-      "Er fühlte sich so gering, dass er die Jungfrau bat, jemand Wichtigeren zu schicken. Sie antwortete, sie habe viele Boten, doch er müsse es sein.",
-      "Er nahm das Evangelium an, „ohne auf seine indigene Identität zu verzichten“, sagte der Papst, der ihn heiligsprach."
-    ],
-    "book": {
-      "title": "Nican Mopohua",
-      "author": "Antonio Valeriano zugeschrieben",
-      "quote": "Ich bin ein Tragriemen, eine Trage, ein Schwanz, ein Flügel.",
-      "cite": "Worte von Juan Diego, 16. Jahrhundert",
-      "note": "Die Träger hielten ihre Last mit einem Riemen über der Stirn. So sieht sich Juan Diego vor der Jungfrau: einer, der trägt und gehorcht. Und gerade ihn erwählt sie. Der Bericht wurde auf Nahuatl geschrieben, in seiner Sprache."
-    },
-    "sources": [
-      {
-        "label": "Vatican.va",
-        "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
-      },
-      {
-        "label": "San Juan Pablo II, homilía de canonización",
-        "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
-      },
-      {
-        "label": "ACI Prensa, Nican Mopohua",
-        "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
-      }
-    ],
-    "nameNote": "Johannes kommt aus dem Hebräischen: „Gott ist gnädig“. Vor der Taufe hieß er Cuauhtlatoatzin, auf Nahuatl „der sprechende Adler“: ein schöner Name, an den sich kaum jemand erinnert."
+   "title": "Nican Mopohua, vertieft",
+   "paras": [
+    "Nican mopohua sind die ersten beiden Wörter des Textes und bedeuten „hier wird erzählt“. Es ist der Nahuatl-Bericht über die Erscheinungen von Guadalupe: 218 Verse in den modernen Ausgaben und einer der Gipfel der Literatur in dieser Sprache.",
+    "Es geschieht bei Sonnenaufgang. Juan Diego erreicht den Tepeyac, als es tagt, hört Gesang und blickt den Hügel hinauf, dorthin, wo die Sonne aufgeht. Von dort ruft man ihn. Und als er näher kommt, leuchtet das Kleid der Herrin wie die Sonne. Es ist, Wort für Wort, eine Seite von Oriens.",
+    "Es beginnt mit Gesang und endet mit Blumen, und das ist kein Zufall. Für die Nahua war „Blume und Gesang“ die Dichtung, und die Dichtung der einzige Weg, auf dieser Erde etwas Wahres zu sagen. Darum fragt sich Juan Diego beim Gesang der Vögel, ob er im Land der Blumen angekommen sei, dem Paradies seiner Ahnen. Das Evangelium sprach zu ihm in Bildern, die er schon liebte.",
+    "Es sind vier Begegnungen mit der Jungfrau in vier Tagen. Am Samstag, dem 9., gibt sie ihm im Morgengrauen seinen Auftrag. Am Abend kehrt er niedergeschlagen zurück und bittet, einen anderen zu schicken. Am Dienstag, dem 12., macht er wegen seines kranken Onkels einen Umweg, um ihr nicht zu begegnen, und sie kommt ihm entgegen. Dann folgen die Blumen, die Tilma und das Bild.",
+    "Wer hat es geschrieben? Die Überlieferung und viele mexikanische Gelehrte wie Miguel León-Portilla nennen Antonio Valeriano, einen am Kolleg von Tlatelolco ausgebildeten Nahua-Gelehrten, Gouverneur von Mexiko und Mitarbeiter von Bernardino de Sahagún, um 1556. Luis Lasso de la Vega veröffentlichte es 1649 als eigenes Werk, und andere Historiker halten ihn tatsächlich für den Autor. Die älteste bekannte Abschrift liegt in der New York Public Library.",
+    "Für heute: die beiden Begegnungen vom Samstag, bis Juan Diego sich mit einem Tragriemen, einem Schwanz, einem Flügel vergleicht und die Jungfrau ihm antwortet. Den Rest bewahre für den 12. Eine halbe Stunde genügt, am besten laut gelesen."
+   ]
   },
   "la": {
-    "name": "Sanctus Ioannes Didacus",
-    "title": "Cui Virgo Guadalupensis apparuit",
-    "liturgy": "",
-    "virtue": "E parvitate consentire",
-    "gesture": "Nomen disce alicuius quem cotidie vides neque umquam rogavisti. Eum nomine saluta.",
-    "prayer": "Sancte Ioannes Didace, tu te parvum sentiebas et Virgo te nomine vocavit. Doce nos post parvitatem nostram non latere. Sole oriente, Mariam nos vocantem audiamus, et flores quos Deus in manibus nostris ponit aliis feramus. Amen.",
-    "life": [
-      "Ioannes Didacus, ut traditur, anno 1474 in oppido Cuauhtitlan prope urbem Mexicum natus est et Cuauhtlatoatzin, id est «aquila loquens», vocatus. Iam adultus primos Franciscanos cognovit et cum uxore Maria Lucia, quae anno 1529 mortua est, baptismum recepit.",
-      "Ante lucem diei IX Decembris anni 1531 Tlatelolcum ibat, cum in colle Tepeyac se nomine vocari audivit. Virgo Maria erat. Iussit eum episcopum Ioannem de Zumárraga adire et templum eo loco petere.",
-      "Episcopus signum petivit. Die XII Decembris Ioannes Didacus in pallio suo flores recentes media hieme collectos tulit; quibus demissis, imago Virginis in panno apparuit. Exinde iuxta sacellum vixit, quod curabat peregrinosque excipiebat, usque ad mortem anno 1548."
-    ],
-    "facts": [
-      "Primus est sanctus ex indigenis Americae. Sanctus Ioannes Paulus II eum in Mexico die XXXI Iulii anni 2002 in sanctorum numerum rettulit.",
-      "Tam parvum se aestimabat ut Virginem rogaret ut alium graviorem mitteret. Illa respondit sibi multos esse nuntios, sed ipsum ire oportere.",
-      "Evangelium amplexus est neque tamen indolem gentis suae reliquit, ut dixit papa qui eum sanctum declaravit."
-    ],
-    "book": {
-      "title": "Nican Mopohua",
-      "author": "Antonio Valeriano tributum",
-      "quote": "Lorum baiuli sum, feretrum sum, cauda sum, ala sum.",
-      "cite": "Verba Ioannis Didaci, saeculo XVI",
-      "note": "Baiuli onera loro circa frontem ligato portabant. Sic se Ioannes Didacus coram Virgine videt: qui portat et oboedit. Eum ipsum illa eligit. Narratio Nahuatlice, lingua eius, scripta est."
-    },
-    "sources": [
-      {
-        "label": "Vatican.va",
-        "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
-      },
-      {
-        "label": "San Juan Pablo II, homilía de canonización",
-        "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
-      },
-      {
-        "label": "ACI Prensa, Nican Mopohua",
-        "url": "https://www.aciprensa.com/recurso/2224/nican-mopohua-documento-historico-sobre-guadalupe"
-      }
-    ],
-    "nameNote": "Ioannes ex Hebraico: «Deus misericors est». Ante baptismum Cuauhtlatoatzin vocabatur, id est Nahuatlice «aquila loquens»: nomen pulchrum, cuius fere nemo meminit."
+   "title": "Nican Mopohua, altius",
+   "paras": [
+    "Nican mopohua duo prima verba sunt et significant «hic narratur». Narratio est Nahuatlica de apparitionibus Guadalupensibus: in editionibus recentioribus versiculi 218, inter summa illius linguae opera.",
+    "Sole oriente res geritur. Ioannes Didacus ad Tepeyac prima luce pervenit, cantus audit, collem suspicit ad eam partem unde sol oritur. Inde vocatur. Cum accedit, vestis Dominae sicut sol fulget. Haec, ad verbum, pagina est Orientis.",
+    "A cantibus incipit, floribus finitur, neque casu. Apud Nahuas «flos et cantus» poesis erat, et sola poesi verum aliquid in terra dici posse credebant. Itaque Ioannes Didacus, avibus auditis, quaerit num in terram florum, maiorum suorum paradisum, pervenerit. Evangelium ei imaginibus locutum est quas iam amabat.",
+    "Quater intra quattuor dies Virgini occurrit. Sabbato, die IX, prima luce, illa ei munus mandat. Eodem vespere victus redit et alium mitti rogat. Die XII, avunculo aegrotante, ne ei occurrat viam flectit, et illa obviam venit. Deinde flores, pallium, imago.",
+    "Quis scripsit? Traditio et multi docti Mexicani, ut Michael León-Portilla, Antonium Valeriano nominant, virum Nahuatlicum in collegio Tlatelolcensi eruditum, Mexici gubernatorem et Bernardini de Sahagún adiutorem, circa annum 1556. Ludovicus Lasso de la Vega anno 1649 ut suum edidit, et alii historici vere eius esse putant. Exemplar antiquissimum in Bibliotheca Publica Neo-Eboracensi servatur.",
+    "Hodie legenda: duo sabbati colloquia, donec Ioannes Didacus se loro, caudae, alae comparat et Virgo respondet. Cetera in diem XII serva. Dimidia hora sufficit, clara voce."
+   ]
   },
-  "names": {
-    "la": "Ioannes Didacus",
-    "es": "Juan Diego",
-    "it": "Giovanni Diego",
-    "pt": "João Diogo",
-    "fr": "Jean Diego",
-    "en": "John · Juan Diego",
-    "de": "Johannes Didakus"
-  },
-  "feast": {
-    "es": "9 de diciembre",
-    "en": "December 9",
-    "it": "9 dicembre",
-    "pt": "9 de dezembro",
-    "fr": "9 décembre",
-    "de": "9. Dezember",
-    "la": "die IX Decembris"
-  },
-  "places": [
-    {
-      "lat": 19.67,
-      "lon": -99.17,
-      "year": "1474",
-      "es": {
-        "place": "Cuauhtitlán (México)",
-        "note": "Nace, según la tradición, con el nombre de Cuauhtlatoatzin."
-      },
-      "en": {
-        "place": "Cuauhtitlán (Mexico)",
-        "note": "Born, according to tradition, with the name Cuauhtlatoatzin."
-      },
-      "it": {
-        "place": "Cuauhtitlán (Messico)",
-        "note": "Nasce, secondo la tradizione, con il nome di Cuauhtlatoatzin."
-      },
-      "pt": {
-        "place": "Cuauhtitlán (México)",
-        "note": "Nasce, segundo a tradição, com o nome de Cuauhtlatoatzin."
-      },
-      "fr": {
-        "place": "Cuauhtitlán (Mexique)",
-        "note": "Il naît, selon la tradition, sous le nom de Cuauhtlatoatzin."
-      },
-      "de": {
-        "place": "Cuauhtitlán (Mexiko)",
-        "note": "Geboren, der Überlieferung nach, mit dem Namen Cuauhtlatoatzin."
-      },
-      "la": {
-        "place": "Cuauhtitlán (Mexicum)",
-        "note": "Nascitur, ut traditur, nomine Cuauhtlatoatzin."
-      }
-    },
-    {
-      "lat": 19.485,
-      "lon": -99.117,
-      "year": "1531",
-      "es": {
-        "place": "Tepeyac (México)",
-        "note": "Ve a la Virgen; vive allí hasta su muerte en 1548."
-      },
-      "en": {
-        "place": "Tepeyac (Mexico)",
-        "note": "He sees Our Lady, and lives there until his death in 1548."
-      },
-      "it": {
-        "place": "Tepeyac (Messico)",
-        "note": "Vede la Vergine; vi abita fino alla morte nel 1548."
-      },
-      "pt": {
-        "place": "Tepeyac (México)",
-        "note": "Vê a Virgem; vive ali até a morte, em 1548."
-      },
-      "fr": {
-        "place": "Tepeyac (Mexique)",
-        "note": "Il voit la Vierge ; il y vit jusqu'à sa mort en 1548."
-      },
-      "de": {
-        "place": "Tepeyac (Mexiko)",
-        "note": "Er sieht die Jungfrau und lebt dort bis zu seinem Tod 1548."
-      },
-      "la": {
-        "place": "Tepeyac (Mexicum)",
-        "note": "Virginem videt; ibi usque ad mortem anno 1548 vivit."
-      },
-      "short": "Tepeyac"
-    }
-  ],
-  "nameStory": {
-    "es": [
-      "Juan viene del hebreo Yohanán, «Dios es misericordioso». Es el nombre del Bautista y del discípulo amado, y quizá el más repetido en la historia cristiana.",
-      "El origen de Diego se discute. En los documentos medievales se latinizó como Didacus; unos lo ven como forma corta de Santiago y otros lo acercan al griego didaché, «enseñanza». En portugués dio Diogo, y en catalán, Dídac, hoy poco frecuente.",
-      "Antes de ser Juan Diego se llamó Cuauhtlatoatzin, en náhuatl «águila que habla». La Virgen, cuenta el relato, lo llamó con diminutivos de cariño."
-    ],
-    "en": [
-      "Juan, like John, comes from the Hebrew Yohanan, “God is gracious.” It is the name of the Baptist and of the beloved disciple, and perhaps the most repeated in Christian history.",
-      "The origin of Diego is debated. Medieval documents Latinized it as Didacus; some see it as a short form of Santiago, others link it to the Greek didache, “teaching.” It gave Diogo in Portuguese and, in Catalan, Dídac, rare today.",
-      "Before he was Juan Diego he was Cuauhtlatoatzin, Nahuatl for “the eagle that speaks.” Our Lady, the account says, called him with tender diminutives."
-    ],
-    "it": [
-      "Giovanni viene dall'ebraico Yohanan, «Dio è misericordioso». È il nome del Battista e del discepolo amato, forse il più ripetuto nella storia cristiana.",
-      "L'origine di Diego è discussa. Nei documenti medievali fu latinizzato in Didacus; alcuni lo considerano una forma breve di Santiago, altri lo accostano al greco didaché, «insegnamento». In portoghese diede Diogo e in catalano Dídac, oggi raro.",
-      "Prima di essere Juan Diego si chiamava Cuauhtlatoatzin, in nahuatl «aquila che parla». La Vergine, dice il racconto, lo chiamò con diminutivi affettuosi."
-    ],
-    "pt": [
-      "João vem do hebraico Yohanan, «Deus é misericordioso». É o nome do Batista e do discípulo amado, talvez o mais repetido da história cristã.",
-      "A origem de Diogo é discutida. Nos documentos medievais latinizou-se como Didacus; uns veem-no como forma curta de Santiago, outros aproximam-no do grego didaché, «ensinamento». Em castelhano é Diego e em catalão Dídac, hoje raro.",
-      "Antes de ser João Diogo chamou-se Cuauhtlatoatzin, em náuatle «águia que fala». A Virgem, conta o relato, chamou-o com diminutivos de carinho."
-    ],
-    "fr": [
-      "Jean vient de l'hébreu Yohanan, « Dieu fait grâce ». C'est le nom du Baptiste et du disciple bien-aimé, peut-être le plus répété de l'histoire chrétienne.",
-      "L'origine de Diego est discutée. Les documents médiévaux le latinisent en Didacus ; certains y voient une forme courte de Santiago, d'autres le rapprochent du grec didaché, « enseignement ». Il donna Diogo en portugais et Dídac en catalan, rare aujourd'hui.",
-      "Avant d'être Juan Diego, il s'appelait Cuauhtlatoatzin, en nahuatl « l'aigle qui parle ». La Vierge, dit le récit, l'appela par de tendres diminutifs."
-    ],
-    "de": [
-      "Johannes kommt vom hebräischen Jochanan, „Gott ist gnädig“. So hießen der Täufer und der geliebte Jünger; es ist vielleicht der häufigste Name der christlichen Geschichte.",
-      "Die Herkunft von Diego ist umstritten. In mittelalterlichen Urkunden wurde er zu Didacus latinisiert; manche halten ihn für eine Kurzform von Santiago, andere verbinden ihn mit dem griechischen didaché, „Lehre“. Im Portugiesischen wurde daraus Diogo, im Katalanischen das heute seltene Dídac.",
-      "Bevor er Juan Diego hieß, war er Cuauhtlatoatzin, auf Nahuatl „der sprechende Adler“. Die Jungfrau, so der Bericht, rief ihn mit zärtlichen Koseformen."
-    ],
-    "la": [
-      "Ioannes ex Hebraico Yohanan venit, «Deus misericors est». Nomen est Baptistae et discipuli dilecti, fortasse in historia Christiana frequentissimum.",
-      "De origine nominis Didaci disputatur. In chartis mediae aetatis Didacus scribitur; alii formam breviorem nominis Santiago putant, alii ad Graecum didaché, «doctrinam», referunt. Lusitane Diogo, Catalaunice Dídac, hodie rarum.",
-      "Antequam Ioannes Didacus esset, Cuauhtlatoatzin vocabatur, Nahuatlice «aquila loquens». Virgo, ut narratur, eum blandis nominibus appellavit."
-    ]
-  },
-  "nameSources": [
-    {
-      "label": "Behind the Name: Diego",
-      "url": "https://www.behindthename.com/name/diego"
-    },
-    {
-      "label": "Vatican.va: Juan Diego Cuauhtlatoatzin",
-      "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html"
-    }
-  ],
-  "bookDeep": {
-    "links": [
-      {
-        "label": "ACI Prensa · Nican Mopohua, el relato",
-        "lang": "es",
-        "url": "https://www.aciprensa.com/juanpabloii/viajes/mexico/nican.htm"
-      },
-      {
-        "label": "Basílica de Guadalupe · El relato en varias lenguas",
-        "lang": "es",
-        "url": "https://virgendeguadalupe.org.mx/el-relato/"
-      },
-      {
-        "label": "D. K. Jordan, UCSD · Nican Mopohua (náhuatl + English)",
-        "lang": "en",
-        "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/nican/NicanMopohua.html"
-      }
-    ],
-    "es": {
-      "title": "Nican Mopohua, a fondo",
-      "paras": [
-        "Nican mopohua son las dos primeras palabras del texto y quieren decir «aquí se narra». Es el relato en náhuatl de las apariciones de Guadalupe: 218 versículos en las ediciones modernas, y una de las cumbres de la literatura en esa lengua.",
-        "Ocurre al amanecer. Juan Diego llega al Tepeyac cuando «ya amanecía», oye cantos y mira hacia lo alto del cerro, «del lado de donde sale el sol». De allí lo llaman. Y cuando se acerca, el vestido de la Señora «relucía como el sol». Es, palabra por palabra, una página de Oriens.",
-        "Empieza con cantos y termina con flores, y no es casualidad. Para los nahuas, «flor y canto» era la poesía, y la poesía, la única manera de decir algo verdadero en esta tierra. Por eso Juan Diego, al oír los pájaros, se pregunta si ha llegado a «la tierra de las flores», el paraíso de sus abuelos. El Evangelio le habló con las imágenes que él ya amaba.",
-        "Son cuatro encuentros con la Virgen en cuatro días. El sábado 9, al alba, ella le da el encargo. Esa tarde él vuelve derrotado y pide que mande a otro. El martes 12, con su tío enfermo, da un rodeo para no encontrársela, y ella le sale al paso. Luego vienen las flores, la tilma y la imagen.",
-        "¿Quién lo escribió? La tradición, y muchos estudiosos mexicanos como Miguel León-Portilla, señalan a Antonio Valeriano, sabio nahua formado en el colegio de Tlatelolco, gobernador de México y colaborador de fray Bernardino de Sahagún, hacia 1556. Lo publicó Luis Lasso de la Vega en 1649, como obra suya, y otros historiadores piensan que de verdad lo fue. La copia más antigua que se conoce está en la Biblioteca Pública de Nueva York.",
-        "Para leer hoy: los dos encuentros del sábado, hasta que Juan Diego dice «soy mecapal, soy parihuela, soy cola, soy ala» y la Virgen le responde. Lo demás, guárdalo para el 12. Se lee en media hora, y mejor en voz alta."
-      ]
-    },
-    "en": {
-      "title": "Nican Mopohua, in depth",
-      "paras": [
-        "Nican mopohua are the first two words of the text and mean “here it is told.” It is the Nahuatl account of the apparitions of Guadalupe: 218 verses in modern editions, and one of the summits of literature in that language.",
-        "It happens at sunrise. Juan Diego reaches Tepeyac as day is breaking, hears singing and looks up the hill, toward the side where the sun rises. From there he is called. And when he draws near, the Lady’s dress shines like the sun. It is, word for word, a page of Oriens.",
-        "It begins with songs and ends with flowers, and not by chance. For the Nahuas, “flower and song” meant poetry, and poetry was the only way to say something true on this earth. That is why Juan Diego, hearing the birds, wonders if he has reached the land of flowers, the paradise of his forebears. The Gospel spoke to him in images he already loved.",
-        "There are four meetings with Our Lady in four days. On Saturday the 9th, at dawn, she gives him his errand. That evening he returns defeated and asks her to send another. On Tuesday the 12th, his uncle being ill, he takes a detour to avoid her, and she comes out to meet him. Then come the flowers, the tilma and the image.",
-        "Who wrote it? Tradition, and many Mexican scholars such as Miguel León-Portilla, point to Antonio Valeriano, a Nahua scholar trained at the college of Tlatelolco, governor of Mexico and collaborator of Fray Bernardino de Sahagún, around 1556. Luis Lasso de la Vega published it in 1649 as his own work, and other historians think it truly was. The oldest known copy is in the New York Public Library.",
-        "To read today: the two Saturday meetings, up to where Juan Diego says “I am a carrying strap, a burden frame, a tail, a wing” and Our Lady answers. Keep the rest for the 12th. It takes half an hour, and is best read aloud."
-      ]
-    },
-    "it": {
-      "title": "Nican Mopohua, in profondità",
-      "paras": [
-        "Nican mopohua sono le prime due parole del testo e significano «qui si narra». È il racconto in nahuatl delle apparizioni di Guadalupe: 218 versetti nelle edizioni moderne, e una delle vette della letteratura in quella lingua.",
-        "Accade all'alba. Juan Diego giunge al Tepeyac mentre si fa giorno, sente dei canti e guarda verso la cima del colle, dalla parte dove sorge il sole. Di là lo chiamano. E quando si avvicina, la veste della Signora risplende come il sole. È, parola per parola, una pagina di Oriens.",
-        "Comincia con i canti e finisce con i fiori, e non a caso. Per i nahua «fiore e canto» era la poesia, e la poesia l'unico modo di dire qualcosa di vero su questa terra. Perciò Juan Diego, sentendo gli uccelli, si chiede se è giunto alla terra dei fiori, il paradiso dei suoi avi. Il Vangelo gli parlò con le immagini che già amava.",
-        "Sono quattro incontri con la Vergine in quattro giorni. Sabato 9, all'alba, lei gli affida l'incarico. Quella sera lui torna sconfitto e chiede di mandare un altro. Martedì 12, con lo zio malato, fa un giro per non incontrarla, e lei gli viene incontro. Poi vengono i fiori, la tilma e l'immagine.",
-        "Chi lo scrisse? La tradizione, e molti studiosi messicani come Miguel León-Portilla, indicano Antonio Valeriano, dotto nahua formato nel collegio di Tlatelolco, governatore di Messico e collaboratore di fra Bernardino de Sahagún, verso il 1556. Luis Lasso de la Vega lo pubblicò nel 1649 come opera propria, e altri storici pensano che lo fosse davvero. La copia più antica conosciuta è nella Biblioteca Pubblica di New York.",
-        "Da leggere oggi: i due incontri del sabato, fino a quando Juan Diego si paragona a una cinghia, a una coda, a un'ala, e la Vergine gli risponde. Il resto conservalo per il 12. Basta mezz'ora, meglio ad alta voce."
-      ]
-    },
-    "pt": {
-      "title": "Nican Mopohua, a fundo",
-      "paras": [
-        "Nican mopohua são as duas primeiras palavras do texto e querem dizer «aqui se narra». É o relato em náuatle das aparições de Guadalupe: 218 versículos nas edições modernas, e um dos cumes da literatura nessa língua.",
-        "Acontece ao amanhecer. João Diogo chega ao Tepeyac quando o dia já clareava, ouve cantos e olha para o alto da colina, do lado de onde nasce o sol. Dali o chamam. E, quando se aproxima, o vestido da Senhora reluz como o sol. É, palavra por palavra, uma página de Oriens.",
-        "Começa com cantos e termina com flores, e não por acaso. Para os nauas, «flor e canto» era a poesia, e a poesia, a única maneira de dizer algo verdadeiro nesta terra. Por isso João Diogo, ao ouvir os pássaros, pergunta-se se chegou à terra das flores, o paraíso de seus avós. O Evangelho falou-lhe com as imagens que ele já amava.",
-        "São quatro encontros com a Virgem em quatro dias. No sábado 9, ao alvorecer, ela dá-lhe o encargo. Nessa tarde ele volta derrotado e pede que mande outro. Na terça-feira 12, com o tio doente, faz um desvio para não a encontrar, e ela sai ao seu encontro. Depois vêm as flores, a tilma e a imagem.",
-        "Quem o escreveu? A tradição, e muitos estudiosos mexicanos como Miguel León-Portilla, apontam Antonio Valeriano, sábio naua formado no colégio de Tlatelolco, governador do México e colaborador de frei Bernardino de Sahagún, por volta de 1556. Luis Lasso de la Vega publicou-o em 1649 como obra sua, e outros historiadores pensam que de fato o foi. A cópia mais antiga que se conhece está na Biblioteca Pública de Nova York.",
-        "Para ler hoje: os dois encontros do sábado, até João Diogo se comparar a uma correia, a uma cauda, a uma asa, e a Virgem lhe responder. O resto, guarde para o dia 12. Lê-se em meia hora, e melhor em voz alta."
-      ]
-    },
-    "fr": {
-      "title": "Nican Mopohua, en profondeur",
-      "paras": [
-        "Nican mopohua sont les deux premiers mots du texte et signifient « ici l'on raconte ». C'est le récit en nahuatl des apparitions de Guadalupe : 218 versets dans les éditions modernes, et l'un des sommets de la littérature dans cette langue.",
-        "Tout se passe à l'aube. Juan Diego arrive au Tepeyac quand le jour se lève, entend des chants et regarde vers le haut de la colline, du côté où se lève le soleil. C'est de là qu'on l'appelle. Et quand il s'approche, la robe de la Dame resplendit comme le soleil. C'est, mot pour mot, une page d'Oriens.",
-        "Il commence par des chants et finit par des fleurs, et ce n'est pas un hasard. Pour les Nahuas, « fleur et chant » désignait la poésie, et la poésie était la seule manière de dire quelque chose de vrai sur cette terre. C'est pourquoi Juan Diego, en entendant les oiseaux, se demande s'il est arrivé à la terre des fleurs, le paradis de ses aïeux. L'Évangile lui parla avec les images qu'il aimait déjà.",
-        "Il y a quatre rencontres avec la Vierge en quatre jours. Le samedi 9, à l'aube, elle lui confie sa mission. Le soir, il revient vaincu et demande qu'elle envoie un autre. Le mardi 12, son oncle étant malade, il fait un détour pour l'éviter, et elle vient à sa rencontre. Puis viennent les fleurs, la tilma et l'image.",
-        "Qui l'a écrit ? La tradition, et bien des savants mexicains comme Miguel León-Portilla, désignent Antonio Valeriano, lettré nahua formé au collège de Tlatelolco, gouverneur de Mexico et collaborateur de frère Bernardino de Sahagún, vers 1556. Luis Lasso de la Vega le publia en 1649 comme son œuvre, et d'autres historiens pensent qu'elle l'était vraiment. La plus ancienne copie connue est à la Bibliothèque publique de New York.",
-        "À lire aujourd'hui : les deux rencontres du samedi, jusqu'au moment où Juan Diego se compare à une sangle, à une queue, à une aile, et où la Vierge lui répond. Garde le reste pour le 12. Une demi-heure suffit, de préférence à voix haute."
-      ]
-    },
-    "de": {
-      "title": "Nican Mopohua, vertieft",
-      "paras": [
-        "Nican mopohua sind die ersten beiden Wörter des Textes und bedeuten „hier wird erzählt“. Es ist der Nahuatl-Bericht über die Erscheinungen von Guadalupe: 218 Verse in den modernen Ausgaben und einer der Gipfel der Literatur in dieser Sprache.",
-        "Es geschieht bei Sonnenaufgang. Juan Diego erreicht den Tepeyac, als es tagt, hört Gesang und blickt den Hügel hinauf, dorthin, wo die Sonne aufgeht. Von dort ruft man ihn. Und als er näher kommt, leuchtet das Kleid der Herrin wie die Sonne. Es ist, Wort für Wort, eine Seite von Oriens.",
-        "Es beginnt mit Gesang und endet mit Blumen, und das ist kein Zufall. Für die Nahua war „Blume und Gesang“ die Dichtung, und die Dichtung der einzige Weg, auf dieser Erde etwas Wahres zu sagen. Darum fragt sich Juan Diego beim Gesang der Vögel, ob er im Land der Blumen angekommen sei, dem Paradies seiner Ahnen. Das Evangelium sprach zu ihm in Bildern, die er schon liebte.",
-        "Es sind vier Begegnungen mit der Jungfrau in vier Tagen. Am Samstag, dem 9., gibt sie ihm im Morgengrauen seinen Auftrag. Am Abend kehrt er niedergeschlagen zurück und bittet, einen anderen zu schicken. Am Dienstag, dem 12., macht er wegen seines kranken Onkels einen Umweg, um ihr nicht zu begegnen, und sie kommt ihm entgegen. Dann folgen die Blumen, die Tilma und das Bild.",
-        "Wer hat es geschrieben? Die Überlieferung und viele mexikanische Gelehrte wie Miguel León-Portilla nennen Antonio Valeriano, einen am Kolleg von Tlatelolco ausgebildeten Nahua-Gelehrten, Gouverneur von Mexiko und Mitarbeiter von Bernardino de Sahagún, um 1556. Luis Lasso de la Vega veröffentlichte es 1649 als eigenes Werk, und andere Historiker halten ihn tatsächlich für den Autor. Die älteste bekannte Abschrift liegt in der New York Public Library.",
-        "Für heute: die beiden Begegnungen vom Samstag, bis Juan Diego sich mit einem Tragriemen, einem Schwanz, einem Flügel vergleicht und die Jungfrau ihm antwortet. Den Rest bewahre für den 12. Eine halbe Stunde genügt, am besten laut gelesen."
-      ]
-    },
-    "la": {
-      "title": "Nican Mopohua, altius",
-      "paras": [
-        "Nican mopohua duo prima verba sunt et significant «hic narratur». Narratio est Nahuatlica de apparitionibus Guadalupensibus: in editionibus recentioribus versiculi 218, inter summa illius linguae opera.",
-        "Sole oriente res geritur. Ioannes Didacus ad Tepeyac prima luce pervenit, cantus audit, collem suspicit ad eam partem unde sol oritur. Inde vocatur. Cum accedit, vestis Dominae sicut sol fulget. Haec, ad verbum, pagina est Orientis.",
-        "A cantibus incipit, floribus finitur, neque casu. Apud Nahuas «flos et cantus» poesis erat, et sola poesi verum aliquid in terra dici posse credebant. Itaque Ioannes Didacus, avibus auditis, quaerit num in terram florum, maiorum suorum paradisum, pervenerit. Evangelium ei imaginibus locutum est quas iam amabat.",
-        "Quater intra quattuor dies Virgini occurrit. Sabbato, die IX, prima luce, illa ei munus mandat. Eodem vespere victus redit et alium mitti rogat. Die XII, avunculo aegrotante, ne ei occurrat viam flectit, et illa obviam venit. Deinde flores, pallium, imago.",
-        "Quis scripsit? Traditio et multi docti Mexicani, ut Michael León-Portilla, Antonium Valeriano nominant, virum Nahuatlicum in collegio Tlatelolcensi eruditum, Mexici gubernatorem et Bernardini de Sahagún adiutorem, circa annum 1556. Ludovicus Lasso de la Vega anno 1649 ut suum edidit, et alii historici vere eius esse putant. Exemplar antiquissimum in Bibliotheca Publica Neo-Eboracensi servatur.",
-        "Hodie legenda: duo sabbati colloquia, donec Ioannes Didacus se loro, caudae, alae comparat et Virgo respondet. Cetera in diem XII serva. Dimidia hora sufficit, clara voce."
-      ]
-    },
-    "audio": [
-      {
-        "lang": "nah",
-        "url": "https://www.youtube.com/watch?v=YKbEdShHF_Y",
-        "label": "Nican Mopohua leído en náhuatl, YouTube"
-      }
-    ]
-  },
-  "hymnsIntro": {
-    "es": {
-      "title": "Música para San Juan Diego",
-      "lead": "Una oración a la Virgen cantada en náhuatl, la lengua en que ella le habló."
-    },
-    "en": {
-      "title": "Music for Saint Juan Diego",
-      "lead": "A prayer to Our Lady sung in Nahuatl, the language in which she spoke to him."
-    },
-    "it": {
-      "title": "Musica per san Juan Diego",
-      "lead": "Una preghiera alla Vergine cantata in nahuatl, la lingua in cui ella gli parlò."
-    },
-    "pt": {
-      "title": "Música para São João Diogo",
-      "lead": "Uma oração à Virgem cantada em náuatle, a língua em que ela lhe falou."
-    },
-    "fr": {
-      "title": "Musique pour saint Juan Diego",
-      "lead": "Une prière à la Vierge chantée en nahuatl, la langue dans laquelle elle lui parla."
-    },
-    "de": {
-      "title": "Musik zum heiligen Juan Diego",
-      "lead": "Ein Gebet zur Jungfrau, gesungen auf Nahuatl, der Sprache, in der sie zu ihm sprach."
-    },
-    "la": {
-      "title": "Musica in honorem sancti Ioannis Didaci",
-      "lead": "Oratio ad Virginem Nahuatlice cantata, qua lingua illa ei locuta est."
-    }
-  },
-  "hymns": [
-    {
-      "title": "Dios itlazonantzine",
-      "lang": "nah",
-      "sub": {
-        "es": "Oración a la Virgen en náhuatl, siglo XVI",
-        "en": "Prayer to Our Lady in Nahuatl, 16th century",
-        "it": "Preghiera alla Vergine in nahuatl, XVI secolo",
-        "pt": "Oração à Virgem em náuatle, século XVI",
-        "fr": "Prière à la Vierge en nahuatl, XVIᵉ siècle",
-        "de": "Mariengebet auf Nahuatl, 16. Jahrhundert",
-        "la": "Oratio ad Virginem Nahuatlice, saeculo XVI"
-      },
-      "note": {
-        "es": "«Amada madre de Dios». Se conserva en el Códice Valdés, de 1599. Durante mucho tiempo se atribuyó a Hernando Franco, maestro de capilla de la catedral de México; hoy se cree que es de un músico indígena que tomó su nombre al bautizarse.",
-        "en": "“Beloved Mother of God.” It survives in the Valdés Codex of 1599. It was long attributed to Hernando Franco, chapel master of Mexico’s cathedral; today it is thought to be by an Indigenous musician who took his name at baptism.",
-        "it": "«Amata madre di Dio». Si conserva nel Codice Valdés, del 1599. A lungo attribuita a Hernando Franco, maestro di cappella della cattedrale di Città del Messico, oggi si ritiene di un musicista indigeno che ne prese il nome al battesimo.",
-        "pt": "«Amada mãe de Deus». Conserva-se no Códice Valdés, de 1599. Durante muito tempo foi atribuída a Hernando Franco, mestre de capela da catedral do México; hoje crê-se que é de um músico indígena que tomou o seu nome no batismo.",
-        "fr": "« Mère bien-aimée de Dieu ». Elle est conservée dans le Codex Valdés, de 1599. Longtemps attribuée à Hernando Franco, maître de chapelle de la cathédrale de Mexico, on la croit aujourd'hui d'un musicien autochtone qui prit son nom au baptême.",
-        "de": "„Geliebte Mutter Gottes“. Überliefert im Codex Valdés von 1599. Lange Hernando Franco zugeschrieben, dem Kapellmeister der Kathedrale von Mexiko; heute vermutet man einen indigenen Musiker, der bei der Taufe dessen Namen annahm.",
-        "la": "«Dilecta Dei mater». In Codice Valdés anni 1599 servatur. Diu Ferdinando Franco, cathedralis Mexicanae magistro, tributa est; nunc musici indigenae esse putatur, qui in baptismo nomen eius sumpsit."
-      },
-      "listen": [
-        {
-          "by": "Hernando don Franco",
-          "kind": {
-            "es": "coro, en náhuatl",
-            "en": "choir, in Nahuatl",
-            "it": "coro, in nahuatl",
-            "pt": "coro, em náuatle",
-            "fr": "chœur, en nahuatl",
-            "de": "Chor, auf Nahuatl",
-            "la": "chorus, Nahuatlice"
-          },
-          "url": "https://www.youtube.com/watch?v=5QuJVGjKS0k"
-        }
-      ]
-    }
+  "audio": [
+   {
+    "lang": "nah",
+    "url": "https://www.youtube.com/watch?v=YKbEdShHF_Y",
+    "label": "Nican Mopohua leído en náhuatl, YouTube"
+   }
   ]
+ },
+ "hymnsIntro": {
+  "es": {
+   "title": "Música para San Juan Diego",
+   "lead": "Una oración a la Virgen cantada en náhuatl, la lengua en que ella le habló."
+  },
+  "en": {
+   "title": "Music for Saint Juan Diego",
+   "lead": "A prayer to Our Lady sung in Nahuatl, the language in which she spoke to him."
+  },
+  "it": {
+   "title": "Musica per san Juan Diego",
+   "lead": "Una preghiera alla Vergine cantata in nahuatl, la lingua in cui ella gli parlò."
+  },
+  "pt": {
+   "title": "Música para São João Diogo",
+   "lead": "Uma oração à Virgem cantada em náuatle, a língua em que ela lhe falou."
+  },
+  "fr": {
+   "title": "Musique pour saint Juan Diego",
+   "lead": "Une prière à la Vierge chantée en nahuatl, la langue dans laquelle elle lui parla."
+  },
+  "de": {
+   "title": "Musik zum heiligen Juan Diego",
+   "lead": "Ein Gebet zur Jungfrau, gesungen auf Nahuatl, der Sprache, in der sie zu ihm sprach."
+  },
+  "la": {
+   "title": "Musica in honorem sancti Ioannis Didaci",
+   "lead": "Oratio ad Virginem Nahuatlice cantata, qua lingua illa ei locuta est."
+  }
+ },
+ "hymns": [
+  {
+   "title": "Dios itlazonantzine",
+   "lang": "nah",
+   "sub": {
+    "es": "Oración a la Virgen en náhuatl, siglo XVI",
+    "en": "Prayer to Our Lady in Nahuatl, 16th century",
+    "it": "Preghiera alla Vergine in nahuatl, XVI secolo",
+    "pt": "Oração à Virgem em náuatle, século XVI",
+    "fr": "Prière à la Vierge en nahuatl, XVIᵉ siècle",
+    "de": "Mariengebet auf Nahuatl, 16. Jahrhundert",
+    "la": "Oratio ad Virginem Nahuatlice, saeculo XVI"
+   },
+   "note": {
+    "es": "«Amada madre de Dios». Se conserva en el Códice Valdés, de 1599. Durante mucho tiempo se atribuyó a Hernando Franco, maestro de capilla de la catedral de México; hoy se cree que es de un músico indígena que tomó su nombre al bautizarse.",
+    "en": "“Beloved Mother of God.” It survives in the Valdés Codex of 1599. It was long attributed to Hernando Franco, chapel master of Mexico’s cathedral; today it is thought to be by an Indigenous musician who took his name at baptism.",
+    "it": "«Amata madre di Dio». Si conserva nel Codice Valdés, del 1599. A lungo attribuita a Hernando Franco, maestro di cappella della cattedrale di Città del Messico, oggi si ritiene di un musicista indigeno che ne prese il nome al battesimo.",
+    "pt": "«Amada mãe de Deus». Conserva-se no Códice Valdés, de 1599. Durante muito tempo foi atribuída a Hernando Franco, mestre de capela da catedral do México; hoje crê-se que é de um músico indígena que tomou o seu nome no batismo.",
+    "fr": "« Mère bien-aimée de Dieu ». Elle est conservée dans le Codex Valdés, de 1599. Longtemps attribuée à Hernando Franco, maître de chapelle de la cathédrale de Mexico, on la croit aujourd'hui d'un musicien autochtone qui prit son nom au baptême.",
+    "de": "„Geliebte Mutter Gottes“. Überliefert im Codex Valdés von 1599. Lange Hernando Franco zugeschrieben, dem Kapellmeister der Kathedrale von Mexiko; heute vermutet man einen indigenen Musiker, der bei der Taufe dessen Namen annahm.",
+    "la": "«Dilecta Dei mater». In Codice Valdés anni 1599 servatur. Diu Ferdinando Franco, cathedralis Mexicanae magistro, tributa est; nunc musici indigenae esse putatur, qui in baptismo nomen eius sumpsit."
+   },
+   "listen": [
+    {
+     "by": "Hernando don Franco",
+     "kind": {
+      "es": "coro, en náhuatl",
+      "en": "choir, in Nahuatl",
+      "it": "coro, in nahuatl",
+      "pt": "coro, em náuatle",
+      "fr": "chœur, en nahuatl",
+      "de": "Chor, auf Nahuatl",
+      "la": "chorus, Nahuatlice"
+     },
+     "url": "https://www.youtube.com/watch?v=5QuJVGjKS0k"
+    }
+   ]
+  }
+ ],
+ "era": "moderna"
 }

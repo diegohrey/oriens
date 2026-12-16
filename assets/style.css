@@ -149,9 +149,9 @@ h2 { font-size: 26px }
 .chart .grat { fill: none; stroke: #2f3d6c; stroke-width: .6; vector-effect: non-scaling-stroke }
 .chart .land { fill: #34457a; stroke: #46598f; stroke-width: .5; vector-effect: non-scaling-stroke }
 .chart .detail-frame { fill: none; stroke: #e7b85a; stroke-width: 1; stroke-dasharray: 3 3; opacity: .6; vector-effect: non-scaling-stroke }
-.route path { fill: none; stroke: var(--sun); stroke-linecap: round;
-  stroke-dasharray: 1; animation: trace 2.4s cubic-bezier(.4, .1, .2, 1) both; animation-delay: calc(.5s + var(--i) * .5s); filter: drop-shadow(0 0 2px rgba(231, 184, 90, .7)) }
-.route circle { fill: #fdf3dc; stroke: var(--sun); stroke-width: 1; vector-effect: non-scaling-stroke }
+.route path { fill: none; stroke: var(--era, var(--sun)); stroke-linecap: round;
+  stroke-dasharray: 1; animation: trace 2.4s cubic-bezier(.4, .1, .2, 1) both; animation-delay: calc(.5s + var(--i) * .5s); filter: drop-shadow(0 0 2px rgba(0, 0, 0, .5)) }
+.route circle { fill: #fdf3dc; stroke: var(--era, var(--sun)); stroke-width: 1; vector-effect: non-scaling-stroke }
 .place-labels text { fill: #f3e7cf; font-family: var(--serif); font-style: italic; text-anchor: middle; paint-order: stroke; stroke: #1b2850; stroke-width: 3; vector-effect: non-scaling-stroke }
 @keyframes trace { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
 .maps[data-active] .route { opacity: .25; transition: opacity .3s }
@@ -300,3 +300,15 @@ h2 { font-size: 26px }
 /* Selector de idioma desplegable */
 .lang-select{font:inherit;font-size:15px;color:var(--ink, #2a2a3a);background:transparent;border:1px solid rgba(0,0,0,.2);border-radius:999px;padding:6px 30px 6px 12px;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-size:5px 5px;background-repeat:no-repeat;max-width:11em}
 .lang-select:focus-visible{outline:2px solid var(--laudes, #b08439);outline-offset:2px}
+
+/* Épocas en el camino de los santos */
+.era-key{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 14px}
+.era-title{margin:0 8px 0 0;font-weight:600}
+.era-btn{font:inherit;font-size:15px;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:transparent;cursor:pointer;color:inherit}
+.era-btn.is-on{background:#1b2850;color:#fdf3dc;border-color:#1b2850}
+.era-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--era,#e7b85a);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.era-note{flex-basis:100%;margin:4px 0 0;font-size:14px}
+.legend > li > .era-dot{margin-right:8px;vertical-align:middle}
+.era-tag{font-size:14px}
+.route.era-off{opacity:.08;transition:opacity .3s}
+.legend > li.era-off{opacity:.35}
