@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "Nowenna przed Bożym Narodzeniem (Novena de Aguinaldos)",
+  "lead": "Od 16 do 24 grudnia, każdego wieczoru o 19:00 (czasu kolumbijskiego), modlimy się razem z Bucaramangi. Zbierz swoich bliskich, zapal świecę przy szopce i postępuj według porządku poniżej. To nowenna, którą kolumbijskie rodziny odmawiają od ponad dwóch stuleci.",
+  "desc": "Cała Novena de Aguinaldos, od 16 do 24 grudnia: modlitwy, rozważanie na każdy dzień, gozos i kolędy.",
+  "tabs": "Dni nowenny",
+  "day": "Dzień",
+  "order": ["W imię Ojca i Syna, i Ducha Świętego. Amen.", "Modlitwa na każdy dzień", "Rozważanie na dziś", "Modlitwa do Najświętszej Maryi Panny", "Modlitwa do świętego Józefa", "Gozos (radości)", "Modlitwa do Dzieciątka Jezus", "Kolędy"],
+  "consideration": "Rozważanie na dziś",
+  "considerationNote": "Dzisiejsze otwiera się samo. Dotknij innego dnia, aby go przeczytać.",
+  "villancicos": "Kolędy",
+  "villancicosText": "Każdy wieczór kończy się znanymi kolędami: w Kolumbii Tutaina, Los peces en el río, El burrito sabanero…; w Polsce Bóg się rodzi i Wśród nocnej ciszy, a wszędzie Cicha noc.",
+  "heroLink": "Nowenna przed Bożym Narodzeniem · dzień {n} · 19:00 w Kolumbii",
+  "refrainShort": "Słodki mój Jezu…",
+  "playlist": "Posłuchaj na YouTube: gozos i kolędy na każdy wieczór"
+ },
+ "source": "Tradycyjny tekst brata Fernanda de Jesús Larrei (pierwsze wydanie, Santafé, 1784), opracowany pod koniec XIX wieku przez matkę Maríę Ignacię (Bertildę Samper), która dodała gozos. Przekład polski: Oriens.",
+ "todos": {
+  "title": "Modlitwa na każdy dzień",
+  "text": [
+   "Najdobrotliwszy Boże nieskończonej miłości, który tak umiłowałeś ludzi, że dałeś im w swoim Synu najcenniejszy zadatek swojej miłości, aby stawszy się człowiekiem w łonie Dziewicy, narodził się w żłobie dla naszego zbawienia i uleczenia: w imieniu wszystkich śmiertelnych składam Ci nieskończone dzięki za tak wielkie dobrodziejstwo.",
+   "W zamian ofiaruję Ci ubóstwo, pokorę i wszystkie cnoty Twojego Syna, który stał się człowiekiem, i błagam Cię przez Jego Boże zasługi, przez niewygody, wśród których się narodził, i przez czułe łzy, które wylał w żłobie, abyś usposobił nasze serca głęboką pokorą, gorącą miłością i takim oderwaniem od wszystkiego, co ziemskie, aby nowo narodzony Jezus miał w nich swoją kołyskę i zamieszkał w nich na wieki. Amen."
+  ],
+  "after": "Odmawia się trzy razy Chwała Ojcu."
+ },
+ "virgen": {
+  "title": "Modlitwa do Najświętszej Maryi Panny",
+  "text": [
+   "Najwyższa Maryjo, która przez swoje wielkie cnoty, a zwłaszcza przez pokorę, zasłużyłaś, aby sam Bóg wybrał Cię na swoją Matkę: proszę Cię, przygotuj i usposób sama moją duszę i dusze wszystkich, którzy w tym czasie odprawią tę nowennę, na duchowe narodzenie Twojego umiłowanego Syna.",
+   "O najsłodsza Matko, udziel mi choć trochę tego głębokiego skupienia i Bożej czułości, z jaką Ty na Niego czekałaś, abyś uczyniła nas mniej niegodnymi oglądania Go, kochania i uwielbiania przez całą wieczność. Amen."
+  ],
+  "after": "Odmawia się trzy razy Zdrowaś Maryjo."
+ },
+ "jose": {
+  "title": "Modlitwa do świętego Józefa",
+  "text": [
+   "O najświętszy Józefie, oblubieńcze Maryi i przybrany ojcze Jezusa! Składam Bogu nieskończone dzięki, że wybrał Cię do tak wzniosłych tajemnic i ozdobił wszystkimi darami godnymi tak wielkiej godności.",
+   "Proszę Cię, przez miłość, jaką miałeś do Boskiego Dzieciątka, rozpal we mnie gorące pragnienie oglądania Go i przyjmowania w sakramencie, dopóki nie ujrzę Go w Jego Boskiej istocie i nie będę się Nim radował w niebie. Amen."
+  ],
+  "after": "Odmawia się Ojcze nasz, Zdrowaś Maryjo i Chwała Ojcu."
+ },
+ "gozos": {
+  "title": "Gozos (radości)",
+  "intro": "Każda zwrotka przypomina jedną z antyfon „O”, które Kościół śpiewa od 17 do 23 grudnia: Mądrości, Adonai, Korzeniu Jessego, Kluczu Dawida, Wschodzie, Królu narodów, Emmanuelu. Antyfona o Wschodzie, po łacinie „O Oriens”, dała nazwę temu projektowi. W Kolumbii się je śpiewa; tu podajemy wierny przekład bez rymu.",
+  "refrain": "Słodki mój Jezu, Dzieciątko umiłowane,\nprzyjdź do naszych dusz! Przyjdź, nie zwlekaj dłużej!",
+  "stanzas": [
+   "O najwyższa Mądrości Boga Najwyższego,\nktóra uniżasz się, Święty, do miary dziecka!\nO Boskie Dzieciątko, przyjdź nas nauczyć\nroztropności, która czyni prawdziwych mędrców!",
+   "O potężny Adonai, który mówiąc do Mojżesza,\ndałeś ludowi Izraela przykazania!\nAch, przyjdź prędko, aby nas wykupić,\nniech słabe Dziecię okaże moc swego ramienia!",
+   "O święty korzeniu Jessego, który z wysoka\nofiarujesz światu swój wonny nard!\nNajsłodsze Dzieciątko, Ty, którego nazwano\nlilią dolin, pięknym polnym kwiatem.",
+   "Kluczu Dawida, który otwierasz wygnańcowi\nzamknięte bramy królewskiego pałacu!\nWyprowadź nas, Dzieciątko, swoją białą dłonią\nze smutnego więzienia, które zbudował grzech!",
+   "O światło Wschodu, słońce wiecznych promieni,\nniech w ciemnościach ujrzymy Twój blask!\nDzieciątko tak drogie, radości chrześcijanina,\nniech zajaśnieje uśmiech Twoich słodkich warg.",
+   "Zwierciadło bez skazy, Święty nad świętymi,\nniezrównany obrazie Boga Najwyższego!\nZmaż nasze winy, zbaw wygnańca\ni w postaci dziecka osłoń nieszczęśliwego!",
+   "Królu narodów, chwalebny Emmanuelu,\ntęsknoto Izraela, pasterzu owczarni!\nDzieciątko, które łagodną laską pasiesz\ni krnąbrną owcę, i łagodnego baranka!",
+   "Niech otworzą się niebiosa i spadnie z wysoka\ndobroczynna rosa jak święte nawodnienie!\nPrzyjdź, piękne Dzieciątko, przyjdź, Boże wcielony!\nZaświeć, piękna gwiazdo! Rozkwitnij, polny kwiecie!",
+   "Przyjdź, bo Maryja już otwiera ramiona,\nby ujrzeć swe Dziecię w bliskim już czasie!\nPrzyjdź, bo Józef ze świętym pragnieniem\ngotuje się, by stać się przybytkiem Twej miłości!",
+   "Pomocy słabego, ucieczko cierpiącego,\npociecho smutnego, światło wygnańca!\nŻycie mego życia, mój Panie umiłowany,\nmój wierny przyjacielu, mój Boski bracie!",
+   "Przyjdź przed moje oczy, w Tobie zakochane!\nNiech ucałuję Twoje stopy, niech ucałuję Twoje dłonie!\nLeżąc na ziemi, wyciągam do Ciebie ramiona,\na bardziej niż moje słowa mówi do Ciebie mój płacz!"
+  ],
+  "end": "Przyjdź, nasz Zbawicielu, do którego wzdychamy!\nPrzyjdź do naszych dusz! Przyjdź, nie zwlekaj dłużej!"
+ },
+ "nino": {
+  "title": "Modlitwa do Dzieciątka Jezus",
+  "text": [
+   "Pamiętaj, o najsłodsze Dzieciątko Jezus, że powiedziałeś czcigodnej Małgorzacie od Najświętszego Sakramentu, a w niej wszystkim swoim czcicielom, te słowa, tak pocieszające dla naszej biednej, utrapionej i cierpiącej ludzkości: „O cokolwiek chcesz prosić, proś przez zasługi mojego dzieciństwa, a nic nie będzie ci odmówione”.",
+   "Pełni ufności w Tobie, o Jezu, który jesteś samą prawdą, przychodzimy przedstawić Ci całą naszą nędzę. Pomóż nam prowadzić święte życie, abyśmy osiągnęli szczęśliwą wieczność. Udziel nam, przez nieskończone zasługi Twojego dzieciństwa, łaski, której tak bardzo potrzebujemy.",
+   "Oddajemy się Tobie, o wszechmocne Dzieciątko, pewni, że nasza nadzieja nie zostanie zawiedziona i że mocą Twojej Boskiej obietnicy przyjmiesz i łaskawie wysłuchasz naszej prośby. Amen."
+  ]
+ },
+ "days": [
+  {
+   "theme": "Słowo w łonie Ojca",
+   "text": [
+    "Na początku czasów Słowo spoczywało w łonie Ojca na najwyższych niebiosach; tam było przyczyną, a zarazem wzorem całego stworzenia. W tych głębiach niezmierzonej wieczności przebywało Dzieciątko z Betlejem, zanim raczyło zstąpić na ziemię i widzialnie objąć w posiadanie grotę betlejemską. Tam musimy szukać Jego początków, które nigdy się nie zaczęły; stamtąd musimy wywodzić rodowód Wiecznego, który nie ma przodków, i kontemplować życie nieskończonego upodobania, jakie tam wiódł.",
+    "Życie wiecznego Słowa w łonie Ojca było życiem cudownym, a jednak, o wzniosła tajemnico, szuka On innego mieszkania, stworzonego domu. Nie dlatego, że w Jego wiecznym mieszkaniu czegoś brakowało Jego nieskończonemu szczęściu, lecz dlatego, że Jego nieskończone miłosierdzie pragnęło odkupienia i zbawienia rodzaju ludzkiego, które bez Niego nie mogło się dokonać. Grzech Adama obraził Boga, a ta nieskończona obraza mogła być darowana tylko przez zasługi samego Boga. Ród Adama okazał nieposłuszeństwo i zasłużył na wieczną karę; trzeba więc było, aby go zbawić i zadośćuczynić za jego winę, by Bóg, nie opuszczając nieba, przyjął na ziemi postać człowieka i przez posłuszeństwo zamysłom Ojca odpokutował tamto nieposłuszeństwo, niewdzięczność i bunt.",
+    "Trzeba było, według zamysłów Jego miłości, aby przyjął postać, słabości i ograniczenia człowieka; aby wzrastał, by dać człowiekowi wzrost duchowy; aby cierpiał, by nauczyć go umierać dla swoich namiętności i pychy. I dlatego wieczne Słowo, płonąc pragnieniem zbawienia człowieka, postanowiło także stać się człowiekiem i w ten sposób odkupić winnego."
+   ]
+  },
+  {
+   "theme": "„Tak” Maryi w Nazarecie",
+   "text": [
+    "Wieczne Słowo ma przyjąć swoją stworzoną naturę w świętym domu w Nazarecie, gdzie mieszkali Maryja i Józef. Gdy cień Bożego postanowienia spoczął na Niej, Maryja była sama i pogrążona w modlitwie. Spędzała ciche godziny nocy w najściślejszym zjednoczeniu z Bogiem; i gdy się modliła, Słowo objęło w posiadanie swoje stworzone mieszkanie. Nie przyszło jednak niespodziewanie: zanim się zjawiło, wysłało posłańca, archanioła Gabriela, aby w imieniu Boga poprosił Maryję o zgodę na wcielenie. Stwórca nie chciał dokonać tej wielkiej tajemnicy bez przyzwolenia swego stworzenia.",
+    "Ta chwila była bardzo uroczysta: Maryja mogła odmówić… Z jaką godną uwielbienia rozkoszą, z jakim niewypowiedzianym upodobaniem Trójca Przenajświętsza czekała, aż Maryja otworzy usta i wypowie owo „tak”, które musiało być słodką melodią dla jej uszu i przez które Jej głęboka pokora poddała się wszechmocnej woli Bożej! Niepokalana Dziewica wyraziła zgodę. Archanioł zniknął. Bóg przyoblekł się w stworzoną naturę; wieczna wola się wypełniła, a stworzenie stało się pełne. W krainach świata anielskiego wybucha ogromna radość, lecz Maryja Panna ani jej nie słyszała, ani nie zwróciłaby na nią uwagi. Miała pochyloną głowę, a Jej dusza była pogrążona w milczeniu podobnym do milczenia Boga.",
+    "Słowo stało się ciałem i choć jeszcze niewidzialne dla świata, mieszkało już wśród ludzi, których Jego ogromna miłość przyszła wykupić. Nie było już tylko wiecznym Słowem; było Dzieciątkiem Jezus w ludzkiej postaci, potwierdzającym już pochwałę, jaką oddały Mu wszystkie pokolenia, nazywając Go najpiękniejszym z synów ludzkich."
+   ]
+  },
+  {
+   "theme": "Dusza i ciało Dzieciątka Jezus",
+   "text": [
+    "Tak rozpoczęło Dzieciątko Jezus swoje wcielone życie. Rozważmy chwalebną duszę i święte ciało, które przyjęło, i oddajmy im głęboki pokłon. Podziwiajmy najpierw w duszy tego Boskiego Dzieciątka pełnię łaski uświęcającej i wiedzy uszczęśliwiającej, dzięki której od pierwszej chwili życia oglądało istotę Bożą jaśniej niż wszyscy aniołowie i czytało przeszłość i przyszłość ze wszystkimi ich tajemnicami. Niczego nie nauczyło się przez nabycie, czego by już nie znało przez wlanie od pierwszej chwili swego istnienia; a jednak przyjęło wszystkie słabości naszej natury, którym godnie mogło się poddać, nawet gdy nie były konieczne do wielkiego dzieła, które miało wypełnić. Prośmy Je, aby Jego Boskie władze uzupełniły słabość naszych i dały im nową siłę; aby Jego pamięć uczyła nas pamiętać o Jego dobrodziejstwach, Jego rozum myśleć o Nim, Jego wola czynić tylko to, czego On chce, i dla Jego służby.",
+    "Od duszy Dzieciątka Jezus przejdźmy teraz do Jego ciała, które było światem cudów, arcydziełem ręki Bożej. Nie było, jak nasze, przeszkodą dla duszy; przeciwnie, było nowym pierwiastkiem świętości. Chciało, aby było małe i słabe jak ciało dzieci i poddane wszystkim niewygodom dzieciństwa, by bardziej się do nas upodobnić i uczestniczyć w naszych upokorzeniach. Duch Święty ukształtował to małe Boskie ciało z taką delikatnością i taką zdolnością odczuwania, by mogło cierpieć ponad miarę dla dokonania wielkiego dzieła naszego odkupienia. Piękno tego Boskiego ciała przewyższało wszystko, co kiedykolwiek wyobrażono; Boska krew, która zaczęła płynąć w Jego żyłach od chwili wcielenia, jest tą, która obmywa wszystkie plamy winnego świata. Prośmy Je, aby obmyło nasze w sakramencie pokuty, żeby dzień Jego Narodzenia zastał nas oczyszczonych, przebaczonych i gotowych przyjąć Je z miłością i duchowym pożytkiem."
+   ]
+  },
+  {
+   "theme": "Modlitwa Dzieciątka w łonie Maryi",
+   "text": [
+    "Już w łonie Matki Dzieciątko Jezus zaczęło praktykować swoje całkowite poddanie się Bogu, które trwało bez najmniejszej przerwy przez całe Jego życie. Uwielbiało Ojca Przedwiecznego, kochało Go, poddawało się Jego woli, przyjmowało z poddaniem stan, w jakim się znajdowało, znając całą jego słabość, całe upokorzenie, wszystkie niewygody. Kto z nas chciałby wrócić do takiego stanu z pełnym używaniem rozumu i zastanowienia? Kto mógłby świadomie znosić tak długie i pod każdym względem tak bolesne męczeństwo? Tak wkroczyło Boskie Dzieciątko na swoją bolesną i pokorną drogę; tak zaczęło wyniszczać się przed Ojcem, uczyć nas, co Bogu należy się od stworzenia, odpokutowywać naszą pychę, źródło wszystkich naszych grzechów, i dawać nam odczuć całą winę i nieład pychy.",
+    "Pragniemy modlić się naprawdę; zacznijmy od wyrobienia sobie o modlitwie dokładnego pojęcia, kontemplując Dzieciątko w łonie Matki. Boskie Dzieciątko modli się, i to w sposób najdoskonalszy. Nie mówi, nie rozmyśla, nie rozpływa się w czułych uczuciach. Sam Jego stan, przyjęty z zamiarem uczczenia Boga, jest Jego modlitwą, a ten stan w najwyższy sposób wyraża wszystko, co Bogu się należy, i to, jak chce być przez nas uwielbiony.",
+    "Złączmy się z modlitwami Boga-Dzieciątka w łonie Maryi; złączmy się z Jego głębokim uniżeniem i niech to będzie pierwszym poruszeniem naszej ofiary dla Boga. Oddajmy się Bogu nie po to, by być czymś, jak nieustannie domaga się nasza próżność, lecz by być niczym, by zostać na wieki strawionymi i wyniszczonymi, by wyrzec się szacunku dla samych siebie, wszelkiej troski o własną wielkość, nawet duchową, wszelkiego poruszenia próżnej chwały. Zniknijmy we własnych oczach, a niech sam Bóg będzie dla nas wszystkim."
+   ]
+  },
+  {
+   "theme": "Oczekiwanie Maryi",
+   "text": [
+    "Widzieliśmy życie, jakie wiodło Dzieciątko Jezus w łonie swojej najczystszej Matki; zobaczmy dziś życie, jakie w tym samym czasie wiodła Maryja. Trzeba się przy nim zatrzymać, jeśli chcemy zrozumieć, na ile pozwala nasza ograniczona zdolność, wzniosłe tajemnice wcielenia i sposób, w jaki mamy na nie odpowiedzieć.",
+    "Maryja nieustannie tęskniła do chwili, w której zazna owego ziemskiego oglądania uszczęśliwiającego: oblicza wcielonego Boga. Miała wkrótce ujrzeć to ludzkie oblicze, które przez całą wieczność miało rozjaśniać niebo. Miała czytać synowską miłość w tych samych oczach, których promienie na zawsze miały rozlewać szczęście wśród milionów wybranych. Miała oglądać to oblicze każdego dnia, o każdej godzinie, w każdej chwili, przez wiele lat. Miała je widzieć w pozornej niewiedzy dzieciństwa, w szczególnym uroku młodości i w zamyślonym spokoju wieku dojrzałego… Mogła uczynić z tym Boskim obliczem wszystko, co chciała; mogła przytulić je do swojego z całą swobodą matczynej miłości, okryć pocałunkami usta, które miały wydać wyrok na wszystkich ludzi, kontemplować je do woli we śnie i na jawie, aż nauczy się go na pamięć… Jak gorąco pragnęła tego dnia!",
+    "Takie było oczekiwanie Maryi… Było ono samo w sobie niesłychane, a mimo to jest wspaniałym wzorem całego życia chrześcijańskiego. Nie poprzestawajmy na podziwianiu Jezusa mieszkającego w Maryi: mieszka On także w nas przez istotę, moc i obecność.",
+    "Tak, Jezus rodzi się nieustannie w nas i z nas, przez dobre uczynki, do których nas uzdalnia, i przez naszą współpracę z łaską; tak że dusza w stanie łaski jest nieustannym łonem Maryi, niekończącym się wewnętrznym Betlejem. Po Komunii Jezus mieszka w nas przez kilka chwil rzeczywiście i substancjalnie jako Bóg i człowiek, bo to samo Dzieciątko, które było w Maryi, jest także w Najświętszym Sakramencie. Czymże jest to wszystko, jeśli nie udziałem w życiu Maryi w tych cudownych miesiącach i oczekiwaniem pełnym rozkoszy jak Jej oczekiwanie?"
+   ]
+  },
+  {
+   "theme": "Droga do Betlejem",
+   "text": [
+    "Jezus został poczęty w Nazarecie, w domu Józefa i Maryi, i tam według wszelkiego prawdopodobieństwa miał się narodzić. Lecz Bóg postanowił inaczej, a prorocy zapowiedzieli, że Mesjasz narodzi się w Betlejem Judzkim, mieście Dawida. Aby to proroctwo się wypełniło, Bóg posłużył się środkiem, który zdawał się nie mieć z nim nic wspólnego: rozkazem cesarza Augusta, aby wszyscy poddani cesarstwa rzymskiego dali się spisać w miejscu swego pochodzenia. Maryja i Józef jako potomkowie Dawida nie byli zwolnieni z pójścia do Betlejem. Ani stan Najświętszej Panny, ani potrzeba codziennej pracy Józefa, która zapewniała im utrzymanie, nie mogły ich zwolnić z tej długiej i uciążliwej podróży w najsurowszej i najbardziej niewygodnej porze roku.",
+    "Jezus dobrze wie, gdzie ma się narodzić, i natchnął rodziców, by zdali się na Opatrzność i tak, nie wiedząc o tym, przyczynili się do wykonania Jego zamysłów. Dusze wewnętrzne, zważajcie na ten sposób postępowania Boskiego Dzieciątka, bo jest on najważniejszy w życiu duchowym; uczcie się, że kto oddał się Bogu, nie należy już do siebie i w każdej chwili ma chcieć tylko tego, czego Bóg dla niego chce, idąc za Nim ślepo nawet w sprawach zewnętrznych, jak zmiana miejsca, dokądkolwiek zechce go prowadzić. Będziecie mogli dostrzec tę zależność i nienaruszoną wierność w całym życiu Jezusa Chrystusa, i właśnie w tym święci i dusze prawdziwie wewnętrzne najbardziej starali się Go naśladować, wyrzekając się całkowicie własnej woli."
+   ]
+  },
+  {
+   "theme": "Upragniony narodów",
+   "text": [
+    "Wyobraźmy sobie podróż Maryi i Józefa do Betlejem, którzy niosą ze sobą, jeszcze nienarodzonego, Stwórcę wszechświata, który stał się człowiekiem. Rozważmy pokorę i posłuszeństwo tego Boskiego Dzieciątka, które, choć z narodu żydowskiego i choć przez wieki kochało swój lud z niewytłumaczalnym upodobaniem, słucha tak obcego władcy przeprowadzającego spis ludności swojej prowincji, jak gdyby było w tym dla Niego coś pochlebnego i jak gdyby śpieszyło się skorzystać z okazji, by zostać urzędowo i prawdziwie wpisane jako poddany w chwili, gdy przychodziło na świat. Czyż to nie dziwne, że upokorzenie, które w stworzeniu budzi tak nieprzezwyciężoną odrazę, wydaje się jedyną stworzoną rzeczą, która ma urok dla Stwórcy? Czy pokora Jezusa nie nauczy nas kochać tej pięknej cnoty?",
+    "Ach, niech nadejdzie chwila, w której ukaże się Upragniony narodów, bo wszystko woła o to szczęśliwe wydarzenie! Świat pogrążony w ciemności i niedoli, szukający i nie znajdujący ulgi w swoich nieszczęściach, wzdycha do swego Wyzwoliciela. Tęsknoty Józefa i oczekiwania Maryi nie może wyrazić ludzki język. Ojciec Przedwieczny jest, jeśli wolno użyć tego wyrażenia, w godny uwielbienia sposób niecierpliwy, by dać światu swego Jednorodzonego Syna i ujrzeć Go zajmującego miejsce wśród widzialnych stworzeń.",
+    "Duch Święty płonie pragnieniem, by wydobyć na światło dzienne to święte, tak piękne człowieczeństwo, które sam ukształtował z tak szczególną i Boską troską. Co do Boskiego Dzieciątka, przedmiotu tylu pragnień, pamiętajmy, że idzie ku nam tak, jak szło ku Betlejem. Przyspieszmy naszym pragnieniem chwilę Jego przyjścia; oczyśćmy nasze dusze, aby były Jego mistycznym mieszkaniem, a nasze serca, aby były Jego ziemskim domem; niech nasze akty umartwienia i oderwania „przygotują drogę Panu i prostują Jego ścieżki”."
+   ]
+  },
+  {
+   "theme": "Nie było dla nich miejsca w gospodzie",
+   "text": [
+    "Józef i Maryja przybywają do Betlejem, szukając noclegu w gospodach; lecz go nie znajdują, czy to dlatego, że wszystko jest zajęte, czy dlatego, że odprawia się ich z powodu ubóstwa. Nic jednak nie może zakłócić wewnętrznego pokoju tych, którzy są utwierdzeni w Bogu. Jeśli Józef był strapiony, gdy odprawiano go od domu do domu, bo myślał o Maryi i o Dzieciątku, to uśmiechał się też spokojnie, gdy spoglądał na swoją czystą małżonkę. Nienarodzone jeszcze Dzieciątko radowało się z tych odmów, które były zapowiedzią przyszłych upokorzeń. Każdy szorstki głos, odgłos każdych drzwi zamykanych przed nimi był tym, czego przyszło szukać. Pragnienie tych upokorzeń przyczyniło się do tego, że przyjęło ludzką postać.",
+    "O Boskie Dzieciątko z Betlejem! Te dni, które tak wielu spędziło na ucztach i zabawach lub w wygodnym odpoczynku w bogatych domach, były dla Twoich rodziców dniami trudu i wszelkiego rodzaju udręk. Niestety, duch Betlejem jest duchem świata, który zapomniał o Bogu. Ileż razy był także naszym duchem! Czyż nie zamykamy nieustannie z szorstką niewdzięcznością drzwi przed wezwaniami Boga, który zaprasza nas do nawrócenia, do uświęcenia lub do zgodności z Jego wolą? Czyż nie robimy złego użytku z naszych cierpień, nie rozpoznając niebiańskiego znaku, jaki każde na swój sposób w sobie nosi? Bóg przychodzi do nas wiele razy w życiu, lecz nie znamy Jego oblicza albo rozpoznajemy Go dopiero wtedy, gdy odwraca się od nas i odchodzi po naszej odmowie.",
+    "Słońce 24 grudnia zachodzi za dachami Betlejem, a jego ostatnie promienie złocą szczyty stromych skał wokoło. Prostaccy ludzie potrącają Pana na ulicach tej wschodniej wioski i zamykają drzwi na widok Jego Matki. Sklepienie nieba purpurowieje nad wzgórzami, gdzie czuwają pasterze. Gwiazdy pojawiają się jedna po drugiej. Jeszcze kilka godzin, a ukaże się wieczne Słowo."
+   ]
+  },
+  {
+   "theme": "Noc betlejemska",
+   "text": [
+    "Noc zapadła już całkowicie nad polami Betlejem. Odrzuceni przez ludzi i pozbawieni schronienia, Maryja i Józef opuścili niegościnne miasteczko i schronili się w grocie u stóp wzgórza. Za Królową aniołów szedł osiołek, który w drodze służył Jej za pokorny wierzchowiec, a w tej grocie znaleźli łagodnego wołu, zostawionego tam zapewne przez któregoś z podróżnych, którzy poszli szukać noclegu w mieście.",
+    "Boskie Dzieciątko, nierozpoznane przez swe rozumne stworzenia, będzie musiało zwrócić się do nierozumnych, aby ciepłym oddechem ogrzały lodowate powietrze tej zimowej nocy i okazały Mu przez to i przez swą pokorną postawę szacunek i uwielbienie, których odmówiło Mu Betlejem. Czerwonawa latarnia w ręku Józefa słabo oświetla to najuboższe schronienie, ten żłób pełen siana, który jest prorockim obrazem cudów ołtarza i tej wewnętrznej i przedziwnej jedności eucharystycznej, jaką Jezus zawrze z ludźmi. Maryja modli się pośrodku groty, i tak w milczeniu mijają godziny tej nocy pełnej tajemnicy.",
+    "Lecz nadeszła północ i nagle widzimy w tym żłobie, przed chwilą pustym, Boskie Dzieciątko oczekiwane, zapowiedziane, upragnione przez cztery tysiące lat z niewypowiedzianą tęsknotą. U Jego stóp pada Jego Najświętsza Matka w zachwycie uwielbienia, którego nic nie może oddać. Józef także się zbliża i składa Mu hołd, którym rozpoczyna swój tajemniczy i nieoceniony urząd przybranego ojca Odkupiciela ludzi. Rzesza aniołów, która zstępuje z niebios, by oglądać ten cud bez równego, pozwala wybuchnąć swojej radości i sprawia, że w powietrzu rozbrzmiewają harmonie owego Gloria in excelsis, które jest echem uwielbienia wznoszącego się wokół Najwyższego, na chwilę uczynionego słyszalnym dla uszu biednej ziemi.",
+    "Wezwani przez nich, pasterze z okolicy przybiegają gromadnie, aby oddać pokłon Nowonarodzonemu i złożyć Mu swoje skromne dary. Już świeci na Wschodzie tajemnicza gwiazda Jakuba i już wyrusza ku Betlejem wspaniała karawana Mędrców, którzy za kilka dni złożą u stóp Boskiego Dzieciątka złoto, kadzidło i mirrę, symbole miłości, uwielbienia i umartwienia.",
+    "O umiłowane Dzieciątko! My także, którzy odprawiliśmy tę nowennę, aby przygotować się na dzień Twojego Narodzenia, pragniemy ofiarować Ci nasze ubogie uwielbienie. Nie odrzucaj go! Przyjdź do naszych dusz, przyjdź do naszych serc pełnych miłości! Rozpal w nich nabożeństwo do Twojego świętego dzieciństwa, nie od czasu do czasu ani nie tylko w czasie Twojego Narodzenia, lecz zawsze i w każdym czasie; nabożeństwo, które wiernie praktykowane i gorliwie szerzone zaprowadzi nas do życia wiecznego, uwalniając od grzechu i zasiewając w nas wszystkie cnoty chrześcijańskie."
+   ]
+  }
+ ]
+}

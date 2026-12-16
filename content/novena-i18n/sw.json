@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "Novena ya Noeli (Novena de Aguinaldos)",
+  "lead": "Kuanzia tarehe 16 hadi 24 Desemba, kila jioni saa moja usiku (saa za Kolombia), tunasali pamoja kutoka Bucaramanga. Wakusanye wapendwa wako, washa mshumaa karibu na pango la Noeli na ufuate mpangilio ulio hapa chini. Hii ndiyo novena ambayo familia za Kolombia zimeisali kwa zaidi ya karne mbili.",
+  "desc": "Novena de Aguinaldos kamili, kuanzia tarehe 16 hadi 24 Desemba: sala, tafakari ya kila siku, gozos na nyimbo za Noeli.",
+  "tabs": "Siku za novena",
+  "day": "Siku",
+  "order": ["Kwa jina la Baba, na la Mwana, na la Roho Mtakatifu. Amina.", "Sala ya kila siku", "Tafakari ya siku", "Sala kwa Bikira Maria Mtakatifu", "Sala kwa Mtakatifu Yosefu", "Gozos (furaha)", "Sala kwa Mtoto Yesu", "Nyimbo za Noeli"],
+  "consideration": "Tafakari ya siku",
+  "considerationNote": "Tafakari ya leo hufunguka yenyewe. Gusa siku nyingine kuisoma.",
+  "villancicos": "Nyimbo za Noeli",
+  "villancicosText": "Kila jioni huhitimishwa kwa nyimbo zinazojulikana: huko Kolombia, Tutaina, Los peces en el río, El burrito sabanero…; na kila mahali, Usiku Mtakatifu (Silent Night).",
+  "heroLink": "Novena ya Noeli · siku {n} · saa 1 usiku Kolombia",
+  "refrainShort": "Yesu wangu mtamu…",
+  "playlist": "Sikiliza YouTube: gozos na nyimbo za kila jioni"
+ },
+ "source": "Maandishi ya mapokeo ya Fray Fernando de Jesús Larrea (toleo la kwanza, Santafé, 1784), yaliyorekebishwa mwishoni mwa karne ya 19 na Mama María Ignacia (Bertilda Samper), aliyeongeza gozos. Tafsiri ya Kiswahili ya Oriens.",
+ "todos": {
+  "title": "Sala ya kila siku",
+  "text": [
+   "Ee Mungu mwema sana wa upendo usio na mipaka, uliyewapenda wanadamu kiasi cha kuwapa katika Mwanao rehani kuu ya upendo wako, ili, akiwa mtu katika tumbo la Bikira, azaliwe horini kwa ajili ya wokovu na uponyaji wetu: mimi, kwa jina la wanadamu wote, nakushukuru bila kikomo kwa zawadi hii kuu mno.",
+   "Kwa kurudisha shukrani nakutolea umaskini, unyenyekevu na fadhila zote za Mwanao aliyefanyika mtu, nikikuomba, kwa stahili zake za kimungu, kwa taabu alizozaliwa nazo na kwa machozi teketeke aliyoyamwaga horini, uiandae mioyo yetu kwa unyenyekevu wa kina, kwa upendo unaowaka na kwa kuachana na kila kitu cha kidunia, ili Yesu aliyezaliwa sasa apate ndani yake kitanda chake na akae humo milele. Amina."
+  ],
+  "after": "Husaliwa mara tatu Atukuzwe Baba."
+ },
+ "virgen": {
+  "title": "Sala kwa Bikira Maria Mtakatifu",
+  "text": [
+   "Ee Maria mtukufu, uliyestahili kwa fadhila zako kuu, na hasa kwa unyenyekevu wako, kuchaguliwa na Mungu mwenyewe kuwa mama yake: nakuomba wewe mwenyewe uiandae na kuiweka tayari roho yangu, na za wote watakaosali novena hii wakati huu, kwa ajili ya kuzaliwa kiroho kwa Mwanao mpendwa.",
+   "Ee Mama mtamu kuliko wote, nishirikishe kidogo utulivu wa ndani na huruma ya kimungu uliyomngojea nayo, ili utufanye tusiwe wasiostahili sana kumwona, kumpenda na kumwabudu milele yote. Amina."
+  ],
+  "after": "Husaliwa mara tatu Salamu Maria."
+ },
+ "jose": {
+  "title": "Sala kwa Mtakatifu Yosefu",
+  "text": [
+   "Ee Yosefu mtakatifu sana, mume wa Maria na baba mlezi wa Yesu! Namshukuru Mungu bila kikomo kwa kukuchagua kwa mafumbo makuu hivi na kukupamba kwa vipaji vyote vinavyolingana na heshima kuu namna hii.",
+   "Nakuomba, kwa upendo uliokuwa nao kwa Mtoto wa Kimungu, uniwashe kwa hamu motomoto ya kumwona na kumpokea katika sakramenti, mpaka nitakapomwona katika hali yake ya kimungu na kufurahi naye mbinguni. Amina."
+  ],
+  "after": "Husaliwa Baba Yetu, Salamu Maria na Atukuzwe Baba."
+ },
+ "gozos": {
+  "title": "Gozos (furaha)",
+  "intro": "Kila ubeti unakumbusha mojawapo ya antifona za «Ee» ambazo Kanisa huimba kuanzia tarehe 17 hadi 23 Desemba: Hekima, Adonai, Shina la Yese, Ufunguo wa Daudi, Mapambazuko, Mfalme wa mataifa, Emanueli. Ile ya Mapambazuko, kwa Kilatini «O Oriens», ndiyo iliyoupa mradi huu jina lake. Huko Kolombia huimbwa; hapa kuna tafsiri aminifu, bila vina.",
+  "refrain": "Yesu wangu mtamu, Mtoto mpendwa,\nnjoo rohoni mwetu! Njoo, usikawie tena!",
+  "stanzas": [
+   "Ee Hekima kuu ya Mungu mkuu,\nunayejishusha, Mtakatifu, hadi kipimo cha mtoto!\nEe Mtoto wa Kimungu, njoo utufundishe\nbusara inayowafanya watu kuwa wenye hekima kweli!",
+   "Ee Adonai mwenye nguvu, uliyesema na Musa\nna kuwapa watu wa Israeli amri zako!\nAh, njoo upesi utukomboe,\nna Mtoto dhaifu aonyeshe nguvu ya mkono wake!",
+   "Ee shina takatifu la Yese, unayetoa kutoka juu\nkwa ulimwengu nardo yako yenye harufu nzuri!\nMtoto mtamu kuliko wote, wewe uliyeitwa\nyungiyungi wa mabondeni, ua zuri la shambani.",
+   "Ufunguo wa Daudi unayemfungulia aliye uhamishoni\nmilango iliyofungwa ya jumba la mfalme!\nTutoe, ee Mtoto, kwa mkono wako mweupe,\nkatika gereza la huzuni lililojengwa na dhambi!",
+   "Ee mwanga wa Mashariki, jua la miale ya milele,\ntuuone mng'ao wako katikati ya giza!\nMtoto wa thamani, furaha ya Mkristo,\ntabasamu la midomo yako mitamu ling'ae.",
+   "Kioo kisicho na doa, mtakatifu wa watakatifu,\nsura isiyo na mfano ya Mungu mkuu!\nFuta makosa yetu, mwokoe aliye uhamishoni,\nna kwa sura ya mtoto, mlinde mnyonge!",
+   "Mfalme wa mataifa, Emanueli mtukufu,\nmatumaini ya Israeli, mchungaji wa kundi!\nMtoto unayechunga kwa fimbo laini\nkondoo mkaidi na mwanakondoo mpole!",
+   "Mbingu zifunguke na kutoka juu ishuke\numande wa baraka kama maji matakatifu!\nNjoo, Mtoto mzuri, njoo, Mungu aliyefanyika mtu!\nNg'aa, nyota nzuri! Chanua, ua la shambani!",
+   "Njoo, kwa kuwa Maria tayari anaandaa mikono yake\nili amwone Mtoto wake wakati wa karibu!\nNjoo, kwa kuwa Yosefu, kwa hamu takatifu,\nanajiandaa kuwa maskani ya upendo wako!",
+   "Msaada wa mdhaifu, kimbilio la mwenye mateso,\nfaraja ya mwenye huzuni, mwanga wa aliye uhamishoni!\nUzima wa uzima wangu, Bwana wangu mpendwa,\nrafiki yangu mwaminifu, ndugu yangu wa kimungu!",
+   "Njoo mbele ya macho yangu yanayokupenda!\nNibusu miguu yako, nibusu mikono yako!\nNimesujudu chini, nakunyooshea mikono yangu,\nna kuliko maneno yangu, machozi yangu yanazungumza nawe!"
+  ],
+  "end": "Njoo, Mwokozi wetu, tunayekutamani!\nNjoo rohoni mwetu! Njoo, usikawie tena!"
+ },
+ "nino": {
+  "title": "Sala kwa Mtoto Yesu",
+  "text": [
+   "Kumbuka, ee Mtoto Yesu mtamu kuliko wote, kwamba ulimwambia Margarita wa Sakramenti Takatifu, mwenye heshima, na kupitia kwake wote wanaokupenda, maneno haya yenye faraja kubwa kwa ubinadamu wetu maskini, uliolemewa na kuteseka: «Lolote utakalotaka kuomba, liombe kwa stahili za utoto wangu, na hakuna utakalonyimwa».",
+   "Tukiwa tumejaa matumaini kwako, ee Yesu, uliye ukweli wenyewe, tunakuja kukuelezea taabu zetu zote. Utusaidie kuishi maisha matakatifu, ili tufikie heri ya milele. Utujalie, kwa stahili zisizo na mipaka za utoto wako, neema tunayoihitaji sana.",
+   "Tunajikabidhi kwako, ee Mtoto mwenye uweza wote, tukiwa na hakika kwamba tumaini letu halitavunjika na kwamba, kwa nguvu ya ahadi yako ya kimungu, utaipokea na kuijibu kwa wema dua yetu. Amina."
+  ]
+ },
+ "days": [
+  {
+   "theme": "Neno katika kifua cha Baba",
+   "text": [
+    "Mwanzoni mwa nyakati Neno alikaa katika kifua cha Baba yake juu kabisa mbinguni; huko alikuwa sababu na pia kielelezo cha uumbaji wote. Katika vilindi vile vya umilele usiopimika alikaa Mtoto wa Bethlehemu kabla hajajishusha kuja duniani na kulimiliki waziwazi pango la Bethlehemu. Huko ndiko tunapopaswa kutafuta asili yake, isiyowahi kuwa na mwanzo; kutoka huko ndiko tunapopaswa kuhesabu ukoo wa Aliye wa Milele, asiye na mababu, na kutafakari maisha ya furaha isiyo na mipaka aliyoishi huko.",
+    "Maisha ya Neno wa milele katika kifua cha Baba yalikuwa maisha ya ajabu, na hata hivyo, ee fumbo kuu, anatafuta makao mengine, nyumba iliyoumbwa. Si kwa sababu katika makao yake ya milele kulikosekana kitu katika furaha yake isiyo na mipaka, bali kwa sababu huruma yake isiyo na mipaka ilitamani ukombozi na wokovu wa wanadamu, ambao bila yeye usingewezekana. Dhambi ya Adamu ilimchukiza Mungu, na kosa hilo lisilo na mipaka lingeweza kusamehewa tu kwa stahili za Mungu mwenyewe. Uzao wa Adamu ulikuwa umeasi na kustahili adhabu ya milele; hivyo ilikuwa lazima, ili kuuokoa na kulipia hatia yake, kwamba Mungu, bila kuacha mbingu, achukue sura ya mtu duniani na, kwa kutii mipango ya Baba yake, alipie uasi ule, ukosefu wa shukrani na uhalifu ule.",
+    "Ilikuwa lazima, katika mpango wa upendo wake, kwamba achukue sura, udhaifu na mipaka ya mwanadamu; akue, ili ampe mwanadamu ukuaji wa kiroho; ateseke, ili amfundishe kufa kwa tamaa zake na kiburi chake. Na kwa hiyo Neno wa milele, akiwaka kwa hamu ya kumwokoa mwanadamu, aliamua naye kuwa mwanadamu na hivyo kumkomboa mkosaji."
+   ]
+  },
+  {
+   "theme": "«Ndiyo» ya Maria huko Nazareti",
+   "text": [
+    "Neno wa milele yu karibu kuchukua hali yake iliyoumbwa katika nyumba takatifu ya Nazareti, walimoishi Maria na Yosefu. Kivuli cha amri ya kimungu kilipomshukia, Maria alikuwa peke yake akiwa amezama katika sala. Alikesha saa za kimya za usiku katika muungano wa karibu kabisa na Mungu; na alipokuwa akisali, Neno aliyamiliki makao yake yaliyoumbwa. Hata hivyo hakuja ghafla: kabla ya kufika alimtuma mjumbe, malaika mkuu Gabrieli, kumwomba Maria, kwa niaba ya Mungu, ridhaa yake kwa ajili ya kufanyika mwili. Muumba hakutaka kutimiza fumbo lile kuu bila kibali cha kiumbe chake.",
+    "Wakati ule ulikuwa wa adhimu sana: Maria alikuwa huru kukataa… Kwa furaha ipi ya kuabudiwa, kwa radhi ipi isiyoelezeka Utatu Mtakatifu ulingoja Maria afungue midomo yake na kutamka ile «ndiyo» iliyopaswa kuwa wimbo mtamu masikioni mwake, na ambayo kwayo unyenyekevu wake wa kina ulikubaliana na mapenzi ya Mungu mwenyezi! Bikira Mkingiwa ametoa kibali chake. Malaika mkuu ametoweka. Mungu amejivika hali iliyoumbwa; mapenzi ya milele yametimia na uumbaji umekamilika. Katika ulimwengu wa malaika inalipuka shangwe kuu, lakini Bikira Maria hakuisikia wala asingeijali. Alikuwa ameinamisha kichwa na roho yake ilikuwa imezama katika ukimya unaofanana na ukimya wa Mungu.",
+    "Neno alikuwa amefanyika mwili, na ingawa bado hakuonekana kwa ulimwengu, tayari alikaa kati ya wanadamu ambao upendo wake mkuu ulikuja kuwakomboa. Hakuwa tena Neno wa milele peke yake; alikuwa Mtoto Yesu aliyevikwa sura ya kibinadamu, akithibitisha tayari sifa ambayo vizazi vyote vimempa kwa kumwita mzuri kuliko wanadamu wote."
+   ]
+  },
+  {
+   "theme": "Roho na mwili wa Mtoto Yesu",
+   "text": [
+    "Hivyo ndivyo Mtoto Yesu alivyoanza maisha yake ya kufanyika mwili. Tutafakari roho tukufu na mwili mtakatifu alioutwaa, tukiviabudu kwa kina. Tustaajabie kwanza, katika roho ya Mtoto huyu wa Kimungu, ukamilifu wa neema yake itakasayo na ujuzi wake wa heri, ambao kwao tangu dakika ya kwanza ya maisha yake aliuona uungu kwa uwazi kuliko malaika wote na kusoma yaliyopita na yajayo pamoja na siri zake zote. Hakujifunza kwa kupata chochote ambacho hakukijua tayari tangu dakika ya kwanza ya uwepo wake; lakini alichukua udhaifu wote wa hali yetu ambao angeweza kuukubali kwa heshima, hata pale ambapo haukuhitajika kwa kazi kuu aliyopaswa kuitimiza. Tumwombe uwezo wake wa kimungu ujaze udhaifu wa wetu na kuupa nguvu mpya; kumbukumbu yake itufundishe kukumbuka fadhili zake, akili yake itufundishe kumfikiria, na mapenzi yake yatufundishe kufanya tu yale anayoyataka na kwa ajili ya huduma yake.",
+    "Kutoka roho ya Mtoto Yesu sasa tuuangalie mwili wake, uliokuwa ulimwengu wa maajabu, kazi bora ya mkono wa Mungu. Haukuwa, kama wetu, kizuizi kwa roho; bali ulikuwa kipengele kipya cha utakatifu. Alitaka uwe mdogo na dhaifu kama wa watoto, na chini ya taabu zote za utoto, ili afanane nasi zaidi na kushiriki unyonge wetu. Roho Mtakatifu aliuumba mwili huo mdogo wa kimungu kwa ulaini na uwezo wa kuhisi kiasi kwamba ungeweza kuteseka kupita kiasi ili kutimiza kazi kuu ya ukombozi wetu. Uzuri wa mwili huo wa kimungu ulipita kila kitu kilichowahi kufikiriwa; damu ya kimungu iliyoanza kutiririka katika mishipa yake tangu wakati wa kufanyika mwili ndiyo inayoosha madoa yote ya ulimwengu wenye hatia. Tumwombe aoshe yetu katika sakramenti ya kitubio, ili siku ya Noeli yake itukute tukiwa tumetakaswa, tumesamehewa na tuko tayari kumpokea kwa upendo na faida ya kiroho."
+   ]
+  },
+  {
+   "theme": "Sala ya Mtoto tumboni mwa Maria",
+   "text": [
+    "Tangu akiwa tumboni mwa mama yake, Mtoto Yesu alianza kutekeleza utii wake kamili kwa Mungu, aliouendeleza bila kukatizwa hata kidogo maisha yake yote. Alimwabudu Baba wa milele, alimpenda, alijitiisha kwa mapenzi yake, aliikubali kwa unyenyekevu hali aliyokuwa nayo, akijua udhaifu wake wote, unyonge wake wote, taabu zake zote. Ni nani kati yetu angetaka kurudi katika hali kama hiyo akiwa na matumizi kamili ya akili na tafakari? Ni nani angeweza kustahimili kwa kujua kifodini kirefu hivyo na chenye uchungu kwa kila namna? Hivyo ndivyo Mtoto wa Kimungu alivyoingia katika njia yake ya mateso na unyenyekevu; hivyo alianza kujinyenyekeza mbele ya Baba yake, kutufundisha anachostahili Mungu kutoka kwa kiumbe chake, kulipia kiburi chetu, chanzo cha dhambi zetu zote, na kutufanya tuhisi hatia yote na fujo ya kiburi.",
+    "Tunataka kusali kweli; tuanze kwa kujenga wazo sahihi la sala tukimtafakari Mtoto tumboni mwa mama yake. Mtoto wa Kimungu anasali, na anasali kwa namna bora kabisa. Hasemi, hatafakari wala hamwagi hisia teketeke. Hali yake yenyewe, iliyokubaliwa kwa nia ya kumheshimu Mungu, ndiyo sala yake, na hali hiyo inaeleza kwa kiwango cha juu kila anachostahili Mungu na jinsi anavyotaka kuabudiwa nasi.",
+    "Tuungane na sala za Mtoto Mungu tumboni mwa Maria; tuungane na kujishusha kwake kwa kina, na hili liwe tendo la kwanza la sadaka yetu kwa Mungu. Tujitoe kwa Mungu si ili tuwe kitu, kama majivuno yetu yanavyotaka daima, bali ili tuwe si kitu, tuteketezwe na kunyenyekezwa milele, tuache kujithamini, tuache kila hangaiko la ukuu wetu hata wa kiroho, kila mwelekeo wa kujivuna. Tutoweke machoni mwetu wenyewe, na Mungu peke yake awe kila kitu kwetu."
+   ]
+  },
+  {
+   "theme": "Kungoja kwa Maria",
+   "text": [
+    "Tumeona maisha aliyoishi Mtoto Yesu tumboni mwa Mama yake safi kabisa; leo tuangalie maisha ambayo Maria naye aliishi katika kipindi hicho hicho. Ni lazima tusimame hapa ikiwa tunataka kuelewa, kadiri uwezo wetu mdogo unavyoruhusu, mafumbo makuu ya kufanyika mwili na jinsi tunavyopaswa kuyaitikia.",
+    "Maria hakuacha kutamani wakati ambapo angefurahia maono yale ya heri hapa duniani: uso wa Mungu aliyefanyika mwili. Alikuwa karibu kuuona uso ule wa kibinadamu ambao ungeangaza mbingu milele yote. Angesoma upendo wa mwana katika macho yale yale ambayo miale yake ingeeneza furaha kati ya mamilioni ya wateule milele. Angeuona uso ule kila siku, kila saa, kila dakika, kwa miaka mingi. Angeuona katika kutojua kunakoonekana kwa utoto, katika haiba ya pekee ya ujana na katika utulivu wa kutafakari wa utu uzima… Angefanya na uso ule wa kimungu lolote alilotaka; angeweza kuukumbatia kwa uhuru wote wa upendo wa mama, kuibusu midomo ambayo ingetamka hukumu ya wanadamu wote, kuutazama apendavyo akiwa amelala au macho, mpaka auhifadhi moyoni… Jinsi gani aliitamani siku ile kwa bidii!",
+    "Ndivyo ulivyokuwa mngojeo wa Maria… Haukuwa na mfano wenyewe, lakini ndio kielelezo kizuri cha maisha yote ya Kikristo. Tusiridhike na kumstaajabia Yesu akikaa ndani ya Maria: anakaa pia ndani yetu kwa hali yake, uweza wake na uwepo wake.",
+    "Ndiyo, Yesu huzaliwa daima ndani yetu na kutoka kwetu, kwa matendo mema anayotuwezesha kuyatenda na kwa ushirikiano wetu na neema; hivyo roho iliyo katika neema ni tumbo la kudumu la Maria, Bethlehemu ya ndani isiyo na mwisho. Baada ya komunyo Yesu hukaa ndani yetu kwa muda mfupi, kweli na kikamilifu kama Mungu na kama mtu, kwa sababu Mtoto yule yule aliyekuwa ndani ya Maria yumo pia katika Sakramenti Takatifu. Haya yote ni nini kama si kushiriki maisha ya Maria katika miezi ile ya ajabu, na mngojeo uliojaa furaha kama wake?"
+   ]
+  },
+  {
+   "theme": "Njia ya kwenda Bethlehemu",
+   "text": [
+    "Yesu alikuwa amechukuliwa mimba huko Nazareti, makazi ya Yosefu na Maria, na huko, kwa kila uwezekano, ndiko angezaliwa. Lakini Mungu alikuwa amepanga vinginevyo, na manabii walikuwa wametangaza kwamba Masiya angezaliwa Bethlehemu ya Yuda, mji wa Daudi. Ili utabiri huo utimie, Mungu alitumia njia iliyoonekana kutokuwa na uhusiano wowote nao: amri ya Kaizari Augusto kwamba raia wote wa dola ya Kirumi wajiandikishe katika mahali walipotoka. Maria na Yosefu, wakiwa wazao wa Daudi, hawakusamehewa kwenda Bethlehemu. Wala hali ya Bikira Mtakatifu wala hitaji la Yosefu la kazi ya kila siku iliyowapa riziki havikuweza kuwaepusha na safari hii ndefu na ngumu, katika majira magumu na yasiyo na raha kuliko yote ya mwaka.",
+    "Yesu anajua mahali anapopaswa kuzaliwa, na anawavuvia wazazi wake wajikabidhi kwa Maongozi ya Mungu, na hivyo kushiriki, bila kujua, katika kutimiza mipango yake. Enyi roho za ndani, angalieni mwenendo huu wa Mtoto wa Kimungu, kwa kuwa ndio muhimu kuliko yote katika maisha ya kiroho; jifunzeni kwamba aliyejitoa kwa Mungu si mali yake tena, na kila wakati anapaswa kutaka tu kile Mungu anachotaka kwa ajili yake, akimfuata bila kusita hata katika mambo ya nje, kama kuhama mahali, popote apendapo kumwongoza. Mtaona utegemezi huu na uaminifu usiovunjika katika maisha yote ya Yesu Kristo, na hapa ndipo watakatifu na roho za ndani kweli walipojitahidi zaidi kumwiga, wakiyaacha kabisa mapenzi yao wenyewe."
+   ]
+  },
+  {
+   "theme": "Anayetamaniwa na mataifa",
+   "text": [
+    "Tuifikirie safari ya Maria na Yosefu kwenda Bethlehemu, wakiwa naye, kabla hajazaliwa, Muumba wa ulimwengu aliyefanyika mtu. Tutafakari unyenyekevu na utii wa Mtoto huyu wa Kimungu, ambaye, ingawa ni wa taifa la Kiyahudi na aliwapenda watu wake kwa karne nyingi kwa upendeleo usioelezeka, anamtii hivyo mtawala wa kigeni anayefanya sensa ya jimbo lake, kana kwamba katika jambo hilo kulikuwa na kitu kinachompendeza, na kana kwamba aliharakisha kutumia nafasi ya kuandikishwa rasmi na kweli kama raia wakati ule ule alipokuja ulimwenguni. Je, si ajabu kwamba unyonge, unaoleta chukizo kubwa lisiloshindika kwa kiumbe, unaonekana kuwa kitu pekee kilichoumbwa chenye mvuto kwa Muumba? Je, unyenyekevu wa Yesu hautatufundisha kuipenda fadhila hii nzuri?",
+    "Ah, ufike wakati ambapo atatokea anayetamaniwa na mataifa, kwa kuwa vitu vyote vinalilia tukio hili la furaha! Ulimwengu, uliozama gizani na katika dhiki, ukitafuta na kutopata nafuu ya mabaya yake, unamtamani Mkombozi wake. Hamu ya Yosefu na mngojeo wa Maria ni mambo ambayo lugha ya kibinadamu haiwezi kuyaeleza. Baba wa milele, ikiwa inaruhusiwa kusema hivyo, ana hamu ya kupendeza ya kumpa ulimwengu Mwanawe wa pekee na kumwona akichukua nafasi yake kati ya viumbe vinavyoonekana.",
+    "Roho Mtakatifu anawaka kwa hamu ya kuuleta katika mwanga wa mchana ubinadamu huu mtakatifu mzuri mno ambao yeye mwenyewe aliuumba kwa uangalifu wa pekee na wa kimungu. Kuhusu Mtoto wa Kimungu, anayetamaniwa na wengi, tukumbuke kwamba anakuja kwetu kama alivyokuja Bethlehemu. Tuharakishe kwa hamu yetu wakati wa kuja kwake; tuzitakase roho zetu ziwe makao yake ya kiroho, na mioyo yetu iwe nyumba yake ya duniani; matendo yetu ya kujinyima na kujitenga «yaitengeneze njia ya Bwana na kunyoosha mapito yake»."
+   ]
+  },
+  {
+   "theme": "Hapakuwa na nafasi katika nyumba ya wageni",
+   "text": [
+    "Yosefu na Maria wanafika Bethlehemu wakitafuta mahali pa kulala katika nyumba za wageni; lakini hawapati, ama kwa sababu kila mahali pamejaa, ama kwa sababu wanakataliwa kwa sababu ya umaskini wao. Hata hivyo, hakuna kinachoweza kuvuruga amani ya ndani ya wale waliojikita katika Mungu. Ikiwa Yosefu alishangaa alipokataliwa nyumba hadi nyumba, kwa sababu aliwafikiria Maria na Mtoto, pia alitabasamu kwa utulivu alipomtazama mke wake msafi. Mtoto ambaye bado hajazaliwa alifurahia makataa hayo, utangulizi wa unyonge wake ujao. Kila sauti kali, kelele ya kila mlango uliofungwa mbele yao, ndicho alichokuja kukitafuta. Hamu ya unyonge huo ilichangia kumfanya achukue sura ya kibinadamu.",
+    "Ee Mtoto wa Kimungu wa Bethlehemu! Siku hizi, ambazo wengi wamezitumia katika sherehe na starehe au wakipumzika kwa raha katika nyumba za starehe na za kifahari, zimekuwa kwa wazazi wako siku za uchovu na udhalilishaji wa kila aina. Ole, roho ya Bethlehemu ni roho ya ulimwengu uliomsahau Mungu. Ni mara ngapi imekuwa pia roho yetu! Je, hatufungi daima, kwa ukosefu mkali wa shukrani, mlango mbele ya miito ya Mungu, anayetualika kutubu, kutakatifuzwa au kuyakubali mapenzi yake? Je, hatutumii vibaya mateso yetu, tusiitambue alama ya kimbingu ambayo kila moja hubeba kwa namna yake? Mungu huja kwetu mara nyingi maishani, lakini hatuujui uso wake, au hatumtambui mpaka anapotupa kisogo na kuondoka baada ya kukataa kwetu.",
+    "Jua la tarehe 24 Desemba linazama nyuma ya mapaa ya Bethlehemu, na miale yake ya mwisho inapaka dhahabu vilele vya miamba mikali inayouzunguka. Watu wakorofi wanamsukuma Bwana katika njia za kijiji kile cha Mashariki na kufunga milango yao wanapomwona mama yake. Anga linakuwa jekundu juu ya vilima vile wanakochunga wachungaji. Nyota zinaonekana moja baada ya nyingine. Saa chache tu, na Neno wa milele atatokea."
+   ]
+  },
+  {
+   "theme": "Usiku wa Bethlehemu",
+   "text": [
+    "Usiku umeingia kabisa katika mashamba ya Bethlehemu. Wakiwa wamekataliwa na watu na bila makazi, Maria na Yosefu wametoka katika mji usio na ukarimu na kukimbilia katika pango lililokuwa chini ya kilima. Malkia wa malaika alifuatwa na punda aliyekuwa kipando chake cha unyenyekevu safarini, na katika pango lile walimkuta ng'ombe mpole, aliyeachwa hapo labda na mmoja wa wasafiri waliokwenda kutafuta mahali pa kulala mjini.",
+    "Mtoto wa Kimungu, asiyetambuliwa na viumbe vyake vyenye akili, atalazimika kuvigeukia visivyo na akili ili vipashe moto kwa pumzi yao ya uvuguvugu hewa ya baridi kali ya usiku ule, na vimwonyeshe kwa hilo na kwa unyenyekevu wao heshima na ibada ambayo Bethlehemu ilimnyima. Taa nyekundu aliyoishika Yosefu mkononi inaangaza hafifu mahali pale pa umaskini mkubwa, hori lile lililojaa majani ambalo ni mfano wa kinabii wa maajabu ya altare na wa muungano wa ndani na wa ajabu wa Ekaristi ambao Yesu atafanya na wanadamu. Maria anasali katikati ya pango, na hivyo saa za usiku ule uliojaa fumbo zinapita kimya.",
+    "Lakini usiku wa manane umefika, na ghafla tunaona katika hori lile, lililokuwa tupu muda mfupi uliopita, Mtoto wa Kimungu aliyengojewa, aliyetabiriwa, aliyetamaniwa kwa miaka elfu nne kwa hamu isiyoelezeka. Miguuni pake anasujudu Mama yake Mtakatifu sana, katika msisimko wa ibada isiyoweza kuelezwa na kitu chochote. Yosefu naye anakaribia na kumpa heshima ambayo kwayo anaanza wadhifa wake wa ajabu na usiopimika wa baba mlezi wa Mkombozi wa wanadamu. Wingi wa malaika wanaoshuka kutoka mbinguni kutazama ajabu hili lisilo na kifani wanaachilia furaha yao na kuifanya hewa ivume kwa sauti tamu za Gloria in excelsis, mwangwi wa ibada inayozunguka kiti cha Aliye Juu, iliyofanywa isikike kwa muda masikioni mwa dunia maskini.",
+    "Wakiitwa nao, wachungaji wa eneo lile wanakuja kwa wingi kumwabudu mtoto mchanga na kumtolea zawadi zao za unyenyekevu. Tayari nyota ya ajabu ya Yakobo inang'aa Mashariki, na tayari msafara wa fahari wa Mamajusi unaanza safari kuelekea Bethlehemu; baada ya siku chache wataweka miguuni pa Mtoto wa Kimungu dhahabu, ubani na manemane, alama za upendo, ibada na kujinyima.",
+    "Ee Mtoto mpendwa! Sisi pia, tuliosali novena hii kujiandaa kwa siku ya Noeli yako, tunataka kukutolea ibada yetu maskini. Usiikatae! Njoo rohoni mwetu, njoo mioyoni mwetu iliyojaa upendo! Washa ndani yake ibada kwa utoto wako mtakatifu, si ya mara kwa mara wala ya wakati wa Noeli tu, bali daima na katika nyakati zote; ibada ambayo, ikitekelezwa kwa uaminifu na kuenezwa kwa bidii, itufikishe kwenye uzima wa milele, ikitukomboa na dhambi na kupanda ndani yetu fadhila zote za Kikristo."
+   ]
+  }
+ ]
+}

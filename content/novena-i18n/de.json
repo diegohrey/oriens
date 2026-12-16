@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "Weihnachtsnovene (Novena de Aguinaldos)",
+  "lead": "Vom 16. bis 24. Dezember beten wir jeden Abend um 19 Uhr (kolumbianische Zeit) gemeinsam von Bucaramanga aus. Versammle die Deinen, zünde eine Kerze an der Krippe an und folge der Ordnung unten. Es ist die Novene, die kolumbianische Familien seit mehr als zwei Jahrhunderten beten.",
+  "desc": "Die vollständige Novena de Aguinaldos vom 16. bis 24. Dezember: Gebete, Betrachtung für jeden Tag, Gozos und Weihnachtslieder.",
+  "tabs": "Tage der Novene",
+  "day": "Tag",
+  "order": ["Im Namen des Vaters und des Sohnes und des Heiligen Geistes. Amen.", "Gebet für alle Tage", "Betrachtung des Tages", "Gebet zur seligsten Jungfrau", "Gebet zum heiligen Josef", "Gozos (Freuden)", "Gebet zum Jesuskind", "Weihnachtslieder"],
+  "consideration": "Betrachtung des Tages",
+  "considerationNote": "Die Betrachtung von heute öffnet sich von selbst. Tippe auf einen anderen Tag, um ihn zu lesen.",
+  "villancicos": "Weihnachtslieder",
+  "villancicosText": "Jeder Abend schließt mit den vertrauten Liedern: in Kolumbien Tutaina, Los peces en el río, El burrito sabanero…; bei uns Es ist ein Ros entsprungen, und überall Stille Nacht.",
+  "heroLink": "Weihnachtsnovene · Tag {n} · 19 Uhr in Kolumbien",
+  "refrainShort": "Süßer Jesus mein…",
+  "playlist": "Auf YouTube hören: Gozos und Lieder für jeden Abend"
+ },
+ "source": "Überlieferter Text von Fray Fernando de Jesús Larrea (Erstausgabe, Santafé, 1784), Ende des 19. Jahrhunderts bearbeitet von Mutter María Ignacia (Bertilda Samper), die die Gozos hinzufügte. Deutsche Übersetzung von Oriens.",
+ "todos": {
+  "title": "Gebet für alle Tage",
+  "text": [
+   "Gütigster Gott von unendlicher Liebe, der du die Menschen so sehr geliebt hast, dass du ihnen in deinem Sohn das kostbarste Unterpfand deiner Liebe geschenkt hast, damit er, im Schoß einer Jungfrau Mensch geworden, in einer Krippe geboren werde zu unserem Heil und unserer Heilung: Im Namen aller Sterblichen sage ich dir unendlichen Dank für so große Wohltat.",
+   "Als Antwort darauf bringe ich dir die Armut, die Demut und alle Tugenden deines menschgewordenen Sohnes dar und bitte dich durch seine göttlichen Verdienste, durch die Entbehrungen, in denen er geboren wurde, und durch die zarten Tränen, die er in der Krippe vergoss: Bereite unsere Herzen mit tiefer Demut, mit glühender Liebe und mit solcher Loslösung von allem Irdischen, dass das neugeborene Jesuskind in ihnen seine Wiege finde und für immer darin wohne. Amen."
+  ],
+  "after": "Man betet dreimal das Ehre sei dem Vater."
+ },
+ "virgen": {
+  "title": "Gebet zur seligsten Jungfrau",
+  "text": [
+   "Erhabene Maria, die du durch deine großen Tugenden und besonders durch deine Demut verdient hast, dass Gott selbst dich zu seiner Mutter erwählte: Ich bitte dich, bereite du selbst meine Seele und die Seelen aller, die in dieser Zeit diese Novene halten, auf die geistliche Geburt deines angebeteten Sohnes vor.",
+   "O süßeste Mutter, teile mir etwas von der tiefen Sammlung und der göttlichen Zärtlichkeit mit, mit der du ihn erwartet hast, damit du uns weniger unwürdig machst, ihn zu sehen, zu lieben und anzubeten in alle Ewigkeit. Amen."
+  ],
+  "after": "Man betet dreimal das Gegrüßet seist du, Maria."
+ },
+ "jose": {
+  "title": "Gebet zum heiligen Josef",
+  "text": [
+   "O heiligster Josef, Bräutigam Mariens und Nährvater Jesu! Unendlichen Dank sage ich Gott, dass er dich für so erhabene Geheimnisse erwählt und dich mit allen Gaben geschmückt hat, die so hoher Würde entsprechen.",
+   "Ich bitte dich, um der Liebe willen, die du zum göttlichen Kind hattest: Entflamme mich in glühender Sehnsucht, es zu sehen und im Sakrament zu empfangen, bis ich es in seinem göttlichen Wesen schaue und mich im Himmel an ihm erfreue. Amen."
+  ],
+  "after": "Man betet ein Vaterunser, ein Gegrüßet seist du, Maria und ein Ehre sei dem Vater."
+ },
+ "gozos": {
+  "title": "Gozos (Freuden)",
+  "intro": "Jede Strophe erinnert an eine der O-Antiphonen, die die Kirche vom 17. bis 23. Dezember singt: Weisheit, Adonai, Wurzel Jesse, Schlüssel Davids, Morgenstern, König der Völker, Immanuel. Die vom Morgenstern, lateinisch „O Oriens“, gibt diesem Projekt seinen Namen. In Kolumbien werden sie gesungen; hier eine getreue Übertragung ohne Reim.",
+  "refrain": "Süßer Jesus mein, mein angebetetes Kind,\nkomm in unsere Seelen! Komm, zögere nicht länger!",
+  "stanzas": [
+   "O höchste Weisheit des erhabenen Gottes,\ndie du dich, Heiliger, zum Maß eines Kindes herablässt!\nO göttliches Kind, komm und lehre uns\ndie Klugheit, die wahre Weise macht!",
+   "O mächtiger Adonai, der du zu Mose sprachst\nund dem Volk Israel die Gebote gabst!\nAch, komm bald, um uns zu erlösen,\nund ein schwaches Kind zeige seinen starken Arm!",
+   "O heilige Wurzel Jesse, die du von der Höhe\nder Welt deine duftende Narde darbietest!\nSüßestes Kind, du, den man nennt\nLilie der Täler, schöne Blume des Feldes.",
+   "Schlüssel Davids, der du dem Verbannten\ndie verschlossenen Tore des Königspalastes öffnest!\nFühre uns, o Kind, mit deiner reinen Hand\naus dem traurigen Kerker, den die Sünde gebaut hat!",
+   "O Licht des Ostens, Sonne ewiger Strahlen,\nlass uns in der Finsternis deinen Glanz sehen!\nKostbares Kind, Freude des Christen,\nes leuchte das Lächeln deiner süßen Lippen.",
+   "Makelloser Spiegel, Heiliger der Heiligen,\nunvergleichliches Bild des erhabenen Gottes!\nTilge unsere Schuld, rette den Verbannten,\nund in Gestalt eines Kindes beschütze den Elenden!",
+   "König der Völker, herrlicher Immanuel,\nSehnsucht Israels, Hirte der Herde!\nKind, das du mit sanftem Stab weidest\ndas störrische Schaf und das sanfte Lamm!",
+   "Die Himmel mögen sich öffnen und aus der Höhe\nwohltuenden Tau regnen wie heiligen Segen!\nKomm, schönes Kind, komm, menschgewordener Gott!\nLeuchte, schöner Stern! Erblühe, Blume des Feldes!",
+   "Komm, denn schon öffnet Maria ihre Arme,\num ihr Kind in naher Zeit zu sehen!\nKomm, denn Josef macht sich in heiliger Sehnsucht\nbereit, Tabernakel deiner Liebe zu werden!",
+   "Hilfe des Schwachen, Zuflucht des Leidenden,\nTrost des Traurigen, Licht des Verbannten!\nLeben meines Lebens, mein angebeteter Herr,\nmein treuer Freund, mein göttlicher Bruder!",
+   "Komm vor meine Augen, die in dich verliebt sind!\nLass mich deine Füße, lass mich deine Hände küssen!\nAuf der Erde niedergeworfen strecke ich dir die Arme entgegen,\nund mehr als meine Worte sagen dir meine Tränen!"
+  ],
+  "end": "Komm, unser Erlöser, nach dem wir uns sehnen!\nKomm in unsere Seelen! Komm, zögere nicht länger!"
+ },
+ "nino": {
+  "title": "Gebet zum Jesuskind",
+  "text": [
+   "Gedenke, o süßestes Jesuskind, dass du der ehrwürdigen Margareta vom Heiligsten Sakrament und durch sie allen, die dich verehren, diese Worte gesagt hast, so tröstlich für unsere arme, bedrückte und leidende Menschheit: „Alles, was du erbitten willst, erbitte es durch die Verdienste meiner Kindheit, und nichts wird dir verweigert werden.“",
+   "Voll Vertrauen auf dich, o Jesus, der du die Wahrheit selbst bist, kommen wir, um dir all unser Elend darzulegen. Hilf uns, ein heiliges Leben zu führen, um eine selige Ewigkeit zu erlangen. Gewähre uns durch die unendlichen Verdienste deiner Kindheit die Gnade, deren wir so sehr bedürfen.",
+   "Wir übergeben uns dir, o allmächtiges Kind, gewiss, dass unsere Hoffnung nicht enttäuscht wird und dass du kraft deiner göttlichen Verheißung unsere Bitte annehmen und gnädig erhören wirst. Amen."
+  ]
+ },
+ "days": [
+  {
+   "theme": "Das Wort im Schoß des Vaters",
+   "text": [
+    "Im Anfang der Zeiten ruhte das Wort im Schoß seines Vaters im höchsten Himmel; dort war es Ursache und zugleich Urbild der ganzen Schöpfung. In jenen Tiefen einer unermesslichen Ewigkeit verweilte das Kind von Betlehem, bevor es sich herabließ, auf die Erde zu kommen und die Grotte von Betlehem sichtbar in Besitz zu nehmen. Dort müssen wir seinen Ursprung suchen, der niemals begonnen hat; von dort müssen wir den Stammbaum des Ewigen herleiten, der keine Vorfahren hat, und das Leben unendlichen Wohlgefallens betrachten, das er dort führte.",
+    "Das Leben des ewigen Wortes im Schoß des Vaters war ein wunderbares Leben, und doch, erhabenes Geheimnis, sucht es eine andere Wohnung, ein geschaffenes Haus. Nicht weil in seiner ewigen Wohnung seinem unendlichen Glück etwas gefehlt hätte, sondern weil seine unendliche Barmherzigkeit sich nach der Erlösung und dem Heil des Menschengeschlechts sehnte, die ohne ihn nicht geschehen konnten. Die Sünde Adams hatte Gott beleidigt, und diese unendliche Beleidigung konnte nur durch die Verdienste Gottes selbst vergeben werden. Adams Geschlecht war ungehorsam gewesen und hatte ewige Strafe verdient; darum war es notwendig, um es zu retten und seine Schuld zu sühnen, dass Gott, ohne den Himmel zu verlassen, auf Erden die Gestalt des Menschen annahm und durch den Gehorsam gegenüber den Plänen seines Vaters jenen Ungehorsam, jene Undankbarkeit und Auflehnung sühnte.",
+    "Es war nach dem Plan seiner Liebe notwendig, dass er die Gestalt, die Schwächen und die Grenzen des Menschen annahm; dass er wuchs, um den Menschen geistlich wachsen zu lassen; dass er litt, um ihn zu lehren, seinen Leidenschaften und seinem Stolz abzusterben. Und darum beschloss das ewige Wort, brennend vor Verlangen, den Menschen zu retten, selbst Mensch zu werden und so den Schuldigen zu erlösen."
+   ]
+  },
+  {
+   "theme": "Das Ja Marias in Nazaret",
+   "text": [
+    "Das ewige Wort ist im Begriff, seine geschaffene Natur im heiligen Haus von Nazaret anzunehmen, wo Maria und Josef wohnten. Als der Schatten des göttlichen Ratschlusses sich auf sie niederließ, war Maria allein und ins Gebet versunken. Sie verbrachte die stillen Stunden der Nacht in innigster Vereinigung mit Gott; und während sie betete, nahm das Wort seine geschaffene Wohnung in Besitz. Doch kam es nicht unangekündigt: Bevor es sich einstellte, sandte es einen Boten, den Erzengel Gabriel, um Maria im Namen Gottes um ihre Zustimmung zur Menschwerdung zu bitten. Der Schöpfer wollte dieses große Geheimnis nicht ohne die Einwilligung seines Geschöpfes vollbringen.",
+    "Dieser Augenblick war überaus feierlich: Es stand Maria frei abzulehnen… Mit welch anbetungswürdiger Wonne, mit welch unaussprechlichem Wohlgefallen mag die Heiligste Dreifaltigkeit darauf gewartet haben, dass Maria die Lippen öffnete und das „Ja“ sprach, das ihr wie sanfte Musik geklungen haben muss und mit dem ihre tiefe Demut sich dem allmächtigen Willen Gottes fügte! Die unbefleckte Jungfrau hat ihre Zustimmung gegeben. Der Erzengel ist verschwunden. Gott hat sich mit einer geschaffenen Natur bekleidet; der ewige Wille ist erfüllt und die Schöpfung vollendet. In den Bereichen der Engelwelt bricht unermesslicher Jubel aus, doch die Jungfrau Maria hörte ihn nicht und hätte ihm auch keine Beachtung geschenkt. Sie hielt das Haupt geneigt, und ihre Seele war in ein Schweigen versunken, das dem Schweigen Gottes glich.",
+    "Das Wort war Fleisch geworden, und obwohl noch unsichtbar für die Welt, wohnte es schon unter den Menschen, die seine unermessliche Liebe erlösen wollte. Es war nicht mehr nur das ewige Wort; es war das Jesuskind in menschlicher Gestalt, das schon das Lob rechtfertigte, das alle Geschlechter ihm gespendet haben, indem sie es den schönsten der Menschenkinder nannten."
+   ]
+  },
+  {
+   "theme": "Seele und Leib des Jesuskindes",
+   "text": [
+    "So hatte das Jesuskind sein menschgewordenes Leben begonnen. Betrachten wir die herrliche Seele und den heiligen Leib, die es angenommen hatte, und beten wir sie tief an. Bewundern wir zuerst in der Seele dieses göttlichen Kindes die Fülle seiner heiligmachenden Gnade und seines seligen Wissens, durch das es vom ersten Augenblick seines Lebens an das göttliche Wesen klarer schaute als alle Engel und Vergangenheit und Zukunft mit all ihren Geheimnissen las. Es lernte durch Erwerb nichts, was es nicht schon vom ersten Augenblick seines Daseins an eingegossen wusste; und doch nahm es alle Schwachheiten unserer Natur an, denen es sich würdig unterwerfen konnte, auch wenn sie für das große Werk, das es vollbringen sollte, nicht notwendig waren. Bitten wir es, dass seine göttlichen Kräfte die Schwäche der unseren ergänzen und ihnen neue Kraft geben; dass sein Gedächtnis uns lehre, uns seiner Wohltaten zu erinnern, sein Verstand, an ihn zu denken, sein Wille, nur zu tun, was er will, und zu seinem Dienst.",
+    "Von der Seele des Jesuskindes gehen wir nun zu seinem Leib über, der eine Welt von Wundern war, ein Meisterwerk der Hand Gottes. Er war nicht, wie der unsere, ein Hemmnis für die Seele; er war im Gegenteil ein neues Element der Heiligkeit. Er wollte, dass er klein und schwach sei wie der Leib der Kinder und allen Beschwerden der Kindheit unterworfen, um uns ähnlicher zu werden und an unseren Demütigungen teilzuhaben. Der Heilige Geist bildete diesen kleinen göttlichen Leib mit solcher Zartheit und solcher Empfindsamkeit, dass er über alle Maßen leiden konnte, um das große Werk unserer Erlösung zu vollbringen. Die Schönheit dieses göttlichen Leibes übertraf alles, was man sich je vorgestellt hat; das göttliche Blut, das vom Augenblick der Menschwerdung an in seinen Adern zu fließen begann, ist es, das alle Flecken der schuldigen Welt abwäscht. Bitten wir es, auch die unseren im Sakrament der Buße abzuwaschen, damit der Tag seiner Geburt uns gereinigt, versöhnt und bereit finde, es mit Liebe und geistlichem Gewinn zu empfangen."
+   ]
+  },
+  {
+   "theme": "Das Gebet des Kindes im Schoß Marias",
+   "text": [
+    "Schon im Schoß seiner Mutter begann das Jesuskind, seine völlige Hingabe an Gott zu leben, die es ohne die geringste Unterbrechung sein ganzes Leben lang fortsetzte. Es betete seinen ewigen Vater an, liebte ihn, unterwarf sich seinem Willen und nahm ergeben den Zustand an, in dem es sich befand, wohl wissend um all seine Schwachheit, all seine Erniedrigung, all seine Beschwernisse. Wer von uns möchte mit vollem Gebrauch von Vernunft und Überlegung in einen solchen Zustand zurückkehren? Wer könnte wissentlich ein so langes und in jeder Hinsicht so schmerzliches Martyrium ertragen? So trat das göttliche Kind seinen schmerzlichen und demütigen Weg an; so begann es, sich vor seinem Vater zu entäußern, uns zu lehren, was Gott von seinem Geschöpf gebührt, unseren Stolz zu sühnen, den Ursprung all unserer Sünden, und uns die ganze Schuld und Unordnung des Stolzes spüren zu lassen.",
+    "Wir wollen wahrhaft beten; beginnen wir damit, uns davon eine genaue Vorstellung zu machen, indem wir das Kind im Schoß seiner Mutter betrachten. Das göttliche Kind betet, und es betet auf die vortrefflichste Weise. Es spricht nicht, es meditiert nicht, es ergießt sich nicht in zarten Gefühlen. Sein Zustand selbst, angenommen in der Absicht, Gott zu ehren, ist sein Gebet, und dieser Zustand drückt auf höchste Weise aus, was Gott gebührt und wie er von uns angebetet werden will.",
+    "Vereinigen wir uns mit den Gebeten des Gotteskindes im Schoß Marias; vereinigen wir uns mit seiner tiefen Erniedrigung, und dies sei die erste Regung unseres Opfers an Gott. Schenken wir uns Gott, nicht um etwas zu sein, wie unsere Eitelkeit es ständig beansprucht, sondern um nichts zu sein, um für immer verzehrt und entäußert zu werden, um auf die Wertschätzung unserer selbst zu verzichten, auf jede Sorge um unsere Größe, auch die geistliche, auf jede Regung eitlen Ruhms. Verschwinden wir in unseren eigenen Augen, und Gott allein sei uns alles."
+   ]
+  },
+  {
+   "theme": "Das Warten Marias",
+   "text": [
+    "Wir haben das Leben gesehen, das das Jesuskind im Schoß seiner reinsten Mutter führte; betrachten wir heute das Leben, das Maria in derselben Zeit führte. Wir müssen dabei verweilen, wenn wir, soweit unsere begrenzte Fähigkeit es erlaubt, die erhabenen Geheimnisse der Menschwerdung verstehen wollen und wie wir ihnen entsprechen sollen.",
+    "Maria sehnte sich unaufhörlich nach dem Augenblick, in dem sie jene irdische selige Schau genießen würde: das Antlitz des menschgewordenen Gottes. Sie war im Begriff, jenes menschliche Antlitz zu sehen, das den Himmel in alle Ewigkeit erleuchten sollte. Sie würde die Liebe des Sohnes in eben jenen Augen lesen, deren Strahlen für immer Glück unter Millionen von Auserwählten verbreiten sollten. Sie würde dieses Antlitz jeden Tag sehen, zu jeder Stunde, in jedem Augenblick, viele Jahre lang. Sie würde es sehen im scheinbaren Nichtwissen der Kindheit, im besonderen Zauber der Jugend und in der nachdenklichen Ruhe des reifen Alters… Sie dürfte mit diesem göttlichen Antlitz tun, was sie wollte; sie könnte es mit aller Freiheit mütterlicher Liebe an das ihre drücken, die Lippen mit Küssen bedecken, die das Urteil über alle Menschen sprechen würden, es nach Herzenslust betrachten, schlafend oder wachend, bis sie es auswendig wüsste… Wie glühend ersehnte sie diesen Tag!",
+    "So war die Erwartung Marias… Sie war in sich unerhört, und doch ist sie das herrliche Urbild des ganzen christlichen Lebens. Begnügen wir uns nicht damit, Jesus zu bewundern, wie er in Maria wohnt: Er wohnt auch in uns durch Wesen, Macht und Gegenwart.",
+    "Ja, Jesus wird fortwährend in uns und aus uns geboren, durch die guten Werke, die er uns zu tun befähigt, und durch unser Mitwirken mit der Gnade; so ist die Seele im Stand der Gnade ein immerwährender Schoß Marias, ein endloses inneres Betlehem. Nach der Kommunion wohnt Jesus einige Augenblicke wirklich und wesenhaft als Gott und Mensch in uns, denn dasselbe Kind, das in Maria war, ist auch im Allerheiligsten Sakrament. Was ist all dies anderes als eine Teilhabe am Leben Marias in jenen wunderbaren Monaten und eine Erwartung voller Wonne wie die ihre?"
+   ]
+  },
+  {
+   "theme": "Der Weg nach Betlehem",
+   "text": [
+    "Jesus war in Nazaret empfangen worden, dem Wohnort Josefs und Marias, und dort hätte er aller Wahrscheinlichkeit nach geboren werden sollen. Doch Gott hatte es anders gefügt, und die Propheten hatten verkündet, dass der Messias in Betlehem in Juda geboren würde, der Stadt Davids. Damit sich diese Weissagung erfüllte, bediente sich Gott eines Mittels, das scheinbar nichts damit zu tun hatte: des Befehls des Kaisers Augustus, dass sich alle Untertanen des Römischen Reiches an ihrem Herkunftsort eintragen lassen sollten. Maria und Josef waren als Nachkommen Davids nicht davon befreit, nach Betlehem zu gehen. Weder der Zustand der seligsten Jungfrau noch Josefs Angewiesensein auf die tägliche Arbeit, die ihren Unterhalt sicherte, konnten sie von dieser langen und mühsamen Reise in der rauesten und unbequemsten Jahreszeit befreien.",
+    "Jesus weiß sehr wohl, an welchem Ort er geboren werden muss, und er gibt seinen Eltern ein, sich der Vorsehung zu überlassen und so, ohne es zu wissen, an der Ausführung seiner Pläne mitzuwirken. Innerliche Seelen, achtet auf diese Weise des göttlichen Kindes, denn sie ist die wichtigste des geistlichen Lebens; lernt, dass wer sich Gott geschenkt hat, sich nicht mehr selbst gehört und in jedem Augenblick nur wollen soll, was Gott für ihn will, indem er ihm blind folgt, selbst in äußeren Dingen wie dem Wechsel des Ortes, wohin immer es ihm gefällt, ihn zu führen. Ihr werdet diese Abhängigkeit und unverbrüchliche Treue im ganzen Leben Jesu Christi beobachten können, und dies ist der Punkt, in dem die Heiligen und die wahrhaft innerlichen Seelen sich am meisten bemüht haben, ihn nachzuahmen, indem sie ganz auf ihren eigenen Willen verzichteten."
+   ]
+  },
+  {
+   "theme": "Der Ersehnte der Völker",
+   "text": [
+    "Stellen wir uns die Reise Marias und Josefs nach Betlehem vor, die den noch ungeborenen Schöpfer des Weltalls, der Mensch geworden ist, mit sich tragen. Betrachten wir die Demut und den Gehorsam dieses göttlichen Kindes, das, obwohl vom jüdischen Volk und obwohl es sein Volk jahrhundertelang mit unerklärlicher Vorliebe geliebt hat, so einem fremden Fürsten gehorcht, der die Volkszählung seiner Provinz durchführt, als läge für es in diesem Umstand etwas Schmeichelhaftes und als wollte es sich beeilen, die Gelegenheit zu ergreifen, sich in dem Augenblick, da es zur Welt kam, amtlich und rechtmäßig als Untertan eintragen zu lassen. Ist es nicht seltsam, dass die Demütigung, die dem Geschöpf so unüberwindlichen Widerwillen einflößt, das einzige Geschaffene zu sein scheint, das für den Schöpfer Reiz hat? Wird uns die Demut Jesu nicht lehren, diese schöne Tugend zu lieben?",
+    "Ach, möge der Augenblick kommen, da der Ersehnte der Völker erscheint, denn alles ruft nach diesem glücklichen Ereignis! Die Welt, in Dunkelheit und Not versunken, die Linderung ihrer Übel suchend und nicht findend, seufzt nach ihrem Befreier. Die Sehnsucht Josefs und die Erwartung Marias sind Dinge, die menschliche Sprache nicht ausdrücken kann. Der ewige Vater ist, wenn man diesen Ausdruck gebrauchen darf, auf anbetungswürdige Weise ungeduldig, seinen eingeborenen Sohn der Welt zu schenken und ihn seinen Platz unter den sichtbaren Geschöpfen einnehmen zu sehen.",
+    "Der Heilige Geist brennt vor Verlangen, diese so schöne heilige Menschheit ans Licht des Tages zu bringen, die er selbst mit so besonderer und göttlicher Sorgfalt gebildet hat. Was das göttliche Kind angeht, das Ziel so vieler Sehnsucht, so lasst uns daran denken, dass es auf uns zukommt, wie es auf Betlehem zukam. Beschleunigen wir mit unserem Verlangen den Augenblick seiner Ankunft; reinigen wir unsere Seelen, damit sie seine geheimnisvolle Wohnung seien, und unsere Herzen, damit sie sein irdisches Haus seien; mögen unsere Akte der Abtötung und Loslösung „dem Herrn den Weg bereiten und seine Pfade ebnen“."
+   ]
+  },
+  {
+   "theme": "In der Herberge war kein Platz",
+   "text": [
+    "Josef und Maria kommen nach Betlehem und suchen Unterkunft in den Herbergen; doch sie finden keine, sei es, weil alles belegt ist, sei es, weil man sie ihrer Armut wegen abweist. Aber nichts kann den inneren Frieden derer stören, die fest in Gott stehen. Wenn Josef bestürzt war, als man ihn von Haus zu Haus abwies, weil er an Maria und das Kind dachte, so lächelte er doch ruhig, wenn er seinen Blick auf seine keusche Braut richtete. Das noch ungeborene Kind freute sich über diese Abweisungen, das Vorspiel seiner künftigen Demütigungen. Jede raue Stimme, das Geräusch jeder Tür, die sich vor ihnen schloss, war das, was es zu suchen gekommen war. Das Verlangen nach diesen Demütigungen hatte dazu beigetragen, dass es menschliche Gestalt annahm.",
+    "O göttliches Kind von Betlehem! Diese Tage, die so viele in Festen und Vergnügungen oder in bequemer Ruhe in reichen und behaglichen Häusern verbracht haben, waren für deine Eltern Tage der Mühe und Kränkungen aller Art. Ach, der Geist Betlehems ist der Geist einer Welt, die Gott vergessen hat. Wie oft ist es auch der unsere gewesen! Schließen wir nicht ständig mit roher Undankbarkeit die Tür vor den Rufen Gottes, der uns einlädt, uns zu bekehren, uns zu heiligen oder uns seinem Willen zu fügen? Gebrauchen wir unsere Leiden nicht schlecht, indem wir das himmlische Zeichen verkennen, das jedes auf seine Weise trägt? Gott kommt oft in unserem Leben zu uns, aber wir kennen sein Antlitz nicht, oder wir erkennen ihn erst, wenn er uns den Rücken kehrt und sich nach unserer Ablehnung entfernt.",
+    "Die Sonne des 24. Dezember geht hinter den Dächern Betlehems unter, und ihre letzten Strahlen vergolden die Gipfel der steilen Felsen ringsum. Grobe Menschen stoßen den Herrn in den Gassen jenes Dorfes im Osten und schließen ihre Türen, wenn sie seine Mutter sehen. Das Himmelsgewölbe färbt sich purpurn über jenen Hügeln, auf denen die Hirten wachen. Die Sterne erscheinen einer nach dem anderen. Noch einige Stunden, und das ewige Wort wird erscheinen."
+   ]
+  },
+  {
+   "theme": "Die Nacht von Betlehem",
+   "text": [
+    "Die Nacht hat sich ganz über die Felder von Betlehem gesenkt. Von den Menschen abgewiesen und ohne Obdach haben Maria und Josef den ungastlichen Ort verlassen und in einer Grotte am Fuß des Hügels Zuflucht gefunden. Der Königin der Engel folgte der Esel, der ihr auf der Reise als demütiges Reittier gedient hatte, und in jener Höhle fanden sie einen sanften Ochsen, den wohl einer der Reisenden dort gelassen hatte, die in der Stadt Unterkunft gesucht hatten.",
+    "Das göttliche Kind, von seinen vernunftbegabten Geschöpfen nicht erkannt, wird sich an die vernunftlosen wenden müssen, damit sie mit ihrem warmen Atem die eisige Luft jener Winternacht erwärmen und ihm dadurch und durch ihre demütige Haltung die Ehrfurcht und Anbetung erweisen, die Betlehem ihm verweigert hatte. Die rötliche Laterne in Josefs Hand erhellt schwach diesen ärmsten Ort, diese Krippe voll Stroh, die ein prophetisches Bild der Wunder des Altars ist und der innigen und wunderbaren eucharistischen Vereinigung, die Jesus mit den Menschen eingehen wird. Maria betet inmitten der Grotte, und so vergehen still die Stunden jener geheimnisvollen Nacht.",
+    "Doch Mitternacht ist gekommen, und plötzlich sehen wir in jener eben noch leeren Krippe das göttliche Kind, erwartet, vorhergesagt, viertausend Jahre lang mit unaussprechlicher Sehnsucht ersehnt. Zu seinen Füßen wirft sich seine heiligste Mutter nieder, entrückt in eine Anbetung, von der nichts eine Vorstellung geben kann. Auch Josef tritt heran und erweist ihm die Huldigung, mit der er sein geheimnisvolles und unermessliches Amt als Nährvater des Erlösers der Menschen antritt. Die Schar der Engel, die vom Himmel herabsteigt, um dieses Wunder ohnegleichen zu schauen, lässt ihre Freude ausbrechen und lässt in den Lüften die Klänge jenes Gloria in excelsis erschallen, das der Widerhall der Anbetung um den Allerhöchsten ist, für einen Augenblick den Ohren der armen Erde hörbar gemacht.",
+    "Von ihnen gerufen, eilen die Hirten der Gegend in Scharen herbei, um das Neugeborene anzubeten und ihm ihre bescheidenen Gaben darzubringen. Schon leuchtet im Osten der geheimnisvolle Stern Jakobs, und schon macht sich die prächtige Karawane der Weisen auf den Weg nach Betlehem; in wenigen Tagen werden sie dem göttlichen Kind Gold, Weihrauch und Myrrhe zu Füßen legen, Sinnbilder der Liebe, der Anbetung und der Abtötung.",
+    "O angebetetes Kind! Auch wir, die wir diese Novene gehalten haben, um uns auf den Tag deiner Geburt vorzubereiten, wollen dir unsere arme Anbetung darbringen. Weise sie nicht zurück! Komm in unsere Seelen, komm in unsere Herzen voll Liebe! Entzünde in ihnen die Andacht zu deiner heiligen Kindheit, nicht nur ab und zu und nicht nur zur Weihnachtszeit, sondern immer und zu allen Zeiten; eine Andacht, die, treu geübt und eifrig verbreitet, uns zum ewigen Leben führe, uns von der Sünde befreie und alle christlichen Tugenden in uns säe."
+   ]
+  }
+ ]
+}

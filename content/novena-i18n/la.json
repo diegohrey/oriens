@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "Novena Nativitatis (Novena de Aguinaldos)",
+  "lead": "A die XVI ad diem XXIV Decembris, singulis vesperis hora septima (tempore Columbiae), una oramus Bucaramangae. Congrega tuos, accende lucernam ad praesepe et ordinem infra positum sequere. Haec est novena quam familiae Columbianae plus quam duo saecula recitant.",
+  "desc": "Novena de Aguinaldos integra, a die XVI ad diem XXIV Decembris: preces, consideratio uniuscuiusque diei, gaudia et cantica natalicia.",
+  "tabs": "Dies novenae",
+  "day": "Dies",
+  "order": ["In nomine Patris, et Filii, et Spiritus Sancti. Amen.", "Oratio pro omnibus diebus", "Consideratio diei", "Oratio ad Beatissimam Virginem", "Oratio ad Sanctum Ioseph", "Gaudia (Gozos)", "Oratio ad Iesum Infantem", "Cantica natalicia"],
+  "consideration": "Consideratio diei",
+  "considerationNote": "Consideratio hodierna sponte aperitur. Alium diem tange ut legas.",
+  "villancicos": "Cantica natalicia",
+  "villancicosText": "Singulae vesperae canticis consuetis clauduntur: in Columbia Tutaina, Los peces en el río, El burrito sabanero…; ubique vero Adeste fideles et Stille Nacht.",
+  "heroLink": "Novena Nativitatis · dies {n} · hora VII vespertina in Columbia",
+  "refrainShort": "Dulcis Iesu mi…",
+  "playlist": "Audi in YouTube: gaudia et cantica pro singulis vesperis"
+ },
+ "source": "Textus traditus fratris Ferdinandi a Iesu Larrea (prima editio, Santafé, 1784), saeculo XIX exeunte a matre Maria Ignatia (Bertilda Samper) accommodatus, quae gaudia addidit. Versio Latina ab Oriens facta.",
+ "todos": {
+  "title": "Oratio pro omnibus diebus",
+  "text": [
+   "Benignissime Deus infinitae caritatis, qui homines tantum dilexisti ut eis in Filio tuo pignus amoris tui optimum dares, ut homo factus in utero Virginis in praesepio nasceretur ad salutem et remedium nostrum: ego, nomine omnium mortalium, infinitas tibi gratias ago pro tam excelso beneficio.",
+   "Pro eo tibi offero paupertatem, humilitatem ceterasque virtutes Filii tui incarnati, supplicans per divina eius merita, per incommoda in quibus natus est et per teneras lacrimas quas in praesepio fudit, ut corda nostra disponas humilitate profunda, amore ardenti, tanto rerum terrenarum contemptu, ut Iesus recens natus in eis cunas habeat et in aeternum maneat. Amen."
+  ],
+  "after": "Ter dicitur Gloria Patri."
+ },
+ "virgen": {
+  "title": "Oratio ad Beatissimam Virginem",
+  "text": [
+   "Domina Maria, quae magnis virtutibus tuis, praesertim humilitate, meruisti ut Deus ipse te in matrem sibi eligeret, obsecro ut tu ipsa animam meam et omnium qui hoc tempore hanc novenam agent praepares et disponas ad spiritualem nativitatem adorati Filii tui.",
+   "O dulcissima Mater, communica mihi aliquid profundi illius recollectionis et divinae teneritudinis qua eum exspectasti, ut nos minus indignos efficias eum videndi, amandi et adorandi per omnem aeternitatem. Amen."
+  ],
+  "after": "Ter dicitur Ave Maria."
+ },
+ "jose": {
+  "title": "Oratio ad Sanctum Ioseph",
+  "text": [
+   "O sanctissime Ioseph, sponse Mariae et pater Iesu putative! Infinitas Deo gratias ago quod te ad tam excelsa mysteria elegit et omnibus donis tantae dignitati congruentibus ornavit.",
+   "Rogo te, per amorem quo Divinum Infantem dilexisti, ut me ardentibus desideriis inflammes eum videndi et sacramentaliter recipiendi, donec in divina eius essentia eum videam et in caelo eo fruar. Amen."
+  ],
+  "after": "Dicitur Pater noster, Ave Maria et Gloria Patri."
+ },
+ "gozos": {
+  "title": "Gaudia (Gozos)",
+  "intro": "Singulae strophae unam ex antiphonis «O» recolunt, quas Ecclesia a die XVII ad diem XXIII Decembris canit: Sapientia, Adonai, Radix Iesse, Clavis David, Oriens, Rex Gentium, Emmanuel. Illa «O Oriens» huic incepto nomen dat. In Columbia canuntur; hic versio fidelis sine rhythmo datur.",
+  "refrain": "Dulcis Iesu mi, Infans adorate,\nveni ad animas nostras! Veni, ne tardaveris!",
+  "stanzas": [
+   "O Sapientia summa Dei excelsi,\nquae te, Sancte, ad infantis mensuram demittis!\nO Divine Infans, veni ut doceas nos\nprudentiam quae veros sapientes facit!",
+   "O Adonai potens, qui Moysi loquens\npopulo Israel mandata dedisti!\nAh, veni cito ad redimendum nos,\net Infans infirmus brachium forte ostendat!",
+   "O radix sacra Iesse, quae in excelso\northi nardum tuam fragrantem offers!\nDulcissime Infans, qui vocatus es\nlilium convallium, flos campi pulcher.",
+   "Clavis David, quae exsuli aperis\nclausas portas regiae aulae!\nEduc nos, o Infans, manu tua candida\nde tristi carcere quem peccatum struxit!",
+   "O lumen Orientis, sol radiorum aeternorum,\nin tenebris splendorem tuum videamus!\nInfans tam pretiose, gaudium Christiani,\nfulgeat risus dulcium labiorum tuorum.",
+   "Speculum sine macula, sancte sanctorum,\nimago Dei excelsi sine pari!\nDele culpas nostras, salva exsulem,\net in forma infantis miserum protege!",
+   "Rex Gentium, Emmanuel praeclare,\nexspectatio Israel, pastor gregis!\nInfans qui baculo suavi pascis\net ovem indomitam et agnum mansuetum!",
+   "Aperiantur caeli et pluat desuper\nros beneficus quasi sancta irrigatio!\nVeni, Infans formose, veni, Deus homo factus!\nLuce, stella pulchra! Germina, flos campi!",
+   "Veni, quia Maria iam bracchia parat\nut Infantem suum tempore propinquo videat!\nVeni, quia Ioseph, sancto desiderio,\nse praeparat ut amoris tui tabernaculum fiat!",
+   "Auxilium infirmi, refugium dolentis,\nsolacium tristis, lux exsulis!\nVita vitae meae, Domine adorate,\namice constans, frater divine!",
+   "Veni ante oculos meos, amore tui captos!\nOsculer pedes tuos, osculer manus tuas!\nProstratus in terra bracchia tibi tendo,\net plus quam verba mea, lacrimae tibi loquuntur!"
+  ],
+  "end": "Veni, Salvator noster, quem suspiramus!\nVeni ad animas nostras! Veni, ne tardaveris!"
+ },
+ "nino": {
+  "title": "Oratio ad Iesum Infantem",
+  "text": [
+   "Memento, o dulcissime Iesu Infans, te dixisse venerabili Margaritae a Sanctissimo Sacramento, et in ea omnibus devotis tuis, haec verba pauperi humanitati nostrae oppressae et dolenti tam consolatoria: «Quidquid petere volueris, pete per merita infantiae meae, et nihil tibi negabitur».",
+   "Pleni fiducia in te, o Iesu, qui ipsa veritas es, venimus ut omnem miseriam nostram tibi exponamus. Adiuva nos ut vitam sanctam agamus, ad aeternitatem beatam consequendam. Concede nobis, per infinita infantiae tuae merita, gratiam qua tantopere indigemus.",
+   "Tibi nos tradimus, o Infans omnipotens, certi spem nostram non frustratum iri, et te, vi divinae promissionis tuae, supplicationem nostram suscepturum et benigne impleturum. Amen."
+  ]
+ },
+ "days": [
+  {
+   "theme": "Verbum in sinu Patris",
+   "text": [
+    "In principio temporum Verbum in sinu Patris in excelsis caelorum quiescebat; ibi erat causa simul et exemplar totius creationis. In illis profunditatibus immensae aeternitatis manebat Infans Bethlehem, antequam in terram descendere dignaretur et speluncam Bethlehem visibiliter possideret. Illic origines eius quaerendae sunt, quae numquam coeperunt; illinc genealogia Aeterni, qui maiores non habet, ducenda est, et vita infinitae complacentiae quam ibi agebat contemplanda.",
+    "Vita Verbi aeterni in sinu Patris mirabilis erat, et tamen, o sublime mysterium, aliam sedem quaerit, domum creatam. Non quia in aeterna sua sede infinitae beatitudini eius aliquid deesset, sed quia infinita eius misericordia redemptionem et salutem generis humani desiderabat, quae sine eo fieri non poterant. Peccatum Adae Deum offenderat, et infinita illa offensa nonnisi per merita ipsius Dei remitti poterat. Genus Adae inoboediens fuerat et poenam aeternam meruerat; necesse ergo erat, ut salvaretur et culpa expiaretur, ut Deus, caelo non relicto, formam hominis in terra sumeret et oboedientia erga consilia Patris inoboedientiam, ingratitudinem et rebellionem illam expiaret.",
+    "Necesse erat, ex consilio amoris eius, ut formam, infirmitates et limites hominis sumeret; ut cresceret, ut homini incrementum spiritale daret; ut pateretur, ut eum doceret passionibus suis et superbiae mori. Ideo Verbum aeternum, desiderio salvandi hominis ardens, et ipsum hominem fieri statuit, et sic reum redimere."
+   ]
+  },
+  {
+   "theme": "Fiat Mariae in Nazareth",
+   "text": [
+    "Verbum aeternum naturam creatam sumpturum est in sancta domo Nazareth, ubi Maria et Ioseph habitabant. Cum umbra decreti divini super eam descendit, Maria sola erat et in oratione absorpta. Silentes noctis horas in arctissima cum Deo coniunctione agebat; et dum orabat, Verbum creatam sedem suam possedit. Non tamen improviso venit: antequam adesset, nuntium misit, archangelum Sanctum Gabrielem, ut a Maria Dei nomine consensum ad incarnationem peteret. Creator magnum illud mysterium sine assensu creaturae suae perficere noluit.",
+    "Momentum illud sollemnissimum fuit: in potestate Mariae erat recusare… Quibus adorandis deliciis, qua ineffabili complacentia Sanctissima Trinitas exspectavit ut Maria labia aperiret et «fiat» illud pronuntiaret, quod auribus eius suavis melodia fuit, et quo profunda eius humilitas omnipotenti divinae voluntati se conformabat! Virgo Immaculata assensum dedit. Archangelus evanuit. Deus natura creata se induit; voluntas aeterna impleta est et creatio perfecta. In regionibus mundi angelici ingens exsultatio erumpit, sed Virgo Maria nec eam audiebat nec ei animum adhibuisset. Caput inclinatum tenebat, et anima eius in silentio Dei silentio simili mersa erat.",
+    "Verbum caro factum erat, et quamvis mundo adhuc invisibile, iam inter homines habitabat quos immensus eius amor redimere venerat. Non iam erat solum Verbum aeternum; erat Iesus Infans specie humana indutus, iam confirmans laudem quam omnes generationes ei tribuerunt, cum eum speciosum forma prae filiis hominum vocaverunt."
+   ]
+  },
+  {
+   "theme": "Anima et corpus Iesu Infantis",
+   "text": [
+    "Sic Iesus Infans vitam incarnatam inceperat. Consideremus animam gloriosam et sanctum corpus quod sumpserat, ea profunde adorantes. Admiremur primum in anima huius Divini Infantis plenitudinem gratiae sanctificantis et scientiae beatae, qua ab initio vitae suae divinam essentiam clarius quam omnes angeli vidit, et praeterita et futura cum omnibus arcanis legit. Nihil acquirendo didicit quod non iam per infusionem a primo instanti sui esse sciret; omnes tamen naturae nostrae infirmitates assumpsit quibus digne subici poterat, etiam cum ad magnum opus perficiendum necessariae non essent. Rogemus eum ut divinae eius facultates infirmitatem nostrarum suppleant et novas eis vires dent; ut memoria eius nos doceat beneficiorum eius meminisse, intellectus de eo cogitare, voluntas nihil facere nisi quod ipse vult et in eius servitium.",
+    "Ab anima Iesu Infantis ad corpus eius transeamus, quod mundus mirabilium erat, opus summum manus Dei. Non erat, ut nostrum, animae impedimentum; immo novum sanctitatis elementum. Voluit ut parvum et infirmum esset sicut infantium, et omnibus infantiae incommodis subiectum, ut nobis similior fieret et humiliationum nostrarum particeps. Spiritus Sanctus hoc corpusculum divinum tanta subtilitate et tanta sentiendi facultate formavit, ut ultra modum pati posset ad magnum opus redemptionis nostrae perficiendum. Pulchritudo huius corporis divini omnia quae umquam excogitata sunt superavit; divinus sanguis qui ab ipso incarnationis momento in venis eius fluere coepit, ipse est qui omnes maculas mundi rei abluit. Rogemus eum ut nostras in sacramento paenitentiae abluat, ut dies Nativitatis eius nos inveniat purificatos, veniam consecutos et paratos ad eum cum amore et fructu spiritali recipiendum."
+   ]
+  },
+  {
+   "theme": "Oratio Infantis in sinu Mariae",
+   "text": [
+    "Iam in sinu matris Iesus Infans plenam suam Deo subiectionem exercere coepit, quam sine ulla intermissione per totam vitam continuavit. Patrem aeternum adorabat, amabat, voluntati eius se subiciebat, statum in quo erat cum resignatione accipiebat, omnem eius infirmitatem, humiliationem et incommoda cognoscens. Quis nostrum in talem statum, pleno usu rationis et reflexionis, redire vellet? Quis tam diuturnum, tam omni modo molestum martyrium sciens sustineret? Sic Divinus Infans dolorosum et humilem cursum ingressus est; sic coram Patre se exinanire coepit, nos docere quid Deus a creatura sua mereatur, superbiam nostram, omnium peccatorum originem, expiare, et totam superbiae culpam et perturbationem nobis sentiendam praebere.",
+    "Vere orare cupimus; incipiamus exactam orationis ideam formare, Infantem in sinu matris contemplantes. Divinus Infans orat, et excellentissime orat. Non loquitur, non meditatur, non in teneros affectus effunditur. Ipse status eius, animo Deum honorandi acceptus, oratio eius est, et status ille summe exprimit quidquid Deus meretur et quomodo a nobis adorari velit.",
+    "Iungamur orationibus Infantis Dei in sinu Mariae; iungamur profundae eius demissioni, et hic sit primus affectus sacrificii nostri Deo. Demus nos Deo, non ut aliquid simus, sicut vanitas nostra semper affectat, sed ut nihil simus, ut in aeternum consumamur et exinaniamur, ut aestimationi nostri ipsorum renuntiemus, omni curae magnitudinis nostrae etiam spiritalis, omni motui vanae gloriae. Evanescamus ante oculos nostros, et Deus solus sit nobis omnia."
+   ]
+  },
+  {
+   "theme": "Exspectatio Mariae",
+   "text": [
+    "Vidimus vitam quam Iesus Infans in sinu purissimae Matris agebat; videamus hodie vitam quam Maria eodem tempore agebat. In ea immorari oportet, si sublimia incarnationis mysteria, quantum angusta nostra capacitas sinit, intellegere volumus et quomodo eis respondere debeamus.",
+    "Maria numquam desinebat momentum illud desiderare quo visione beata terrestri frueretur: facie Dei incarnati. Videre mox debebat faciem illam humanam quae caelum per omnem aeternitatem illustratura erat. Amorem filialem legere debebat in ipsis oculis quorum radii felicitatem inter milia milium electorum in aeternum diffusuri erant. Faciem illam cottidie, omni hora, omni momento, per multos annos visura erat. Visura erat eam in apparenti infantiae ignorantia, in propriis iuventutis gratiis et in serenitate meditativa aetatis maturae… De divina illa facie quidquid vellet faceret; eam ad suam premere posset tota libertate amoris materni, osculis tegere labia quae sententiam de omnibus hominibus pronuntiatura erant, eam pro libitu dormientem vel vigilantem contemplari, donec memoria teneret… Quam ardenter diem illum desiderabat!",
+    "Talis erat exspectatio Mariae… In se inaudita erat, sed nihilominus magnificum exemplar totius vitae Christianae. Ne contenti simus Iesum in Maria habitantem admirari: etiam in nobis habitat per essentiam, potentiam et praesentiam.",
+    "Ita, Iesus in nobis et ex nobis continuo nascitur, per bona opera quae nos facere posse efficit et per nostram cum gratia cooperationem; ita ut anima in gratia constituta sit perpetuus Mariae sinus, Bethlehem interior sine fine. Post communionem Iesus in nobis aliquot momenta habitat, vere et substantialiter ut Deus et homo, quia idem Infans qui in Maria erat etiam in Sanctissimo Sacramento est. Quid est hoc totum nisi participatio vitae Mariae per illos menses mirabiles, et exspectatio deliciis plena sicut eius?"
+   ]
+  },
+  {
+   "theme": "Iter ad Bethlehem",
+   "text": [
+    "Iesus Nazareth conceptus erat, in domicilio Ioseph et Mariae, et illic, ut omnia suadebant, nasciturus erat. Sed Deus aliter disposuerat, et prophetae nuntiaverant Messiam in Bethlehem Iuda, civitate David, nasciturum. Ut haec praedictio impleretur, Deus medio usus est quod nullam cum ea rationem habere videbatur: edicto Caesaris Augusti, ut omnes imperii Romani subditi in loco originis suae profiterentur. Maria et Ioseph, ut de domo David, ab itinere in Bethlehem non erant immunes. Nec condicio Beatissimae Virginis nec Ioseph necessitas cottidiani laboris, quo victum parabant, eos ab hoc longo et laborioso itinere eximere potuerunt, tempore anni asperrimo et molestissimo.",
+    "Iesus non ignorat quo loco nasci debeat, et parentibus suis inspirat ut se Providentiae tradant, et sic, nescientes, ad consilia eius exsequenda concurrant. Animae interiores, hunc Divini Infantis modum agendi observate, quia in vita spiritali gravissimus est; discite eum qui se Deo tradidit iam sui iuris non esse, nec quovis momento velle debere nisi quod Deus pro eo vult, eum caece sequentem etiam in rebus externis, ut in loci mutatione, quocumque ei placuerit ducere. Hanc dependentiam et fidelitatem inviolatam in tota vita Iesu Christi observare poteritis, et in hoc praesertim sancti et animae vere interiores eum imitari studuerunt, propriae voluntati omnino renuntiantes."
+   ]
+  },
+  {
+   "theme": "Desideratus gentium",
+   "text": [
+    "Repraesentemus nobis iter Mariae et Ioseph in Bethlehem, secum ferentium, nondum natum, Creatorem universi hominem factum. Contemplemur humilitatem et oboedientiam huius Divini Infantis, qui, quamvis ex gente Iudaeorum et populum suum per saecula inexplicabili dilectione prosecutus, ita principi alienigenae censum provinciae agenti oboedit, quasi in ea re aliquid sibi blandiretur et occasionem arripere festinaret, ut publice et authentice tamquam subditus inscriberetur eo ipso momento quo in mundum veniebat. Nonne mirum est humiliationem, quae creaturae tam invictam repugnantiam movet, solam rem creatam esse videri quae Creatorem alliciat? Nonne humilitas Iesu nos docebit pulchram hanc virtutem amare?",
+    "Ah, veniat momentum quo appareat desideratus gentium, quia omnia hunc felicem eventum clamant! Mundus, tenebris et aerumnis mersus, levamen malorum quaerens nec inveniens, Liberatorem suum suspirat. Desiderium Ioseph et exspectatio Mariae res sunt quas lingua humana exprimere non potest. Pater aeternus, si hac voce uti licet, adorabiliter impatiens est Filium suum unigenitum mundo dandi eumque locum suum inter creaturas visibiles occupantem videndi.",
+    "Spiritus Sanctus ardet desiderio hanc sanctam humanitatem tam pulchram in lucem proferendi, quam ipse tam singulari et divina cura formavit. Quod ad Divinum Infantem attinet, tot desideriorum obiectum, meminerimus eum ad nos accedere sicut ad Bethlehem accedebat. Desiderio nostro momentum adventus eius acceleremus; animas nostras purificemus ut mystica eius sedes sint, et corda nostra ut terrena eius domus; actus nostri mortificationis et abnegationis «parent viam Domini et rectas faciant semitas eius»."
+   ]
+  },
+  {
+   "theme": "Non erat eis locus in diversorio",
+   "text": [
+    "Ioseph et Maria Bethlehem perveniunt, hospitium in deversoriis quaerentes; sed non inveniunt, sive quia omnia occupata erant, sive quia propter paupertatem repellebantur. Nihil tamen pacem interiorem eorum perturbare potest qui in Deo defixi sunt. Si Ioseph mirabatur cum de domo in domum repelleretur, quia de Maria et Infante cogitabat, tranquille quoque subridebat cum oculos in castam sponsam converteret. Infans nondum natus de illis repulsis gaudebat, futurarum humiliationum praeludio. Omnis vox aspera, strepitus omnis ianuae ante eos clausae, id erat quod quaerere venerat. Desiderium illarum humiliationum ad formam humanam sumendam eum adduxerat.",
+    "O Divine Infans Bethlehem! Hi dies, quos tot homines in festis et oblectationibus aut in commodis et opulentis domibus molliter quiescentes egerunt, parentibus tuis dies laboris et omnis generis vexationum fuerunt. Heu, spiritus Bethlehem est mundi qui Deum oblitus est. Quoties et noster fuit! Nonne vocationibus Dei, qui nos ad conversionem, ad sanctificationem vel ad voluntatis suae conformitatem invitat, continuo ianuam aspera ingratitudine claudimus? Nonne aerumnis nostris male utimur, caelestem notam ignorantes quam unaquaeque suo modo impressam gerit? Deus saepe in vita ad nos venit, sed faciem eius non cognoscimus, aut non agnoscimus donec, post repulsam nostram, terga vertit et recedit.",
+    "Sol diei XXIV Decembris post tecta Bethlehem occidit, et ultimi eius radii vertices rupium praeruptarum circumstantium inaurant. Homines rudes Dominum in viis illius vici orientalis impellunt et, matre eius visa, ianuas claudunt. Caeli fornix supra colles a pastoribus frequentatos purpurascit. Stellae alia post aliam apparent. Paucae adhuc horae, et Verbum aeternum apparebit."
+   ]
+  },
+  {
+   "theme": "Nox Bethlehem",
+   "text": [
+    "Nox iam omnino super campos Bethlehem cecidit. Ab hominibus repulsi et sine tecto, Maria et Ioseph ex inhospitali oppido exierunt et in speluncam ad radices collis confugerunt. Reginam angelorum sequebatur asinus qui ei in itinere humile iumentum fuerat, et in illa spelunca bovem mansuetum invenerunt, ibi fortasse ab aliquo viatore relictum qui hospitium in oppido quaesierat.",
+    "Divinus Infans, a creaturis rationalibus ignoratus, ad irrationales confugere debebit, ut tepido halitu suo gelidum noctis hibernae aerem calefaciant et hoc modo et humili habitu suo reverentiam et adorationem ei exhibeant quam Bethlehem negaverat. Lanterna subrubra quam Ioseph manu tenet pauperrimum illud receptaculum tenuiter illustrat, praesepe illud palea plenum, quod figura prophetica est mirabilium altaris et intimae ac prodigiosae unionis eucharisticae quam Iesus cum hominibus initurus est. Maria in medio speluncae orat, et sic horae noctis illius mysterii plenae silenter transeunt.",
+    "Sed media nox advenit, et subito in praesepio, paulo ante vacuo, videmus Divinum Infantem exspectatum, praenuntiatum, quattuor milia annorum ineffabili desiderio exoptatum. Ad pedes eius Sanctissima Mater procumbit, in excessu adorationis cuius nulla res ideam dare potest. Ioseph quoque accedit et ei obsequium praestat, quo mysteriosum et inaestimabile munus patris putativi Redemptoris hominum inaugurat. Multitudo angelorum, quae de caelis descendit ut hoc mirabile sine pari contempletur, gaudium suum erumpere sinit et in auris personare facit concentum illius Gloria in excelsis, qui echo est adorationis circa Altissimum, pauperis terrae auribus ad momentum perceptibilis facta.",
+    "Ab eis vocati, pastores regionis catervatim accurrunt ut recens natum adorent eique humilia dona offerant. Iam in Oriente mysteriosa stella Iacob fulget, et iam splendida Magorum caravana Bethlehem versus proficiscitur, qui paucis post diebus ad pedes Divini Infantis aurum, tus et myrrham deponent, caritatis, adorationis et mortificationis symbola.",
+    "O Infans adorate! Nos quoque, qui hanc novenam egimus ut nos ad diem Nativitatis tuae praepararemus, pauperem adorationem nostram tibi offerre volumus. Ne eam repellas! Veni ad animas nostras, veni ad corda nostra amore plena! Accende in eis devotionem erga sanctam infantiam tuam, non intermittentem neque tempore Nativitatis tuae circumscriptam, sed semper et omni tempore; devotionem quae, fideliter exercita et zelo propagata, nos ad vitam aeternam perducat, a peccato liberans et omnes virtutes Christianas in nobis serens."
+   ]
+  }
+ ]
+}

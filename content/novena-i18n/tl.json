@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "Nobena ng Pasko (Novena de Aguinaldos)",
+  "lead": "Mula Disyembre 16 hanggang 24, tuwing ikapito ng gabi (oras sa Colombia), sabay-sabay tayong nananalangin mula sa Bucaramanga. Tipunin ang iyong pamilya, magsindi ng kandila sa tabi ng belen at sundan ang pagkakasunod sa ibaba. Ito ang nobenang dinarasal ng mga pamilyang Colombiano nang higit sa dalawang siglo.",
+  "desc": "Ang buong Novena de Aguinaldos, mula Disyembre 16 hanggang 24: mga panalangin, pagninilay sa bawat araw, gozos at mga awiting pamasko.",
+  "tabs": "Mga araw ng nobena",
+  "day": "Araw",
+  "order": ["Sa ngalan ng Ama, at ng Anak, at ng Espiritu Santo. Amen.", "Panalangin sa bawat araw", "Pagninilay sa araw na ito", "Panalangin sa Mahal na Birhen", "Panalangin kay San Jose", "Gozos (mga galak)", "Panalangin sa Batang Hesus", "Mga awiting pamasko"],
+  "consideration": "Pagninilay sa araw na ito",
+  "considerationNote": "Kusang bumubukas ang pagninilay ngayong araw. Pindutin ang ibang araw para basahin ito.",
+  "villancicos": "Mga awiting pamasko",
+  "villancicosText": "Nagtatapos ang bawat gabi sa mga nakagisnang awit: sa Colombia, Tutaina, Los peces en el río, El burrito sabanero…; sa Pilipinas, Ang Pasko ay Sumapit, at saanman, Payapang Daigdig at Silent Night.",
+  "heroLink": "Nobena ng Pasko · araw {n} · ika-7 ng gabi sa Colombia",
+  "refrainShort": "Matamis kong Hesus…",
+  "playlist": "Pakinggan sa YouTube: gozos at mga awit sa bawat gabi"
+ },
+ "source": "Tradisyonal na teksto ni Fray Fernando de Jesús Larrea (unang edisyon, Santafé, 1784), na inangkop sa pagtatapos ng ika-19 na siglo ni Madre María Ignacia (Bertilda Samper), na nagdagdag ng gozos. Salin sa Tagalog ng Oriens.",
+ "todos": {
+  "title": "Panalangin sa bawat araw",
+  "text": [
+   "Kagandahang-loob na Diyos ng walang hanggang pag-ibig, na lubos na nagmahal sa sangkatauhan hanggang ibinigay mo sa amin ang iyong Anak bilang pinakamahalagang tanda ng iyong pag-ibig, upang, nagkatawang-tao sa sinapupunan ng isang Birhen, siya ay isilang sa isang sabsaban para sa aming kaligtasan at kagalingan: sa ngalan ng lahat ng tao, pinasasalamatan kita nang walang hanggan sa napakadakilang biyayang ito.",
+   "Bilang ganti, iniaalay ko sa iyo ang karalitaan, kababaang-loob at lahat ng kabanalan ng iyong Anak na naging tao, at nagsusumamo ako, alang-alang sa kanyang banal na kabutihan, sa mga hirap na pinagdaanan niya sa pagsilang at sa malalambot na luhang ibinuhos niya sa sabsaban, na ihanda mo ang aming mga puso ng malalim na kababaang-loob, ng nagliliyab na pag-ibig at ng gayong pagtalikod sa lahat ng makamundo, upang ang bagong silang na si Hesus ay magkaroon dito ng kanyang duyan at manahan dito magpakailanman. Amen."
+  ],
+  "after": "Dasalin nang tatlong beses ang Luwalhati."
+ },
+ "virgen": {
+  "title": "Panalangin sa Mahal na Birhen",
+  "text": [
+   "Dakilang Maria, na dahil sa iyong mga dakilang kabanalan, lalo na sa iyong kababaang-loob, ay naging karapat-dapat na piliin ng Diyos mismo bilang kanyang ina: isinasamo ko na ikaw mismo ang maghanda at magsaayos ng aking kaluluwa, at ng kaluluwa ng lahat ng magdarasal ng nobenang ito sa panahong ito, para sa espirituwal na pagsilang ng iyong sinasambang Anak.",
+   "O pinakamatamis na Ina, ibahagi mo sa akin ang kaunti ng malalim na katahimikan ng loob at banal na lambing na ipinaghintay mo sa kanya, upang gawin mo kaming hindi gaanong di-karapat-dapat na makita siya, mahalin at sambahin magpasawalang hanggan. Amen."
+  ],
+  "after": "Dasalin nang tatlong beses ang Aba Ginoong Maria."
+ },
+ "jose": {
+  "title": "Panalangin kay San Jose",
+  "text": [
+   "O kabanal-banalang Jose, esposo ni Maria at tagapag-alagang ama ni Hesus! Walang hanggan ang pasasalamat ko sa Diyos dahil pinili ka niya para sa gayong kadakilang mga misteryo at pinalamutian ka ng lahat ng kaloob na angkop sa napakataas na karangalan.",
+   "Isinasamo ko sa iyo, alang-alang sa pag-ibig mo sa Banal na Sanggol, na pag-alabin mo ako sa masidhing pagnanais na makita siya at tanggapin siya sa sakramento, hanggang makita ko siya sa kanyang banal na kalikasan at ikagalak siya sa langit. Amen."
+  ],
+  "after": "Dasalin ang Ama Namin, ang Aba Ginoong Maria at ang Luwalhati."
+ },
+ "gozos": {
+  "title": "Gozos (mga galak)",
+  "intro": "Bawat taludtod ay gumugunita sa isa sa mga antipona ng «O» na inaawit ng Simbahan mula Disyembre 17 hanggang 23: Karunungan, Adonai, Ugat ni Jesse, Susi ni David, Bukang-liwayway, Hari ng mga bansa, Emmanuel. Ang sa Bukang-liwayway, «O Oriens» sa Latin, ang pinagmulan ng pangalan ng proyektong ito. Sa Colombia ay inaawit ang mga ito; narito ang tapat na salin, walang tugma.",
+  "refrain": "Matamis kong Hesus, Batang sinasamba,\nhalina sa aming kaluluwa! Halina, huwag nang magtagal!",
+  "stanzas": [
+   "O pinakamataas na Karunungan ng dakilang Diyos,\nna nagpapakababa, Banal, sa sukat ng isang bata!\nO Banal na Sanggol, halina at turuan kami\nng dunong na gumagawa ng tunay na marunong!",
+   "O makapangyarihang Adonai, na nang kausapin si Moises\nay nagbigay ng mga utos sa bayang Israel!\nHalina agad upang kami ay tubusin,\nat ipakita ng mahinang Sanggol ang lakas ng kanyang bisig!",
+   "O banal na ugat ni Jesse, na mula sa kaitaasan\nay iniaalay sa mundo ang iyong mabangong nardo!\nPinakamatamis na Sanggol, ikaw na tinawag\nna liryo ng mga lambak, magandang bulaklak ng parang.",
+   "Susi ni David na nagbubukas sa tinapon\nng saradong pintuan ng palasyo ng hari!\nIlabas mo kami, o Sanggol, ng iyong maputing kamay\nmula sa malungkot na bilangguang itinayo ng kasalanan!",
+   "O liwanag ng Silangan, araw ng walang hanggang sinag,\nsa gitna ng dilim ay makita nawa namin ang iyong ningning!\nMahalagang Sanggol, galak ng Kristiyano,\nmagliwanag nawa ang ngiti ng iyong matamis na labi.",
+   "Salaming walang bahid, banal ng mga banal,\nwalang kapantay na larawan ng dakilang Diyos!\nBurahin mo ang aming sala, iligtas ang tinapon,\nat sa anyo ng isang bata, kalingain ang kaawa-awa!",
+   "Hari ng mga bansa, maluwalhating Emmanuel,\nhinihintay ng Israel, pastol ng kawan!\nSanggol na nagpapastol sa malambot na tungkod\nng matigas na tupa at ng maamong kordero!",
+   "Bumukas nawa ang langit at umulan mula sa itaas\nng mapagpalang hamog na parang banal na dilig!\nHalina, magandang Sanggol, halina, Diyos na naging tao!\nMagningning, magandang tala! Sumibol, bulaklak ng parang!",
+   "Halina, sapagkat binubuksan na ni Maria ang kanyang bisig\nupang makita ang kanyang Sanggol sa nalalapit na panahon!\nHalina, sapagkat si Jose, sa banal na pananabik,\nay naghahandang maging tahanan ng iyong pag-ibig!",
+   "Tulong ng mahina, kanlungan ng naghihirap,\naliw ng nalulungkot, liwanag ng tinapon!\nBuhay ng aking buhay, Panginoong sinasamba,\nmatapat kong kaibigan, banal kong kapatid!",
+   "Halina sa harap ng aking mga matang umiibig sa iyo!\nMahagkan ko nawa ang iyong mga paa at mga kamay!\nNakadapa sa lupa, iniuunat ko sa iyo ang aking bisig,\nat higit sa aking mga salita, ang luha ko ang nagsasalita sa iyo!"
+  ],
+  "end": "Halina, aming Tagapagligtas, na aming pinananabikan!\nHalina sa aming kaluluwa! Halina, huwag nang magtagal!"
+ },
+ "nino": {
+  "title": "Panalangin sa Batang Hesus",
+  "text": [
+   "Alalahanin mo, o pinakamatamis na Batang Hesus, na sinabi mo sa kagalang-galang na Margarita ng Kabanal-banalang Sakramento, at sa pamamagitan niya sa lahat ng iyong deboto, ang mga salitang ito na lubhang nakaaaliw sa aming kawawa, pinahihirapan at nagdurusang sangkatauhan: «Anumang nais mong hingin, hingin mo alang-alang sa kabutihan ng aking pagkabata, at walang ipagkakait sa iyo.»",
+   "Puspos ng pagtitiwala sa iyo, o Hesus, na siyang katotohanan mismo, lumalapit kami upang ilahad sa iyo ang lahat ng aming paghihirap. Tulungan mo kaming mamuhay nang banal, upang makamtan ang maligayang walang hanggan. Ipagkaloob mo sa amin, alang-alang sa walang hanggang kabutihan ng iyong pagkabata, ang biyayang lubos naming kailangan.",
+   "Ipinagkakatiwala namin ang aming sarili sa iyo, o makapangyarihang Sanggol, tiyak na hindi mabibigo ang aming pag-asa at, ayon sa iyong banal na pangako, tatanggapin mo at diringgin nang may kabutihan ang aming samo. Amen."
+  ]
+ },
+ "days": [
+  {
+   "theme": "Ang Salita sa sinapupunan ng Ama",
+   "text": [
+    "Sa simula ng panahon, ang Salita ay nananahan sa sinapupunan ng Ama sa pinakamataas na kalangitan; doon siya ang sanhi at kasabay nito ang huwaran ng lahat ng nilikha. Sa kalaliman ng walang sukat na walang hanggan naroon ang Sanggol ng Betlehem bago siya nagpakababang bumaba sa lupa at hayagang manahan sa yungib ng Betlehem. Doon natin dapat hanapin ang kanyang pinagmulan, na kailanman ay hindi nagsimula; mula roon natin dapat bilangin ang lahi ng Walang Hanggan, na walang ninuno, at pagnilayan ang buhay ng walang hanggang kagalakan na kanyang tinamasa roon.",
+    "Kahanga-hanga ang buhay ng walang hanggang Salita sa sinapupunan ng Ama, at gayunman, dakilang misteryo, naghahanap siya ng ibang tahanan, isang tahanang nilikha. Hindi dahil may kulang sa kanyang walang hanggang kaligayahan, kundi dahil ang kanyang walang hanggang awa ay nananabik sa pagtubos at kaligtasan ng sangkatauhan, na hindi mangyayari kung wala siya. Ang kasalanan ni Adan ay nakasakit sa Diyos, at ang walang hanggang pagkakasalang iyon ay mapapatawad lamang sa pamamagitan ng kabutihan ng Diyos mismo. Ang lahi ni Adan ay sumuway at karapat-dapat sa walang hanggang parusa; kaya kinailangang, upang iligtas ito at bayaran ang sala nito, ang Diyos, nang hindi iniiwan ang langit, ay mag-anyong tao sa lupa at sa pamamagitan ng pagsunod sa balak ng Ama ay pagbayaran ang pagsuway, kawalan ng utang na loob at paghihimagsik na iyon.",
+    "Kinailangan, ayon sa balak ng kanyang pag-ibig, na tanggapin niya ang anyo, kahinaan at hangganan ng tao; na siya ay lumaki, upang palaguin ang tao sa espiritu; na siya ay magdusa, upang turuan ang tao na mamatay sa kanyang mga hilig at kapalaluan. Kaya ang walang hanggang Salita, nag-aalab sa pagnanais na iligtas ang tao, ay nagpasyang maging tao rin at sa gayon ay tubusin ang nagkasala."
+   ]
+  },
+  {
+   "theme": "Ang «oo» ni Maria sa Nazaret",
+   "text": [
+    "Ang walang hanggang Salita ay malapit nang tanggapin ang kanyang nilikhang kalikasan sa banal na tahanan sa Nazaret, kung saan nakatira sina Maria at Jose. Nang lumilim sa kanya ang anino ng banal na pasya, si Maria ay nag-iisa at lubog sa panalangin. Ginugugol niya ang tahimik na oras ng gabi sa pinakamalapit na pakikiisa sa Diyos; at habang siya ay nananalangin, inangkin ng Salita ang kanyang nilikhang tahanan. Gayunman, hindi siya dumating nang biglaan: bago siya dumating, nagpadala siya ng sugo, ang arkanghel San Gabriel, upang hingin kay Maria, sa ngalan ng Diyos, ang kanyang pagsang-ayon sa pagkakatawang-tao. Hindi ninais ng Manlilikha na isakatuparan ang dakilang misteryong iyon nang walang pahintulot ng kanyang nilalang.",
+    "Napakadakila ng sandaling iyon: malaya si Maria na tumanggi… Sa anong kagalakan, sa anong di-maipaliwanag na kaluguran naghintay ang Kabanal-banalang Santatlo na buksan ni Maria ang kanyang labi at bigkasin ang «oo» na tiyak na parang matamis na himig sa kanilang pandinig, at sa pamamagitan nito ay umayon ang kanyang malalim na kababaang-loob sa makapangyarihang kalooban ng Diyos! Ang Birheng Kalinis-linisan ay nagbigay ng kanyang pagsang-ayon. Naglaho ang arkanghel. Ang Diyos ay nagbihis ng nilikhang kalikasan; natupad ang walang hanggang kalooban at nabuo ang paglikha. Sa daigdig ng mga anghel ay sumabog ang napakalaking galak, ngunit hindi ito narinig ni Birheng Maria, at hindi rin niya ito papansinin. Nakayuko ang kanyang ulo at ang kanyang kaluluwa ay lubog sa katahimikang kahawig ng katahimikan ng Diyos.",
+    "Ang Salita ay nagkatawang-tao, at kahit hindi pa nakikita ng mundo, nananahan na siya sa piling ng mga taong naparito upang tubusin ng kanyang walang sukat na pag-ibig. Hindi na lamang siya ang walang hanggang Salita; siya na ang Batang Hesus na nagbihis ng anyong tao, at pinatutunayan na ang papuring ibinigay sa kanya ng lahat ng salinlahi nang tawagin siyang pinakamaganda sa mga anak ng tao."
+   ]
+  },
+  {
+   "theme": "Ang kaluluwa at katawan ng Batang Hesus",
+   "text": [
+    "Ganito sinimulan ng Batang Hesus ang kanyang buhay bilang tao. Pagnilayan natin ang maluwalhating kaluluwa at banal na katawang kanyang tinanggap, at sambahin natin ang mga ito nang buong puso. Hangaan muna natin sa kaluluwa ng Banal na Sanggol na ito ang kaganapan ng kanyang nagpapabanal na grasya at ng kanyang kaalamang makalangit, na sa pamamagitan nito, mula sa unang sandali ng kanyang buhay, nakita niya ang banal na kalikasan nang higit na malinaw kaysa lahat ng anghel at nabasa ang nakaraan at hinaharap kasama ang lahat ng lihim nito. Wala siyang natutuhan sa pag-aaral na hindi pa niya alam mula sa unang sandali ng kanyang pag-iral; ngunit tinanggap niya ang lahat ng kahinaan ng ating kalikasan na maaari niyang pasanin nang may dangal, kahit hindi ito kailangan sa dakilang gawaing kanyang tutuparin. Hilingin natin sa kanya na punan ng kanyang banal na kakayahan ang kahinaan ng atin at bigyan ito ng bagong lakas; na turuan tayo ng kanyang alaala na alalahanin ang kanyang mga biyaya, ng kanyang isip na isipin siya, ng kanyang kalooban na gawin lamang ang kanyang nais at para sa paglilingkod sa kanya.",
+    "Mula sa kaluluwa ng Batang Hesus, tingnan natin ngayon ang kanyang katawan, na isang daigdig ng mga kababalaghan, obra maestra ng kamay ng Diyos. Hindi ito, tulad ng atin, hadlang sa kaluluwa; sa halip, ito ay bagong sangkap ng kabanalan. Ninais niyang maging maliit at mahina ito tulad ng sa mga bata, at sakop ng lahat ng hirap ng pagkabata, upang higit siyang makatulad natin at makabahagi sa ating mga kahihiyan. Hinubog ng Espiritu Santo ang munting banal na katawang iyon nang may gayong kapinuhan at kakayahang makadama, upang makapagdusa nang labis sa pagtupad ng dakilang gawain ng ating pagtubos. Ang kagandahan ng banal na katawang iyon ay higit sa lahat ng naisip kailanman; ang banal na dugong nagsimulang dumaloy sa kanyang mga ugat mula sa sandali ng pagkakatawang-tao ang siyang naghuhugas ng lahat ng dungis ng makasalanang mundo. Hilingin natin sa kanya na hugasan ang atin sa sakramento ng pagbabalik-loob, upang sa araw ng kanyang Pasko ay matagpuan niya tayong malinis, pinatawad at handang tanggapin siya nang may pag-ibig at pakinabang sa kaluluwa."
+   ]
+  },
+  {
+   "theme": "Ang panalangin ng Sanggol sa sinapupunan ni Maria",
+   "text": [
+    "Mula sa sinapupunan ng kanyang ina, sinimulan ng Batang Hesus ang kanyang ganap na pagpapasakop sa Diyos, na nagpatuloy nang walang anumang patlang sa buong buhay niya. Sinasamba niya ang Ama, minamahal siya, sumusunod sa kanyang kalooban, at tinatanggap nang may pagsuko ang kalagayang kinalalagyan niya, batid ang buong kahinaan, kahihiyan at hirap nito. Sino sa atin ang nanaising bumalik sa gayong kalagayan nang may ganap na paggamit ng isip at pagninilay? Sino ang makatitiis nang may kamalayan sa gayon kahaba at kahirap na pagkamartir? Ganito pumasok ang Banal na Sanggol sa kanyang mapait at mapagpakumbabang landas; ganito niya sinimulang ibaba ang sarili sa harap ng Ama, turuan tayo kung ano ang nararapat sa Diyos mula sa kanyang nilalang, pagbayaran ang ating kapalaluan, ugat ng lahat ng ating kasalanan, at ipadama sa atin ang buong sala at gulo ng kapalaluan.",
+    "Nais nating manalangin nang tunay; magsimula tayo sa pagbuo ng wastong larawan nito sa pagninilay sa Sanggol sa sinapupunan ng kanyang ina. Nananalangin ang Banal na Sanggol, at nananalangin sa pinakadakilang paraan. Hindi siya nagsasalita, hindi nagmumuni, hindi bumubuhos sa malalambot na damdamin. Ang kanyang kalagayan mismo, na tinanggap nang may hangaring parangalan ang Diyos, ang kanyang panalangin, at ipinahahayag ng kalagayang iyon ang lahat ng nararapat sa Diyos at kung paano niya nais sambahin natin siya.",
+    "Makiisa tayo sa mga panalangin ng Batang Diyos sa sinapupunan ni Maria; makiisa tayo sa kanyang malalim na pagpapakababa, at ito ang maging unang handog ng ating sakripisyo sa Diyos. Ibigay natin ang ating sarili sa Diyos, hindi upang maging isang bagay, gaya ng laging hinahangad ng ating kayabangan, kundi upang maging wala, upang lubusang matupok at mapakumbaba magpakailanman, upang talikuran ang pagpapahalaga sa sarili, ang anumang pag-aalala sa sariling kadakilaan kahit espirituwal, ang anumang kilos ng palalong kaluwalhatian. Maglaho tayo sa sarili nating paningin, at ang Diyos lamang ang maging lahat para sa atin."
+   ]
+  },
+  {
+   "theme": "Ang paghihintay ni Maria",
+   "text": [
+    "Nakita na natin ang buhay ng Batang Hesus sa sinapupunan ng kanyang kalinis-linisang Ina; tingnan naman natin ngayon ang buhay ni Maria sa panahon ding iyon. Kailangan nating tumigil dito kung nais nating maunawaan, hanggang kaya ng limitado nating isip, ang dakilang misteryo ng pagkakatawang-tao at kung paano tayo dapat tumugon dito.",
+    "Hindi tumigil si Maria sa pananabik sa sandaling matatamasa niya ang makalangit na tanawing iyon sa lupa: ang mukha ng Diyos na nagkatawang-tao. Malapit na niyang makita ang mukhang pantaong iyon na magpapaliwanag sa langit magpakailanman. Mababasa niya ang pag-ibig ng anak sa mismong mga matang ang sinag ay magkakalat ng kaligayahan sa milyun-milyong hinirang magpasawalang hanggan. Makikita niya ang mukhang iyon araw-araw, oras-oras, bawat sandali, sa loob ng maraming taon. Makikita niya ito sa tila kawalang-malay ng pagkabata, sa natatanging alindog ng kabataan at sa mapagnilay na kapanatagan ng hustong gulang… Magagawa niya sa banal na mukhang iyon ang anumang naisin niya; maididikit niya ito sa kanyang pisngi nang may buong layang pag-ibig ng ina, mahahagkan ang mga labing bibigkas ng hatol sa lahat ng tao, mapagmamasdan ito ayon sa nais niya habang natutulog o gising, hanggang maisaulo niya ito… Gaano kaalab ang pananabik niya sa araw na iyon!",
+    "Ganito ang paghihintay ni Maria… Ito ay walang katulad sa sarili nito, ngunit ito rin ang dakilang huwaran ng buong buhay Kristiyano. Huwag tayong makuntento sa paghanga kay Hesus na nananahan kay Maria: nananahan din siya sa atin sa kanyang kalikasan, kapangyarihan at presensya.",
+    "Oo, si Hesus ay patuloy na isinisilang sa atin at mula sa atin, sa pamamagitan ng mabubuting gawang ipinagagawa niya sa atin at ng ating pakikipagtulungan sa grasya; kaya ang kaluluwang nasa grasya ay isang walang hanggang sinapupunan ni Maria, isang Betlehem sa kalooban na walang katapusan. Pagkatapos ng komunyon, si Hesus ay nananahan sa atin sa ilang sandali, tunay at buo bilang Diyos at bilang tao, sapagkat ang Sanggol na nasa kay Maria ay siya ring nasa Kabanal-banalang Sakramento. Ano ang lahat ng ito kundi pakikibahagi sa buhay ni Maria sa mga kahanga-hangang buwang iyon, at isang paghihintay na puno ng kagalakan tulad ng sa kanya?"
+   ]
+  },
+  {
+   "theme": "Ang daan patungong Betlehem",
+   "text": [
+    "Si Hesus ay ipinaglihi sa Nazaret, tahanan nina Jose at Maria, at doon, sa lahat ng posibilidad, siya isisilang. Ngunit iba ang itinakda ng Diyos, at inihayag ng mga propeta na ang Mesiyas ay isisilang sa Betlehem ng Juda, ang lungsod ni David. Upang matupad ang hulang iyon, gumamit ang Diyos ng paraang tila walang kinalaman dito: ang utos ni Emperador Augusto na magpatala ang lahat ng nasasakupan ng imperyong Romano sa kanilang pinagmulang bayan. Sina Maria at Jose, bilang mga inapo ni David, ay hindi exempted sa pagpunta sa Betlehem. Ni ang kalagayan ng Mahal na Birhen, ni ang pangangailangan ni Jose sa araw-araw na hanapbuhay na nagtataguyod sa kanila, ay hindi nakapagligtas sa kanila sa mahaba at mahirap na paglalakbay na ito, sa pinakamalupit at pinakamahirap na panahon ng taon.",
+    "Alam ni Hesus kung saan siya dapat isilang, at binigyang-inspirasyon niya ang kanyang mga magulang na ipagkatiwala ang sarili sa Maykapal, at sa gayon ay makatulong, nang hindi nila namamalayan, sa pagtupad ng kanyang balak. Mga kaluluwang mapagnilay, pansinin ninyo ang ganitong paraan ng Banal na Sanggol, sapagkat ito ang pinakamahalaga sa buhay espirituwal; matutuhan ninyo na ang nagbigay ng sarili sa Diyos ay hindi na pag-aari ng kanyang sarili, at bawat sandali ay dapat lamang naisin ang nais ng Diyos para sa kanya, sinusunod siya nang buong tiwala kahit sa mga panlabas na bagay, gaya ng paglipat ng lugar, saanman siya naisin ng Diyos na dalhin. Makikita ninyo ang ganitong pagdepende at di-natitinag na katapatan sa buong buhay ni Hesukristo, at sa puntong ito pinakamasigasig na tinularan siya ng mga santo at ng mga kaluluwang tunay na mapagnilay, na ganap na tumalikod sa sariling kalooban."
+   ]
+  },
+  {
+   "theme": "Ang hinihintay ng mga bansa",
+   "text": [
+    "Isipin natin ang paglalakbay nina Maria at Jose patungong Betlehem, dala-dala, na hindi pa isinisilang, ang Manlilikha ng sansinukob na naging tao. Pagnilayan natin ang kababaang-loob at pagsunod ng Banal na Sanggol na ito, na kahit mula sa lahing Hudyo at nagmahal sa kanyang bayan sa loob ng maraming siglo nang may di-maipaliwanag na pagkiling, ay sumusunod sa isang dayuhang pinuno na nagsasagawa ng sensus sa kanyang lalawigan, na parang may bagay roon na ikinatutuwa niya, at nagmamadaling samantalahin ang pagkakataong maitala nang opisyal at tunay bilang mamamayan sa mismong sandali ng kanyang pagdating sa mundo. Hindi ba kataka-taka na ang kahihiyan, na nagdudulot sa nilalang ng di-mapaglabanang pag-ayaw, ay tila ang tanging nilikhang bagay na kinahahalinahan ng Manlilikha? Hindi ba tayo tuturuan ng kababaang-loob ni Hesus na mahalin ang magandang kabanalang ito?",
+    "Dumating nawa ang sandaling lilitaw ang hinihintay ng mga bansa, sapagkat ang lahat ay sumisigaw para sa masayang pangyayaring ito! Ang mundo, lubog sa dilim at pighati, naghahanap at hindi makatagpo ng lunas sa kanyang mga sakit, ay nananabik sa kanyang Tagapagpalaya. Ang pananabik ni Jose at ang paghihintay ni Maria ay hindi kayang ipahayag ng wika ng tao. Ang Amang walang hanggan, kung maaaring gamitin ang pananalitang ito, ay kaibig-ibig na naiinip na ibigay ang kanyang bugtong na Anak sa mundo at makita siyang umokupa ng kanyang lugar sa mga nakikitang nilalang.",
+    "Ang Espiritu Santo ay nag-aalab sa pagnanais na ilantad sa liwanag ng araw ang banal at napakagandang pagkataong ito na siya mismo ang humubog nang may natatangi at banal na pag-iingat. Tungkol naman sa Banal na Sanggol, na pinananabikan ng marami, alalahanin natin na papalapit siya sa atin gaya ng paglapit niya sa Betlehem. Pabilisin natin sa ating pananabik ang sandali ng kanyang pagdating; linisin natin ang ating kaluluwa upang maging kanyang mistikong tahanan, at ang ating puso upang maging kanyang tahanan sa lupa; ang ating mga gawa ng pagtitimpi at pagtalikod nawa ang «maghanda ng daan ng Panginoon at magtuwid ng kanyang landas»."
+   ]
+  },
+  {
+   "theme": "Walang lugar para sa kanila sa bahay-panuluyan",
+   "text": [
+    "Dumating sina Jose at Maria sa Betlehem at naghanap ng matutuluyan sa mga bahay-panuluyan; ngunit wala silang natagpuan, maaaring dahil puno na ang lahat, o dahil itinaboy sila dahil sa kanilang karalitaan. Gayunman, walang makagagambala sa panloob na kapayapaan ng mga nakatuon sa Diyos. Kung nababahala si Jose kapag itinataboy sila sa bawat bahay, dahil iniisip niya si Maria at ang Sanggol, ngumingiti rin siya nang payapa kapag tumitingin siya sa kanyang malinis na asawa. Ang Sanggol na hindi pa isinisilang ay nagagalak sa mga pagtanggi, panimula ng kanyang mga kahihiyang darating. Bawat magaspang na tinig, ang ingay ng bawat pintong isinasara sa kanila, ang siyang dumating upang hanapin niya. Ang pagnanais sa mga kahihiyang iyon ang tumulong upang tanggapin niya ang anyong tao.",
+    "O Banal na Sanggol ng Betlehem! Ang mga araw na ito, na ginugol ng marami sa mga piging at libangan o sa maginhawang pagpapahinga sa maririwasang tahanan, ay naging mga araw ng pagod at lahat ng uri ng pagdurusa para sa iyong mga magulang. Aba, ang diwa ng Betlehem ay ang diwa ng isang mundong nakalimot sa Diyos. Ilang ulit na ito ring naging diwa natin! Hindi ba lagi nating isinasara nang may malupit na kawalan ng utang na loob ang pinto sa mga tawag ng Diyos, na nag-aanyaya sa ating magbalik-loob, magpakabanal o umayon sa kanyang kalooban? Hindi ba natin ginagamit nang mali ang ating mga pasakit, hindi kinikilala ang makalangit na tatak na dala ng bawat isa sa sarili nitong paraan? Maraming beses dumarating sa atin ang Diyos sa buhay, ngunit hindi natin nakikilala ang kanyang mukha, o hindi natin siya nakikilala hanggang tumalikod siya at lumayo matapos ang ating pagtanggi.",
+    "Lumulubog ang araw ng Disyembre 24 sa likod ng mga bubong ng Betlehem, at ginigintuan ng huling sinag nito ang mga tuktok ng matatarik na batong nakapalibot dito. Itinutulak ng mga magagaspang na tao ang Panginoon sa mga lansangan ng nayong iyon sa Silangan at isinasara ang kanilang pinto pagkakita sa kanyang ina. Namumula ang langit sa ibabaw ng mga burol na pinupuntahan ng mga pastol. Isa-isang lumilitaw ang mga bituin. Ilang oras na lamang, at lilitaw ang walang hanggang Salita."
+   ]
+  },
+  {
+   "theme": "Ang gabi sa Betlehem",
+   "text": [
+    "Tuluyan nang dumilim sa mga bukirin ng Betlehem. Itinaboy ng mga tao at walang masilungan, lumabas sina Maria at Jose sa di-mapagpatuloy na bayan at sumilong sa isang yungib sa paanan ng burol. Kasunod ng Reyna ng mga anghel ang asnong naging mapagpakumbabang sasakyan niya sa paglalakbay, at sa yungib na iyon ay nakatagpo sila ng isang maamong baka, na marahil ay iniwan doon ng isa sa mga manlalakbay na naghanap ng matutuluyan sa bayan.",
+    "Ang Banal na Sanggol, na hindi kinilala ng kanyang mga nilalang na may isip, ay kailangang bumaling sa mga hayop upang painitin ng kanilang maligamgam na hininga ang malamig na hangin ng gabing iyon ng taglamig, at ipakita sa kanya, sa ganitong paraan at sa kanilang mapagpakumbabang anyo, ang paggalang at pagsambang ipinagkait sa kanya ng Betlehem. Ang mapulang parol na hawak ni Jose ay mahinang nagliliwanag sa napakadukhang lugar na iyon, sa sabsabang puno ng dayami na propetikong larawan ng mga kababalaghan ng altar at ng malapit at kahanga-hangang pakikiisang eukaristiko na papasukin ni Hesus kasama ng mga tao. Nananalangin si Maria sa gitna ng yungib, at tahimik na lumilipas ang mga oras ng gabing puno ng misteryo.",
+    "Ngunit dumating ang hatinggabi, at biglang nakikita natin sa sabsabang kanina'y walang laman ang Banal na Sanggol na hinintay, inihula, pinanabikan sa loob ng apat na libong taon nang may di-masabing pananabik. Sa kanyang paanan nagpapatirapa ang kanyang Kabanal-banalang Ina, sa pagkalulong sa pagsambang walang makapaglalarawan. Lumalapit din si Jose at nag-aalay sa kanya ng paggalang na nagpapasimula ng kanyang mahiwaga at di-matatayang tungkulin bilang tagapag-alagang ama ng Manunubos ng sangkatauhan. Ang napakaraming anghel na bumababa mula sa langit upang pagmasdan ang walang katulad na kababalaghang ito ay hinahayaang sumabog ang kanilang galak at pinaaalingawngaw sa himpapawid ang himig ng Gloria in excelsis, na alingawngaw ng pagsambang pumapalibot sa Kataas-taasan, na sandaling naging naririnig sa tainga ng kawawang lupa.",
+    "Tinawag nila, dumagsa ang mga pastol ng lugar upang sambahin ang bagong silang at ihandog sa kanya ang kanilang abang mga alay. Nagniningning na sa Silangan ang mahiwagang tala ni Jacob, at naglalakbay na patungong Betlehem ang marangyang karaban ng mga Pantas, na sa loob ng ilang araw ay maglalagay sa paanan ng Banal na Sanggol ng ginto, kamanyang at mira, mga sagisag ng pag-ibig, pagsamba at pagtitimpi.",
+    "O sinasambang Sanggol! Kami rin, na nagdasal ng nobenang ito upang maghanda sa araw ng iyong Pasko, ay nais mag-alay sa iyo ng aming abang pagsamba. Huwag mo itong tanggihan! Halina sa aming kaluluwa, halina sa aming pusong puno ng pag-ibig! Pag-alabin mo sa mga ito ang debosyon sa iyong banal na pagkabata, hindi paminsan-minsan o sa panahon lamang ng Pasko, kundi palagi at sa lahat ng panahon; isang debosyong, matapat na isinasagawa at masigasig na ipinalalaganap, ay maghatid sa amin sa buhay na walang hanggan, magpalaya sa amin sa kasalanan at magtanim sa amin ng lahat ng kabanalang Kristiyano."
+   ]
+  }
+ ]
+}
