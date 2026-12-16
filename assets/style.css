@@ -318,9 +318,10 @@ h2 { font-size: 26px }
 .wotd-play { white-space: nowrap; margin-left: .3em; }
 .game .lang-select { margin: 0 .4em; }
 .pj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: .6rem; margin-top: 1rem; }
-.pj-card { position: relative; min-height: 92px; border-radius: 14px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.06); color: inherit; font: inherit; cursor: pointer; padding: .6rem; }
+.pj-card { position: relative; min-height: 92px; border-radius: 14px; border: 1px solid rgba(40,50,90,.22); background: #fff; color: inherit; font: inherit; cursor: pointer; padding: .6rem; }
 .pj-card .pj-face { display: none; font-weight: 600; }
-.pj-card .pj-back { font-size: 1.6rem; opacity: .7; }
+.pj-card .pj-back { font-size: 1.6rem; color: #e0a030; }
+.pj-card { box-shadow: 0 2px 6px rgba(40,50,90,.08); }
 .pj-card.is-up .pj-face { display: block; }
 .pj-card.is-up .pj-back { display: none; }
 .pj-card.is-up { background: rgba(255,216,77,.14); border-color: var(--sun, #ffd84d); }
@@ -333,4 +334,4 @@ h2 { font-size: 26px }
 .og-langs { line-height: 1.6; }
 .vocab-table-wrap { overflow-x: auto; }
 .vocab-table { border-collapse: collapse; font-size: .9rem; min-width: 900px; }
-.vocab-table th, .vocab-table td { padding: .35rem .5rem; border-bottom: 1px solid rgba(255,255,255,.1); text-align: left; vertical-align: top; }
+.vocab-table th, .vocab-table td { padding: .35rem .5rem; border-bottom: 1px solid rgba(40,50,90,.12); text-align: left; vertical-align: top; }
