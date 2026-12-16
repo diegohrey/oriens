@@ -137,9 +137,9 @@ const imageNote = (s, L) => s.imageNote?.[L] ? `<p class="quiet img-note">${esc(
 
 function layout({ L, pagePath, title, desc, body, alt, art = true }) {
   const link = linker(pagePath), t = T[L];
-  const langs = cfg.languages.map(x => x === L
-    ? `<span aria-current="true">${x}</span>`
-    : `<a href="${link(alt ? alt(x) : P.home(x))}" hreflang="${x}" lang="${x}">${x}</a>`).join('');
+  // Selector de idioma: una lista desplegable con el nombre completo de cada idioma, en su propia lengua.
+  const langs = `<select class="lang-select" aria-label="Idioma / Language" onchange="location.href=this.value">${cfg.languages.map(x =>
+    `<option value="${link(alt ? alt(x) : P.home(x))}" lang="${x}"${x === L ? ' selected' : ''}>${esc(T[x].langName)}</option>`).join('')}</select>`;
   const hreflang = cfg.languages.map(x => `<link rel="alternate" hreflang="${x}" href="${cfg.site}/${alt ? alt(x) : P.home(x)}">`).join('');
   const social = ['instagram', 'facebook', 'tiktok', 'youtube', 'x', 'whatsappChannel'].filter(k => cfg[k])
     .map(k => `<a href="${esc(cfg[k])}">${{ instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok', youtube: 'YouTube', x: 'X', whatsappChannel: 'WhatsApp' }[k]}</a>`).join('');
@@ -162,7 +162,7 @@ function layout({ L, pagePath, title, desc, body, alt, art = true }) {
 <header class="top">
   <a class="mark" href="${link(P.home(L))}">Oriens<span>${esc(t.tagline)}</span></a>
   <nav class="nav" aria-label="${t.nav.today}">${navItem('calendar', P.calendar(L))}${navItem('world', P.world(L))}${navItem('portraits', P.portraits(L))}${navItem('about', P.about(L))}</nav>
-  <div class="langs" aria-label="Idioma / Language">${langs}</div>
+  <div class="langs">${langs}</div>
 </header>
 <main id="main">
 ${body}
