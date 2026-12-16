@@ -549,7 +549,6 @@ ${noArt(s) ? '' : obraBlock(s, L)}
     const body = `<section class="band page-head"><h1>${t.calendarTitle}</h1><p class="lead">${esc(C.lead)}</p><p class="lit-year">${esc(C.year(cy.from, cy.to, cy.sunday, cy.weekday))}</p></section>
 <section class="band months">${grid}</section>
 ${legend}
-<section class="band"><h2>${esc(C.galleryTitle)}</h2><p class="quiet">${esc(C.galleryLead)}</p><ul class="calendar">${items}</ul></section>
 ${saintsMap(L, link)}
 <script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'America/Bogota'}),d=document.querySelector('.day[data-date="'+t+'"]');if(d){d.classList.add('is-today');d.setAttribute('aria-current','date');var h=d.querySelector('.d-head');if(h){var s=document.createElement('span');s.className='d-today';s.textContent=${JSON.stringify(C.today)};h.appendChild(s)}}})();</script>`;
     write(pagePath, layout({ L, pagePath, title: `${t.calendarTitle} · Oriens`, desc: C.lead, body, alt: x => P.calendar(x) }));
