@@ -1,6 +1,8 @@
 {
   "date": "2026-12-09",
   "slug": "san-juan-diego",
+  "rank": "optional",
+  "color": "white",
   "image": "img/2026-12-09-san-juan-diego.jpg",
   "available": false,
   "art": false,

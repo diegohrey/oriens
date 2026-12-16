@@ -24,7 +24,8 @@
     document.documentElement.classList.toggle('no-art', !!s.noArt);
     if (!sky || sky.dataset.date === s.date) return;
     sky.dataset.date = s.date;
-    set('date', s.dateLabel); set('dusk', s.dusk); set('liturgy', s.liturgy ? `, ${s.liturgy}` : '');
+    set('date', s.dateLabel); set('dusk', s.dusk); set('edition', s.edition || '');
+    const lit = document.querySelector('[data-f="lit"]'); if (lit && s.lit) lit.innerHTML = s.lit; // texto armado al compilar
     set('name', s.name); set('title', s.title); set('virtue', s.virtue); set('gesture', s.gesture);
     set('quote', s.quote); set('booknote', s.booknote);
     const p = document.querySelector('[data-f="prayer"] p'); if (p) p.textContent = s.prayer;

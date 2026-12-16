@@ -1,6 +1,8 @@
 {
   "date": "2026-12-11",
   "slug": "san-damaso",
+  "rank": "optional",
+  "color": "white",
   "image": "img/2026-12-11-san-damaso.jpg",
   "available": true,
   "es": {

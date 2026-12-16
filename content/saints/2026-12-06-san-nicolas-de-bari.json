@@ -1,6 +1,8 @@
 {
   "date": "2026-12-06",
   "slug": "san-nicolas-de-bari",
+  "rank": "optional",
+  "color": "white",
   "image": "img/2026-12-06-san-nicolas-de-bari.jpg",
   "available": true,
   "es": {

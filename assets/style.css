@@ -238,3 +238,60 @@ h2 { font-size: 26px }
 .novena-day summary{cursor:pointer;font-size:1.05rem}
 .novena-day[open] summary{margin-bottom:.6rem}
 .novena-part .refrain{margin-left:1rem}
+
+/* Año litúrgico: colores de la celebración, cabecera de diario y santoral en forma de calendario */
+:root {
+  --lc-violet: #6a3f9c; --lc-rose: #d27a9e; --lc-white: #f3ecdc; --lc-red: #b3262d; --lc-green: #2f7a4a;
+}
+.lc-violet { --lc: var(--lc-violet) } .lc-rose { --lc: var(--lc-rose) } .lc-white { --lc: var(--lc-white) }
+.lc-red { --lc: var(--lc-red) } .lc-green { --lc: var(--lc-green) }
+.masthead { margin: 0 0 .5em; font-family: 'Cinzel', var(--serif); font-size: 14px; letter-spacing: .14em; text-transform: uppercase; opacity: .85 }
+.litline { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 12px; margin: .3em 0 0; font-size: 17px; font-style: italic }
+.lit-icon { width: 1.25em; height: 1.25em; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex: none; vertical-align: -.25em }
+.lit-color { display: inline-flex; align-items: center; gap: 6px; font-style: normal; font-size: 15px; opacity: .9 }
+.lit-dot, .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--lc); box-shadow: 0 0 0 1px rgba(120, 100, 70, .45) }
+.lit-year { color: var(--gold); font-variant: small-caps; letter-spacing: .04em; margin-top: .4em }
+
+.months { max-width: 1180px; margin: 0 auto; display: grid; gap: 56px }
+.month-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; margin-bottom: 14px; border-bottom: 1.5px solid var(--gold); padding-bottom: 8px }
+.month-head h2 { margin: 0; font-family: 'Cinzel', var(--serif); font-weight: 500; font-size: clamp(22px, 2.6vw, 30px); color: var(--laudes) }
+.month-seasons { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; color: var(--quiet); font-style: italic }
+.season-chip { display: inline-flex; align-items: center; gap: 6px }
+.month-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px }
+.wd-row { display: contents } .wd-row span { text-align: center; font-size: 14px; color: var(--quiet); font-variant: small-caps; padding-bottom: 2px }
+.day { position: relative; min-height: 118px; background: var(--paper-2); border-top: 5px solid var(--lc); padding: 6px 7px 8px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; line-height: 1.25 }
+.day.lc-white { border-top-color: #e2d6bb; box-shadow: inset 0 1px 0 #fff }
+.day.is-sun { background: color-mix(in srgb, var(--lc) 9%, var(--paper-2)) }
+.day.is-today { outline: 2px solid var(--gold); outline-offset: 1px }
+.d-head { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap }
+.d-num { font-size: 19px; color: var(--laudes); font-weight: 500 }
+.is-sun .d-num { color: var(--lc-red) }
+.d-wd { display: none; color: var(--quiet); font-variant: small-caps }
+.d-ed { margin-inline-start: auto; font-size: 12px; color: var(--quiet); font-variant: small-caps; letter-spacing: .03em }
+.d-today { font-size: 12px; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: .06em }
+.d-thumb { display: block; aspect-ratio: 1; background: var(--mat); padding: 3px; box-shadow: 0 6px 14px -10px rgba(60, 40, 20, .6) }
+.d-thumb img, .d-thumb svg { width: 100%; height: 100%; display: block; object-fit: cover }
+.d-name { color: var(--laudes); font-size: 15px; text-decoration: none; font-weight: 500 }
+.d-name::after { content: ''; position: absolute; inset: 0 } /* toda la casilla lleva a la ficha */
+.d-lit { color: var(--quiet); font-style: italic; font-size: 13px }
+.is-special:not(.has-saint) .d-lit { color: var(--ink); font-variant: small-caps; font-style: normal; letter-spacing: .02em }
+.lit-legend { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 64px); border-top: 1px solid var(--line) }
+.lit-legend h2 { font-size: 19px; color: var(--gold); font-weight: 600 }
+.color-list, .symbol-list { list-style: none; padding: 0; margin: 0 0 1em; display: grid; gap: 10px }
+.color-list li { display: grid; grid-template-columns: 16px 1fr; gap: 10px; align-items: baseline }
+.swatch { width: 14px; height: 14px; border-radius: 3px }
+.symbol-list li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start }
+.symbol-list .lit-icon { width: 26px; height: 26px; color: var(--gold) }
+.season-chip .lit-icon { color: var(--gold) }
+
+@media (max-width: 760px) {
+  /* En el celular el mes se lee como agenda: un día por fila. */
+  .month-grid { grid-template-columns: 1fr; gap: 0 }
+  .wd-row, .pad { display: none }
+  .day { min-height: 0; display: grid; grid-template-columns: 58px 1fr; grid-template-areas: 'h n' 'h l'; column-gap: 12px; border-top: 0; border-inline-start: 5px solid var(--lc); border-bottom: 1px solid var(--line); padding: 8px 10px }
+  .day.lc-white { border-inline-start-color: #e2d6bb }
+  .day.has-saint { grid-template-columns: 58px 64px 1fr; grid-template-areas: 'h t n' 'h t l' }
+  .d-head { grid-area: h; flex-direction: column; gap: 0 } .d-wd { display: block } .d-ed { margin: 0 }
+  .d-thumb { grid-area: t; width: 64px } .d-name { grid-area: n; font-size: 18px; align-self: end } .d-lit { grid-area: l }
+  .lit-legend { grid-template-columns: 1fr }
+}

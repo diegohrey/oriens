@@ -1,6 +1,8 @@
 {
   "date": "2026-12-10",
   "slug": "virgen-de-loreto",
+  "rank": "optional",
+  "color": "white",
   "kind": "feast",
   "image": "img/2026-12-10-virgen-de-loreto.jpg",
   "available": true,

@@ -1,6 +1,8 @@
 {
  "date": "2026-12-12",
  "slug": "virgen-de-guadalupe",
+ "rank": "feast",
+ "color": "white",
  "kind": "feast",
  "image": "img/2026-12-12-virgen-de-guadalupe.jpg",
  "available": true,

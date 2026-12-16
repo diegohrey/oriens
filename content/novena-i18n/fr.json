@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "Neuvaine de Noël (Novena de Aguinaldos)",
+  "lead": "Du 16 au 24 décembre, chaque soir à 19 h (heure de Colombie), nous prions ensemble depuis Bucaramanga. Rassemblez les vôtres, allumez une bougie près de la crèche et suivez l’ordre ci-dessous. C’est la neuvaine que les familles colombiennes prient depuis plus de deux siècles.",
+  "desc": "La Novena de Aguinaldos complète, du 16 au 24 décembre : prières, méditation de chaque jour, gozos et chants de Noël.",
+  "tabs": "Jours de la neuvaine",
+  "day": "Jour",
+  "order": ["Au nom du Père, et du Fils, et du Saint-Esprit. Amen.", "Prière pour tous les jours", "Méditation du jour", "Prière à la Très Sainte Vierge", "Prière à saint Joseph", "Gozos (joies)", "Prière à l’Enfant Jésus", "Chants de Noël"],
+  "consideration": "Méditation du jour",
+  "considerationNote": "Celle d’aujourd’hui s’ouvre toute seule. Touchez un autre jour pour le lire.",
+  "villancicos": "Chants de Noël",
+  "villancicosText": "Chaque soir se termine par les chants de toujours : en Colombie, Tutaina, Los peces en el río, El burrito sabanero… ; en France, Il est né le divin Enfant, et partout Douce nuit.",
+  "heroLink": "Neuvaine de Noël · jour {n} · 19 h en Colombie",
+  "refrainShort": "Doux Jésus…",
+  "playlist": "Écoutez-les sur YouTube : gozos et chants pour chaque soir"
+ },
+ "source": "Texte traditionnel de frère Fernando de Jesús Larrea (première édition, Santafé, 1784), adapté à la fin du XIXe siècle par mère María Ignacia (Bertilda Samper), qui ajouta les gozos. Traduction française d’Oriens.",
+ "todos": {
+  "title": "Prière pour tous les jours",
+  "text": [
+   "Dieu très bon, d’une charité infinie, qui avez tant aimé les hommes que vous leur avez donné en votre Fils le gage le plus précieux de votre amour, afin que, fait homme dans le sein d’une Vierge, il naisse dans une crèche pour notre salut et notre guérison : au nom de tous les mortels, je vous rends des grâces infinies pour un si grand bienfait.",
+   "En retour, je vous offre la pauvreté, l’humilité et toutes les vertus de votre Fils fait homme, et je vous supplie, par ses mérites divins, par l’inconfort dans lequel il est né et par les tendres larmes qu’il a versées dans la crèche, de disposer nos cœurs par une humilité profonde, un amour ardent et un tel détachement de tout ce qui est terrestre, que Jésus nouveau-né y trouve son berceau et y demeure éternellement. Amen."
+  ],
+  "after": "On récite trois fois le Gloire au Père."
+ },
+ "virgen": {
+  "title": "Prière à la Très Sainte Vierge",
+  "text": [
+   "Souveraine Marie, qui par vos grandes vertus, et surtout par votre humilité, avez mérité que Dieu lui-même vous choisisse pour sa mère, je vous supplie de préparer et de disposer vous-même mon âme, et celle de tous ceux qui feront cette neuvaine en ce temps, à la naissance spirituelle de votre Fils adoré.",
+   "Ô très douce Mère, communiquez-moi quelque chose du profond recueillement et de la divine tendresse avec lesquels vous l’avez attendu, afin de nous rendre moins indignes de le voir, de l’aimer et de l’adorer pour toute l’éternité. Amen."
+  ],
+  "after": "On récite trois fois le Je vous salue, Marie."
+ },
+ "jose": {
+  "title": "Prière à saint Joseph",
+  "text": [
+   "Ô très saint Joseph, époux de Marie et père nourricier de Jésus ! Je rends à Dieu des grâces infinies de vous avoir choisi pour de si hauts mystères et de vous avoir orné de tous les dons qui convenaient à une si grande dignité.",
+   "Je vous prie, par l’amour que vous avez eu pour le Divin Enfant, de m’embraser de désirs fervents de le voir et de le recevoir dans le sacrement, jusqu’à ce que je le voie dans son essence divine et que je jouisse de lui au ciel. Amen."
+  ],
+  "after": "On récite un Notre Père, un Je vous salue, Marie et un Gloire au Père."
+ },
+ "gozos": {
+  "title": "Gozos (joies)",
+  "intro": "Chaque strophe rappelle l’une des antiennes « Ô » que l’Église chante du 17 au 23 décembre : Sagesse, Adonaï, Rameau de Jessé, Clé de David, Soleil levant, Roi des nations, Emmanuel. Celle du Soleil levant, en latin « O Oriens », donne son nom à ce projet. En Colombie on les chante ; en voici une traduction fidèle, sans rime.",
+  "refrain": "Doux Jésus, mon Enfant adoré,\nviens dans nos âmes ! Viens, ne tarde plus !",
+  "stanzas": [
+   "Ô Sagesse suprême du Dieu souverain,\nqui t’abaisses, Saint, à la mesure d’un enfant !\nÔ Divin Enfant, viens nous enseigner\nla prudence qui fait les vrais sages !",
+   "Ô Adonaï puissant, qui, parlant à Moïse,\nas donné au peuple d’Israël tes commandements !\nAh, viens vite pour nous racheter,\net qu’un faible Enfant montre la force de son bras !",
+   "Ô racine sacrée de Jessé, qui d’en haut\noffres au monde ton nard parfumé !\nTrès doux Enfant, toi que l’on appelle\nle lys des vallées, belle fleur des champs.",
+   "Clé de David qui ouvres à l’exilé\nles portes fermées du palais royal !\nTire-nous, ô Enfant, de ta main blanche,\nde la triste prison qu’a bâtie le péché !",
+   "Ô lumière de l’Orient, soleil aux rayons éternels,\nque dans les ténèbres nous voyions ta splendeur !\nEnfant si précieux, bonheur du chrétien,\nque brille le sourire de tes douces lèvres.",
+   "Miroir sans tache, saint des saints,\nimage sans pareille du Dieu souverain !\nEfface nos fautes, sauve l’exilé,\net, sous les traits d’un enfant, protège le malheureux !",
+   "Roi des nations, glorieux Emmanuel,\nattente d’Israël, pasteur du troupeau !\nEnfant qui fais paître de ta douce houlette\nla brebis rebelle et l’agneau docile !",
+   "Que les cieux s’ouvrent et que pleuve d’en haut\nune rosée bienfaisante comme une sainte ondée !\nViens, bel Enfant, viens, Dieu fait homme !\nBrille, belle étoile ! Fleuris, fleur des champs !",
+   "Viens, car Marie déjà prépare ses bras\npour voir son Enfant au temps tout proche !\nViens, car Joseph, d’un saint désir,\nse dispose à devenir le sanctuaire de ton amour !",
+   "Secours du faible, refuge de celui qui souffre,\nconsolation du triste, lumière de l’exilé !\nVie de ma vie, mon Seigneur adoré,\nmon ami fidèle, mon frère divin !",
+   "Viens devant mes yeux, épris de toi !\nQue je baise tes pieds, que je baise tes mains !\nProsterné à terre, je te tends les bras,\net plus que mes paroles, mes larmes te parlent !"
+  ],
+  "end": "Viens, notre Sauveur, toi que nous désirons !\nViens dans nos âmes ! Viens, ne tarde plus !"
+ },
+ "nino": {
+  "title": "Prière à l’Enfant Jésus",
+  "text": [
+   "Souvenez-vous, ô très doux Enfant Jésus, que vous avez dit à la vénérable Marguerite du Saint-Sacrement, et en sa personne à tous ceux qui vous sont dévoués, ces paroles si consolantes pour notre pauvre humanité accablée et souffrante : « Tout ce que tu voudras demander, demande-le par les mérites de mon enfance, et rien ne te sera refusé. »",
+   "Pleins de confiance en vous, ô Jésus, qui êtes la vérité même, nous venons vous exposer toute notre misère. Aidez-nous à mener une vie sainte, pour parvenir à une éternité bienheureuse. Accordez-nous, par les mérites infinis de votre enfance, la grâce dont nous avons tant besoin.",
+   "Nous nous remettons à vous, ô Enfant tout-puissant, sûrs que notre espérance ne sera pas déçue et qu’en vertu de votre promesse divine vous accueillerez et exaucerez favorablement notre prière. Amen."
+  ]
+ },
+ "days": [
+  {
+   "theme": "Le Verbe dans le sein du Père",
+   "text": [
+    "Au commencement des temps, le Verbe reposait dans le sein de son Père au plus haut des cieux ; il y était la cause et en même temps le modèle de toute la création. Dans ces profondeurs d’une éternité incalculable demeurait l’Enfant de Bethléem avant qu’il daigne descendre sur la terre et prendre visiblement possession de la grotte de Bethléem. C’est là que nous devons chercher ses origines, qui n’ont jamais commencé ; c’est de là que nous devons dater la généalogie de l’Éternel, qui n’a pas d’ancêtres, et contempler la vie d’infinie complaisance qu’il y menait.",
+    "La vie du Verbe éternel dans le sein de son Père était une vie merveilleuse, et pourtant, mystère sublime, il cherche une autre demeure, une maison créée. Non qu’il manquât quelque chose à son bonheur infini dans sa demeure éternelle, mais parce que sa miséricorde infinie désirait la rédemption et le salut du genre humain, qui sans lui ne pouvaient s’accomplir. Le péché d’Adam avait offensé Dieu, et cette offense infinie ne pouvait être remise que par les mérites de Dieu lui-même. La race d’Adam avait désobéi et mérité un châtiment éternel ; il fallait donc, pour la sauver et réparer sa faute, que Dieu, sans quitter le ciel, prenne la forme de l’homme sur la terre et, par son obéissance aux desseins de son Père, expie cette désobéissance, cette ingratitude et cette rébellion.",
+    "Il fallait, selon les desseins de son amour, qu’il prenne la forme, les faiblesses et les limites de l’homme ; qu’il grandisse, pour le faire grandir spirituellement ; qu’il souffre, pour lui apprendre à mourir à ses passions et à son orgueil. Et c’est pourquoi le Verbe éternel, brûlant du désir de sauver l’homme, résolut de se faire homme lui aussi et de racheter ainsi le coupable."
+   ]
+  },
+  {
+   "theme": "Le oui de Marie à Nazareth",
+   "text": [
+    "Le Verbe éternel est sur le point de prendre sa nature créée dans la sainte maison de Nazareth, où demeuraient Marie et Joseph. Lorsque l’ombre du décret divin vint se poser sur elle, Marie était seule et absorbée dans la prière. Elle passait les heures silencieuses de la nuit dans la plus étroite union avec Dieu ; et pendant qu’elle priait, le Verbe prit possession de sa demeure créée. Il ne vint pas cependant à l’improviste : avant de se présenter, il envoya un messager, l’archange saint Gabriel, demander à Marie de la part de Dieu son consentement à l’incarnation. Le Créateur ne voulut pas accomplir ce grand mystère sans l’accord de sa créature.",
+    "Ce moment fut très solennel : Marie était libre de refuser… Avec quelles adorables délices, avec quelle ineffable complaisance la Très Sainte Trinité attendit-elle que Marie ouvre les lèvres et prononce le « oui » qui dut être une douce mélodie à ses oreilles, et par lequel sa profonde humilité se conformait à la toute-puissante volonté divine ! La Vierge Immaculée a donné son assentiment. L’archange a disparu. Dieu s’est revêtu d’une nature créée ; la volonté éternelle est accomplie et la création achevée. Dans les régions du monde angélique éclate une joie immense, mais la Vierge Marie ne l’entendait pas et n’y aurait prêté aucune attention. Elle tenait la tête inclinée et son âme était plongée dans un silence semblable à celui de Dieu.",
+    "Le Verbe s’était fait chair et, bien qu’encore invisible au monde, il habitait déjà parmi les hommes que son immense amour était venu racheter. Il n’était plus seulement le Verbe éternel ; il était l’Enfant Jésus revêtu de l’apparence humaine, justifiant déjà l’éloge que toutes les générations lui ont adressé en l’appelant le plus beau des enfants des hommes."
+   ]
+  },
+  {
+   "theme": "L’âme et le corps de l’Enfant Jésus",
+   "text": [
+    "Ainsi l’Enfant Jésus avait commencé sa vie incarnée. Considérons l’âme glorieuse et le saint corps qu’il avait pris, et adorons-les profondément. Admirons d’abord, dans l’âme de ce Divin Enfant, la plénitude de sa grâce sanctifiante et de sa science bienheureuse, par laquelle, dès le premier instant de sa vie, il vit l’essence divine plus clairement que tous les anges et lut le passé et l’avenir avec tous leurs secrets. Il n’apprit rien par acquisition qu’il ne sût déjà par infusion dès le premier instant de son être ; mais il prit toutes les infirmités de notre nature auxquelles il pouvait dignement se soumettre, même lorsqu’elles n’étaient pas nécessaires à la grande œuvre qu’il devait accomplir. Demandons-lui que ses facultés divines suppléent à la faiblesse des nôtres et leur donnent une force nouvelle ; que sa mémoire nous apprenne à nous souvenir de ses bienfaits, son intelligence à penser à lui, sa volonté à ne faire que ce qu’il veut et pour son service.",
+    "De l’âme de l’Enfant Jésus passons maintenant à son corps, qui était un monde de merveilles, un chef-d’œuvre de la main de Dieu. Il n’était pas, comme le nôtre, une entrave pour l’âme ; il était au contraire un nouvel élément de sainteté. Il voulut qu’il fût petit et faible comme celui des enfants, et soumis à toutes les incommodités de l’enfance, pour nous ressembler davantage et partager nos humiliations. L’Esprit Saint forma ce petit corps divin avec une telle délicatesse et une telle capacité de sentir, qu’il pût souffrir à l’extrême pour accomplir la grande œuvre de notre rédemption. La beauté de ce corps divin surpassa tout ce qu’on a jamais imaginé ; le sang divin qui commença à couler dans ses veines dès le moment de l’incarnation est celui qui lave toutes les taches du monde coupable. Demandons-lui de laver les nôtres dans le sacrement de pénitence, afin que le jour de sa Nativité nous trouve purifiés, pardonnés et disposés à le recevoir avec amour et profit spirituel."
+   ]
+  },
+  {
+   "theme": "La prière de l’Enfant dans le sein de Marie",
+   "text": [
+    "Dès le sein de sa mère, l’Enfant Jésus commença à pratiquer son entière soumission à Dieu, qu’il poursuivit sans la moindre interruption toute sa vie. Il adorait son Père éternel, l’aimait, se soumettait à sa volonté, acceptait avec résignation l’état où il se trouvait, en connaissant toute la faiblesse, toute l’humiliation, toutes les incommodités. Qui de nous voudrait revenir à un tel état avec le plein usage de la raison et de la réflexion ? Qui pourrait supporter sciemment un martyre si long et si pénible à tous égards ? C’est ainsi que le Divin Enfant entra dans sa carrière douloureuse et humble ; ainsi il commença à s’anéantir devant son Père, à nous enseigner ce que Dieu mérite de la part de sa créature, à expier notre orgueil, source de tous nos péchés, et à nous faire sentir toute la faute et tout le désordre de l’orgueil.",
+    "Nous voulons faire une véritable prière ; commençons par nous en former une idée exacte en contemplant l’Enfant dans le sein de sa mère. Le Divin Enfant prie, et il prie de la manière la plus excellente. Il ne parle pas, il ne médite pas, il ne s’épanche pas en tendres affections. Son état même, accepté dans l’intention d’honorer Dieu, est sa prière, et cet état exprime hautement tout ce que Dieu mérite et la manière dont il veut être adoré par nous.",
+    "Unissons-nous aux prières de l’Enfant Dieu dans le sein de Marie ; unissons-nous à son profond abaissement, et que ce soit là le premier mouvement de notre sacrifice à Dieu. Donnons-nous à Dieu, non pour être quelque chose, comme le prétend sans cesse notre vanité, mais pour n’être rien, pour être à jamais consumés et anéantis, pour renoncer à l’estime de nous-mêmes, à tout souci de notre grandeur même spirituelle, à tout mouvement de vaine gloire. Disparaissons à nos propres yeux, et que Dieu seul soit tout pour nous."
+   ]
+  },
+  {
+   "theme": "L’attente de Marie",
+   "text": [
+    "Nous avons vu la vie que menait l’Enfant Jésus dans le sein de sa très pure Mère ; voyons aujourd’hui la vie que menait aussi Marie pendant ce même temps. Il est nécessaire de nous y arrêter si nous voulons comprendre, autant que le permet notre capacité limitée, les sublimes mystères de l’incarnation et la manière d’y répondre.",
+    "Marie ne cessait d’aspirer au moment où elle jouirait de cette vision bienheureuse terrestre : le visage de Dieu incarné. Elle était sur le point de voir ce visage humain qui devait illuminer le ciel pendant toute l’éternité. Elle allait lire l’amour filial dans ces yeux mêmes dont les rayons répandraient pour toujours le bonheur parmi des millions d’élus. Elle allait voir ce visage chaque jour, à toute heure, à chaque instant, pendant de longues années. Elle allait le voir dans l’apparente ignorance de l’enfance, dans les charmes propres à la jeunesse et dans la sérénité réfléchie de l’âge mûr… Elle ferait de ce visage divin tout ce qu’elle voudrait ; elle pourrait le presser contre le sien avec toute la liberté de l’amour maternel, couvrir de baisers les lèvres qui prononceraient la sentence de tous les hommes, le contempler à son gré endormi ou éveillé, jusqu’à le savoir par cœur… Avec quelle ardeur elle désirait ce jour !",
+    "Telle était l’attente de Marie… Elle était inouïe en elle-même, mais elle n’en était pas moins le modèle magnifique de toute la vie chrétienne. Ne nous contentons pas d’admirer Jésus demeurant en Marie : il demeure aussi en nous par essence, puissance et présence.",
+    "Oui, Jésus naît continuellement en nous et de nous, par les bonnes œuvres qu’il nous rend capables d’accomplir et par notre coopération à la grâce ; de sorte que l’âme en état de grâce est un sein perpétuel de Marie, un Bethléem intérieur sans fin. Après la communion, Jésus habite en nous pendant quelques instants, réellement et substantiellement comme Dieu et comme homme, car le même Enfant qui était en Marie est aussi dans le Saint-Sacrement. Qu’est-ce que tout cela, sinon une participation à la vie de Marie pendant ces mois merveilleux, et une attente pleine de délices comme la sienne ?"
+   ]
+  },
+  {
+   "theme": "Le chemin de Bethléem",
+   "text": [
+    "Jésus avait été conçu à Nazareth, demeure de Joseph et de Marie, et c’est là, selon toute probabilité, qu’il aurait dû naître. Mais Dieu en avait disposé autrement, et les prophètes avaient annoncé que le Messie naîtrait à Bethléem de Juda, ville de David. Pour que cette prophétie s’accomplisse, Dieu se servit d’un moyen qui semblait n’avoir aucun rapport avec elle : l’ordre donné par l’empereur Auguste que tous les sujets de l’Empire romain se fassent recenser dans leur lieu d’origine. Marie et Joseph, descendants de David, n’étaient pas dispensés d’aller à Bethléem. Ni l’état de la Très Sainte Vierge, ni le besoin qu’avait Joseph du travail quotidien qui les faisait vivre ne purent les exempter de ce long et pénible voyage, dans la saison la plus rude et la plus incommode de l’année.",
+    "Jésus n’ignore pas en quel lieu il doit naître, et il inspire à ses parents de s’abandonner à la Providence et de concourir ainsi, sans le savoir, à l’exécution de ses desseins. Âmes intérieures, observez cette conduite du Divin Enfant, car c’est la plus importante de la vie spirituelle ; apprenez que celui qui s’est donné à Dieu ne doit plus s’appartenir, ni vouloir à chaque instant autre chose que ce que Dieu veut pour lui, le suivant aveuglément jusque dans les choses extérieures, comme le changement de lieu, partout où il lui plaît de le conduire. Vous aurez l’occasion d’observer cette dépendance et cette fidélité inviolable dans toute la vie de Jésus-Christ, et c’est le point sur lequel les saints et les âmes vraiment intérieures se sont le plus appliqués à l’imiter, en renonçant absolument à leur propre volonté."
+   ]
+  },
+  {
+   "theme": "Le désiré des nations",
+   "text": [
+    "Représentons-nous le voyage de Marie et de Joseph vers Bethléem, emportant avec eux, pas encore né, le Créateur de l’univers fait homme. Contemplons l’humilité et l’obéissance de ce Divin Enfant qui, bien que de race juive et ayant aimé son peuple pendant des siècles d’une prédilection inexplicable, obéit ainsi à un prince étranger qui fait le recensement de sa province, comme s’il y avait pour lui dans cette circonstance quelque chose qui le flattait, et comme s’il voulait se hâter de saisir l’occasion de se faire inscrire officiellement et authentiquement comme sujet au moment même où il venait au monde. N’est-il pas étrange que l’humiliation, qui inspire à la créature une répugnance si invincible, semble être la seule chose créée qui ait de l’attrait pour le Créateur ? L’humilité de Jésus ne nous apprendra-t-elle pas à aimer cette belle vertu ?",
+    "Ah ! que vienne le moment où paraîtra le désiré des nations, car tout appelle cet heureux événement ! Le monde, plongé dans l’obscurité et le malaise, cherchant sans le trouver le soulagement de ses maux, soupire après son Libérateur. Le désir de Joseph et l’attente de Marie sont des choses que le langage humain ne peut exprimer. Le Père éternel est, s’il est permis d’employer cette expression, adorablement impatient de donner son Fils unique au monde et de le voir prendre sa place parmi les créatures visibles.",
+    "L’Esprit Saint brûle du désir de produire à la lumière du jour cette sainte humanité si belle qu’il a lui-même formée avec un soin si particulier et si divin. Quant au Divin Enfant, objet de tant de désirs, souvenons-nous qu’il avance vers nous comme il avançait vers Bethléem. Hâtons par notre désir le moment de sa venue ; purifions nos âmes pour qu’elles soient sa demeure mystique, et nos cœurs pour qu’ils soient sa maison terrestre ; que nos actes de mortification et de détachement « préparent les chemins du Seigneur et rendent droits ses sentiers »."
+   ]
+  },
+  {
+   "theme": "Il n’y avait pas de place à l’hôtellerie",
+   "text": [
+    "Joseph et Marie arrivent à Bethléem et cherchent un logement dans les hôtelleries ; mais ils n’en trouvent pas, soit que tout soit occupé, soit qu’on les repousse à cause de leur pauvreté. Pourtant rien ne peut troubler la paix intérieure de ceux qui sont fixés en Dieu. Si Joseph éprouvait de la surprise en se voyant repoussé de maison en maison, parce qu’il pensait à Marie et à l’Enfant, il souriait aussi paisiblement lorsqu’il posait son regard sur sa chaste épouse. L’Enfant pas encore né se réjouissait de ces refus, prélude de ses humiliations à venir. Chaque voix dure, le bruit de chaque porte qui se fermait devant eux, c’était cela qu’il était venu chercher. Le désir de ces humiliations avait contribué à lui faire prendre la forme humaine.",
+    "Ô Divin Enfant de Bethléem ! Ces jours, que tant d’autres ont passés dans les fêtes et les divertissements ou à se reposer mollement dans des demeures confortables et riches, ont été pour vos parents des jours de fatigue et de vexations de toute sorte. Hélas ! l’esprit de Bethléem est celui d’un monde qui a oublié Dieu. Combien de fois n’a-t-il pas été aussi le nôtre ! Ne fermons-nous pas sans cesse, avec une rude ingratitude, la porte aux appels de Dieu, qui nous invite à nous convertir, à nous sanctifier ou à nous conformer à sa volonté ? Ne faisons-nous pas mauvais usage de nos peines, méconnaissant le caractère céleste que chacune porte gravé à sa manière ? Dieu vient à nous bien des fois dans la vie, mais nous ne connaissons pas son visage, ou nous ne le reconnaissons que lorsqu’il nous tourne le dos et s’éloigne après notre refus.",
+    "Le soleil du 24 décembre se couche derrière les toits de Bethléem, et ses derniers rayons dorent les sommets des rochers escarpés qui l’entourent. Des hommes grossiers bousculent le Seigneur dans les rues de ce village d’Orient et ferment leurs portes en voyant sa mère. La voûte du ciel devient pourpre au-dessus de ces collines fréquentées par les bergers. Les étoiles apparaissent l’une après l’autre. Encore quelques heures, et le Verbe éternel paraîtra."
+   ]
+  },
+  {
+   "theme": "La nuit de Bethléem",
+   "text": [
+    "La nuit est tout à fait tombée sur les campagnes de Bethléem. Repoussés par les hommes et se voyant sans abri, Marie et Joseph sont sortis de la bourgade inhospitalière et se sont réfugiés dans une grotte au pied de la colline. La Reine des anges était suivie de l’âne qui lui avait servi d’humble monture pendant le voyage, et dans cette grotte ils trouvèrent un bœuf paisible, laissé là sans doute par quelque voyageur parti chercher un logement en ville.",
+    "Le Divin Enfant, méconnu par ses créatures raisonnables, devra recourir aux créatures sans raison pour qu’elles réchauffent de leur tiède haleine l’air glacé de cette nuit d’hiver, et qu’elles lui témoignent par là et par leur humble attitude le respect et l’adoration que Bethléem lui avait refusés. La lanterne rougeâtre que Joseph tient à la main éclaire faiblement ce très pauvre abri, cette crèche pleine de paille qui est la figure prophétique des merveilles de l’autel et de l’union eucharistique intime et prodigieuse que Jésus doit contracter avec les hommes. Marie est en prière au milieu de la grotte, et ainsi passent silencieusement les heures de cette nuit pleine de mystère.",
+    "Mais minuit est venu, et soudain nous voyons dans cette crèche, vide il y a un instant, le Divin Enfant attendu, prophétisé, désiré pendant quatre mille ans avec un ineffable désir. À ses pieds se prosterne sa Très Sainte Mère, dans les transports d’une adoration dont rien ne peut donner l’idée. Joseph aussi s’approche et lui rend l’hommage par lequel il inaugure sa mystérieuse et inestimable charge de père nourricier du Rédempteur des hommes. La multitude des anges qui descend du ciel pour contempler cette merveille sans égale laisse éclater sa joie et fait vibrer dans les airs les harmonies de ce Gloria in excelsis qui est l’écho de l’adoration qui s’élève autour du Très-Haut, rendue un instant perceptible aux oreilles de notre pauvre terre.",
+    "Appelés par eux, les bergers de la contrée accourent en foule pour adorer le nouveau-né et lui présenter leurs humbles offrandes. Déjà brille en Orient la mystérieuse étoile de Jacob, et déjà se met en route vers Bethléem la splendide caravane des Rois mages, qui viendront dans quelques jours déposer aux pieds du Divin Enfant l’or, l’encens et la myrrhe, symboles de la charité, de l’adoration et de la mortification.",
+    "Ô Enfant adoré ! Nous aussi, qui avons fait cette neuvaine pour nous préparer au jour de votre Nativité, nous voulons vous offrir notre pauvre adoration. Ne la repoussez pas ! Venez dans nos âmes, venez dans nos cœurs pleins d’amour ! Allumez en eux la dévotion à votre sainte enfance, non pas intermittente ni limitée au temps de votre Nativité, mais toujours et en tout temps ; une dévotion qui, fidèlement pratiquée et propagée avec zèle, nous conduise à la vie éternelle, en nous délivrant du péché et en semant en nous toutes les vertus chrétiennes."
+   ]
+  }
+ ]
+}

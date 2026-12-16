@@ -6,6 +6,8 @@ import path from 'node:path';
 import { T } from './i18n.mjs';
 import { EXTRA } from './i18n_more.mjs';
 import './assets/sun.js';
+import { dayOf, litDay, edition } from './liturgy.mjs';
+import { LT, icon } from './liturgy-i18n.mjs';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(ROOT, 'dist');
@@ -16,6 +18,17 @@ const GEO = JSON.parse(fs.readFileSync(path.join(ROOT, 'geo/world.json'), 'utf8'
 const WORLD = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/world.json'), 'utf8'));
 // Saludo del día en una lengua distinta cada día (static/saludos.json).
 const NOVENA = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/novena.json'), 'utf8'));
+// Traducciones de la novena: content/novena-i18n/<idioma>.json, con la misma forma que novena.json más «ui».
+const NOVENA_ES_UI = { title: 'Novena de Aguinaldos', lead: 'Del 16 al 24 de diciembre, cada noche a las 7, rezamos juntos desde Bucaramanga. Reúne a los tuyos, enciende una vela junto al pesebre y sigue el orden de abajo.', desc: 'La Novena de Aguinaldos completa, del 16 al 24 de diciembre: oraciones, consideración de cada día, gozos y villancicos.', tabs: 'Días de la novena', day: 'Día', order: ['En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.', 'Oración para todos los días', 'Consideración del día', 'Oración a la Santísima Virgen', 'Oración a san José', 'Gozos', 'Oración al Niño Jesús', 'Villancicos'], consideration: 'Consideración del día', considerationNote: 'Se abre sola la del día de hoy. Toca otro día para leerlo.', villancicos: 'Villancicos', villancicosText: 'Tutaina, Los peces en el río, A la nanita nana, Antón tiruriruriru, El burrito sabanero, Noche de paz… Al final de cada noche se cantan los villancicos de siempre.', heroLink: 'Novena de Aguinaldos · día {n} · 7:00 p. m.', refrainShort: 'Dulce Jesús mío…' };
+const NOVENAS = { es: { ...JSON.parse(fs.readFileSync(path.join(ROOT, 'content/novena.json'), 'utf8')), ui: NOVENA_ES_UI } };
+for (const f of fs.existsSync(path.join(ROOT, 'content/novena-i18n')) ? fs.readdirSync(path.join(ROOT, 'content/novena-i18n')) : []) {
+  if (!f.endsWith('.json')) continue;
+  const x = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/novena-i18n', f), 'utf8'));
+  x.days = x.days.map((d, i) => ({ ...d, n: NOVENAS.es.days[i].n, date: NOVENAS.es.days[i].date }));
+  NOVENAS[f.replace('.json', '')] = { playlist: NOVENAS.es.playlist, ...x };
+}
+const novenaOf = L => NOVENAS[L] || NOVENAS.es;
+const novenaPath = L => `${NOVENAS[L] ? L : 'es'}/novena/`;
 const SALUDOS = JSON.parse(fs.readFileSync(path.join(ROOT, 'static/saludos.json'), 'utf8'));
 function saludo(date) {
   const n = Math.round((Date.parse(date) - Date.parse(SALUDOS.start)) / 864e5);
@@ -67,6 +80,29 @@ function dateLabel(s, L) {
 }
 const sunriseOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunrise(y, m, d)); };
 const sunsetOf = s => { const [y, m, d] = ymd(s.date); return Sun.fmt(Sun.sunset(y, m, d)); };
+// ——— Año litúrgico y numeración del diario ———
+// Cada edición lleva su número desde el n.º 1 (config.json → editionStart) y el año cambia en cada aniversario.
+const editionLabel = (date, L) => { const e = edition(date, cfg.editionStart); return e ? LT[L].edition(e.year, e.n) : ''; };
+const editionNum = (date, L) => { const e = edition(date, cfg.editionStart); return e ? LT[L].num(e.n) : ''; };
+// Qué se celebra ese día: el domingo o la fiesta del calendario, o el santo si su rango tiene precedencia.
+function litOf(date, L, saint) {
+  const d = dayOf(date, saint), lt = LT[L], season = lt.seasons[d.season];
+  let label, full = false;
+  if (d.winner === 'saint') label = lt.ranks[d.rankKey];
+  else if (d.key) { label = lt.days[d.key]; full = d.key !== 'christmasOctave'; }
+  else if (d.sunday && ['advent', 'lent', 'easter', 'ordinary'].includes(d.season)) {
+    label = lt.sunday(d.week, d.season) + (d.color === 'rose' ? (d.season === 'advent' ? ' · Gaudete' : ' · Laetare') : ''); full = true;
+  } else if (d.season === 'lent' && d.week === 0) label = lt.afterAsh;
+  else if (d.week && d.season !== 'christmas') label = lt.week(d.week);
+  const sym = d.key === 'pentecost' ? 'pentecost' : d.season;
+  return { ...d, season: d.season, seasonName: season, label: label || '', text: full ? label : [season, label].filter(Boolean).join(' · '),
+    sym, colorName: lt.colors[d.color]?.name || '', special: full };
+}
+function litLine(date, L, saint) {
+  const x = litOf(date, L, saint);
+  return `${icon(x.sym)}<span class="lit-text">${esc(x.text)}</span><span class="lit-color"><span class="lit-dot lc-${x.color}" aria-hidden="true"></span>${esc(LT[L].colorWord)} ${esc(x.colorName)}</span>`;
+}
+
 
 // Rutas: cada página conoce su profundidad para armar enlaces relativos (funciona en cualquier host).
 const P = {
@@ -153,10 +189,12 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   const c = s[L], t = T[L];
   return `<section class="sky" data-sky data-date="${s.date}">
   <div class="sky-text">
+    <p class="masthead" data-f="edition">${esc(editionLabel(s.date, L))}</p>
     ${ficha ? `<p class="vow">${esc(t.vow)}</p>` : ''}
     ${(g => g ? `<p class="greeting"><span class="quiet">${esc(t.greetingLabel)}:</span> <strong lang="${g.code}">${esc(g.am)}</strong> <span class="quiet">· ${esc(g.lang)}</span></p>` : '')(saludo(s.date))}
-    ${(d => d ? `<p class="novena-link"><a href="${link('es/novena/')}#dia-${d.n}">🕯️ Novena de Aguinaldos · día ${d.n} · 7:00 p. m.</a></p>` : '')(NOVENA.days.find(d => d.date === s.date))}
-    <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span><span data-f="liturgy">${c.liturgy ? `, ${esc(c.liturgy)}` : ''}</span></p>
+    ${(d => d ? `<p class="novena-link"><a href="${link(novenaPath(L))}#dia-${d.n}">🕯️ ${esc(novenaOf(L).ui.heroLink.replace('{n}', d.n))}</a></p>` : '')(NOVENA.days.find(d => d.date === s.date))}
+    <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span></p>
+    <p class="litline" data-f="lit">${litLine(s.date, L, s)}</p>
     <p class="sunline" data-sunline data-at="${sunriseOf(s)}">${esc(t.sunOn(sunriseOf(s)))}</p>
     <p class="duskline" data-f="dusk">${esc(t.duskOn(sunsetOf(s)))}</p>
   </div>
@@ -407,7 +445,7 @@ for (const L of cfg.languages) {
       img: hasImg(s) ? link(s.image) : null, ph: hasImg(s) ? '' : placeholderSvg(L, noArt(s)), noArt: noArt(s), dateLabel: dateLabel(s, L),
       obra: s.available ? t.obraText(s[L].name) : t.obraSold(s[L].name), obralink: wa(t.wa.obra(s[L].name)),
       audio: s[L].audio ? link(s[L].audio) : '', names: nameRows(s, L), namenote: s[L].nameNote || '',
-      name: s[L].name, title: s[L].title, liturgy: s[L].liturgy || '', prayer: s[L].prayer,
+      name: s[L].name, title: s[L].title, edition: editionLabel(s.date, L), lit: litLine(s.date, L, s), prayer: s[L].prayer,
       virtue: s[L].virtue, gesture: s[L].gesture, quote: s[L].book.quote,
       bookref: `${s[L].book.title}|${s[L].book.author}|${s[L].book.cite}`, booknote: s[L].book.note
     }));
@@ -443,16 +481,56 @@ ${noArt(s) ? '' : obraBlock(s, L)}
     write(pagePath, layout({ L, pagePath, title: `${c.name} · Oriens`, desc: `${c.name}, ${c.title}. ${c.prayer}`, body, alt: x => P.saint(x, s), art: !noArt(s) }));
   });
 
-  // Santoral.
+  // Santoral: calendario por meses dentro del año litúrgico, con el santo de cada día al centro.
   {
-    const pagePath = P.calendar(L), link = linker(pagePath);
+    const pagePath = P.calendar(L), link = linker(pagePath), lt = LT[L], C = lt.cal;
+    const byDate = new Map(saints.map(s => [s.date, s]));
+    const n = Sun.now(), todayIso = `${n.y}-${String(n.m).padStart(2, '0')}-${String(n.d).padStart(2, '0')}`;
+    const first = saints[0].date.slice(0, 7), lastS = saints.at(-1).date.slice(0, 7);
+    let [ey, em] = (lastS > todayIso.slice(0, 7) ? lastS : todayIso.slice(0, 7)).split('-').map(Number);
+    em++; if (em > 12) { em = 1; ey++; }
+    const months = []; for (let [y, m] = first.split('-').map(Number); y < ey || (y === ey && m <= em); m === 12 ? (m = 1, y++) : m++) months.push([y, m]);
+    const LA_MONTHS_N = ['Ianuarius', 'Februarius', 'Martius', 'Aprilis', 'Maius', 'Iunius', 'Iulius', 'Augustus', 'September', 'October', 'November', 'December'];
+    const monthName = (y, m) => L === 'la' ? `${LA_MONTHS_N[m - 1]} ${y}` : (x => x.charAt(0).toUpperCase() + x.slice(1))(new Intl.DateTimeFormat(t.locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, 1))));
+    const wdNames = L === 'la' ? ['F. II', 'F. III', 'F. IV', 'F. V', 'F. VI', 'Sab.', 'Dom.']
+      : [1, 2, 3, 4, 5, 6, 7].map(d => new Intl.DateTimeFormat(t.locale, { weekday: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2024, 0, d))));
+    const grid = months.map(([y, m]) => {
+      const days = new Date(Date.UTC(y, m, 0)).getUTCDate(), lead = (new Date(Date.UTC(y, m - 1, 1)).getUTCDay() + 6) % 7;
+      const seasonsIn = [];
+      const cells = Array.from({ length: days }, (_, i) => {
+        const iso = `${y}-${String(m).padStart(2, '0')}-${String(i + 1).padStart(2, '0')}`, s = byDate.get(iso), x = litOf(iso, L, s);
+        if (!seasonsIn.includes(x.season)) seasonsIn.push(x.season);
+        const num = s ? editionNum(iso, L) : '';
+        const lit = x.special ? `<span class="d-lit">${esc(x.label)}</span>` : (s && x.winner === 'saint' ? `<span class="d-lit">${esc(x.label)}</span>` : '');
+        const th = s ? `<span class="d-thumb">${hasImg(s) ? `<img src="${link(s.image)}" alt="" loading="lazy" width="300" height="300">` : placeholderSvg(L, true)}</span>` : '';
+        const name = s ? `<a class="d-name" href="${link(P.saint(L, s))}">${esc(s[L].name)}</a>` : '';
+        const title = `${dateLabel({ date: iso }, L)} · ${x.text} · ${lt.colorWord} ${x.colorName}`;
+        return `<li class="day lc-${x.color}${x.sunday ? ' is-sun' : ''}${s ? ' has-saint' : ''}${x.special ? ' is-special' : ''}" data-date="${iso}" title="${esc(title)}">
+  <span class="d-head"><span class="d-num">${i + 1}</span><span class="d-wd">${esc(wdNames[(new Date(Date.UTC(y, m - 1, i + 1)).getUTCDay() + 6) % 7])}</span>${num ? `<span class="d-ed">${esc(num)}</span>` : ''}</span>
+  ${th}${name}${lit}</li>`;
+      }).join('');
+      const chips = seasonsIn.map(k => `<span class="season-chip">${icon(k)}${esc(lt.seasons[k])}</span>`).join('');
+      return `<section class="month" aria-labelledby="m-${y}-${m}">
+  <header class="month-head"><h2 id="m-${y}-${m}">${esc(monthName(y, m))}</h2><p class="month-seasons">${chips}</p></header>
+  <ol class="month-grid" role="list"><li class="wd-row" aria-hidden="true">${wdNames.map(w => `<span>${esc(w)}</span>`).join('')}</li>${lead ? `<li class="pad" style="grid-column: span ${lead}" aria-hidden="true"></li>` : ''}${cells}</ol>
+</section>`;
+    }).join('');
+    const cy = litDay(todayIso < saints[0].date ? saints[0].date : todayIso).cycle;
+    const legend = `<section class="band lit-legend">
+  <div><h2>${esc(C.colorsTitle)}</h2><ul class="color-list">${['violet', 'rose', 'white', 'red', 'green'].map(k => `<li><span class="swatch lc-${k}" aria-hidden="true"></span><span><strong>${esc(lt.colors[k].name)}</strong> · ${esc(lt.colors[k].mean)}</span></li>`).join('')}</ul></div>
+  <div><h2>${esc(C.seasonsTitle)}</h2><ul class="symbol-list">${['advent', 'christmas', 'ordinary', 'lent', 'holyweek', 'easter'].map(k => `<li>${icon(k)}<span><strong>${esc(lt.seasons[k])}</strong> · ${esc(lt.symbols[k])}</span></li>`).join('')}</ul>
+  <p class="quiet">${esc(C.note)}</p></div>
+</section>`;
     const items = [...saints].reverse().map(s => `<li><a href="${link(P.saint(L, s))}">
       <span class="thumb">${hasImg(s) ? `<img src="${link(s.image)}" alt="" loading="lazy" width="300" height="300">` : placeholderSvg(L, noArt(s))}</span>
-      <span class="cal-date">${esc(dateLabel(s, L))}</span><span class="cal-name">${esc(s[L].name)}</span></a></li>`).join('');
-    const body = `<section class="band page-head"><h1>${t.calendarTitle}</h1><p class="lead">${esc(t.calendarLead)}</p></section>
-<section class="band"><ul class="calendar">${items}</ul></section>
-${saintsMap(L, link)}`;
-    write(pagePath, layout({ L, pagePath, title: `${t.calendarTitle} · Oriens`, desc: t.calendarLead, body, alt: x => P.calendar(x) }));
+      <span class="cal-date">${esc(dateLabel(s, L))} · ${esc(editionNum(s.date, L))}</span><span class="cal-name">${esc(s[L].name)}</span></a></li>`).join('');
+    const body = `<section class="band page-head"><h1>${t.calendarTitle}</h1><p class="lead">${esc(C.lead)}</p><p class="lit-year">${esc(C.year(cy.from, cy.to, cy.sunday, cy.weekday))}</p></section>
+<section class="band months">${grid}</section>
+${legend}
+<section class="band"><h2>${esc(C.galleryTitle)}</h2><p class="quiet">${esc(C.galleryLead)}</p><ul class="calendar">${items}</ul></section>
+${saintsMap(L, link)}
+<script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'America/Bogota'}),d=document.querySelector('.day[data-date="'+t+'"]');if(d){d.classList.add('is-today');d.setAttribute('aria-current','date');var h=d.querySelector('.d-head');if(h){var s=document.createElement('span');s.className='d-today';s.textContent=${JSON.stringify(C.today)};h.appendChild(s)}}})();</script>`;
+    write(pagePath, layout({ L, pagePath, title: `${t.calendarTitle} · Oriens`, desc: C.lead, body, alt: x => P.calendar(x) }));
   }
 
   // Mundo católico.
@@ -471,28 +549,29 @@ ${saintsMap(L, link)}`;
     write(pagePath, layout({ L, pagePath, title: `${t.portraitsTitle} · Oriens`, desc: t.portraitsLead, body, alt: x => P.portraits(x) }));
   }
 
-  // Novena de Aguinaldos (texto tradicional, en español).
-  if (L === 'es') {
-    const pagePath = 'es/novena/', link = linker(pagePath), N = NOVENA;
+  // Novena de Aguinaldos: el texto tradicional en español y su traducción en cada idioma que la tenga.
+  if (NOVENAS[L]) {
+    const pagePath = `${L}/novena/`, link = linker(pagePath), N = NOVENAS[L], U = N.ui;
     const paras = a => a.map(x => `<p>${esc(x)}</p>`).join('');
     const block = (b, id) => `<section class="band prose novena-part" id="${id}"><h2>${esc(b.title)}</h2>${paras(b.text)}${b.after ? `<p class="quiet"><em>${esc(b.after)}</em></p>` : ''}</section>`;
     const lines = x => esc(x).replace(/\n/g, '<br>');
-    const gozos = `<section class="band prose novena-part" id="gozos"><h2>${esc(N.gozos.title)}</h2><p class="quiet">${esc(N.gozos.intro)}</p><p class="refrain"><strong>${lines(N.gozos.refrain)}</strong></p>${N.gozos.stanzas.map(st => `<p>${lines(st)}</p><p class="refrain quiet"><em>Dulce Jesús mío…</em></p>`).join('')}<p><strong>${lines(N.gozos.end)}</strong></p></section>`;
-    const days = N.days.map(d => `<details class="novena-day" id="dia-${d.n}" data-date="${d.date}"><summary><strong>Día ${d.n}</strong> · ${esc(dateLabel({ date: d.date }, 'es'))} · ${esc(d.theme)}</summary>${paras(d.text)}</details>`).join('');
+    const gozos = `<section class="band prose novena-part" id="gozos"><h2>${esc(N.gozos.title)}</h2><p class="quiet">${esc(N.gozos.intro)}</p><p class="refrain"><strong>${lines(N.gozos.refrain)}</strong></p>${N.gozos.stanzas.map(st => `<p>${lines(st)}</p><p class="refrain quiet"><em>${esc(U.refrainShort)}</em></p>`).join('')}<p><strong>${lines(N.gozos.end)}</strong></p></section>`;
+    const days = N.days.map(d => `<details class="novena-day" id="dia-${d.n}" data-date="${d.date}"><summary><strong>${esc(U.day)} ${d.n}</strong> · ${esc(dateLabel({ date: d.date }, L))} · ${esc(d.theme)}</summary>${paras(d.text)}</details>`).join('');
     const tabs = N.days.map(d => `<a href="#dia-${d.n}" data-day="${d.n}">${d.n}</a>`).join('');
-    const pl = N.playlist ? `<p><a class="playlist-link" href="https://www.youtube.com/playlist?list=${esc(N.playlist.id)}" rel="noopener">▶ ${esc(N.playlist.label)}</a></p>` : '';
-    const body = `<section class="band page-head"><h1>Novena de Aguinaldos</h1><p class="lead">Del 16 al 24 de diciembre, cada noche a las 7, rezamos juntos desde Bucaramanga. Reúne a los tuyos, enciende una vela junto al pesebre y sigue el orden de abajo.</p><nav class="novena-tabs" aria-label="Días de la novena">${tabs}</nav></section>
-<section class="band prose"><ol class="novena-order"><li>En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</li><li><a href="#todos">Oración para todos los días</a></li><li><a href="#consideracion">Consideración del día</a></li><li><a href="#virgen">Oración a la Santísima Virgen</a></li><li><a href="#jose">Oración a san José</a></li><li><a href="#gozos">Gozos</a></li><li><a href="#nino">Oración al Niño Jesús</a></li><li><a href="#villancicos">Villancicos</a></li></ol></section>
+    const pl = N.playlist ? `<p><a class="playlist-link" href="https://www.youtube.com/playlist?list=${esc(N.playlist.id)}" rel="noopener">▶ ${esc(U.playlist || N.playlist.label)}</a></p>` : '';
+    const ids = ['', 'todos', 'consideracion', 'virgen', 'jose', 'gozos', 'nino', 'villancicos'];
+    const body = `<section class="band page-head"><h1>${esc(U.title)}</h1><p class="lead">${esc(U.lead)}</p><nav class="novena-tabs" aria-label="${esc(U.tabs)}">${tabs}</nav></section>
+<section class="band prose"><ol class="novena-order">${U.order.map((x, i) => `<li>${i ? `<a href="#${ids[i]}">${esc(x)}</a>` : esc(x)}</li>`).join('')}</ol></section>
 ${block(N.todos, 'todos')}
-<section class="band prose novena-part" id="consideracion"><h2>Consideración del día</h2><p class="quiet">Se abre sola la del día de hoy. Toca otro día para leerlo.</p>${days}</section>
+<section class="band prose novena-part" id="consideracion"><h2>${esc(U.consideration)}</h2><p class="quiet">${esc(U.considerationNote)}</p>${days}</section>
 ${block(N.virgen, 'virgen')}
 ${block(N.jose, 'jose')}
 ${gozos}
 ${block(N.nino, 'nino')}
-<section class="band prose novena-part" id="villancicos"><h2>Villancicos</h2><p>Tutaina, Los peces en el río, A la nanita nana, Antón tiruriruriru, El burrito sabanero, Noche de paz… Al final de cada noche se cantan los villancicos de siempre.</p>${pl}</section>
+<section class="band prose novena-part" id="villancicos"><h2>${esc(U.villancicos)}</h2><p>${esc(U.villancicosText)}</p>${pl}</section>
 <section class="band prose"><p class="quiet">${esc(N.source)}</p></section>
 <script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'America/Bogota'});var d=document.querySelector('.novena-day[data-date="'+t+'"]')||document.querySelector('.novena-day');if(d)d.open=true;var h=location.hash.match(/dia-(\d)/);if(h){var e=document.getElementById('dia-'+h[1]);if(e){e.open=true}}document.querySelectorAll('.novena-tabs a').forEach(function(a){a.addEventListener('click',function(){var e=document.getElementById('dia-'+a.dataset.day);if(e)e.open=true})})})();</script>`;
-    write(pagePath, layout({ L, pagePath, title: 'Novena de Aguinaldos · Oriens', desc: 'La Novena de Aguinaldos completa, del 16 al 24 de diciembre: oraciones, consideración de cada día, gozos y villancicos.', body, alt: () => pagePath }));
+    write(pagePath, layout({ L, pagePath, title: `${U.title} · Oriens`, desc: U.desc, body, alt: x => novenaPath(x) }));
   }
 
   // Quiénes somos.
@@ -516,7 +595,7 @@ location.replace(p+'/${PREVIEW ? 'index.html' : ''}')})()</script></head>
 write('404.html', layout({ L: cfg.defaultLanguage, pagePath: '404/', title: 'Oriens', desc: T.es.siteDesc,
   body: `<section class="band page-head"><h1>${T.es.notFound}</h1><p><a class="btn btn-sun" href="../es/">${T.es.backHome}</a></p></section>` }));
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${cfg.site}/sitemap.xml\n`);
-const urls = cfg.languages.flatMap(L => [P.home(L), P.calendar(L), P.world(L), P.portraits(L), P.about(L), ...saints.map(s => P.saint(L, s))]);
+const urls = cfg.languages.flatMap(L => [P.home(L), P.calendar(L), P.world(L), P.portraits(L), P.about(L), ...(NOVENAS[L] ? [`${L}/novena/`] : []), ...saints.map(s => P.saint(L, s))]);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${cfg.site}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 if (!cfg.whatsapp) console.warn('Aviso: config.json → whatsapp está vacío; los botones abren WhatsApp sin número.');

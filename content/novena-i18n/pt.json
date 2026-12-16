@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "Novena de Natal (Novena de Aguinaldos)",
+  "lead": "De 16 a 24 de dezembro, todas as noites às 19h (hora da Colômbia), rezamos juntos de Bucaramanga. Reúna os seus, acenda uma vela junto ao presépio e siga a ordem abaixo. É a novena que as famílias colombianas rezam há mais de dois séculos.",
+  "desc": "A Novena de Aguinaldos completa, de 16 a 24 de dezembro: orações, consideração de cada dia, gozos e cânticos de Natal.",
+  "tabs": "Dias da novena",
+  "day": "Dia",
+  "order": ["Em nome do Pai e do Filho e do Espírito Santo. Amém.", "Oração para todos os dias", "Consideração do dia", "Oração à Santíssima Virgem", "Oração a São José", "Gozos", "Oração ao Menino Jesus", "Cânticos de Natal"],
+  "consideration": "Consideração do dia",
+  "considerationNote": "A de hoje se abre sozinha. Toque em outro dia para lê-lo.",
+  "villancicos": "Cânticos de Natal",
+  "villancicosText": "Cada noite termina com os cânticos de sempre: na Colômbia, Tutaina, Los peces en el río, El burrito sabanero…; e em toda parte, Noite Feliz.",
+  "heroLink": "Novena de Natal · dia {n} · 19h na Colômbia",
+  "refrainShort": "Doce Jesus meu…",
+  "playlist": "Ouça no YouTube: gozos e cânticos para cada noite"
+ },
+ "source": "Texto tradicional de frei Fernando de Jesús Larrea (primeira edição, Santafé, 1784), adaptado no fim do século XIX pela madre María Ignacia (Bertilda Samper), que acrescentou os gozos. Tradução portuguesa de Oriens.",
+ "todos": {
+  "title": "Oração para todos os dias",
+  "text": [
+   "Benigníssimo Deus de infinita caridade, que tanto amastes os homens que lhes destes em vosso Filho o maior penhor do vosso amor, para que, feito homem no seio de uma Virgem, nascesse num presépio para nossa salvação e remédio: eu, em nome de todos os mortais, vos dou infinitas graças por tão soberano benefício.",
+   "Em retribuição vos ofereço a pobreza, a humildade e as demais virtudes do vosso Filho feito homem, suplicando-vos, por seus divinos méritos, pelos incômodos em que nasceu e pelas ternas lágrimas que derramou no presépio, que disponhais os nossos corações com profunda humildade, com amor ardente e com tal desapego de tudo o que é terreno, que Jesus recém-nascido tenha neles o seu berço e neles more eternamente. Amém."
+  ],
+  "after": "Reza-se três vezes o Glória ao Pai."
+ },
+ "virgen": {
+  "title": "Oração à Santíssima Virgem",
+  "text": [
+   "Soberana Maria, que por vossas grandes virtudes, e especialmente por vossa humildade, merecestes que o próprio Deus vos escolhesse por sua mãe, suplico-vos que vós mesma prepareis e disponhais a minha alma, e a de todos os que neste tempo fizerem esta novena, para o nascimento espiritual do vosso adorado Filho.",
+   "Ó dulcíssima Mãe, comunicai-me algo do profundo recolhimento e da divina ternura com que vós o esperastes, para que nos torneis menos indignos de vê-lo, amá-lo e adorá-lo por toda a eternidade. Amém."
+  ],
+  "after": "Reza-se três vezes a Ave-Maria."
+ },
+ "jose": {
+  "title": "Oração a São José",
+  "text": [
+   "Ó santíssimo José, esposo de Maria e pai adotivo de Jesus! Dou infinitas graças a Deus porque vos escolheu para tão soberanos mistérios e vos adornou com todos os dons proporcionados a tão excelente grandeza.",
+   "Rogo-vos, pelo amor que tivestes ao Divino Menino, que me abraseis em fervorosos desejos de vê-lo e recebê-lo sacramentalmente, até que o veja em sua divina essência e dele goze no céu. Amém."
+  ],
+  "after": "Reza-se um Pai-Nosso, uma Ave-Maria e um Glória ao Pai."
+ },
+ "gozos": {
+  "title": "Gozos",
+  "intro": "Cada estrofe recorda uma das antífonas do «Ó» que a Igreja canta de 17 a 23 de dezembro: Sabedoria, Adonai, Raiz de Jessé, Chave de Davi, Sol nascente, Rei das nações, Emanuel. A do Sol nascente, em latim «O Oriens», é a que dá nome a este projeto. Na Colômbia são cantados; aqui está uma versão fiel, sem rima.",
+  "refrain": "Doce Jesus meu, meu Menino adorado,\nvinde às nossas almas! Vinde, não tardeis tanto!",
+  "stanzas": [
+   "Ó Sabedoria suma do Deus soberano,\nque à medida de uma criança te rebaixas, santo!\nÓ Divino Menino, vem nos ensinar\na prudência que faz os verdadeiros sábios!",
+   "Ó Adonai poderoso, que, falando a Moisés,\nao povo de Israel deste os mandamentos!\nAh, vem depressa para nos resgatar,\ne que um Menino frágil mostre o braço forte!",
+   "Ó raiz sagrada de Jessé, que do alto\napresentas ao mundo teu nardo perfumado!\nDulcíssimo Menino, tu que foste chamado\nlírio dos vales, bela flor do campo.",
+   "Chave de Davi, que abres ao desterrado\nas portas fechadas do palácio real!\nTira-nos, ó Menino, com tua mão branca,\nda triste prisão que o pecado construiu!",
+   "Ó luz do Oriente, sol de raios eternos,\nque entre as trevas vejamos o teu esplendor!\nMenino tão precioso, alegria do cristão,\nbrilhe o sorriso dos teus doces lábios.",
+   "Espelho sem mancha, santo dos santos,\nimagem sem igual do Deus soberano!\nApaga nossas culpas, salva o desterrado,\ne, em forma de menino, ampara o infeliz!",
+   "Rei das nações, Emanuel glorioso,\nanseio de Israel, pastor do rebanho!\nMenino que apascentas com suave cajado\na ovelha arisca e o cordeiro manso!",
+   "Abram-se os céus e chova do alto\num orvalho benfazejo como rega santa!\nVem, formoso Menino, vem, Deus feito homem!\nBrilha, bela estrela! Desabrocha, flor do campo!",
+   "Vem, que Maria já prepara os seus braços\npara ver o seu Menino em tempo próximo!\nVem, que José, com santo anseio,\nse dispõe a ser sacrário do teu amor!",
+   "Auxílio do fraco, amparo do que sofre,\nconsolo do triste, luz do desterrado!\nVida da minha vida, meu Senhor adorado,\nmeu amigo constante, meu divino irmão!",
+   "Vem diante dos meus olhos, de ti enamorados!\nQue eu beije teus pés, que eu beije tuas mãos!\nProstrado por terra, estendo-te os braços,\ne mais que minhas palavras te fala o meu pranto!"
+  ],
+  "end": "Vem, Salvador nosso, por quem suspiramos!\nVinde às nossas almas! Vinde, não tardeis tanto!"
+ },
+ "nino": {
+  "title": "Oração ao Menino Jesus",
+  "text": [
+   "Lembrai-vos, ó dulcíssimo Menino Jesus, que dissestes à venerável Margarida do Santíssimo Sacramento, e nela a todos os vossos devotos, estas palavras tão consoladoras para a nossa pobre humanidade oprimida e sofredora: «Tudo o que quiseres pedir, pede-o pelos méritos da minha infância, e nada te será negado».",
+   "Cheios de confiança em vós, ó Jesus, que sois a própria verdade, vimos expor-vos toda a nossa miséria. Ajudai-nos a levar uma vida santa, para alcançar uma eternidade bem-aventurada. Concedei-nos, pelos méritos infinitos da vossa infância, a graça de que tanto necessitamos.",
+   "Entregamo-nos a vós, ó Menino onipotente, certos de que a nossa esperança não será frustrada e de que, em virtude da vossa divina promessa, acolhereis e atendereis favoravelmente a nossa súplica. Amém."
+  ]
+ },
+ "days": [
+  {
+   "theme": "O Verbo no seio do Pai",
+   "text": [
+    "No princípio dos tempos o Verbo repousava no seio do Pai, no mais alto dos céus; ali era a causa e ao mesmo tempo o modelo de toda a criação. Nessas profundezas de uma eternidade incalculável permanecia o Menino de Belém antes de se dignar descer à terra e tomar visivelmente posse da gruta de Belém. É ali que devemos buscar as suas origens, que jamais começaram; dali devemos datar a genealogia do Eterno, que não tem antepassados, e contemplar a vida de infinita complacência que ali levava.",
+    "A vida do Verbo eterno no seio do Pai era uma vida maravilhosa e, no entanto, sublime mistério, ele busca outra morada, uma casa criada. Não porque na sua morada eterna faltasse algo à sua infinita felicidade, mas porque a sua infinita misericórdia ansiava pela redenção e salvação do gênero humano, que sem ele não poderia realizar-se. O pecado de Adão havia ofendido a Deus, e essa ofensa infinita só podia ser perdoada pelos méritos do próprio Deus. A raça de Adão havia desobedecido e merecido um castigo eterno; era pois necessário, para salvá-la e reparar a sua culpa, que Deus, sem deixar o céu, tomasse a forma do homem sobre a terra e, com a obediência aos desígnios do Pai, expiasse aquela desobediência, ingratidão e rebeldia.",
+    "Era necessário, nos desígnios do seu amor, que tomasse a forma, as fraquezas e as limitações do homem; que crescesse, para dar-lhe crescimento espiritual; que sofresse, para ensiná-lo a morrer às suas paixões e ao seu orgulho. E por isso o Verbo eterno, ardendo em desejos de salvar o homem, resolveu fazer-se homem também e assim redimir o culpado."
+   ]
+  },
+  {
+   "theme": "O sim de Maria em Nazaré",
+   "text": [
+    "O Verbo eterno está prestes a tomar a sua natureza criada na santa casa de Nazaré, onde moravam Maria e José. Quando a sombra do decreto divino veio pousar sobre ela, Maria estava sozinha e absorta em oração. Passava as horas silenciosas da noite na mais estreita união com Deus; e enquanto orava, o Verbo tomou posse da sua morada criada. Contudo, não chegou de improviso: antes de se apresentar enviou um mensageiro, o arcanjo São Gabriel, para pedir a Maria, da parte de Deus, o seu consentimento para a encarnação. O Criador não quis realizar esse grande mistério sem a aquiescência da sua criatura.",
+    "Aquele momento foi muito solene: Maria era livre para recusar… Com que adoráveis delícias, com que inefável complacência a Santíssima Trindade aguardaria que Maria abrisse os lábios e pronunciasse o «sim», que deve ter sido suave melodia aos seus ouvidos, e com o qual a sua profunda humildade se conformava à onipotente vontade divina! A Virgem Imaculada deu o seu assentimento. O arcanjo desapareceu. Deus revestiu-se de uma natureza criada; a vontade eterna está cumprida e a criação completa. Nas regiões do mundo angélico irrompe um júbilo imenso, mas a Virgem Maria nem o ouvia nem lhe teria prestado atenção. Tinha a cabeça inclinada e a sua alma estava imersa num silêncio semelhante ao de Deus.",
+    "O Verbo se fizera carne e, embora ainda invisível ao mundo, já habitava entre os homens que o seu imenso amor viera resgatar. Já não era só o Verbo eterno; era o Menino Jesus revestido da aparência humana, justificando já o elogio que todas as gerações lhe fizeram ao chamá-lo o mais belo dos filhos dos homens."
+   ]
+  },
+  {
+   "theme": "A alma e o corpo do Menino Jesus",
+   "text": [
+    "Assim havia começado a sua vida encarnada o Menino Jesus. Consideremos a alma gloriosa e o santo corpo que tomara, adorando-os profundamente. Admiremos em primeiro lugar, na alma desse Divino Menino, a plenitude da sua graça santificante e da sua ciência beatífica, pela qual desde o primeiro instante da sua vida viu a essência divina mais claramente que todos os anjos e leu o passado e o futuro com todos os seus segredos. Nada soube por aquisição que já não soubesse por infusão desde o primeiro instante do seu ser; mas assumiu todas as enfermidades da nossa natureza às quais dignamente podia submeter-se, mesmo quando não eram necessárias para a grande obra que devia cumprir. Peçamos-lhe que as suas faculdades divinas supram a fraqueza das nossas e lhes deem nova energia; que a sua memória nos ensine a recordar os seus benefícios, o seu entendimento a pensar nele, a sua vontade a não fazer senão o que ele quer e para o seu serviço.",
+    "Da alma do Menino Jesus passemos agora ao seu corpo, que era um mundo de maravilhas, uma obra-prima da mão de Deus. Não era, como o nosso, um entrave para a alma; era, pelo contrário, um novo elemento de santidade. Quis que fosse pequeno e frágil como o das crianças, e sujeito a todos os incômodos da infância, para se assemelhar mais a nós e participar das nossas humilhações. O Espírito Santo formou esse corpinho divino com tal delicadeza e tal capacidade de sentir, que pudesse sofrer em excesso para cumprir a grande obra da nossa redenção. A beleza desse corpo divino foi superior a tudo o que jamais se imaginou; o sangue divino que começou a correr em suas veias desde o momento da encarnação é o que lava todas as manchas do mundo culpado. Peçamos-lhe que lave as nossas no sacramento da penitência, para que o dia do seu Natal nos encontre purificados, perdoados e dispostos a recebê-lo com amor e proveito espiritual."
+   ]
+  },
+  {
+   "theme": "A oração do Menino no seio de Maria",
+   "text": [
+    "Desde o seio da sua mãe o Menino Jesus começou a pôr em prática a sua inteira submissão a Deus, que continuou sem a menor interrupção durante toda a sua vida. Adorava o Pai eterno, amava-o, submetia-se à sua vontade, aceitava com resignação o estado em que se encontrava, conhecendo toda a sua fraqueza, toda a sua humilhação, todos os seus incômodos. Quem de nós quereria voltar a um estado semelhante com o pleno uso da razão e da reflexão? Quem poderia suportar conscientemente um martírio tão prolongado e tão penoso de todas as maneiras? Assim entrou o Divino Menino na sua dolorosa e humilde carreira; assim começou a aniquilar-se diante do Pai, a ensinar-nos o que Deus merece da parte da sua criatura, a expiar o nosso orgulho, origem de todos os nossos pecados, e a fazer-nos sentir toda a culpa e desordem do orgulho.",
+    "Desejamos fazer uma verdadeira oração; comecemos por formar dela uma ideia exata contemplando o Menino no seio da sua mãe. O Divino Menino ora, e ora do modo mais excelente. Não fala, não medita nem se desfaz em ternos afetos. O seu próprio estado, aceito com a intenção de honrar a Deus, é a sua oração, e esse estado expressa altamente tudo o que Deus merece e de que modo quer ser adorado por nós.",
+    "Unamo-nos às orações do Menino Deus no seio de Maria; unamo-nos ao seu profundo abatimento, e seja este o primeiro afeto do nosso sacrifício a Deus. Demo-nos a Deus não para sermos alguma coisa, como pretende continuamente a nossa vaidade, mas para sermos nada, para ficarmos eternamente consumidos e aniquilados, para renunciarmos à estima de nós mesmos, a todo cuidado da nossa grandeza, ainda que espiritual, a todo movimento de vanglória. Desapareçamos aos nossos próprios olhos, e que só Deus seja tudo para nós."
+   ]
+  },
+  {
+   "theme": "A espera de Maria",
+   "text": [
+    "Já vimos a vida que levava o Menino Jesus no seio da sua puríssima Mãe; vejamos hoje a vida que levava também Maria durante o mesmo tempo. É necessário que nos detenhamos nela se quisermos compreender, quanto é possível à nossa limitada capacidade, os sublimes mistérios da encarnação e o modo como devemos corresponder a eles.",
+    "Maria não cessava de ansiar pelo momento em que gozaria dessa visão beatífica terrena: a face de Deus encarnado. Estava prestes a ver aquela face humana que haveria de iluminar o céu por toda a eternidade. Ia ler o amor filial naqueles mesmos olhos cujos raios espalhariam para sempre a felicidade entre milhões de eleitos. Ia ver aquele rosto todos os dias, a todas as horas, a cada instante, durante muitos anos. Ia vê-lo na aparente ignorância da infância, nos encantos próprios da juventude e na serenidade refletida da idade madura… Faria daquela face divina tudo o que quisesse; poderia apertá-la contra a sua com toda a liberdade do amor materno, cobrir de beijos os lábios que haveriam de pronunciar a sentença de todos os homens, contemplá-la à vontade no sono ou desperta, até sabê-la de cor… Com que ardor desejava esse dia!",
+    "Tal era a expectativa de Maria… Era inaudita em si mesma, mas nem por isso deixava de ser o modelo magnífico de toda a vida cristã. Não nos contentemos em admirar Jesus morando em Maria: ele mora também em nós por essência, potência e presença.",
+    "Sim, Jesus nasce continuamente em nós e de nós, pelas boas obras que nos torna capazes de realizar e pela nossa cooperação com a graça; de modo que a alma em estado de graça é um seio perpétuo de Maria, um Belém interior sem fim. Depois da comunhão Jesus habita em nós, durante alguns instantes, real e substancialmente como Deus e como homem, porque o mesmo Menino que estava em Maria está também no Santíssimo Sacramento. Que é tudo isso senão uma participação na vida de Maria durante esses meses maravilhosos, e uma expectativa cheia de delícias como a sua?"
+   ]
+  },
+  {
+   "theme": "O caminho para Belém",
+   "text": [
+    "Jesus fora concebido em Nazaré, domicílio de José e Maria, e ali, segundo todas as probabilidades, haveria de nascer. Mas Deus o dispusera de outra maneira, e os profetas haviam anunciado que o Messias nasceria em Belém de Judá, cidade de Davi. Para que se cumprisse essa predição, Deus serviu-se de um meio que parecia não ter nenhuma relação com ela: a ordem dada pelo imperador Augusto de que todos os súditos do império romano se recenseassem no lugar de origem. Maria e José, como descendentes de Davi, não estavam dispensados de ir a Belém. Nem a condição da Santíssima Virgem nem a necessidade que José tinha do trabalho diário que lhes garantia o sustento puderam eximi-los dessa longa e penosa viagem, na estação mais rigorosa e incômoda do ano.",
+    "Jesus não ignora em que lugar deve nascer, e inspira a seus pais que se entreguem à Providência e que assim concorram, sem o saber, para a execução dos seus desígnios. Almas interiores, observai esse modo de agir do Divino Menino, porque é o mais importante da vida espiritual; aprendei que quem se entregou a Deus já não pertence a si mesmo, nem deve querer a cada instante senão o que Deus quer para ele, seguindo-o cegamente até nas coisas exteriores, como a mudança de lugar, para onde quer que lhe agrade conduzi-lo. Tereis ocasião de observar essa dependência e fidelidade inviolável em toda a vida de Jesus Cristo, e este é o ponto em que os santos e as almas verdadeiramente interiores mais se esmeraram em imitá-lo, renunciando absolutamente à própria vontade."
+   ]
+  },
+  {
+   "theme": "O desejado das nações",
+   "text": [
+    "Representemos a viagem de Maria e José para Belém, levando consigo, ainda não nascido, o Criador do universo feito homem. Contemplemos a humildade e a obediência deste Divino Menino, que, embora de raça judia e tendo amado durante séculos o seu povo com uma predileção inexplicável, obedece assim a um príncipe estrangeiro que faz o recenseamento da sua província, como se houvesse para ele nessa circunstância algo que o lisonjeasse, e quisesse apressar-se a aproveitar a ocasião de fazer-se recensear oficial e autenticamente como súdito no momento em que vinha ao mundo. Não é estranho que a humilhação, que causa tão invencível repugnância à criatura, pareça ser a única coisa criada que tenha atrativos para o Criador? Não nos ensinará a humildade de Jesus a amar essa bela virtude?",
+    "Ah, que chegue o momento em que apareça o desejado das nações, porque tudo clama por esse feliz acontecimento! O mundo, mergulhado na escuridão e no mal-estar, buscando e não encontrando alívio para os seus males, suspira pelo seu Libertador. O anseio de José e a expectativa de Maria são coisas que a linguagem humana não pode exprimir. O Pai eterno está, se é lícito usar esta expressão, adoravelmente impaciente por dar o seu Filho único ao mundo e vê-lo ocupar o seu lugar entre as criaturas visíveis.",
+    "O Espírito Santo arde em desejos de trazer à luz do dia esta santa humanidade tão bela que ele mesmo formou com tão especial e divino esmero. Quanto ao Divino Menino, objeto de tantos anseios, lembremos que avança para nós como avançava para Belém. Apressemos com o nosso desejo o momento da sua chegada; purifiquemos as nossas almas para que sejam a sua morada mística, e os nossos corações para que sejam a sua casa terrena; que os nossos atos de mortificação e desapego «preparem os caminhos do Senhor e endireitem as suas veredas»."
+   ]
+  },
+  {
+   "theme": "Não havia lugar na hospedaria",
+   "text": [
+    "José e Maria chegam a Belém buscando pousada nas hospedarias; mas não a encontram, seja porque tudo está ocupado, seja porque são rejeitados por causa da sua pobreza. Contudo, nada pode perturbar a paz interior dos que estão firmes em Deus. Se José sentia surpresa ao ser recusado de casa em casa, porque pensava em Maria e no Menino, também sorria com tranquilidade quando pousava o olhar na sua casta esposa. O Menino ainda não nascido alegrava-se com aquelas recusas, prelúdio das suas humilhações futuras. Cada voz áspera, o ruído de cada porta que se fechava diante deles, era o que ele viera buscar. O desejo dessas humilhações contribuíra para fazê-lo tomar a forma humana.",
+    "Ó Divino Menino de Belém! Estes dias, que tantos passaram em festas e diversões ou descansando comodamente em casas ricas e confortáveis, foram para os vossos pais dias de fadiga e vexames de toda espécie. Ai! O espírito de Belém é o de um mundo que esqueceu a Deus. Quantas vezes não foi também o nosso! Não fechamos continuamente, com rude ingratidão, a porta aos chamados de Deus, que nos convida a converter-nos, ou a santificar-nos, ou a conformar-nos com a sua vontade? Não fazemos mau uso das nossas penas, desconhecendo o caráter celeste que cada uma, a seu modo, traz gravado em si? Deus vem a nós muitas vezes na vida, mas não conhecemos a sua face, ou não o reconhecemos até que nos volta as costas e se afasta depois da nossa recusa.",
+    "Põe-se o sol do dia 24 de dezembro por trás dos telhados de Belém, e os seus últimos raios douram os cimos das rochas escarpadas que a rodeiam. Homens grosseiros empurram rudemente o Senhor nas ruas daquela aldeia oriental e fecham as portas ao ver a sua mãe. A abóbada dos céus fica purpúrea por cima daquelas colinas frequentadas pelos pastores. As estrelas vão aparecendo uma após outra. Mais algumas horas, e aparecerá o Verbo eterno."
+   ]
+  },
+  {
+   "theme": "A noite de Belém",
+   "text": [
+    "A noite caiu de todo sobre os campos de Belém. Rejeitados pelos homens e vendo-se sem abrigo, Maria e José saíram da povoação inóspita e refugiaram-se numa gruta que se encontrava ao pé da colina. Seguia a Rainha dos anjos o jumento que lhe servira de humilde montaria durante a viagem, e naquela gruta encontraram um boi manso, deixado ali provavelmente por algum dos viajantes que tinham ido buscar pousada na cidade.",
+    "O Divino Menino, desconhecido por suas criaturas racionais, terá de recorrer às irracionais para que aqueçam com o seu morno hálito o ar gelado daquela noite de inverno e lhe manifestem com isso e com a sua humilde atitude o respeito e a adoração que Belém lhe havia negado. A lanterna avermelhada que José tem na mão ilumina tenuemente aquele paupérrimo recinto, aquela manjedoura cheia de palha que é figura profética das maravilhas do altar e da íntima e prodigiosa união eucarística que Jesus há de contrair com os homens. Maria está em oração no meio da gruta, e assim vão passando silenciosamente as horas daquela noite cheia de mistério.",
+    "Mas chegou a meia-noite, e de repente vemos naquela manjedoura, pouco antes vazia, o Divino Menino esperado, profetizado, desejado durante quatro mil anos com inefável anseio. A seus pés prostra-se a sua Santíssima Mãe, nos transportes de uma adoração da qual nada pode dar ideia. José também se aproxima e lhe rende a homenagem com que inaugura o seu misterioso e inestimável ofício de pai adotivo do Redentor dos homens. A multidão de anjos que desce dos céus para contemplar essa maravilha sem igual deixa explodir a sua alegria e faz vibrar nos ares as harmonias daquele Gloria in excelsis que é o eco da adoração que se eleva em torno do Altíssimo, tornada perceptível por um instante aos ouvidos da pobre terra.",
+    "Chamados por eles, acorrem em tropel os pastores da região para adorar o recém-nascido e apresentar-lhe as suas humildes ofertas. Já brilha no Oriente a misteriosa estrela de Jacó, e já se põe a caminho de Belém a esplêndida caravana dos Reis Magos, que dentro de poucos dias virão depositar aos pés do Divino Menino o ouro, o incenso e a mirra, símbolos da caridade, da adoração e da mortificação.",
+    "Ó Menino adorado! Também nós, que fizemos esta novena para nos prepararmos para o dia do vosso Natal, queremos oferecer-vos a nossa pobre adoração. Não a rejeiteis! Vinde às nossas almas, vinde aos nossos corações cheios de amor! Acendei neles a devoção à vossa santa infância, não intermitente nem limitada ao tempo do vosso Natal, mas sempre e em todos os tempos; devoção que, fielmente praticada e zelosamente propagada, nos conduza à vida eterna, livrando-nos do pecado e semeando em nós todas as virtudes cristãs."
+   ]
+  }
+ ]
+}

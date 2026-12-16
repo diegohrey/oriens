@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "Novena di Natale (Novena de Aguinaldos)",
+  "lead": "Dal 16 al 24 dicembre, ogni sera alle 19 (ora della Colombia), preghiamo insieme da Bucaramanga. Riunisci i tuoi, accendi una candela accanto al presepe e segui l’ordine qui sotto. È la novena che le famiglie colombiane pregano da più di due secoli.",
+  "desc": "La Novena de Aguinaldos completa, dal 16 al 24 dicembre: preghiere, meditazione di ogni giorno, gozos e canti natalizi.",
+  "tabs": "Giorni della novena",
+  "day": "Giorno",
+  "order": ["Nel nome del Padre e del Figlio e dello Spirito Santo. Amen.", "Preghiera per tutti i giorni", "Meditazione del giorno", "Preghiera alla Santissima Vergine", "Preghiera a san Giuseppe", "Gozos (gaudi)", "Preghiera a Gesù Bambino", "Canti natalizi"],
+  "consideration": "Meditazione del giorno",
+  "considerationNote": "Quella di oggi si apre da sola. Tocca un altro giorno per leggerlo.",
+  "villancicos": "Canti natalizi",
+  "villancicosText": "Ogni sera si chiude con i canti di sempre: in Colombia Tutaina, Los peces en el río, El burrito sabanero…; in Italia Tu scendi dalle stelle, e ovunque Astro del ciel.",
+  "heroLink": "Novena di Natale · giorno {n} · ore 19 in Colombia",
+  "refrainShort": "Dolce Gesù mio…",
+  "playlist": "Ascoltali su YouTube: gozos e canti per ogni sera"
+ },
+ "source": "Testo tradizionale di fra Fernando de Jesús Larrea (prima edizione, Santafé, 1784), adattato alla fine dell’Ottocento dalla madre María Ignacia (Bertilda Samper), che aggiunse i gozos. Traduzione italiana di Oriens.",
+ "todos": {
+  "title": "Preghiera per tutti i giorni",
+  "text": [
+   "Benignissimo Dio di infinita carità, che tanto amaste gli uomini da dare loro nel vostro Figlio il pegno più grande del vostro amore, affinché, fatto uomo nel grembo di una Vergine, nascesse in una mangiatoia per la nostra salvezza e il nostro rimedio: io, a nome di tutti i mortali, vi rendo infinite grazie per un dono così sovrano.",
+   "In cambio vi offro la povertà, l’umiltà e tutte le virtù del vostro Figlio fatto uomo, supplicandovi, per i suoi divini meriti, per i disagi in cui nacque e per le tenere lacrime che versò nella mangiatoia, di disporre i nostri cuori con profonda umiltà, con amore ardente e con tale distacco da ogni cosa terrena, che Gesù appena nato abbia in essi la sua culla e vi dimori per sempre. Amen."
+  ],
+  "after": "Si recita tre volte il Gloria al Padre."
+ },
+ "virgen": {
+  "title": "Preghiera alla Santissima Vergine",
+  "text": [
+   "Sovrana Maria, che per le vostre grandi virtù e soprattutto per la vostra umiltà meritaste che Dio stesso vi scegliesse come sua madre, vi supplico di preparare e disporre voi stessa la mia anima, e quella di tutti coloro che in questo tempo faranno questa novena, alla nascita spirituale del vostro adorato Figlio.",
+   "O dolcissima Madre, comunicatemi qualcosa del profondo raccoglimento e della divina tenerezza con cui voi lo attendeste, perché ci rendiate meno indegni di vederlo, amarlo e adorarlo per tutta l’eternità. Amen."
+  ],
+  "after": "Si recita tre volte l’Ave Maria."
+ },
+ "jose": {
+  "title": "Preghiera a san Giuseppe",
+  "text": [
+   "O santissimo Giuseppe, sposo di Maria e padre putativo di Gesù! Rendo infinite grazie a Dio perché vi scelse per misteri così sovrani e vi adornò di tutti i doni adatti a tanta eccellenza.",
+   "Vi prego, per l’amore che portaste al Divino Bambino, di infiammarmi di fervidi desideri di vederlo e di riceverlo nel sacramento, finché non lo veda nella sua divina essenza e ne goda in cielo. Amen."
+  ],
+  "after": "Si recita un Padre Nostro, un’Ave Maria e un Gloria al Padre."
+ },
+ "gozos": {
+  "title": "Gozos (gaudi)",
+  "intro": "Ogni strofa richiama una delle antifone «O» che la Chiesa canta dal 17 al 23 dicembre: Sapienza, Adonai, Radice di Iesse, Chiave di Davide, Astro che sorgi, Re delle genti, Emmanuele. Quella dell’Astro che sorgi, in latino «O Oriens», dà il nome a questo progetto. In Colombia si cantano; qui ne diamo una versione fedele, senza rima.",
+  "refrain": "Dolce Gesù mio, mio Bambino adorato,\nvieni nelle nostre anime! Vieni, non tardare!",
+  "stanzas": [
+   "O Sapienza somma del Dio sovrano,\nche ti abbassi, santo, alla misura di un bambino!\nO Divino Bambino, vieni a insegnarci\nla prudenza che rende veri sapienti!",
+   "O Adonai potente, che parlando a Mosè\ndesti al popolo d’Israele i comandamenti!\nAh, vieni presto a riscattarci,\ne un Bambino debole mostri il suo braccio forte!",
+   "O sacra radice di Iesse, che dall’alto\noffri al mondo il tuo nardo profumato!\nDolcissimo Bambino, tu che sei chiamato\ngiglio delle valli, bel fiore del campo.",
+   "Chiave di Davide che apri all’esule\nle porte chiuse della reggia!\nTraici fuori, o Bambino, con la tua mano candida,\ndal triste carcere costruito dal peccato!",
+   "O luce d’Oriente, sole dai raggi eterni,\nche tra le tenebre vediamo il tuo splendore!\nBambino prezioso, gioia del cristiano,\nrisplenda il sorriso delle tue dolci labbra.",
+   "Specchio senza macchia, santo dei santi,\nimmagine senza pari del Dio sovrano!\nCancella le nostre colpe, salva l’esule,\ne in forma di bambino dà riparo al misero!",
+   "Re delle genti, Emmanuele glorioso,\nattesa d’Israele, pastore del gregge!\nBambino che pasci con dolce vincastro\nla pecora ribelle e l’agnello mansueto!",
+   "Si aprano i cieli e piova dall’alto\nla rugiada benefica come santa irrigazione!\nVieni, bel Bambino, vieni, Dio fatto uomo!\nRisplendi, bella stella! Sboccia, fiore del campo!",
+   "Vieni, ché Maria già prepara le sue braccia\nper vedere il suo Bambino nel tempo vicino!\nVieni, ché Giuseppe, con santo desiderio,\nsi dispone a farsi tabernacolo del tuo amore!",
+   "Aiuto del debole, riparo del sofferente,\nconsolazione del triste, luce dell’esule!\nVita della mia vita, mio Signore adorato,\nmio amico fedele, mio divino fratello!",
+   "Vieni davanti ai miei occhi, di te innamorati!\nChe io baci i tuoi piedi, che io baci le tue mani!\nProstrato a terra ti tendo le braccia,\ne più delle mie parole ti parla il mio pianto!"
+  ],
+  "end": "Vieni, Salvatore nostro, per cui sospiriamo!\nVieni nelle nostre anime! Vieni, non tardare!"
+ },
+ "nino": {
+  "title": "Preghiera a Gesù Bambino",
+  "text": [
+   "Ricordatevi, o dolcissimo Gesù Bambino, che diceste alla venerabile Margherita del Santissimo Sacramento, e in lei a tutti i vostri devoti, queste parole così consolanti per la nostra povera umanità oppressa e sofferente: «Tutto ciò che vuoi chiedere, chiedilo per i meriti della mia infanzia e nulla ti sarà negato».",
+   "Pieni di fiducia in voi, o Gesù, che siete la verità stessa, veniamo a esporvi tutta la nostra miseria. Aiutateci a condurre una vita santa, per giungere a un’eternità beata. Concedeteci, per i meriti infiniti della vostra infanzia, la grazia di cui abbiamo tanto bisogno.",
+   "Ci affidiamo a voi, o Bambino onnipotente, certi che la nostra speranza non sarà delusa e che, in virtù della vostra divina promessa, accoglierete ed esaudirete favorevolmente la nostra supplica. Amen."
+  ]
+ },
+ "days": [
+  {
+   "theme": "Il Verbo nel seno del Padre",
+   "text": [
+    "In principio, prima dei tempi, il Verbo riposava nel seno del Padre nel più alto dei cieli; là era la causa e insieme il modello di tutta la creazione. In quelle profondità di un’eternità incalcolabile dimorava il Bambino di Betlemme prima di degnarsi di scendere sulla terra e di prendere visibilmente possesso della grotta di Betlemme. Là dobbiamo cercare le sue origini, che non hanno mai avuto inizio; di là dobbiamo datare la genealogia dell’Eterno, che non ha antenati, e contemplare la vita di compiacenza infinita che vi conduceva.",
+    "La vita del Verbo eterno nel seno del Padre era una vita meravigliosa e tuttavia, sublime mistero, egli cerca un’altra dimora, una casa creata. Non perché nella sua dimora eterna mancasse qualcosa alla sua infinita felicità, ma perché la sua infinita misericordia desiderava la redenzione e la salvezza del genere umano, che senza di lui non si sarebbe potuta compiere. Il peccato di Adamo aveva offeso Dio, e quell’offesa infinita non poteva essere condonata se non per i meriti di Dio stesso. La stirpe di Adamo aveva disobbedito e meritato un castigo eterno; era dunque necessario, per salvarla e riparare la sua colpa, che Dio, senza lasciare il cielo, prendesse forma d’uomo sulla terra e, con l’obbedienza ai disegni del Padre, espiasse quella disobbedienza, ingratitudine e ribellione.",
+    "Era necessario, nei disegni del suo amore, che prendesse la forma, le debolezze e i limiti dell’uomo; che crescesse, per far crescere l’uomo nello spirito; che soffrisse, per insegnargli a morire alle sue passioni e al suo orgoglio. Per questo il Verbo eterno, ardendo dal desiderio di salvare l’uomo, decise di farsi uomo anche lui e così redimere il colpevole."
+   ]
+  },
+  {
+   "theme": "Il sì di Maria a Nazaret",
+   "text": [
+    "Il Verbo eterno sta per assumere la sua natura creata nella santa casa di Nazaret, dove abitavano Maria e Giuseppe. Quando l’ombra del decreto divino venne a posarsi su di lei, Maria era sola e assorta nella preghiera. Trascorreva le ore silenziose della notte nella più stretta unione con Dio; e mentre pregava, il Verbo prese possesso della sua dimora creata. Tuttavia non giunse all’improvviso: prima di presentarsi mandò un messaggero, l’arcangelo san Gabriele, a chiedere a Maria da parte di Dio il suo consenso all’incarnazione. Il Creatore non volle compiere quel grande mistero senza l’assenso della sua creatura.",
+    "Quel momento fu solennissimo: Maria era libera di rifiutare… Con quali adorabili delizie, con quale ineffabile compiacenza la Santissima Trinità dovette attendere che Maria aprisse le labbra e pronunciasse il «sì», che dovette essere dolce melodia alle sue orecchie, e con il quale la sua profonda umiltà si conformava all’onnipotente volontà divina! La Vergine Immacolata ha dato il suo assenso. L’arcangelo è scomparso. Dio si è rivestito di una natura creata; la volontà eterna è compiuta e la creazione completa. Nelle regioni del mondo angelico esplode un’immensa esultanza, ma la Vergine Maria né la udiva né vi avrebbe prestato attenzione. Teneva il capo chino e la sua anima era immersa in un silenzio simile a quello di Dio.",
+    "Il Verbo si era fatto carne e, benché ancora invisibile al mondo, abitava già tra gli uomini che il suo immenso amore era venuto a riscattare. Non era più soltanto il Verbo eterno; era Gesù Bambino rivestito dell’aspetto umano, che giustificava già l’elogio che tutte le generazioni gli hanno dato chiamandolo il più bello tra i figli degli uomini."
+   ]
+  },
+  {
+   "theme": "L’anima e il corpo di Gesù Bambino",
+   "text": [
+    "Così Gesù Bambino aveva iniziato la sua vita incarnata. Consideriamo l’anima gloriosa e il santo corpo che aveva assunto, e adoriamoli profondamente. Ammiriamo anzitutto, nell’anima di questo Divino Bambino, la pienezza della sua grazia santificante e della sua scienza beatifica, per la quale fin dal primo istante della sua vita vide l’essenza divina più chiaramente di tutti gli angeli e lesse il passato e il futuro con tutti i loro segreti. Non apprese per acquisizione nulla che non sapesse già per infusione fin dal primo istante del suo essere; eppure assunse tutte le infermità della nostra natura alle quali poteva degnamente sottomettersi, anche quando non erano necessarie per la grande opera che doveva compiere. Chiediamogli che le sue facoltà divine suppliscano alla debolezza delle nostre e diano loro nuova forza; che la sua memoria ci insegni a ricordare i suoi benefici, il suo intelletto a pensare a lui, la sua volontà a non fare se non ciò che egli vuole e per il suo servizio.",
+    "Dall’anima di Gesù Bambino passiamo ora al suo corpo, che era un mondo di meraviglie, un capolavoro della mano di Dio. Non era, come il nostro, un impaccio per l’anima; era, al contrario, un nuovo elemento di santità. Volle che fosse piccolo e debole come quello dei bambini, e soggetto a tutti i disagi dell’infanzia, per somigliare di più a noi e partecipare alle nostre umiliazioni. Lo Spirito Santo formò quel piccolo corpo divino con tale delicatezza e tale capacità di sentire, da poter soffrire oltre misura per compiere la grande opera della nostra redenzione. La bellezza di quel corpo divino superò tutto ciò che si sia mai immaginato; il sangue divino che cominciò a scorrere nelle sue vene fin dal momento dell’incarnazione è quello che lava tutte le macchie del mondo colpevole. Chiediamogli di lavare le nostre nel sacramento della penitenza, perché il giorno del suo Natale ci trovi purificati, perdonati e pronti a riceverlo con amore e frutto spirituale."
+   ]
+  },
+  {
+   "theme": "La preghiera del Bambino nel grembo di Maria",
+   "text": [
+    "Fin dal grembo di sua madre Gesù Bambino cominciò a vivere la sua piena sottomissione a Dio, che continuò senza la minima interruzione per tutta la vita. Adorava il Padre eterno, lo amava, si sottometteva alla sua volontà, accettava con rassegnazione lo stato in cui si trovava, conoscendone tutta la debolezza, tutta l’umiliazione, tutti i disagi. Chi di noi vorrebbe tornare a uno stato simile con il pieno uso della ragione e della riflessione? Chi potrebbe sopportare consapevolmente un martirio così lungo e così penoso sotto ogni aspetto? Così il Divino Bambino entrò nella sua dolorosa e umile via; così cominciò ad annientarsi davanti al Padre, a insegnarci ciò che Dio merita dalla sua creatura, a espiare il nostro orgoglio, origine di tutti i nostri peccati, e a farci sentire tutta la colpa e il disordine dell’orgoglio.",
+    "Desideriamo fare una vera preghiera; cominciamo col farcene un’idea esatta contemplando il Bambino nel grembo di sua madre. Il Divino Bambino prega, e prega nel modo più eccellente. Non parla, non medita, non si effonde in teneri affetti. Il suo stesso stato, accettato con l’intenzione di onorare Dio, è la sua preghiera, e quello stato esprime altamente tutto ciò che Dio merita e il modo in cui vuole essere adorato da noi.",
+    "Uniamoci alle preghiere del Bambino Dio nel grembo di Maria; uniamoci al suo profondo abbassamento, e sia questo il primo affetto del nostro sacrificio a Dio. Diamoci a Dio non per essere qualcosa, come pretende continuamente la nostra vanità, ma per essere nulla, per restare per sempre consumati e annientati, per rinunciare alla stima di noi stessi, a ogni preoccupazione della nostra grandezza, anche spirituale, a ogni moto di vanagloria. Scompariamo ai nostri stessi occhi, e Dio solo sia tutto per noi."
+   ]
+  },
+  {
+   "theme": "L’attesa di Maria",
+   "text": [
+    "Abbiamo visto la vita che conduceva Gesù Bambino nel grembo della sua purissima Madre; vediamo oggi la vita che conduceva anche Maria nello stesso tempo. È necessario soffermarci su di essa se vogliamo comprendere, per quanto è possibile alla nostra limitata capacità, i sublimi misteri dell’incarnazione e il modo in cui dobbiamo corrispondervi.",
+    "Maria non cessava di desiderare il momento in cui avrebbe goduto di quella visione beatifica terrena: il volto di Dio incarnato. Stava per vedere quel volto umano che doveva illuminare il cielo per tutta l’eternità. Stava per leggere l’amore filiale in quegli stessi occhi i cui raggi avrebbero diffuso per sempre la felicità tra milioni di eletti. Avrebbe visto quel volto ogni giorno, a ogni ora, ogni istante, per molti anni. Lo avrebbe visto nell’apparente inconsapevolezza dell’infanzia, nelle grazie particolari della giovinezza e nella serenità riflessiva dell’età matura… Avrebbe fatto di quel volto divino tutto ciò che voleva; avrebbe potuto stringerlo al suo con tutta la libertà dell’amore materno, coprire di baci le labbra che avrebbero pronunciato la sentenza di tutti gli uomini, contemplarlo a suo piacere nel sonno e nella veglia, finché non l’avesse imparato a memoria… Con quanto ardore desiderava quel giorno!",
+    "Tale era l’attesa di Maria… Era inaudita in sé stessa, eppure è il modello magnifico di tutta la vita cristiana. Non accontentiamoci di ammirare Gesù che dimora in Maria: egli dimora anche in noi per essenza, potenza e presenza.",
+    "Sì, Gesù nasce continuamente in noi e da noi, per le opere buone che ci rende capaci di compiere e per la nostra cooperazione alla grazia; così che l’anima in grazia è un grembo perpetuo di Maria, una Betlemme interiore senza fine. Dopo la comunione Gesù abita in noi per alcuni istanti, realmente e sostanzialmente come Dio e come uomo, perché lo stesso Bambino che era in Maria è anche nel Santissimo Sacramento. Che cos’è tutto questo se non una partecipazione alla vita di Maria in quei mesi meravigliosi, e un’attesa piena di delizie come la sua?"
+   ]
+  },
+  {
+   "theme": "Il cammino verso Betlemme",
+   "text": [
+    "Gesù era stato concepito a Nazaret, dimora di Giuseppe e Maria, e là, secondo ogni probabilità, sarebbe dovuto nascere. Ma Dio aveva disposto altrimenti, e i profeti avevano annunciato che il Messia sarebbe nato a Betlemme di Giuda, città di Davide. Perché si compisse quella profezia, Dio si servì di un mezzo che sembrava non avere alcun rapporto con essa: l’ordine dato dall’imperatore Augusto che tutti i sudditi dell’impero romano si facessero registrare nel luogo d’origine. Maria e Giuseppe, discendenti di Davide, non erano dispensati dall’andare a Betlemme. Né la condizione della Santissima Vergine né il bisogno che Giuseppe aveva del lavoro quotidiano che li manteneva poterono esonerarli da quel viaggio lungo e faticoso, nella stagione più rigida e scomoda dell’anno.",
+    "Gesù non ignora il luogo in cui deve nascere, e ispira ai suoi genitori di affidarsi alla Provvidenza e di concorrere così, senza saperlo, all’attuazione dei suoi disegni. Anime interiori, osservate questo modo di fare del Divino Bambino, perché è il più importante della vita spirituale; imparate che chi si è dato a Dio non deve più appartenere a sé stesso, né volere in ogni istante se non ciò che Dio vuole per lui, seguendolo ciecamente anche nelle cose esteriori, come il cambiare luogo, dovunque gli piaccia condurlo. Avrete occasione di osservare questa dipendenza e fedeltà inviolabile in tutta la vita di Gesù Cristo, ed è questo il punto in cui i santi e le anime veramente interiori si sono più impegnati a imitarlo, rinunciando del tutto alla propria volontà."
+   ]
+  },
+  {
+   "theme": "Il desiderato delle genti",
+   "text": [
+    "Rappresentiamoci il viaggio di Maria e Giuseppe verso Betlemme, portando con sé, non ancora nato, il Creatore dell’universo fatto uomo. Contempliamo l’umiltà e l’obbedienza di questo Divino Bambino che, pur essendo di stirpe giudaica e avendo amato per secoli il suo popolo con una predilezione inspiegabile, obbedisce così a un principe straniero che fa il censimento della sua provincia, come se in quella circostanza ci fosse per lui qualcosa che lo lusingasse, e volesse affrettarsi a cogliere l’occasione di farsi registrare ufficialmente come suddito nel momento in cui veniva al mondo. Non è strano che l’umiliazione, che causa nella creatura una ripugnanza così invincibile, sembri l’unica cosa creata che abbia attrattiva per il Creatore? L’umiltà di Gesù non ci insegnerà ad amare questa bella virtù?",
+    "Ah, giunga il momento in cui appaia il desiderato delle genti, perché tutto invoca questo felice evento! Il mondo, immerso nell’oscurità e nel malessere, cercando e non trovando sollievo ai suoi mali, sospira il suo Liberatore. L’anelito di Giuseppe e l’attesa di Maria sono cose che il linguaggio umano non può esprimere. Il Padre eterno è, se è lecito usare questa espressione, adorabilmente impaziente di dare il suo Figlio unico al mondo e di vederlo prendere il suo posto tra le creature visibili.",
+    "Lo Spirito Santo arde dal desiderio di portare alla luce del giorno questa santa umanità così bella che egli stesso ha formato con cura così speciale e divina. Quanto al Divino Bambino, oggetto di tanti desideri, ricordiamo che avanza verso di noi come verso Betlemme. Affrettiamo con il nostro desiderio il momento della sua venuta; purifichiamo le nostre anime perché siano la sua dimora mistica, e i nostri cuori perché siano la sua casa terrena; e i nostri atti di mortificazione e di distacco «preparino la via del Signore e raddrizzino i suoi sentieri»."
+   ]
+  },
+  {
+   "theme": "Non c’era posto nell’albergo",
+   "text": [
+    "Giuseppe e Maria arrivano a Betlemme cercando alloggio nelle locande; ma non lo trovano, sia perché tutto è occupato, sia perché vengono respinti a causa della loro povertà. Eppure nulla può turbare la pace interiore di chi è saldo in Dio. Se Giuseppe provava sgomento quando veniva respinto di casa in casa, perché pensava a Maria e al Bambino, sorrideva anche con serenità quando volgeva lo sguardo alla sua casta sposa. Il Bambino non ancora nato si rallegrava di quei rifiuti, preludio delle sue umiliazioni future. Ogni voce aspra, il rumore di ogni porta che si chiudeva davanti a loro, era ciò che era venuto a cercare. Il desiderio di quelle umiliazioni aveva contribuito a fargli prendere la forma umana.",
+    "O Divino Bambino di Betlemme! Questi giorni, che tanti hanno passato in feste e divertimenti o riposando mollemente in case comode e ricche, sono stati per i vostri genitori giorni di fatica e di vessazioni di ogni genere. Ahimè, lo spirito di Betlemme è quello di un mondo che ha dimenticato Dio. Quante volte è stato anche il nostro! Non chiudiamo continuamente, con rude ingratitudine, la porta alle chiamate di Dio, che ci invita a convertirci, o a santificarci, o a conformarci alla sua volontà? Non facciamo cattivo uso delle nostre pene, ignorando il carattere celeste che ciascuna a suo modo porta impresso? Dio viene a noi molte volte nella vita, ma non conosciamo il suo volto, o non lo riconosciamo finché non ci volta le spalle e si allontana dopo il nostro rifiuto.",
+    "Il sole del 24 dicembre tramonta dietro i tetti di Betlemme, e i suoi ultimi raggi indorano le cime delle rocce scoscese che la circondano. Uomini rozzi urtano il Signore nelle strade di quel villaggio orientale e chiudono le porte vedendo sua madre. La volta del cielo si fa purpurea sopra quelle colline frequentate dai pastori. Le stelle appaiono una dopo l’altra. Ancora poche ore, e apparirà il Verbo eterno."
+   ]
+  },
+  {
+   "theme": "La notte di Betlemme",
+   "text": [
+    "La notte è ormai calata del tutto sulle campagne di Betlemme. Respinti dagli uomini e trovandosi senza riparo, Maria e Giuseppe sono usciti dall’inospitale borgo e si sono rifugiati in una grotta ai piedi della collina. Seguiva la Regina degli angeli l’asinello che le aveva fatto da umile cavalcatura durante il viaggio, e in quella grotta trovarono un bue mansueto, lasciato lì probabilmente da qualche viandante andato a cercare alloggio in città.",
+    "Il Divino Bambino, non riconosciuto dalle sue creature razionali, dovrà ricorrere a quelle irrazionali perché riscaldino con il loro tiepido fiato l’aria gelida di quella notte d’inverno, e gli manifestino con questo e con il loro umile atteggiamento il rispetto e l’adorazione che Betlemme gli aveva negato. La lanterna rossastra che Giuseppe tiene in mano illumina debolmente quel poverissimo luogo, quella mangiatoia piena di paglia che è figura profetica delle meraviglie dell’altare e dell’intima e prodigiosa unione eucaristica che Gesù stringerà con gli uomini. Maria è in preghiera in mezzo alla grotta, e così passano silenziosamente le ore di quella notte piena di mistero.",
+    "Ma è giunta la mezzanotte, e all’improvviso vediamo in quella mangiatoia, poco prima vuota, il Divino Bambino atteso, profetizzato, desiderato per quattromila anni con ineffabile anelito. Ai suoi piedi si prostra la sua Santissima Madre, nei trasporti di un’adorazione di cui nulla può dare idea. Anche Giuseppe si avvicina e gli rende l’omaggio con cui inaugura il suo misterioso e inestimabile ufficio di padre putativo del Redentore degli uomini. La moltitudine di angeli che scende dal cielo a contemplare questa meraviglia senza pari lascia esplodere la sua gioia e fa vibrare nell’aria le armonie di quel Gloria in excelsis che è l’eco dell’adorazione che si leva attorno all’Altissimo, resa per un istante percepibile alle orecchie della povera terra.",
+    "Chiamati da loro, accorrono in folla i pastori della contrada ad adorare il neonato e a presentargli le loro umili offerte. Già brilla in Oriente la misteriosa stella di Giacobbe, e già si mette in cammino verso Betlemme la splendida carovana dei Magi, che tra pochi giorni verranno a deporre ai piedi del Divino Bambino l’oro, l’incenso e la mirra, simboli della carità, dell’adorazione e della mortificazione.",
+    "O Bambino adorato! Anche noi, che abbiamo fatto questa novena per prepararci al giorno del vostro Natale, vogliamo offrirvi la nostra povera adorazione. Non respingetela! Venite nelle nostre anime, venite nei nostri cuori pieni d’amore! Accendete in essi la devozione alla vostra santa infanzia, non intermittente né limitata al tempo del vostro Natale, ma sempre e in ogni tempo; una devozione che, fedelmente praticata e zelantemente diffusa, ci conduca alla vita eterna, liberandoci dal peccato e seminando in noi tutte le virtù cristiane."
+   ]
+  }
+ ]
+}

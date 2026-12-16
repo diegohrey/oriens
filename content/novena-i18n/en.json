@@ -1,0 +1,144 @@
+{
+ "ui": {
+  "title": "The Christmas Novena (Novena de Aguinaldos)",
+  "lead": "From December 16 to 24, every evening at 7 (Colombia time), we pray together from Bucaramanga. Gather your family, light a candle by the nativity scene and follow the order below. This is the novena that Colombian families have prayed for more than two centuries.",
+  "desc": "The complete Novena de Aguinaldos, December 16 to 24: prayers, the reflection for each day, the gozos and carols.",
+  "tabs": "Days of the novena",
+  "day": "Day",
+  "order": ["In the name of the Father, and of the Son, and of the Holy Spirit. Amen.", "Prayer for every day", "Reflection for the day", "Prayer to the Blessed Virgin", "Prayer to Saint Joseph", "Gozos (joys)", "Prayer to the Child Jesus", "Carols"],
+  "consideration": "Reflection for the day",
+  "considerationNote": "Today’s opens by itself. Tap another day to read it.",
+  "villancicos": "Carols",
+  "villancicosText": "Each night ends with the carols everyone knows: in Colombia, Tutaina, Los peces en el río, A la nanita nana, El burrito sabanero… and, everywhere, Silent Night.",
+  "heroLink": "Christmas Novena · day {n} · 7 p.m. Colombia time",
+  "refrainShort": "Sweet Jesus of mine…",
+  "playlist": "Listen on YouTube: gozos and carols for each night"
+ },
+ "source": "Traditional text by Fray Fernando de Jesús Larrea (first edition, Santafé, 1784), adapted at the end of the 19th century by Mother María Ignacia (Bertilda Samper), who added the gozos. English translation by Oriens.",
+ "todos": {
+  "title": "Prayer for every day",
+  "text": [
+   "Most gracious God of infinite charity, who so loved mankind that you gave us in your Son the greatest pledge of your love, so that, made man in the womb of a Virgin, he might be born in a manger for our health and healing: in the name of all mortals I give you infinite thanks for so sovereign a gift.",
+   "In return I offer you the poverty, the humility and all the virtues of your Son made man, and I beg you, by his divine merits, by the discomforts in which he was born and by the tender tears he shed in the manger, to dispose our hearts with deep humility, with burning love and with such contempt for all that is earthly, that the newborn Jesus may have his cradle in them and dwell there forever. Amen."
+  ],
+  "after": "Pray the Glory Be three times."
+ },
+ "virgen": {
+  "title": "Prayer to the Blessed Virgin",
+  "text": [
+   "Sovereign Mary, who by your great virtues, and above all by your humility, were found worthy to be chosen by God himself as his mother: I beg you to prepare and dispose my soul, and the souls of all who make this novena in this season, for the spiritual birth of your adored Son.",
+   "O sweetest Mother, share with me something of the deep recollection and divine tenderness with which you awaited him, so that you may make us less unworthy to see him, love him and adore him for all eternity. Amen."
+  ],
+  "after": "Pray the Hail Mary three times."
+ },
+ "jose": {
+  "title": "Prayer to Saint Joseph",
+  "text": [
+   "O most holy Joseph, spouse of Mary and foster father of Jesus! I give infinite thanks to God for choosing you for such sovereign mysteries and adorning you with every gift fitting to so excellent a dignity.",
+   "I beg you, by the love you had for the Divine Child, to set me on fire with fervent longing to see him and receive him in the sacrament, until I see him in his divine essence and rejoice in him in heaven. Amen."
+  ],
+  "after": "Pray one Our Father, one Hail Mary and one Glory Be."
+ },
+ "gozos": {
+  "title": "Gozos (joys)",
+  "intro": "Each verse echoes one of the “O” antiphons the Church sings from December 17 to 23: Wisdom, Adonai, Root of Jesse, Key of David, Rising Dawn, King of the nations, Emmanuel. The Rising Dawn, “O Oriens” in Latin, is the one that gives this project its name. In Colombia they are sung; here is a faithful, unrhymed rendering.",
+  "refrain": "Sweet Jesus of mine, my adored Child,\ncome into our souls! Come, do not delay!",
+  "stanzas": [
+   "O supreme Wisdom of the sovereign God,\nwho stoop, holy one, to a child’s small reach!\nO Divine Child, come and teach us\nthe prudence that makes the truly wise!",
+   "O mighty Adonai, who, speaking to Moses,\ngave your commandments to the people of Israel!\nAh, come quickly to redeem us,\nand let a weak Child show the strength of his arm!",
+   "O sacred root of Jesse, who on high\noffer the world your fragrant nard!\nSweetest Child, you who are called\nthe lily of the valleys, fair flower of the field.",
+   "Key of David, opening to the exile\nthe locked gates of the royal palace!\nLead us out, O Child, with your white hand,\nfrom the sad prison that sin has built!",
+   "O light of the East, sun of eternal rays,\nlet us see your splendour in the darkness!\nChild so precious, the Christian’s joy,\nlet the smile of your sweet lips shine.",
+   "Spotless mirror, holy of holies,\nmatchless image of the sovereign God!\nWipe away our sins, save the exile,\nand, in the form of a child, shelter the wretched!",
+   "King of the nations, glorious Emmanuel,\nlonging of Israel, shepherd of the flock!\nChild who, with gentle crook, pastures\nboth the wayward sheep and the meek lamb!",
+   "Let the heavens open and rain from on high\nkindly dew, like a holy watering!\nCome, beautiful Child, come, God made man!\nShine, lovely star! Blossom, flower of the field!",
+   "Come, for Mary already opens her arms\nto hold her Child in the time so near!\nCome, for Joseph, with holy longing,\nmakes himself ready to be the shrine of your love!",
+   "Help of the weak, refuge of the suffering,\ncomfort of the sad, light of the exile!\nLife of my life, my beloved Lord,\nmy faithful friend, my divine brother!",
+   "Come before my eyes, so in love with you!\nLet me kiss your feet, let me kiss your hands!\nKneeling on the ground I stretch out my arms to you,\nand more than my words, my tears speak to you!"
+  ],
+  "end": "Come, our Saviour, for whom we long!\nCome into our souls! Come, do not delay!"
+ },
+ "nino": {
+  "title": "Prayer to the Child Jesus",
+  "text": [
+   "Remember, O sweetest Child Jesus, that you said to the Venerable Margaret of the Blessed Sacrament, and through her to all who love you, these words so consoling to our poor, burdened and suffering humanity: “Whatever you wish to ask, ask it through the merits of my childhood, and nothing will be refused you.”",
+   "Full of trust in you, O Jesus, who are truth itself, we come to lay all our misery before you. Help us to lead a holy life, so as to reach a blessed eternity. Grant us, through the infinite merits of your childhood, the grace we need so much.",
+   "We give ourselves to you, O all-powerful Child, sure that our hope will not be disappointed, and that, by virtue of your divine promise, you will welcome our prayer and answer it with favour. Amen."
+  ]
+ },
+ "days": [
+  {
+   "theme": "The Word in the bosom of the Father",
+   "text": [
+    "In the beginning of time the Word rested in the bosom of his Father in the highest heavens; there he was the cause, and at the same time the model, of all creation. In those depths of an immeasurable eternity dwelt the Child of Bethlehem before he deigned to come down to earth and visibly take possession of the cave of Bethlehem. That is where we must seek his origins, which never began; from there we must date the genealogy of the Eternal One, who has no ancestors, and contemplate the life of infinite delight he led there.",
+    "The life of the eternal Word in the bosom of his Father was a wonderful life, and yet, sublime mystery, he seeks another dwelling, a created home. Not because anything was lacking to his infinite happiness in his eternal home, but because his infinite mercy longed for the redemption and salvation of the human race, which without him could not come about. Adam’s sin had offended God, and that infinite offence could only be pardoned through the merits of God himself. Adam’s race had disobeyed and deserved eternal punishment; it was therefore necessary, to save it and atone for its guilt, that God, without leaving heaven, should take the form of man on earth and, by obeying his Father’s designs, make amends for that disobedience, ingratitude and rebellion.",
+    "It was necessary, in the purposes of his love, that he take the form, the weaknesses and the limitations of man; that he grow, to give man spiritual growth; that he suffer, to teach man to die to his passions and his pride. And so the eternal Word, burning with desire to save mankind, resolved to become man as well, and so to redeem the guilty."
+   ]
+  },
+  {
+   "theme": "Mary’s yes in Nazareth",
+   "text": [
+    "The eternal Word is about to take his created nature in the holy house of Nazareth, where Mary and Joseph lived. When the shadow of the divine decree came to rest upon her, Mary was alone and absorbed in prayer. She spent the silent hours of the night in the closest union with God; and while she prayed, the Word took possession of his created dwelling. Yet he did not come unannounced: before coming he sent a messenger, the archangel Saint Gabriel, to ask Mary, on God’s behalf, for her consent to the incarnation. The Creator did not wish to accomplish that great mystery without the assent of his creature.",
+    "That moment was most solemn: Mary was free to refuse… With what adorable delight, with what unspeakable pleasure the Most Holy Trinity must have waited for Mary to open her lips and say the “yes” that must have been sweet music to its ears, and with which her deep humility conformed itself to the almighty will of God! The Immaculate Virgin has given her consent. The archangel has vanished. God has clothed himself in a created nature; the eternal will is fulfilled and creation complete. In the regions of the angelic world immense rejoicing breaks out, but the Virgin Mary neither heard it nor would have paid it any attention. Her head was bowed and her soul was plunged in a silence that resembled the silence of God.",
+    "The Word had become flesh, and although still invisible to the world, he already dwelt among the men his immense love had come to rescue. He was no longer only the eternal Word; he was the Child Jesus clothed in human form, already justifying the praise all generations have given him in calling him the fairest of the sons of men."
+   ]
+  },
+  {
+   "theme": "The soul and the body of the Child Jesus",
+   "text": [
+    "So the Child Jesus had begun his incarnate life. Let us consider the glorious soul and the holy body he had taken, and adore them deeply. Let us admire first, in the soul of this Divine Child, the fullness of his sanctifying grace and of his beatific knowledge, by which from the first moment of his life he saw the divine essence more clearly than all the angels, and read the past and the future with all their secrets. He learned nothing by acquiring it that he did not already know by infusion from the first moment of his being; yet he took on all the infirmities of our nature to which he could fittingly submit, even when they were not necessary for the great work he had to accomplish. Let us ask him that his divine faculties make up for the weakness of ours and give them new strength; that his memory teach us to remember his gifts, his understanding to think of him, and his will to do only what he wills and for his service.",
+    "From the soul of the Child Jesus let us pass to his body, which was a world of wonders, a masterpiece of the hand of God. It was not, like ours, a hindrance to the soul; on the contrary, it was a new element of holiness. He willed it to be small and weak like that of children, and subject to all the discomforts of infancy, so as to be more like us and share our humiliations. The Holy Spirit formed that little divine body so delicately and with such capacity to feel that it could suffer beyond measure to accomplish the great work of our redemption. The beauty of that divine body surpassed anything ever imagined; the divine blood that began to flow in its veins from the moment of the incarnation is the blood that washes away all the stains of a guilty world. Let us ask him to wash away ours in the sacrament of penance, so that the day of his birth may find us purified, forgiven and ready to receive him with love and spiritual profit."
+   ]
+  },
+  {
+   "theme": "The prayer of the Child in Mary’s womb",
+   "text": [
+    "From his mother’s womb the Child Jesus began to practise his complete submission to God, which continued without the least interruption throughout his life. He adored his eternal Father, loved him, submitted to his will, and accepted with resignation the state in which he found himself, knowing all its weakness, all its humiliation, all its discomfort. Which of us would wish to go back to such a state with full use of reason and reflection? Who could knowingly bear so long a martyrdom, so painful in every way? That is how the Divine Child entered on his sorrowful and humble path; so he began to make himself nothing before his Father, to teach us what God deserves from his creature, to atone for our pride, the source of all our sins, and to make us feel all the wrong and disorder of pride.",
+    "We wish to pray truly; let us begin by forming an exact idea of prayer, contemplating the Child in his mother’s womb. The Divine Child prays, and prays in the most excellent way. He does not speak, he does not meditate, nor does he pour himself out in tender feelings. His very state, accepted with the intention of honouring God, is his prayer, and that state expresses most highly all that God deserves and how he wishes to be adored by us.",
+    "Let us join the prayers of the Child God in Mary’s womb; let us join his deep self-abasement, and let this be the first offering of our sacrifice to God. Let us give ourselves to God, not to be something, as our vanity constantly pretends, but to be nothing, to be wholly spent and emptied forever, to renounce our own esteem, all concern for our own greatness, even spiritual greatness, every stirring of vainglory. Let us disappear in our own eyes and let God alone be everything to us."
+   ]
+  },
+  {
+   "theme": "Mary’s waiting",
+   "text": [
+    "We have seen the life the Child Jesus led in the womb of his most pure Mother; today let us look at the life Mary led during that same time. We must pause here if we wish to understand, as far as our limited capacity allows, the sublime mysteries of the incarnation and how we should respond to them.",
+    "Mary never stopped longing for the moment when she would enjoy that earthly beatific vision: the face of God made flesh. She was about to see that human face which was to light up heaven for all eternity. She was going to read a son’s love in those very eyes whose rays were to spread happiness among millions of the chosen forever. She was going to see that face every day, every hour, every moment, for many years. She would see it in the apparent unknowing of infancy, in the particular charms of youth and in the thoughtful serenity of maturity… She could do as she wished with that divine face; she could press it to her own with all the freedom of a mother’s love, cover with kisses the lips that would one day pronounce the judgement of all mankind, gaze at it as she pleased while he slept or woke, until she had learned it by heart… How ardently she longed for that day!",
+    "Such was Mary’s expectation… It was unheard of in itself, and yet it is the magnificent pattern of the whole Christian life. Let us not be content with admiring Jesus dwelling in Mary: he also dwells in us by essence, power and presence.",
+    "Yes, Jesus is continually born in us and from us, through the good works he makes us able to do and through our cooperation with grace; so that the soul in a state of grace is a perpetual womb of Mary, an endless inner Bethlehem. After communion Jesus dwells in us for some moments, really and substantially, as God and as man, because the same Child who was in Mary is also in the Blessed Sacrament. What is all this but a share in Mary’s life during those wonderful months, and an expectation full of delight like hers?"
+   ]
+  },
+  {
+   "theme": "The road to Bethlehem",
+   "text": [
+    "Jesus had been conceived in Nazareth, the home of Joseph and Mary, and in all likelihood that is where he would be born. But God had disposed otherwise, and the prophets had announced that the Messiah would be born in Bethlehem of Judah, the city of David. For that prophecy to be fulfilled, God made use of a means that seemed to have nothing to do with it: the order given by the emperor Augustus that all subjects of the Roman Empire should be registered in their place of origin. Mary and Joseph, as descendants of David, were not exempt from going to Bethlehem. Neither the condition of the Most Holy Virgin nor Joseph’s need of the daily work that kept them could spare them this long and hard journey, in the harshest and most uncomfortable season of the year.",
+    "Jesus knows where he must be born, and he inspires his parents to entrust themselves to Providence, and so to take part, without knowing it, in carrying out his designs. Souls who seek the inner life, observe this way of the Divine Child, for it is the most important in the spiritual life; learn that whoever has given himself to God no longer belongs to himself, and must want at every moment only what God wants for him, following him blindly even in outward things, such as moving from place to place, wherever it pleases him to lead. You will see this dependence and unbroken faithfulness throughout the life of Jesus Christ, and this is the point on which the saints and truly interior souls have most striven to imitate him, renouncing their own will entirely."
+   ]
+  },
+  {
+   "theme": "The desire of the nations",
+   "text": [
+    "Let us picture the journey of Mary and Joseph to Bethlehem, carrying with them, not yet born, the Creator of the universe made man. Let us contemplate the humility and obedience of this Divine Child who, though of the Jewish race and having loved his people for centuries with an inexplicable preference, obeys a foreign prince taking the census of his province, as if there were something in it that pleased him, and as if he wished to hasten to seize the chance of being officially and authentically registered as a subject at the very moment he came into the world. Is it not strange that humiliation, which causes such invincible repugnance in the creature, seems to be the only created thing that attracts the Creator? Will the humility of Jesus not teach us to love that beautiful virtue?",
+    "Ah, may the moment come when the desire of the nations appears, for everything cries out for that happy event! The world, sunk in darkness and distress, seeking and not finding relief from its ills, sighs for its Deliverer. Joseph’s longing and Mary’s expectation are things human language cannot express. The eternal Father is, if one may use the expression, adorably impatient to give his only Son to the world and to see him take his place among visible creatures.",
+    "The Holy Spirit burns with desire to bring into the light of day this holy humanity, so beautiful, which he himself has formed with such special and divine care. As for the Divine Child, the object of so much longing, let us remember that he is coming toward us just as he was coming toward Bethlehem. Let us hasten the moment of his coming with our desire; let us purify our souls to be his mystical dwelling, and our hearts to be his earthly home; and let our acts of self-denial and detachment “prepare the way of the Lord and make straight his paths.”"
+   ]
+  },
+  {
+   "theme": "There was no room at the inn",
+   "text": [
+    "Joseph and Mary arrive in Bethlehem looking for lodging in the inns; but they find none, either because everything is taken or because they are turned away for their poverty. Yet nothing can disturb the inner peace of those who are fixed on God. If Joseph felt dismay as he was turned away from house to house, because he was thinking of Mary and the Child, he also smiled peacefully when he looked at his chaste spouse. The Child not yet born rejoiced in those refusals, the prelude to his humiliations to come. Every harsh voice, the sound of every door closing before them, was what he had come to seek. The desire for those humiliations had helped lead him to take human form.",
+    "O Divine Child of Bethlehem! These days, which so many have spent in feasting and amusement or resting at ease in comfortable and wealthy homes, have been for your parents days of weariness and every kind of hardship. Alas, the spirit of Bethlehem is that of a world that has forgotten God. How often has it been ours as well! Do we not constantly shut the door, with rough ingratitude, on God’s calls, as he asks us to turn to him, to grow holy, or to accept his will? Do we not misuse our sorrows, failing to recognise the heavenly mark that each bears in its own way? God comes to us many times in life, but we do not know his face, or we do not recognise him until he turns away and departs after our refusal.",
+    "The sun of December 24 sets behind the roofs of Bethlehem, and its last rays gild the tops of the steep rocks around it. Coarse men jostle the Lord in the streets of that eastern village and close their doors when they see his mother. The vault of heaven turns crimson above those hills where the shepherds keep watch. The stars appear one after another. A few more hours, and the eternal Word will appear."
+   ]
+  },
+  {
+   "theme": "The night of Bethlehem",
+   "text": [
+    "Night has fallen completely over the fields of Bethlehem. Rejected by men and without shelter, Mary and Joseph have left the inhospitable town and taken refuge in a cave at the foot of the hill. Behind the Queen of the angels came the donkey that had been her humble mount on the journey, and in that cave they found a gentle ox, left there perhaps by one of the travellers who had gone to seek lodging in the town.",
+    "The Divine Child, unknown to his rational creatures, will have to turn to the irrational ones to warm with their mild breath the icy air of that winter night, and to show him, by this and by their humble bearing, the respect and adoration that Bethlehem had denied him. The reddish lantern in Joseph’s hand dimly lights that poorest of places, that manger full of straw which is a prophetic figure of the wonders of the altar and of the intimate and marvellous eucharistic union Jesus is to make with mankind. Mary is at prayer in the middle of the cave, and so the hours of that night full of mystery pass in silence.",
+    "But midnight has come, and suddenly we see in that manger, empty a moment ago, the Divine Child, awaited, foretold, desired for four thousand years with unspeakable longing. At his feet his most holy Mother bows in the raptures of an adoration beyond all telling. Joseph too comes near and offers him the homage with which he begins his mysterious and immeasurable office as foster father of the Redeemer of mankind. The multitude of angels who come down from heaven to behold this marvel without equal let their joy burst forth and make the air ring with the harmonies of that Gloria in excelsis, which is the echo of the adoration around the Most High, made audible for a moment to the ears of our poor earth.",
+    "Called by the angels, the shepherds of the countryside come in crowds to adore the newborn and offer him their humble gifts. Already the mysterious star of Jacob shines in the East, and already the splendid caravan of the Magi sets out for Bethlehem; in a few days they will lay at the feet of the Divine Child gold, frankincense and myrrh, the symbols of charity, adoration and self-denial.",
+    "O adored Child! We too, who have made this novena to prepare for the day of your birth, wish to offer you our poor adoration. Do not refuse it! Come into our souls, come into our hearts full of love! Kindle in them devotion to your holy childhood, not now and then, nor only at Christmastime, but always and in every season; a devotion that, faithfully practised and zealously spread, may lead us to eternal life, freeing us from sin and sowing in us all the Christian virtues."
+   ]
+  }
+ ]
+}
