@@ -1,0 +1,614 @@
+{
+ "date": "2026-12-19",
+ "slug": "jese",
+ "kind": "saint",
+ "image": "img/2026-12-19-jese.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
+  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
+  "it": "Immagine di riferimento in attesa del disegno di Consuelo de los Ríos.",
+  "pt": "Imagem de referência enquanto chega o desenho de Consuelo de los Ríos.",
+  "fr": "Image de référence en attendant le dessin de Consuelo de los Ríos.",
+  "de": "Referenzbild, bis die Zeichnung von Consuelo de los Ríos kommt.",
+  "la": "Imago ad exemplum, donec pictura Consuelo de los Ríos adveniat."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "Jesé",
+  "title": "«Oh Raíz de Jesé» · Novena, día 4",
+  "liturgy": "Feria mayor de Adviento · tercera antífona «Oh»",
+  "virtue": "Confiar en lo que brota despacio",
+  "gesture": "Hoy escribe los nombres de tus abuelos y bisabuelos, y reza por ellos: tu familia también es un tronco del que Dios hace brotar vida. Y esta noche, a las 7, reza el día 4 de la Novena.",
+  "prayer": "Raíz de Jesé, flor que brota del tronco viejo: Ven, Señor Jesús, no tardes. Prepara nuestro corazón como se prepara una casa para una visita querida: con la puerta abierta, la luz encendida y un lugar en la mesa. Quita lo que estorba, endereza lo torcido, y haz que este día nos acerque un poco más a ti. Amén.",
+  "life": [
+   "Jesé vivió en Belén hacia el año 1000 antes de Cristo. Era nieto de Rut, la extranjera fiel, y de Booz (Rut 4,17), y padre de ocho hijos. El menor, el que cuidaba las ovejas, era David.",
+   "Un día llegó a su casa el profeta Samuel, enviado por Dios a ungir un rey entre sus hijos. Jesé le presentó a los mayores, altos y fuertes, pero Dios le dijo a Samuel: «El hombre mira las apariencias, pero el Señor mira el corazón». Mandaron llamar al pequeño del campo, y Samuel lo ungió (1 Sam 16).",
+   "Siglos después, cuando la casa de David parecía un tronco cortado, Isaías anunció: «Brotará un renuevo del tronco de Jesé, y un vástago florecerá de su raíz» (Is 11,1). Por eso la genealogía de Jesús, en el Evangelio de Mateo, pasa por «Jesé, que engendró al rey David» (Mt 1,6).",
+   "Hoy la Iglesia canta «Oh Raíz de Jesé». En el Evangelio del día, el ángel Gabriel anuncia a Zacarías el nacimiento de Juan (Lc 1,5-25): Dios sigue haciendo brotar vida donde parecía que ya no la había."
+  ],
+  "facts": [
+   "El «árbol de Jesé», que sale del pecho de Jesé dormido y lleva en sus ramas a los reyes hasta María y Jesús, adorna vitrales medievales como el de la catedral de Chartres, del siglo XII.",
+   "El villancico alemán «Es ist ein Ros entsprungen» canta la rosa que brota de la raíz de Jesé.",
+   "Jesé nunca fue rey: su grandeza fue ser la raíz."
+  ],
+  "book": {
+   "title": "Historia de un alma",
+   "author": "Santa Teresa de Lisieux, 1898",
+   "quote": "",
+   "cite": "",
+   "note": "Teresita cuenta que en la Nochebuena de 1886, a los trece años, recibió la «gracia de Navidad»: Jesús le dio la fuerza para dejar de llorar por todo y empezar a pensar en los demás. Como el retoño del tronco de Jesé, lo pequeño puede florecer de repente."
+  },
+  "sources": [
+   {
+    "label": "La Biblia (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Jesé viene del hebreo Yishai; su sentido no es seguro, y se ha leído como «regalo» o «el Señor existe»."
+ },
+ "en": {
+  "name": "Jesse",
+  "title": "“O Root of Jesse” · Novena, day 4",
+  "liturgy": "Late Advent weekday · third “O” antiphon",
+  "virtue": "Trusting what grows slowly",
+  "gesture": "Today write down the names of your grandparents and great-grandparents and pray for them: your family too is a stump from which God brings forth life. And tonight at 7, pray day 4 of the Novena.",
+  "prayer": "Root of Jesse, flower budding from the old stump: Come, Lord Jesus, do not delay. Prepare our hearts the way a home is prepared for a dear guest: with the door open, the light on and a place at the table. Take away what gets in the way, make straight what is crooked, and let this day bring us a little closer to you. Amen.",
+  "life": [
+   "Jesse lived in Bethlehem around 1000 BC. He was the grandson of Ruth, the faithful foreigner, and Boaz (Ruth 4:17), and the father of eight sons. The youngest, who kept the sheep, was David.",
+   "One day the prophet Samuel came to his house, sent by God to anoint a king among his sons. Jesse presented the eldest, tall and strong, but God told Samuel: “Man looks on the outward appearance, but the Lord looks on the heart.” They sent for the little one from the fields, and Samuel anointed him (1 Sam 16).",
+   "Centuries later, when the house of David seemed a felled stump, Isaiah announced: “A shoot shall come forth from the stump of Jesse, and a branch shall grow out of his roots” (Is 11:1). So Jesus’ genealogy in Matthew passes through “Jesse, the father of King David” (Mt 1:6).",
+   "Today the Church sings “O Root of Jesse.” In today’s Gospel the angel Gabriel announces John’s birth to Zechariah (Lk 1:5-25): God keeps bringing life where it seemed there was none."
+  ],
+  "facts": [
+   "The “Jesse Tree,” growing from the sleeping Jesse and bearing the kings up to Mary and Jesus, fills medieval windows such as the 12th-century one at Chartres.",
+   "The German carol “Es ist ein Ros entsprungen” sings of the rose sprung from Jesse’s root.",
+   "Jesse was never king: his greatness was to be the root."
+  ],
+  "book": {
+   "title": "Story of a Soul",
+   "author": "Saint Thérèse of Lisieux, 1898",
+   "quote": "",
+   "cite": "",
+   "note": "Thérèse tells how on Christmas Eve 1886, at thirteen, she received her “Christmas grace”: Jesus gave her the strength to stop crying over everything and begin to think of others. Like the shoot from Jesse’s stump, something small can suddenly flower."
+  },
+  "sources": [
+   {
+    "label": "La Biblia (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Jesse comes from the Hebrew Yishai; its meaning is uncertain, read as “gift” or “the Lord exists.”"
+ },
+ "it": {
+  "name": "Iesse",
+  "title": "«O Radice di Iesse» · Novena, giorno 4",
+  "liturgy": "Feria maggiore di Avvento",
+  "virtue": "Fidarsi di ciò che germoglia piano",
+  "gesture": "Oggi scrivi i nomi dei tuoi nonni e bisnonni e prega per loro.",
+  "prayer": "Radice di Iesse, fiore che spunta dal vecchio tronco: vieni, Signore Gesù, non tardare. Prepara il nostro cuore come si prepara una casa per un ospite caro: con la porta aperta, la luce accesa e un posto a tavola. Amen.",
+  "life": [
+   "Iesse visse a Betlemme verso il 1000 a.C., nipote di Rut e padre di Davide.",
+   "Samuele unse il più piccolo dei suoi figli: «L’uomo guarda l’apparenza, il Signore guarda il cuore» (1 Sam 16).",
+   "Isaia annunciò: «Un germoglio spunterà dal tronco di Iesse» (Is 11,1).",
+   "Oggi la Chiesa canta «O Radice di Iesse»."
+  ],
+  "facts": [
+   "L’«albero di Iesse» adorna vetrate medievali come quella di Chartres.",
+   "«Es ist ein Ros entsprungen» canta la rosa nata dalla radice di Iesse.",
+   "Iesse non fu mai re: fu la radice."
+  ],
+  "book": {
+   "title": "Storia di un’anima",
+   "author": "Santa Teresa di Lisieux, 1898",
+   "quote": "",
+   "cite": "",
+   "note": "La «grazia di Natale» del 1886: la forza di pensare agli altri."
+  },
+  "sources": [
+   {
+    "label": "La Biblia (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Iesse dall’ebraico Yishai, di senso incerto."
+ },
+ "pt": {
+  "name": "Jessé",
+  "title": "«Ó Raiz de Jessé» · Novena, dia 4",
+  "liturgy": "Féria maior do Advento",
+  "virtue": "Confiar no que brota devagar",
+  "gesture": "Hoje escreve os nomes dos teus avós e bisavós e reza por eles.",
+  "prayer": "Raiz de Jessé, flor que brota do tronco velho: vem, Senhor Jesus, não tardes. Prepara o nosso coração como se prepara uma casa para uma visita querida: com a porta aberta, a luz acesa e um lugar à mesa. Amém.",
+  "life": [
+   "Jessé viveu em Belém por volta do ano 1000 a.C., neto de Rute e pai de David.",
+   "Samuel ungiu o mais novo dos seus filhos: «O homem vê as aparências, o Senhor vê o coração» (1 Sm 16).",
+   "Isaías anunciou: «Sairá um rebento do tronco de Jessé» (Is 11,1).",
+   "Hoje a Igreja canta «Ó Raiz de Jessé»."
+  ],
+  "facts": [
+   "A «árvore de Jessé» adorna vitrais medievais como o de Chartres.",
+   "«Es ist ein Ros entsprungen» canta a rosa nascida da raiz de Jessé.",
+   "Jessé nunca foi rei: foi a raiz."
+  ],
+  "book": {
+   "title": "História de uma alma",
+   "author": "Santa Teresinha do Menino Jesus, 1898",
+   "quote": "",
+   "cite": "",
+   "note": "A «graça de Natal» de 1886: a força para pensar nos outros."
+  },
+  "sources": [
+   {
+    "label": "La Biblia (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Jessé vem do hebraico Yishai, de sentido incerto."
+ },
+ "fr": {
+  "name": "Jessé",
+  "title": "« Ô Rameau de Jessé » · Neuvaine, jour 4",
+  "liturgy": "Férie majeure de l’Avent",
+  "virtue": "Faire confiance à ce qui pousse lentement",
+  "gesture": "Aujourd’hui, écris les noms de tes grands-parents et arrière-grands-parents et prie pour eux.",
+  "prayer": "Racine de Jessé, fleur qui jaillit du vieux tronc : viens, Seigneur Jésus, ne tarde pas. Prépare notre cœur comme on prépare une maison pour un hôte cher : la porte ouverte, la lumière allumée et une place à table. Amen.",
+  "life": [
+   "Jessé vécut à Bethléem vers l’an 1000 av. J.-C., petit-fils de Ruth et père de David.",
+   "Samuel oignit le plus jeune de ses fils : « L’homme regarde l’apparence, le Seigneur regarde le cœur » (1 S 16).",
+   "Isaïe annonça : « Un rameau sortira de la souche de Jessé » (Is 11,1).",
+   "Aujourd’hui l’Église chante « Ô Rameau de Jessé »."
+  ],
+  "facts": [
+   "L’« arbre de Jessé » orne des vitraux médiévaux comme celui de Chartres.",
+   "« Es ist ein Ros entsprungen » chante la rose née de la racine de Jessé.",
+   "Jessé ne fut jamais roi : il fut la racine."
+  ],
+  "book": {
+   "title": "Histoire d’une âme",
+   "author": "Sainte Thérèse de Lisieux, 1898",
+   "quote": "",
+   "cite": "",
+   "note": "La « grâce de Noël » de 1886 : la force de penser aux autres."
+  },
+  "sources": [
+   {
+    "label": "La Biblia (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Jessé vient de l’hébreu Yishaï, de sens incertain."
+ },
+ "de": {
+  "name": "Isai",
+  "title": "„O Wurzel Jesse“ · Novene, Tag 4",
+  "liturgy": "Adventswochentag ab dem 17. Dezember",
+  "virtue": "Vertrauen auf das, was langsam wächst",
+  "gesture": "Schreib heute die Namen deiner Großeltern und Urgroßeltern auf und bete für sie.",
+  "prayer": "Wurzel Jesse, Blüte aus dem alten Stamm: Komm, Herr Jesus, zögere nicht. Bereite unser Herz, wie man ein Haus für einen lieben Gast bereitet: mit offener Tür, brennendem Licht und einem Platz am Tisch. Amen.",
+  "life": [
+   "Isai lebte um 1000 v. Chr. in Betlehem, Enkel Ruts und Vater Davids.",
+   "Samuel salbte den jüngsten seiner Söhne: „Der Mensch sieht, was vor Augen ist, der Herr aber sieht das Herz“ (1 Sam 16).",
+   "Jesaja verkündete: „Aus dem Baumstumpf Isais wächst ein Reis hervor“ (Jes 11,1).",
+   "Heute singt die Kirche „O Wurzel Jesse“."
+  ],
+  "facts": [
+   "Die „Wurzel Jesse“ schmückt mittelalterliche Fenster wie in Chartres.",
+   "„Es ist ein Ros entsprungen“ besingt die Rose aus der Wurzel Jesse.",
+   "Isai war nie König: er war die Wurzel."
+  ],
+  "book": {
+   "title": "Geschichte einer Seele",
+   "author": "Thérèse von Lisieux, 1898",
+   "quote": "",
+   "cite": "",
+   "note": "Die „Weihnachtsgnade“ von 1886: die Kraft, an die anderen zu denken."
+  },
+  "sources": [
+   {
+    "label": "La Biblia (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Isai kommt vom hebräischen Jischai, Bedeutung unsicher."
+ },
+ "la": {
+  "name": "Iesse",
+  "title": "«O Radix Iesse» · Novena, dies IV",
+  "liturgy": "Feria maior Adventus",
+  "virtue": "Confidere in eo quod lente germinat",
+  "gesture": "Hodie nomina avorum tuorum scribe et pro eis ora.",
+  "prayer": "Radix Iesse, flos de trunco vetere: veni, Domine Iesu, noli tardare. Para cor nostrum sicut domus paratur hospiti caro. Amen.",
+  "life": [
+   "Iesse Bethlehem vixit circa annum M ante Christum, nepos Ruth et pater David.",
+   "Samuel minimum filiorum eius unxit (1 Sam 16).",
+   "«Egredietur virga de radice Iesse» (Is 11,1).",
+   "Hodie canitur «O Radix Iesse»."
+  ],
+  "facts": [
+   "Arbor Iesse in fenestris mediaevalibus pingitur.",
+   "«Es ist ein Ros entsprungen» rosam de radice Iesse canit.",
+   "Iesse numquam rex fuit, sed radix."
+  ],
+  "book": {
+   "title": "Historia animae",
+   "author": "S. Teresia a Iesu Infante, 1898",
+   "quote": "",
+   "cite": "",
+   "note": "Gratia Nativitatis anni 1886."
+  },
+  "sources": [
+   {
+    "label": "La Biblia (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Iesse ex Hebraico Yishai."
+ },
+ "names": {
+  "la": "Iesse",
+  "es": "Jesé",
+  "it": "Iesse",
+  "pt": "Jessé",
+  "fr": "Jessé",
+  "en": "Jesse",
+  "de": "Isai · Jesse",
+  "pl": "Jesse",
+  "tl": "Jesse",
+  "sw": "Yese"
+ },
+ "feast": {
+  "es": "Antepasado de Jesús · Adviento",
+  "en": "Ancestor of Jesus · Advent",
+  "it": "Antenato di Gesù",
+  "pt": "Antepassado de Jesus",
+  "fr": "Ancêtre de Jésus",
+  "de": "Vorfahr Jesu",
+  "la": "Maior Iesu"
+ },
+ "places": [
+  {
+   "lat": 31.705,
+   "lon": 35.2,
+   "year": "c. 1000 a. C.",
+   "es": {
+    "place": "Belén",
+    "note": "Su casa, donde Samuel ungió a David (1 Sam 16)."
+   },
+   "en": {
+    "place": "Belén",
+    "note": "His home, where Samuel anointed David (1 Sam 16)."
+   },
+   "it": {
+    "place": "Belén",
+    "note": "La sua casa, dove Samuele unse Davide."
+   },
+   "pt": {
+    "place": "Belén",
+    "note": "A sua casa, onde Samuel ungiu David."
+   },
+   "fr": {
+    "place": "Belén",
+    "note": "Sa maison, où Samuel oignit David."
+   },
+   "de": {
+    "place": "Belén",
+    "note": "Sein Haus, wo Samuel David salbte."
+   },
+   "la": {
+    "place": "Belén",
+    "note": "Domus eius, ubi David unctus est."
+   }
+  }
+ ],
+ "nameStory": {
+  "es": [
+   "Jesé viene del hebreo Yishai. Su significado no es seguro: se ha leído como «regalo» o como «el Señor existe». En la Vulgata latina es Iesse, y de ahí viene el nombre inglés Jesse.",
+   "En alemán la Biblia lo llama Isai, pero el árbol y la antífona conservan la forma latina: Wurzel Jesse."
+  ],
+  "en": [
+   "Jesse comes from the Hebrew Yishai. Its meaning is uncertain: it has been read as “gift” or “the Lord exists.” In the Latin Vulgate it is Iesse, the source of the English name Jesse.",
+   "German Bibles call him Isai, but the tree and the antiphon keep the Latin form: Wurzel Jesse."
+  ]
+ },
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Carmelitas Descalzos · Historia de un alma, Manuscrito A (audiolibro)",
+    "lang": "es",
+    "url": "https://www.youtube.com/watch?v=HpJ5zpFj4Rs"
+   },
+   {
+    "label": "Carmelitas Descalzos · Historia de un alma, Manuscrito B (audiolibro)",
+    "lang": "es",
+    "url": "https://www.youtube.com/watch?v=CMy2ZndNn6Q"
+   }
+  ],
+  "es": {
+   "title": "Historia de un alma, de Santa Teresa de Lisieux",
+   "paras": [
+    "Quién lo escribió. Teresa Martin nació en Alençon, Francia, en 1873, la menor de nueve hijos de Luis y Celia Martin, hoy santos. Entró al Carmelo de Lisieux a los quince años y murió de tuberculosis en 1897, con veinticuatro. En 1997 Juan Pablo II la declaró Doctora de la Iglesia.",
+    "Cómo nació. No pensó escribir un libro. Su hermana Paulina, priora del convento, le pidió que pusiera por escrito sus recuerdos de infancia; después vinieron una carta a su hermana María y unas páginas para la madre María de Gonzaga, escritas en el último año de su vida. Son los tres manuscritos A, B y C. Un año después de su muerte se publicaron como Historia de un alma, y el libro dio la vuelta al mundo.",
+    "La idea central. El «caminito»: llegar a Dios no por grandes hazañas, sino por la confianza y el amor de un niño pequeño. Teresa se sentía demasiado pequeña para subir la escalera de la perfección, y buscó un «ascensor»: los brazos de Jesús.",
+    "Cómo está hecho. El Manuscrito A cuenta su infancia y su vocación; el B, su descubrimiento de que su vocación es el amor, en el corazón de la Iglesia; el C, su último año, la noche de la fe y la caridad de cada día con las hermanas.",
+    "Lo que sigue sirviendo. Primero: la santidad está en hacer las cosas pequeñas con un amor grande. Segundo: se puede seguir confiando aun en la oscuridad, como ella en su último año. Tercero: la caridad empieza por la persona que menos nos agrada.",
+    "Por qué encaja hoy. En el Manuscrito A cuenta la «gracia de Navidad» de 1886: volviendo de la misa de medianoche, a los trece años, oyó un comentario cansado de su padre sobre los regalos de Navidad, y en lugar de llorar como siempre, se sobrepuso y bajó contenta. Desde esa noche, dice, Jesús la hizo fuerte. Hoy la Iglesia canta «Oh Raíz de Jesé»: de un tronco que parecía seco brota una flor. Así brotó la fuerza en aquella niña.",
+    "Qué leer hoy en un cuarto de hora. Lee en el Manuscrito A el relato de la Navidad de 1886, cerca del final de la infancia (capítulo V en muchas ediciones). Si prefieres escuchar, los Carmelitas Descalzos tienen el audiolibro completo. Termina pidiendo esa misma gracia: olvidarte un poco de ti para pensar en los demás."
+   ]
+  },
+  "en": {
+   "title": "Story of a Soul, by Saint Thérèse of Lisieux",
+   "paras": [
+    "Who wrote it. Thérèse Martin was born in Alençon, France, in 1873, the youngest of the nine children of Louis and Zélie Martin, now saints. She entered the Carmel of Lisieux at fifteen and died of tuberculosis in 1897, at twenty-four. In 1997 John Paul II declared her a Doctor of the Church.",
+    "How it came about. She never meant to write a book. Her sister Pauline, prioress of the convent, asked her to write down her childhood memories; then came a letter to her sister Marie and some pages for Mother Marie de Gonzague, written in the last year of her life. These are the three manuscripts A, B and C. A year after her death they were published as Story of a Soul, and the book went around the world.",
+    "The central idea. The “little way”: reaching God not through great deeds but through the trust and love of a small child. Thérèse felt too small to climb the stairway of perfection and looked for an “elevator”: the arms of Jesus.",
+    "How it is built. Manuscript A tells of her childhood and vocation; B, her discovery that her vocation is love, in the heart of the Church; C, her last year, the night of faith and everyday charity with her sisters.",
+    "What still helps. First: holiness lies in doing small things with great love. Second: one can keep trusting even in darkness, as she did in her last year. Third: charity begins with the person we like least.",
+    "Why it fits today. In Manuscript A she tells of her “Christmas grace” of 1886: coming home from midnight Mass at thirteen, she overheard her tired father’s remark about her Christmas gifts, and instead of crying as usual she mastered herself and came down cheerful. From that night, she says, Jesus made her strong. Today the Church sings “O Root of Jesse”: from a stump that seemed dry, a flower buds. So strength budded in that girl.",
+    "What to read today in fifteen minutes. In Manuscript A, read the account of Christmas 1886, near the end of her childhood (chapter V in many editions). End by asking for the same grace: to forget yourself a little and think of others."
+   ]
+  }
+ },
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de la raíz de Jesé",
+   "lead": "La antífona de hoy y la rosa que brota de la raíz de Jesé, en el villancico alemán de Praetorius y en su versión inglesa."
+  },
+  "en": {
+   "title": "The music of the root of Jesse",
+   "lead": "Today’s antiphon and the rose sprung from Jesse’s root, in Praetorius’s German carol and its English version."
+  },
+  "it": {
+   "title": "La musica della radice di Iesse",
+   "lead": "L’antifona di oggi e «Es ist ein Ros entsprungen»."
+  },
+  "pt": {
+   "title": "A música da raiz de Jessé",
+   "lead": "A antífona de hoje e «Es ist ein Ros entsprungen»."
+  },
+  "fr": {
+   "title": "La musique de la racine de Jessé",
+   "lead": "L’antienne du jour et « Es ist ein Ros entsprungen »."
+  },
+  "de": {
+   "title": "Die Musik der Wurzel Jesse",
+   "lead": "Die Antiphon des Tages und „Es ist ein Ros entsprungen“."
+  },
+  "la": {
+   "title": "Musica radicis Iesse",
+   "lead": "Antiphona diei et «Es ist ein Ros entsprungen»."
+  }
+ },
+ "hymns": [
+  {
+   "title": "O Radix Jesse",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona «Oh» del 19 de diciembre · canto gregoriano",
+    "en": "“O” antiphon for December 19 · Gregorian chant",
+    "it": "Antifona «O» del 19 dicembre",
+    "pt": "Antífona «Ó» de 19 de dezembro",
+    "fr": "Antienne « Ô » du 19 décembre",
+    "de": "O-Antiphon vom 19. Dezember",
+    "la": "Antiphona «O» diei XIX Decembris"
+   },
+   "note": {
+    "es": "La antífona toma las palabras de Isaías 11: el renuevo del tronco de Jesé será una bandera para todos los pueblos, y ante él los reyes guardarán silencio.",
+    "en": "The antiphon takes Isaiah 11’s words: the shoot from Jesse’s stump will be a banner for all peoples, and kings will fall silent before him.",
+    "it": "Dalle parole di Isaia 11.",
+    "pt": "Das palavras de Isaías 11.",
+    "fr": "Des paroles d’Isaïe 11.",
+    "de": "Nach Jesaja 11.",
+    "la": "Ex Isaia 11."
+   },
+   "latin": [
+    "O radix Iesse,\nqui stas in signum populorum,\nsuper quem continebunt reges os suum,\nquem gentes deprecabuntur:\nveni ad liberandum nos, iam noli tardare."
+   ],
+   "tr": {
+    "es": [
+     "Oh Renuevo del tronco de Jesé,\nque te alzas como bandera de los pueblos;\nante ti los reyes enmudecen\ny las naciones te suplican:\nven a librarnos, no tardes más."
+    ],
+    "en": [
+     "O Root of Jesse,\nwho stand as a sign for the peoples;\nbefore you kings shall keep silence\nand the nations shall make their prayer:\ncome and deliver us, and delay no longer."
+    ],
+    "it": [
+     "O Germoglio di Iesse,\nche ti innalzi come segno per i popoli,\ntacciono davanti a te i re della terra\ne le nazioni t’invocano:\nvieni a liberarci, non tardare."
+    ],
+    "pt": [
+     "Ó Raiz de Jessé,\nque vos ergueis como sinal para os povos;\ndiante de vós se calarão os reis\ne as nações vos invocarão:\nvinde libertar-nos, não tardeis mais."
+    ],
+    "fr": [
+     "Ô Rameau de Jessé,\ndressé comme un signe pour les peuples,\ndevant qui les rois se tairont\net que les nations imploreront :\nviens nous délivrer, ne tarde plus."
+    ],
+    "de": [
+     "O Wurzel Jesse,\ndu stehst als Zeichen für die Völker;\nvor dir verstummen die Herrscher der Erde,\ndich flehen an die Völker:\nkomm und befreie uns, erhebe dich, säume nicht länger."
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Neumes and Tunes",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=K9gcJR-2_sk"
+    },
+    {
+     "by": "CantArte Regensburg",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=QyO2egjgx_k"
+    }
+   ]
+  },
+  {
+   "title": "Es ist ein Ros entsprungen",
+   "lang": "de",
+   "sub": {
+    "es": "Villancico alemán · armonía de Michael Praetorius, 1609",
+    "en": "German carol · harmony by Michael Praetorius, 1609",
+    "it": "Canto tedesco · Praetorius, 1609",
+    "pt": "Cântico alemão · Praetorius, 1609",
+    "fr": "Chant allemand · Praetorius, 1609",
+    "de": "Weihnachtslied · Satz von Michael Praetorius, 1609",
+    "la": "Cantus Germanicus · Praetorius, 1609"
+   },
+   "note": {
+    "es": "«Ha brotado una rosa de una raíz tierna, como nos cantaron los antiguos: era del linaje de Jesé». La rosa es María, y la flor es Jesús, que nace en medio del frío del invierno.",
+    "en": "“A rose has sprung from a tender root, as the old ones sang to us: it came of Jesse’s line.” The rose is Mary, and the flower is Jesus, born in the cold of winter.",
+    "it": "La rosa è Maria, il fiore è Gesù.",
+    "pt": "A rosa é Maria, a flor é Jesus.",
+    "fr": "La rose est Marie, la fleur est Jésus.",
+    "de": "Die Rose ist Maria, die Blume ist Jesus.",
+    "la": "Rosa Maria, flos Iesus."
+   },
+   "latin": [
+    "Es ist ein Ros entsprungen\naus einer Wurzel zart,\nwie uns die Alten sungen,\nvon Jesse kam die Art,\nund hat ein Blümlein bracht\nmitten im kalten Winter\nwohl zu der halben Nacht."
+   ],
+   "tr": {
+    "es": [
+     "Ha brotado una rosa\nde una raíz tierna,\ncomo nos cantaron los antiguos:\nera del linaje de Jesé,\ny ha dado una florecilla\nen medio del frío invierno,\na la mitad de la noche."
+    ],
+    "en": [
+     "A rose has sprung up\nfrom a tender root,\nas the old ones sang to us:\nit came of Jesse’s line,\nand has brought forth a little flower\nin the middle of cold winter,\nat the half of the night."
+    ],
+    "it": [
+     ""
+    ],
+    "pt": [
+     ""
+    ],
+    "fr": [
+     ""
+    ],
+    "de": [
+     ""
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "VOCES8",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=7RjAXOcTebI"
+    },
+    {
+     "by": "The Gesualdo Six · Ely Cathedral",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=OAIro_A1CYw"
+    }
+   ]
+  },
+  {
+   "title": "Lo, how a Rose e'er blooming",
+   "lang": "en",
+   "sub": {
+    "es": "El mismo villancico, en inglés",
+    "en": "The same carol, in English",
+    "it": "Lo stesso canto, in inglese",
+    "pt": "O mesmo cântico, em inglês",
+    "fr": "Le même chant, en anglais",
+    "de": "Dasselbe Lied auf Englisch",
+    "la": "Idem cantus Anglice"
+   },
+   "note": {
+    "es": "La versión inglesa de Theodore Baker (1894) que se canta en todo el mundo de habla inglesa.",
+    "en": "Theodore Baker’s 1894 English version, sung throughout the English-speaking world.",
+    "it": "Versione inglese di Theodore Baker, 1894.",
+    "pt": "Versão inglesa de Theodore Baker, 1894.",
+    "fr": "Version anglaise de Theodore Baker, 1894.",
+    "de": "Englische Fassung von Theodore Baker, 1894.",
+    "la": "Versio Anglica, 1894."
+   },
+   "listen": [
+    {
+     "by": "Atlanta Master Chorale",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=ZB1eagIUxx4"
+    }
+   ]
+  }
+ ],
+ "playlist": {
+  "id": "PLFcH1K4OEtDI",
+  "label": {
+   "es": "Lista en YouTube: Jesé · Oh Raíz de Jesé, brota una flor",
+   "en": "YouTube playlist: Jesse · O Root of Jesse",
+   "it": "Playlist su YouTube: O Radice di Iesse",
+   "pt": "Lista no YouTube: Ó Raiz de Jessé",
+   "fr": "Liste YouTube : Ô Rameau de Jessé",
+   "de": "YouTube-Playlist: O Wurzel Jesse",
+   "la": "Index in YouTube"
+  }
+ }
+}

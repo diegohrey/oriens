@@ -355,5 +355,57 @@
    "prayer": "Malaika mkuu Gabrieli, mjumbe wa Mungu, ulipeleka Nazareti habari kuu kuliko zote: Mwana wa Mungu alitaka kuzaliwa kati yetu. Njoo, Bwana Yesu, usikawie. Uandae mioyo yetu kama nyumba inavyoandaliwa kwa mgeni mpendwa: mlango wazi, taa imewashwa na nafasi mezani. Ondoa kinachozuia, nyoosha kilichopinda, na ufanye siku hii itukaribishe kidogo zaidi kwako. Amina.",
    "gesture": "Leo, mtu anapozungumza nawe, msikilize hadi mwisho kabla ya kujibu."
   }
+ },
+ "moises": {
+  "pl": {
+   "name": "Mojżesz",
+   "title": "„O Adonai” · Matka Boża Nadziei · Nowenna, dzień 3",
+   "liturgy": "Dzień powszedni Adwentu",
+   "virtue": "Czekać z przygotowanym domem",
+   "prayer": "Panie, Adonai, który przemówiłeś do Mojżesza z płonącego krzewu. Maryjo, Niewiasto oczekiwania: zostało niewiele dni, a już nosisz Dzieciątko blisko serca. Naucz nas czekać jak Ty, bez niecierpliwości, z otwartymi rękami i przygotowanym domem. Przyjdź, Panie Jezu, przyjdź wkrótce. Amen.",
+   "gesture": "Dziś przed modlitwą zdejmij na chwilę buty w ciszy, jak Mojżesz przed krzewem."
+  },
+  "tl": {
+   "name": "Moises",
+   "title": "“O Adonai” · Mahal na Birhen ng Pag-asa · Nobena, ika-3 araw",
+   "liturgy": "Karaniwang araw ng Adbiyento",
+   "virtue": "Maghintay na handa ang tahanan",
+   "prayer": "Panginoon, Adonai, na nakipag-usap kay Moises sa nagliliyab na palumpong. Maria, babaeng naghihintay: ilang araw na lamang at dala mo na ang Sanggol malapit sa iyong puso. Turuan mo kaming maghintay gaya mo, walang pagkainip, bukas ang mga kamay at handa ang tahanan. Halina, Panginoong Hesus, halina agad. Amen.",
+   "gesture": "Ngayon, bago magdasal, hubarin sandali ang iyong sapatos nang tahimik, gaya ni Moises sa harap ng palumpong."
+  },
+  "sw": {
+   "name": "Musa",
+   "title": "“Ee Adonai” · Mama yetu wa Matumaini · Novena, siku ya 3",
+   "liturgy": "Siku ya Majilio",
+   "virtue": "Kungoja na nyumba ikiwa tayari",
+   "prayer": "Bwana, Adonai, uliyesema na Musa katika kichaka kilichowaka bila kuteketea. Maria, mwanamke anayengoja: zimebaki siku chache na tayari unambeba Mtoto karibu na moyo wako. Utufundishe kungoja kama wewe, bila papara, mikono wazi na nyumba ikiwa tayari. Njoo, Bwana Yesu, njoo upesi. Amina.",
+   "gesture": "Leo, kabla ya kusali, vua viatu kwa muda kimya, kama Musa mbele ya kichaka."
+  }
+ },
+ "jese": {
+  "pl": {
+   "name": "Jesse",
+   "title": "„O Korzeniu Jessego” · Nowenna, dzień 4",
+   "liturgy": "Dzień powszedni Adwentu",
+   "virtue": "Ufać temu, co rośnie powoli",
+   "prayer": "Korzeniu Jessego, kwiecie wyrastający ze starego pnia: przyjdź, Panie Jezu, nie zwlekaj. Przygotuj nasze serca, jak przygotowuje się dom na przyjęcie drogiego gościa: z otwartymi drzwiami, zapalonym światłem i miejscem przy stole. Amen.",
+   "gesture": "Dziś zapisz imiona swoich dziadków i pradziadków i pomódl się za nich."
+  },
+  "tl": {
+   "name": "Jesse",
+   "title": "“O Ugat ni Jesse” · Nobena, ika-4 na araw",
+   "liturgy": "Karaniwang araw ng Adbiyento",
+   "virtue": "Magtiwala sa dahan-dahang tumutubo",
+   "prayer": "Ugat ni Jesse, bulaklak na sumisibol mula sa lumang puno: halina, Panginoong Hesus, huwag kang magtagal. Ihanda mo ang aming puso gaya ng paghahanda ng tahanan para sa minamahal na panauhin: bukas ang pinto, may ilaw at may lugar sa hapag. Amen.",
+   "gesture": "Ngayon, isulat ang mga pangalan ng iyong mga lolo’t lola at ipagdasal sila."
+  },
+  "sw": {
+   "name": "Yese",
+   "title": "“Ee Shina la Yese” · Novena, siku ya 4",
+   "liturgy": "Siku ya Majilio",
+   "virtue": "Kuamini kinachoota polepole",
+   "prayer": "Shina la Yese, ua linalochipuka kutoka kisiki cha zamani: njoo, Bwana Yesu, usikawie. Uandae mioyo yetu kama nyumba inavyoandaliwa kwa mgeni mpendwa: mlango wazi, taa imewashwa na nafasi mezani. Amina.",
+   "gesture": "Leo andika majina ya babu na bibi zako na uwaombee."
+  }
  }
 }
