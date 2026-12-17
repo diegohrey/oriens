@@ -740,5 +740,17 @@
     }
    ]
   }
- ]
+ ],
+ "playlist": {
+  "id": "PLa09_01AhTjw",
+  "label": {
+   "es": "Lista en YouTube: Arcángel Gabriel · Oh Sabiduría, ven",
+   "en": "YouTube playlist: Archangel Gabriel · O Wisdom, come",
+   "it": "Playlist su YouTube: Arcangelo Gabriele",
+   "pt": "Lista no YouTube: Arcanjo Gabriel",
+   "fr": "Liste YouTube : Archange Gabriel",
+   "de": "YouTube-Playlist: Erzengel Gabriel",
+   "la": "Index in YouTube"
+  }
+ }
 }
