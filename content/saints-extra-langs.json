@@ -329,5 +329,31 @@
    "prayer": "Nabii Isaya, ulitangaza: “Watu waliokwenda gizani wameona nuru kuu.” Bwana, leo tunaanza Novena na tunakungoja kama tunavyongoja mapambazuko. Uwaangazie wanaotembea gizani, uwafariji watu wako, na uandae nyumbani mwetu hori kwa ajili yako. Njoo, Bwana Yesu, usikawie. Amina.",
    "gesture": "Usiku huu saa moja, wakusanye wapendwa wako karibu na pango la Noeli, washa mshumaa na uanze Novena."
   }
+ },
+ "arcangel-gabriel": {
+  "pl": {
+   "name": "Archanioł Gabriel",
+   "title": "Posłaniec Zwiastowania · „O Mądrości” · Nowenna, dzień 2",
+   "liturgy": "Dzień powszedni Adwentu",
+   "virtue": "Słuchać Bożego orędzia",
+   "prayer": "Archaniele Gabrielu, posłańcu Boga, zaniosłeś do Nazaretu największą nowinę: Syn Boży chciał narodzić się wśród nas. Przyjdź, Panie Jezu, nie zwlekaj. Przygotuj nasze serca, jak przygotowuje się dom na przyjęcie drogiego gościa: z otwartymi drzwiami, zapalonym światłem i miejscem przy stole. Usuń to, co przeszkadza, wyprostuj to, co krzywe, i spraw, aby ten dzień przybliżył nas choć trochę do Ciebie. Amen.",
+   "gesture": "Dziś, gdy ktoś do ciebie mówi, wysłuchaj go do końca, zanim odpowiesz."
+  },
+  "tl": {
+   "name": "Arkanghel Gabriel",
+   "title": "Ang sugo ng Pagbabalita · “O Karunungan” · Nobena, ika-2 araw",
+   "liturgy": "Karaniwang araw ng Adbiyento",
+   "virtue": "Pakinggan ang mensahe ng Diyos",
+   "prayer": "Arkanghel Gabriel, sugo ng Diyos, dinala mo sa Nazaret ang pinakadakilang balita: nais ng Anak ng Diyos na isilang sa piling namin. Halina, Panginoong Hesus, huwag kang magtagal. Ihanda mo ang aming puso gaya ng paghahanda ng tahanan para sa minamahal na panauhin: bukas ang pinto, may ilaw at may lugar sa hapag. Alisin mo ang humahadlang, ituwid ang baluktot, at gawin mong ilapit kami ng araw na ito nang kaunti pa sa iyo. Amen.",
+   "gesture": "Ngayon, kapag may kumausap sa iyo, pakinggan mo siya hanggang dulo bago ka sumagot."
+  },
+  "sw": {
+   "name": "Malaika Mkuu Gabrieli",
+   "title": "Mjumbe wa Kupashwa Habari · “Ee Hekima” · Novena, siku ya 2",
+   "liturgy": "Siku ya Majilio",
+   "virtue": "Kusikiliza ujumbe wa Mungu",
+   "prayer": "Malaika mkuu Gabrieli, mjumbe wa Mungu, ulipeleka Nazareti habari kuu kuliko zote: Mwana wa Mungu alitaka kuzaliwa kati yetu. Njoo, Bwana Yesu, usikawie. Uandae mioyo yetu kama nyumba inavyoandaliwa kwa mgeni mpendwa: mlango wazi, taa imewashwa na nafasi mezani. Ondoa kinachozuia, nyoosha kilichopinda, na ufanye siku hii itukaribishe kidogo zaidi kwako. Amina.",
+   "gesture": "Leo, mtu anapozungumza nawe, msikilize hadi mwisho kabla ya kujibu."
+  }
  }
 }
