@@ -1,0 +1,410 @@
+{
+ "date": "2026-12-20",
+ "slug": "iv-domingo-adviento",
+ "kind": "feast",
+ "image": "img/2026-12-20-iv-domingo-adviento.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
+  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
+  "it": "Immagine di riferimento.",
+  "pt": "Imagem de referência.",
+  "fr": "Image de référence.",
+  "de": "Referenzbild.",
+  "la": "Imago ad exemplum."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "IV Domingo de Adviento",
+  "title": "«Oh Llave de David» · el sí de María · Novena, día 5",
+  "liturgy": "Domingo IV de Adviento · Evangelio: la Anunciación (Lc 1,26-38)",
+  "virtue": "Decir sí a Dios",
+  "gesture": "Hoy, enciende la cuarta vela de la corona de Adviento. Y di un sí concreto: a una visita, a un perdón, a una ayuda que te pidan. Esta noche, a las 7, día 5 de la Novena.",
+  "prayer": "María, mujer del sí, el ángel te habló y tú dijiste: «Hágase en mí según tu palabra». Hoy, a pocos días de la Navidad, te pedimos un corazón que diga sí aunque no lo entienda todo. Que Dios encuentre en nosotros un lugar donde nacer. Amén.",
+  "life": [
+   "El cuarto domingo de Adviento es el último antes de Navidad. En la corona se enciende la cuarta vela, y el Evangelio deja a Juan el Bautista para mirar a María: este año se lee la Anunciación (Lc 1,26-38).",
+   "El ángel Gabriel le anuncia a María que será la madre del Hijo del Altísimo, y que Dios le dará «el trono de David, su padre». María pregunta cómo será, escucha y responde: «He aquí la esclava del Señor; hágase en mí según tu palabra».",
+   "Hoy la Iglesia canta la cuarta antífona «Oh»: «Oh Llave de David, que abres y nadie puede cerrar… ven y libra a los cautivos que viven en tinieblas». Cristo es la llave que abre las cárceles: las de hierro y las del corazón.",
+   "Por eso la imagen de hoy es un cautivo que empuja la puerta hacia la luz: el que espera ser liberado."
+  ],
+  "facts": [
+   "La corona de Adviento se popularizó en Alemania en el siglo XIX; hoy está en casas e iglesias de todo el mundo.",
+   "La antífona «Oh Llave de David» toma palabras de Isaías 22,22: «Pondré en su hombro la llave de la casa de David».",
+   "Las iniciales latinas de las antífonas «Oh», leídas al revés, forman «Ero cras»: «mañana estaré»."
+  ],
+  "book": {
+   "title": "Redemptoris Mater",
+   "author": "Juan Pablo II, 1987",
+   "quote": "",
+   "cite": "",
+   "note": "La encíclica sobre María en la vida de la Iglesia. Juan Pablo II la llama «la primera que creyó»: su fe en la Anunciación fue un sí sin ver todo el camino, y por eso camina delante de nosotros en la fe."
+  },
+  "sources": [
+   {
+    "label": "Juan Pablo II · Redemptoris Mater (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Adviento viene del latín adventus, «llegada»."
+ },
+ "en": {
+  "name": "Fourth Sunday of Advent",
+  "title": "“O Key of David” · Mary’s yes · Novena, day 5",
+  "liturgy": "Fourth Sunday of Advent · Gospel: the Annunciation (Lk 1:26-38)",
+  "virtue": "Saying yes to God",
+  "gesture": "Today, light the fourth candle of the Advent wreath. And say one concrete yes: to a visit, a forgiveness, a favor someone asks. Tonight at 7, day 5 of the Novena.",
+  "prayer": "Mary, woman of yes, the angel spoke to you and you said: “Let it be done to me according to your word.” Today, a few days before Christmas, we ask you for a heart that says yes even when it does not understand everything. May God find in us a place to be born. Amen.",
+  "life": [
+   "The fourth Sunday of Advent is the last before Christmas. The fourth candle of the wreath is lit, and the Gospel turns from John the Baptist to Mary: this year we read the Annunciation (Lk 1:26-38).",
+   "The angel Gabriel tells Mary she will be the mother of the Son of the Most High, to whom God will give “the throne of David his father.” Mary asks how, listens and answers: “Behold the handmaid of the Lord; let it be done to me according to your word.”",
+   "Today the Church sings the fourth “O” antiphon: “O Key of David, who open and no one can shut… come and free the captives who sit in darkness.” Christ is the key that opens prisons: those of iron and those of the heart.",
+   "That is why today’s image is a captive pushing the door toward the light: one who waits to be set free."
+  ],
+  "facts": [
+   "The Advent wreath spread from 19th-century Germany; today it is in homes and churches worldwide.",
+   "The antiphon “O Key of David” takes Isaiah 22:22: “I will place on his shoulder the key of the house of David.”",
+   "The Latin initials of the “O” antiphons, read backwards, spell “Ero cras”: “Tomorrow I will be there.”"
+  ],
+  "book": {
+   "title": "Redemptoris Mater",
+   "author": "John Paul II, 1987",
+   "quote": "",
+   "cite": "",
+   "note": "The encyclical on Mary in the life of the Church. John Paul II calls her “the first who believed”: her faith at the Annunciation was a yes without seeing the whole road, and so she walks ahead of us in faith."
+  },
+  "sources": [
+   {
+    "label": "John Paul II · Redemptoris Mater (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "Advent comes from the Latin adventus, “arrival.”"
+ },
+ "it": {
+  "name": "IV Domenica di Avvento",
+  "title": "«O Chiave di Davide» · il sì di Maria · Novena, giorno 5",
+  "liturgy": "IV Domenica di Avvento",
+  "virtue": "Dire sì a Dio",
+  "gesture": "Accendi oggi la quarta candela della corona d’Avvento.",
+  "prayer": "Maria, donna del sì, l’angelo ti parlò e tu dicesti: «Avvenga per me secondo la tua parola». Donaci un cuore che dica sì anche senza capire tutto. Che Dio trovi in noi un luogo dove nascere. Amen.",
+  "life": [
+   "Il Vangelo di oggi è l’Annunciazione (Lc 1,26-38). La Chiesa canta «O Chiave di Davide»."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Redemptoris Mater",
+   "author": "Giovanni Paolo II, 1987",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "IV Domingo do Advento",
+  "title": "«Ó Chave de David» · o sim de Maria · Novena, dia 5",
+  "liturgy": "IV Domingo do Advento",
+  "virtue": "Dizer sim a Deus",
+  "gesture": "Acende hoje a quarta vela da coroa do Advento.",
+  "prayer": "Maria, mulher do sim, o anjo falou-te e tu disseste: «Faça-se em mim segundo a tua palavra». Dá-nos um coração que diga sim mesmo sem entender tudo. Que Deus encontre em nós um lugar onde nascer. Amém.",
+  "life": [
+   "O Evangelho de hoje é a Anunciação (Lc 1,26-38). A Igreja canta «Ó Chave de David»."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Redemptoris Mater",
+   "author": "João Paulo II, 1987",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "IVᵉ dimanche de l’Avent",
+  "title": "« Ô Clé de David » · le oui de Marie · Neuvaine, jour 5",
+  "liturgy": "IVᵉ dimanche de l’Avent",
+  "virtue": "Dire oui à Dieu",
+  "gesture": "Allume aujourd’hui la quatrième bougie de la couronne de l’Avent.",
+  "prayer": "Marie, femme du oui, l’ange t’a parlé et tu as dit : « Qu’il me soit fait selon ta parole ». Donne-nous un cœur qui dise oui même sans tout comprendre. Que Dieu trouve en nous un lieu où naître. Amen.",
+  "life": [
+   "L’Évangile du jour est l’Annonciation (Lc 1,26-38). L’Église chante « Ô Clé de David »."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Redemptoris Mater",
+   "author": "Jean-Paul II, 1987",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Vierter Adventssonntag",
+  "title": "„O Schlüssel Davids“ · Marias Ja · Novene, Tag 5",
+  "liturgy": "4. Adventssonntag",
+  "virtue": "Ja sagen zu Gott",
+  "gesture": "Zünde heute die vierte Kerze am Adventskranz an.",
+  "prayer": "Maria, Frau des Ja, der Engel sprach zu dir und du sagtest: „Mir geschehe nach deinem Wort.“ Schenke uns ein Herz, das Ja sagt, auch wenn es nicht alles versteht. Möge Gott in uns einen Ort finden, um geboren zu werden. Amen.",
+  "life": [
+   "Das Evangelium ist heute die Verkündigung (Lk 1,26-38). Die Kirche singt „O Schlüssel Davids“."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Redemptoris Mater",
+   "author": "Johannes Paul II., 1987",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Dominica IV Adventus",
+  "title": "«O Clavis David» · Fiat Mariae · Novena, dies V",
+  "liturgy": "Dominica IV Adventus",
+  "virtue": "Deo «Fiat» dicere",
+  "gesture": "Hodie quartum cereum coronae Adventus accende.",
+  "prayer": "Maria, mulier Fiat, angelus tibi locutus est et dixisti: «Fiat mihi secundum verbum tuum». Da nobis cor quod dicat Fiat etiam non omnia intellegens. Inveniat Deus in nobis locum ubi nascatur. Amen.",
+  "life": [
+   "Evangelium hodie: Annuntiatio (Lc 1,26-38). Canitur «O Clavis David»."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Redemptoris Mater",
+   "author": "Ioannes Paulus II, 1987",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "feast": {
+  "es": "Último domingo antes de Navidad",
+  "en": "Last Sunday before Christmas",
+  "it": "Ultima domenica prima di Natale",
+  "pt": "Último domingo antes do Natal",
+  "fr": "Dernier dimanche avant Noël",
+  "de": "Letzter Sonntag vor Weihnachten",
+  "la": "Ultima dominica ante Nativitatem"
+ },
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de «Oh Llave de David»",
+   "lead": "La antífona de hoy y el Rorate caeli, el canto del Adviento."
+  },
+  "en": {
+   "title": "The music of “O Key of David”",
+   "lead": "Today’s antiphon and the Rorate caeli, the chant of Advent."
+  },
+  "it": {
+   "title": "O Clavis David",
+   "lead": ""
+  },
+  "pt": {
+   "title": "O Clavis David",
+   "lead": ""
+  },
+  "fr": {
+   "title": "O Clavis David",
+   "lead": ""
+  },
+  "de": {
+   "title": "O Clavis David",
+   "lead": ""
+  },
+  "la": {
+   "title": "O Clavis David",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "O Clavis David",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona «Oh» del 20 de diciembre",
+    "en": "“O” antiphon for December 20",
+    "it": "Antifona «O» del 20 dicembre",
+    "pt": "Antífona «Ó» de 20 de dezembro",
+    "fr": "Antienne « Ô » du 20 décembre",
+    "de": "O-Antiphon vom 20. Dezember",
+    "la": "Antiphona «O» diei XX Decembris"
+   },
+   "note": {
+    "es": "Cristo, la llave que abre lo que nadie puede cerrar, viene a liberar a los que viven en la oscuridad.",
+    "en": "Christ, the key that opens what no one can shut, comes to free those who sit in darkness.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "O Clavis David,\net sceptrum domus Israel;\nqui aperis, et nemo claudit;\nclaudis, et nemo aperit:\nveni, et educ vinctum de domo carceris,\nsedentem in tenebris et umbra mortis."
+   ],
+   "tr": {
+    "es": [
+     "Oh Llave de David\ny cetro de la casa de Israel,\nque abres y nadie puede cerrar,\ncierras y nadie puede abrir:\nven y libra a los cautivos\nque viven en tinieblas y en sombra de muerte."
+    ],
+    "en": [
+     "O Key of David\nand sceptre of the house of Israel,\nwho open and no one shuts,\nwho shut and no one opens:\ncome and lead the captive from prison,\nwho sits in darkness and the shadow of death."
+    ],
+    "it": [
+     ""
+    ],
+    "pt": [
+     ""
+    ],
+    "fr": [
+     ""
+    ],
+    "de": [
+     ""
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": []
+  },
+  {
+   "title": "Rorate caeli",
+   "lang": "la",
+   "sub": {
+    "es": "Canto de Adviento",
+    "en": "Advent chant",
+    "it": "Canto d’Avvento",
+    "pt": "Canto do Advento",
+    "fr": "Chant de l’Avent",
+    "de": "Adventsgesang",
+    "la": "Cantus Adventus"
+   },
+   "note": {
+    "es": "«Cielos, destilad el rocío; nubes, derramad al Justo» (Is 45,8).",
+    "en": "“Drop down, ye heavens, and let the skies pour down the Just One” (Is 45:8).",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Verbum Gloriae",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=bELjqq2QyvI"
+    },
+    {
+     "by": "Harpa Dei",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=6VdF6xsMxhk"
+    }
+   ]
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Juan Pablo II · Redemptoris Mater, texto completo (vatican.va)",
+    "lang": "es",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html"
+   },
+   {
+    "label": "John Paul II · Redemptoris Mater, full text (vatican.va)",
+    "lang": "en",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031987_redemptoris-mater.html"
+   }
+  ],
+  "es": {
+   "title": "Redemptoris Mater, de Juan Pablo II",
+   "paras": [
+    "Quién la escribió. Juan Pablo II, el papa polaco, la firmó el 25 de marzo de 1987, fiesta de la Anunciación, para preparar el Año Mariano que se celebró de Pentecostés de 1987 a la Asunción de 1988.",
+    "La idea central. María es la primera que creyó. En la Anunciación no recibió un mapa de su vida: recibió una palabra, y la creyó. Juan Pablo II habla de la «peregrinación de la fe» de María: también ella caminó en la fe, sin ver todo, desde Nazaret hasta la cruz.",
+    "Cómo está hecha. Tiene tres partes: María en el misterio de Cristo, la Madre de Dios en el centro de la Iglesia que camina, y la mediación materna de María.",
+    "Lo que sigue sirviendo. Primero: creer no es entenderlo todo, es fiarse. Segundo: el sí de María no fue una sola vez; lo repitió cada día, también en el dolor. Tercero: María no está lejos; camina delante de la Iglesia, como madre.",
+    "Por qué encaja hoy. El Evangelio del IV domingo de Adviento es la Anunciación, el momento exacto en que María dice sí. Y la antífona «Oh Llave de David» recuerda que ese sí abrió la puerta por donde Dios entró al mundo.",
+    "Qué leer hoy en un cuarto de hora. Lee Lucas 1,26-38 despacio y después los números 12 al 14 de Redemptoris Mater, sobre la fe de María en la Anunciación. Termina con un Avemaría."
+   ]
+  },
+  "en": {
+   "title": "Redemptoris Mater, by John Paul II",
+   "paras": [
+    "Who wrote it. John Paul II, the Polish pope, signed it on March 25, 1987, feast of the Annunciation, to prepare the Marian Year held from Pentecost 1987 to the Assumption of 1988.",
+    "The central idea. Mary is the first who believed. At the Annunciation she was not given a map of her life: she was given a word, and she believed it. John Paul II speaks of Mary’s “pilgrimage of faith”: she too walked by faith, without seeing everything, from Nazareth to the cross.",
+    "How it is built. Three parts: Mary in the mystery of Christ, the Mother of God at the center of the pilgrim Church, and Mary’s maternal mediation.",
+    "What still helps. First: believing is not understanding everything; it is trusting. Second: Mary’s yes was not said once; she repeated it every day, in sorrow too. Third: Mary is not far away; she walks ahead of the Church as a mother.",
+    "Why it fits today. The Gospel of the Fourth Sunday of Advent is the Annunciation, the very moment Mary says yes. And the antiphon “O Key of David” recalls that this yes opened the door through which God entered the world.",
+    "What to read today in fifteen minutes. Read Luke 1:26-38 slowly, then numbers 12 to 14 of Redemptoris Mater, on Mary’s faith at the Annunciation. End with a Hail Mary."
+   ]
+  }
+ },
+ "playlist": {
+  "id": "PLf-9YsV4YZv8",
+  "label": {
+   "es": "Lista en YouTube: cantos de Adviento",
+   "en": "YouTube playlist: Advent chants",
+   "it": "Playlist su YouTube",
+   "pt": "Lista no YouTube",
+   "fr": "Liste YouTube",
+   "de": "YouTube-Playlist",
+   "la": "Index in YouTube"
+  }
+ }
+}
