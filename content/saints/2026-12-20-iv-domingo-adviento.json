@@ -4,16 +4,7 @@
  "kind": "feast",
  "image": "img/2026-12-20-iv-domingo-adviento.jpg",
  "available": true,
- "art": false,
- "imageNote": {
-  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
-  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
-  "it": "Immagine di riferimento.",
-  "pt": "Imagem de referência.",
-  "fr": "Image de référence.",
-  "de": "Referenzbild.",
-  "la": "Imago ad exemplum."
- },
+ "art": true,
  "era": "biblica",
  "es": {
   "name": "IV Domingo de Adviento",
