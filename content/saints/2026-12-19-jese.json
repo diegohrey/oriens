@@ -4,16 +4,7 @@
  "kind": "saint",
  "image": "img/2026-12-19-jese.jpg",
  "available": true,
- "art": false,
- "imageNote": {
-  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
-  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
-  "it": "Immagine di riferimento in attesa del disegno di Consuelo de los Ríos.",
-  "pt": "Imagem de referência enquanto chega o desenho de Consuelo de los Ríos.",
-  "fr": "Image de référence en attendant le dessin de Consuelo de los Ríos.",
-  "de": "Referenzbild, bis die Zeichnung von Consuelo de los Ríos kommt.",
-  "la": "Imago ad exemplum, donec pictura Consuelo de los Ríos adveniat."
- },
+ "art": true,
  "era": "biblica",
  "es": {
   "name": "Jesé",
