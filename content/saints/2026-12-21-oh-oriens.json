@@ -359,5 +359,53 @@
    "de": "YouTube-Playlist",
    "la": "Index in YouTube"
   }
+ },
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia sobre San Pedro Canisio, 9 feb 2011 (vatican.va)",
+    "lang": "es",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110209.html"
+   },
+   {
+    "label": "Benedict XVI · General Audience on Saint Peter Canisius, 9 Feb 2011 (vatican.va)",
+    "lang": "en",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110209.html"
+   },
+   {
+    "label": "Summa doctrinae christianae, edición digitalizada (Biblioteca Estatal de Baviera)",
+    "lang": "la",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/SBBGCFMGLNF4RDLT3TCDPGADZDYWVC2N"
+   },
+   {
+    "label": "Catholic Encyclopedia · St. Peter Canisius (New Advent)",
+    "lang": "en",
+    "url": "https://www.newadvent.org/cathen/11756c.htm"
+   }
+  ],
+  "es": {
+   "title": "El Catecismo de San Pedro Canisio (Suma de la doctrina cristiana, 1555)",
+   "paras": [
+    "Quién lo escribió. Pedro Kanis, «Canisio» en latín, nació en Nimega (Países Bajos) en 1521 y fue de los primeros jesuitas, compañero de la generación de San Ignacio. Pasó casi toda su vida en Alemania, Austria y Suiza, predicando, fundando colegios y enseñando. Partió al cielo en Friburgo (Suiza) el 21 de diciembre de 1597; por eso hoy es su memoria.",
+    "Por qué lo escribió. Europa vivía la división de la Reforma y mucha gente sencilla ya no sabía qué creía la Iglesia. El emperador Fernando I pidió un catecismo católico claro, y Canisio lo preparó: la Suma de la doctrina cristiana se imprimió en Viena en 1555, sin el nombre del autor, con 213 preguntas y respuestas.",
+    "Cómo está hecho. Empieza por una pregunta muy sencilla: ¿quién puede llamarse cristiano? Y desde ahí recorre la fe, la esperanza y la caridad: el Credo, el Padrenuestro y el Avemaría, los mandamientos, los sacramentos y la vida cristiana. Cada respuesta es corta y se apoya en la Escritura y en los Padres de la Iglesia; más tarde se publicaron aparte, en cuatro volúmenes, los textos que la sostienen.",
+    "Tres catecismos para tres lectores. Canisio no escribió uno solo. Hizo la Suma completa para adultos y estudiantes (1555), un catecismo más corto para los alumnos (1556) y uno pequeñito para niños y principiantes (1558), muchas veces con ilustraciones. Es la misma fe, contada a la medida de cada uno: el que enseña se agacha a la altura del que aprende.",
+    "Lo que logró. Antes de su muerte ya había más de doscientas ediciones en al menos una docena de lenguas, y en los siglos siguientes cientos más. Durante generaciones, en muchos pueblos de Alemania «el Canisi» era simplemente la palabra para decir catecismo. León XIII lo llamó en 1897 «segundo apóstol de Alemania», y Pío XI lo canonizó y lo declaró doctor de la Iglesia en 1925.",
+    "Lo que dijo Benedicto XVI. En su audiencia del 9 de febrero de 2011, el papa lo presentó como el catequista que formó la fe de la gente durante siglos, y subrayó que su fuerza venía de la amistad personal con Jesús, cultivada en la oración. Canisio enseñaba con firmeza, pero sin ofender: buscaba explicar, no herir.",
+    "Para leerlo hoy. Su lección sirve en cualquier casa: la fe se transmite con palabras claras, con paciencia y de persona a persona. Esta noche, como propone la oración del atardecer, enséñale a alguien una oración que sepas de memoria. Así llegó la fe hasta nosotros."
+   ]
+  },
+  "en": {
+   "title": "The Catechism of Saint Peter Canisius (Summa doctrinae christianae, 1555)",
+   "paras": [
+    "Who wrote it. Peter Kanis, “Canisius” in Latin, was born in Nijmegen (Netherlands) in 1521 and was one of the first Jesuits. He spent nearly all his life in Germany, Austria and Switzerland, preaching, founding colleges and teaching. He went home to God in Fribourg (Switzerland) on 21 December 1597, which is why we remember him today.",
+    "Why he wrote it. Europe was divided by the Reformation and many ordinary people no longer knew what the Church believed. Emperor Ferdinand I asked for a clear Catholic catechism, and Canisius wrote it: the Summa doctrinae christianae was printed in Vienna in 1555, without the author’s name, with 213 questions and answers.",
+    "How it is built. It begins with a very simple question: who may be called a Christian? From there it walks through faith, hope and charity: the Creed, the Our Father and the Hail Mary, the commandments, the sacraments and Christian life. Every answer is short and rests on Scripture and the Church Fathers; the supporting texts were later published separately in four volumes.",
+    "Three catechisms for three readers. Canisius wrote the full Summa for adults and students (1555), a shorter catechism for pupils (1556) and a very small one for children and beginners (1558), often illustrated. The same faith, told to the measure of each reader.",
+    "What it achieved. Before his death there were already more than two hundred editions in at least a dozen languages, and hundreds more followed. For generations, in many German villages “the Canisi” simply meant the catechism. Leo XIII called him the “second apostle of Germany” in 1897, and Pius XI canonized him and declared him a Doctor of the Church in 1925.",
+    "What Benedict XVI said. In his audience of 9 February 2011, the Pope presented him as the catechist who formed people’s faith for centuries, and stressed that his strength came from personal friendship with Jesus, nourished in prayer.",
+    "Reading it today. His lesson fits any home: faith is handed on with clear words, with patience, from person to person. Tonight, as the evening prayer suggests, teach someone a prayer you know by heart."
+   ]
+  }
  }
 }
