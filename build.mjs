@@ -228,7 +228,7 @@ function nameRows(s, L) {
 function nameBlock(s, L, { story = false } = {}) {
   const rows = nameRows(s, L), t = T[L], st = story && s.nameStory?.[L];
   return `<section class="names band"${rows.length ? '' : ' hidden'} data-f="namesblock">
-  <h2>${T[L].nameTitle}</h2>
+  <h2>${s.namesTitle?.[L] || T[L].nameTitle}</h2>
   <dl class="name-list" data-f="names">${rows.map(([l, n]) => `<div><dt>${esc(l)}</dt><dd>${esc(n)}</dd></div>`).join('')}</dl>
   ${st ? `<div class="name-story"><h3>${t.nameStoryTitle}</h3>${st.map(p => `<p>${esc(p)}</p>`).join('')}
     ${s.feast?.[L] ? `<p><strong>${t.feastLabel}:</strong> ${esc(s.feast[L])}</p>` : ''}

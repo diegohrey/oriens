@@ -71,3 +71,10 @@ d['bookDeep']={'links':[
  'Reading it today. His lesson fits any home: faith is handed on with clear words, with patience, from person to person. Tonight, as the evening prayer suggests, teach someone a prayer you know by heart.']}}
 json.dump(d,open('/home/claude/oriens/content/saints/2026-12-21-oh-oriens.json','w'),ensure_ascii=False,indent=1)
 print('deep ok')
+d=json.load(open('/home/claude/oriens/content/saints/2026-12-21-oh-oriens.json'))
+d['namesTitle']={'es':'Qué significa «Oriens»','en':'What “Oriens” means','it':'Che cosa significa «Oriens»','pt':'O que significa «Oriens»','fr':'Ce que signifie « Oriens »','de':'Was „Oriens“ bedeutet','la':'Quid significet «Oriens»','pl':'Co znaczy „Oriens”','tl':'Ano ang kahulugan ng «Oriens»','sw':'Maana ya «Oriens»'}
+d['names']={'la':'Oriens · sol oriens ex alto','es':'El Sol que nace de lo alto · Oriente','it':'L’Astro che sorge dall’alto · Oriente','pt':'O Sol nascente do alto · Oriente','fr':'L’Astre d’en haut · Orient','en':'The Dayspring from on high · the rising Sun','de':'Der Aufgang aus der Höhe · das aufstrahlende Licht','pl':'Słońce wschodzące z wysoka · Wschód','tl':'Ang Araw na sumisikat mula sa itaas · Silangan','sw':'Jua linalochomoza kutoka juu · Mapambazuko'}
+for L in ['es','en','it','pt','fr','de','la']:
+    d[L]['nameNote']={'es':'«Oriens» no es nombre de persona: es un título de Cristo. En latín significa a la vez «oriente» y «el que nace, el que se levanta», como el sol cada mañana (Lc 1,78).','en':'“Oriens” is not a person’s name but a title of Christ. In Latin it means both “east” and “the one rising”, like the sun each morning (Lk 1:78).'}.get(L,'')
+json.dump(d,open('/home/claude/oriens/content/saints/2026-12-21-oh-oriens.json','w'),ensure_ascii=False,indent=1)
+print('names ok')
