@@ -149,8 +149,23 @@ h2 { font-size: 26px }
 .chart .grat { fill: none; stroke: #2f3d6c; stroke-width: .6; vector-effect: non-scaling-stroke }
 .chart .land { fill: #34457a; stroke: #46598f; stroke-width: .5; vector-effect: non-scaling-stroke }
 .chart .detail-frame { fill: none; stroke: #e7b85a; stroke-width: 1; stroke-dasharray: 3 3; opacity: .6; vector-effect: non-scaling-stroke }
-.route path { fill: none; stroke: var(--era, var(--sun)); stroke-linecap: round;
-  stroke-dasharray: 1; animation: trace 2.4s cubic-bezier(.4, .1, .2, 1) both; animation-delay: calc(.5s + var(--i) * .5s); filter: drop-shadow(0 0 2px rgba(0, 0, 0, .5)) }
+/* Guirnalda: el cable (camino) se tiende y los bombillos se encienden uno tras otro, luego titilan. */
+.route path { fill: none; stroke: var(--era, var(--sun)); stroke-linecap: round; opacity: .55; stroke-dasharray: 1 }
+.maps.js .route path { stroke-dashoffset: 1 }
+.maps.js.lit .route path { animation: trace var(--dur, 1s) linear var(--s, 0s) forwards }
+.route .stop { opacity: .7 }
+.lights { filter: drop-shadow(0 0 2.5px rgba(255, 236, 170, .9)) }
+.maps.js .bulb { opacity: 0 }
+.maps.js.lit .bulb { animation: bulb-on .3s ease-out forwards, twinkle 1.4s ease-in-out infinite alternate;
+  animation-delay: calc(var(--s, 0s) + var(--j) * var(--step, .07s)), calc(var(--s, 0s) + var(--j) * var(--step, .07s) + .3s + var(--tw, 0s)) }
+@keyframes bulb-on { 0% { opacity: 0; transform: scale(.2) } 70% { opacity: 1; transform: scale(1.5) } 100% { opacity: 1; transform: scale(1) } }
+@keyframes twinkle { from { opacity: 1 } to { opacity: .35 } }
+.bulb { transform-box: fill-box; transform-origin: center }
+@media (prefers-reduced-motion: reduce) { .maps.js .bulb, .maps.js .route path { opacity: 1; animation: none !important; stroke-dashoffset: 0 } }
+.light-order { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 14px }
+.light-order .era-title { margin: 0 6px 0 0 }
+.order-btn { font: inherit; font-size: 15px; padding: 5px 12px; border: 1px solid rgba(0,0,0,.18); background: transparent; color: inherit; border-radius: 999px; cursor: pointer }
+.order-btn.is-on { background: #1b2850; color: #fdf3dc; border-color: #1b2850 }
 .route circle { fill: #fdf3dc; stroke: var(--era, var(--sun)); stroke-width: 1; vector-effect: non-scaling-stroke }
 .place-labels text { fill: #f3e7cf; font-family: var(--serif); font-style: italic; text-anchor: middle; paint-order: stroke; stroke: #1b2850; stroke-width: 3; vector-effect: non-scaling-stroke }
 @keyframes trace { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
