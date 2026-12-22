@@ -52,7 +52,7 @@ d['hymns']=[{'title':'O Rex Gentium','lang':'la','sub':k('Antífona «Oh» del 2
  'latin':['Magnificat, magnificat,\nmagnificat anima mea Dominum.'],
  'tr':{'es':['Mi alma engrandece,\nmi alma engrandece al Señor.'],'en':['My soul magnifies,\nmy soul magnifies the Lord.'],'it':['L’anima mia magnifica il Signore.'],'pt':['A minha alma engrandece o Senhor.'],'fr':['Mon âme exalte le Seigneur.'],'de':['Meine Seele preist den Herrn.'],'la':['']},
  'listen':[{'by':'Comunidad de Taizé','kind':TZ,'url':'https://www.youtube.com/watch?v=ijHz0HfRt10'},{'by':'Comunidad de Taizé','kind':TZ,'url':'https://www.youtube.com/watch?v=-SxCIMC0IqM'}]}]
-d['playlist']={'id':'PLaFQVPqA9m5w','label':k('Lista en YouTube: Novena de Aguinaldos · gozos y villancicos','YouTube playlist: Novena · carols','Playlist su YouTube','Lista no YouTube','Liste YouTube','YouTube-Playlist','Index in YouTube')}
+d['playlist']={'id':'PLOWcHa2EFmuE','label':k('Lista en YouTube: O Rex Gentium · Magníficat','YouTube playlist: O Rex Gentium · Magnificat','Playlist su YouTube','Lista no YouTube','Liste YouTube','YouTube-Playlist','Index in YouTube')}
 U='https://www.vatican.va/content/paul-vi/{}/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html'
 d['bookDeep']={'links':[{'label':'Pablo VI · Marialis cultus, texto completo (vatican.va)','lang':'es','url':U.format('es')},{'label':'Paul VI · Marialis cultus, full text (vatican.va)','lang':'en','url':U.format('en')}],
 'es':{'title':'Marialis cultus, de San Pablo VI (1974)','paras':[
