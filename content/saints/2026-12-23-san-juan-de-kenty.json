@@ -1,0 +1,578 @@
+{
+ "date": "2026-12-23",
+ "slug": "san-juan-de-kenty",
+ "kind": "saint",
+ "image": "img/2026-12-23-san-juan-de-kenty.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
+  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
+  "it": "Immagine di riferimento.",
+  "pt": "Imagem de referência.",
+  "fr": "Image de référence.",
+  "de": "Referenzbild.",
+  "la": "Imago ad exemplum."
+ },
+ "era": "media",
+ "es": {
+  "name": "San Juan de Kenty",
+  "title": "Profesor y amigo de los pobres · «Oh Emmanuel» · Novena, día 8",
+  "liturgy": "Feria mayor de Adviento · séptima antífona «Oh» · memoria libre de San Juan de Kenty",
+  "virtue": "La caridad escondida",
+  "gesture": "Hoy da algo tuyo a alguien que lo necesite, sin contarlo a nadie: un abrigo, una comida, una visita. Esta noche, a las 7, día 8 de la Novena.",
+  "prayer": "Oh Emmanuel, Dios con nosotros: mañana es Nochebuena y te esperamos con la casa abierta. San Juan de Kenty, profesor y amigo de los pobres, tú dabas tu abrigo y tu comida sin hacer ruido. Enséñanos a dar así, sin que la mano izquierda sepa lo que hace la derecha. Que nadie cerca de nosotros pase frío esta Navidad. Ven, Señor, Dios nuestro, ven a salvarnos. Amén.",
+  "life": [
+   "Juan nació hacia 1390 en Kęty, un pueblo cerca de Cracovia, en Polonia; de allí le viene el apellido. Estudió en la Universidad de Cracovia y fue profesor allí casi toda su vida, primero de filosofía y luego de Sagrada Escritura. Era sacerdote.",
+   "Lo recuerdan sobre todo por su caridad. Vivía con muy poco, daba a los pobres casi todo lo que ganaba y, según la tradición, más de una vez regresó a casa descalzo o sin abrigo porque se los había regalado a un mendigo en pleno invierno polaco.",
+   "Peregrinó a Jerusalén y varias veces a Roma, a pie. Partió al cielo en Cracovia la víspera de Navidad de 1473, ya anciano, y fue canonizado en 1767. Su memoria se celebra hoy, 23 de diciembre, porque el 24 es Nochebuena.",
+   "Hoy la Iglesia canta también la última antífona «Oh»: «O Emmanuel», Dios con nosotros. Y el Evangelio cuenta el nacimiento de Juan el Bautista: cuando le preguntaron a Zacarías cómo se llamaría el niño, escribió «Juan es su nombre» (Lc 1,63). Dos Juanes en el mismo día: el que preparó el camino y el que vistió al pobre."
+  ],
+  "facts": [
+   "Su tumba está en la iglesia de Santa Ana de Cracovia, junto a la universidad donde enseñó.",
+   "Es patrono de Polonia y de Lituania, y de los profesores y estudiantes de la Universidad Jaguelónica.",
+   "Las iniciales de las siete antífonas «Oh», leídas al revés desde hoy, forman «Ero cras»: «mañana estaré»."
+  ],
+  "book": {
+   "title": "Deus caritas est",
+   "author": "Benedicto XVI, 2005",
+   "quote": "",
+   "cite": "",
+   "note": "La primera encíclica de Benedicto XVI dice que Dios es amor, y que ese amor se hace visible en la caridad concreta de los cristianos: lo que San Juan de Kenty hacía cada día."
+  },
+  "sources": [
+   {
+    "label": "La Biblia · Lucas 1 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "«Juan» viene del hebreo Yohanán: «Dios es misericordioso». «Kenty» es su pueblo natal, Kęty."
+ },
+ "en": {
+  "name": "Saint John Cantius",
+  "title": "Teacher and friend of the poor · “O Emmanuel” · Novena, day 8",
+  "liturgy": "Late Advent weekday · seventh “O” antiphon · optional memorial of Saint John Cantius",
+  "virtue": "Hidden charity",
+  "gesture": "Today give something of yours to someone in need, without telling anyone: a coat, a meal, a visit. Tonight at 7, day 8 of the Novena.",
+  "prayer": "O Emmanuel, God with us: tomorrow is Christmas Eve and we wait for you with the door open. Saint John Cantius, teacher and friend of the poor, you gave away your cloak and your food without making a sound. Teach us to give like that, without letting the left hand know what the right is doing. May no one near us be cold this Christmas. Come, Lord our God, come and save us. Amen.",
+  "life": [
+   "John was born around 1390 in Kęty, a town near Kraków, Poland, from which he takes his name. He studied at the University of Kraków and taught there most of his life, first philosophy and then Sacred Scripture. He was a priest.",
+   "He is remembered above all for his charity. He lived on very little, gave nearly everything he earned to the poor and, according to tradition, more than once came home barefoot or without a cloak because he had given them to a beggar in the Polish winter.",
+   "He went on pilgrimage to Jerusalem and several times to Rome, on foot. He went home to God in Kraków on Christmas Eve 1473 and was canonized in 1767. His memorial is kept today, December 23, because the 24th is Christmas Eve.",
+   "Today the Church also sings the last “O” antiphon: “O Emmanuel,” God with us. And the Gospel tells of the birth of John the Baptist: asked what the child would be called, Zechariah wrote “His name is John” (Lk 1:63). Two Johns on the same day: one who prepared the way, one who clothed the poor."
+  ],
+  "facts": [
+   "His tomb is in St Anne’s Church in Kraków, next to the university where he taught.",
+   "He is patron of Poland and Lithuania, and of the teachers and students of the Jagiellonian University.",
+   "The initials of the seven “O” antiphons, read backwards from today, spell “Ero cras”: “Tomorrow I will be there.”"
+  ],
+  "book": {
+   "title": "Deus caritas est",
+   "author": "Benedict XVI, 2005",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI’s first encyclical says that God is love, and that this love becomes visible in the concrete charity of Christians: what Saint John Cantius did every day."
+  },
+  "sources": [
+   {
+    "label": "La Biblia · Lucas 1 (Vaticano)",
+    "url": "https://www.vatican.va/archive/ESL0506/__PRI.HTM"
+   },
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": "“John” comes from the Hebrew Yohanan: “God is gracious.” “Kenty” is his hometown, Kęty."
+ },
+ "it": {
+  "name": "San Giovanni da Kęty",
+  "title": "Maestro e amico dei poveri · «O Emmanuel» · Novena, giorno 8",
+  "liturgy": "",
+  "virtue": "La carità nascosta",
+  "gesture": "Dona oggi qualcosa di tuo a chi ne ha bisogno, senza dirlo a nessuno.",
+  "prayer": "O Emmanuele, Dio con noi: domani è la vigilia di Natale. San Giovanni da Kęty, amico dei poveri, insegnaci a dare senza far rumore. Che nessuno vicino a noi abbia freddo a Natale. Vieni, Signore, e salvaci. Amen.",
+  "life": [
+   "Professore a Cracovia, donava ai poveri il mantello e il cibo. Morì la vigilia di Natale del 1473."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Deus caritas est",
+   "author": "Benedetto XVI, 2005",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São João Câncio",
+  "title": "Professor e amigo dos pobres · «Ó Emmanuel» · Novena, dia 8",
+  "liturgy": "",
+  "virtue": "A caridade escondida",
+  "gesture": "Dá hoje algo teu a quem precisa, sem contar a ninguém.",
+  "prayer": "Ó Emanuel, Deus connosco: amanhã é a véspera de Natal. São João Câncio, amigo dos pobres, ensina-nos a dar sem fazer barulho. Que ninguém perto de nós passe frio neste Natal. Vem, Senhor, e salva-nos. Amém.",
+  "life": [
+   "Professor em Cracóvia, dava aos pobres o manto e a comida. Partiu na véspera de Natal de 1473."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Deus caritas est",
+   "author": "Bento XVI, 2005",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Jean de Kenty",
+  "title": "Maître et ami des pauvres · « Ô Emmanuel » · Neuvaine, jour 8",
+  "liturgy": "",
+  "virtue": "La charité cachée",
+  "gesture": "Donne aujourd’hui quelque chose à quelqu’un qui en a besoin, sans le dire.",
+  "prayer": "Ô Emmanuel, Dieu avec nous : demain c’est la veille de Noël. Saint Jean de Kenty, ami des pauvres, apprends-nous à donner sans bruit. Que personne près de nous n’ait froid à Noël. Viens, Seigneur, et sauve-nous. Amen.",
+  "life": [
+   "Professeur à Cracovie, il donnait aux pauvres son manteau et sa nourriture. Il partit la veille de Noël 1473."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Deus caritas est",
+   "author": "Benoît XVI, 2005",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Hl. Johannes von Krakau",
+  "title": "Lehrer und Freund der Armen · „O Emmanuel“ · Novene, Tag 8",
+  "liturgy": "",
+  "virtue": "Die verborgene Liebe",
+  "gesture": "Schenke heute jemandem etwas, ohne es jemandem zu erzählen.",
+  "prayer": "O Emmanuel, Gott mit uns: morgen ist Heiliger Abend. Heiliger Johannes Cantius, Freund der Armen, lehre uns, still zu geben. Niemand in unserer Nähe soll an Weihnachten frieren. Komm, Herr, und rette uns. Amen.",
+  "life": [
+   "Professor in Krakau, schenkte den Armen Mantel und Essen. Er starb am Heiligen Abend 1473."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Deus caritas est",
+   "author": "Benedikt XVI., 2005",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "S. Ioannes Cantius",
+  "title": "Magister et amicus pauperum · O Emmanuel · Novena, dies VIII",
+  "liturgy": "",
+  "virtue": "Caritas abscondita",
+  "gesture": "Hodie aliquid tuum egenti da, nemini dicens.",
+  "prayer": "O Emmanuel, Deus nobiscum: cras vigilia Nativitatis. Sancte Ioannes Canti, amice pauperum, doce nos dare in silentio. Veni ad salvandum nos, Domine Deus noster. Amen.",
+  "life": [
+   "Professor Cracoviae, pauperibus pallium et cibum dabat. Obiit in vigilia Nativitatis MCDLXXIII."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Deus caritas est",
+   "author": "Benedictus XVI, 2005",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Ioannes Cantius",
+  "es": "Juan de Kenty · Juan Cancio",
+  "it": "Giovanni da Kęty · Giovanni Canzio",
+  "pt": "João Câncio · João de Kęty",
+  "fr": "Jean de Kenty · Jean de Kęty",
+  "en": "John Cantius",
+  "de": "Johannes von Krakau · Johannes Cantius",
+  "pl": "Jan z Kęt · Jan Kanty",
+  "tl": "Juan Cancio",
+  "sw": "Yohane wa Kanti"
+ },
+ "feast": {
+  "es": "23 de diciembre",
+  "en": "December 23",
+  "it": "23 dicembre",
+  "pt": "23 de dezembro",
+  "fr": "23 décembre",
+  "de": "23. Dezember",
+  "la": "Die XXIII Decembris"
+ },
+ "places": [
+  {
+   "lat": 49.883,
+   "lon": 19.222,
+   "year": "c. 1390",
+   "es": {
+    "place": "Kęty",
+    "note": "Nace en este pueblo cerca de Cracovia."
+   },
+   "en": {
+    "place": "Kęty",
+    "note": "Born in this town near Kraków."
+   },
+   "it": {
+    "place": "Kęty",
+    "note": "Nace en este pueblo cerca de Cracovia."
+   },
+   "pt": {
+    "place": "Kęty",
+    "note": "Nace en este pueblo cerca de Cracovia."
+   },
+   "fr": {
+    "place": "Kęty",
+    "note": "Nace en este pueblo cerca de Cracovia."
+   },
+   "de": {
+    "place": "Kęty",
+    "note": "Nace en este pueblo cerca de Cracovia."
+   },
+   "la": {
+    "place": "Kęty",
+    "note": "Nace en este pueblo cerca de Cracovia."
+   }
+  },
+  {
+   "lat": 50.0626,
+   "lon": 19.9346,
+   "year": "1473",
+   "es": {
+    "place": "Cracovia",
+    "note": "Enseña en la universidad durante décadas; parte al cielo la víspera de Navidad y descansa en la iglesia de Santa Ana."
+   },
+   "en": {
+    "place": "Kraków",
+    "note": "Teaches at the university for decades; goes home to God on Christmas Eve and rests in St Anne’s Church."
+   },
+   "it": {
+    "place": "Cracovia",
+    "note": "Enseña en la universidad durante décadas; parte al cielo la víspera de Navidad y descansa en la iglesia de Santa Ana."
+   },
+   "pt": {
+    "place": "Cracovia",
+    "note": "Enseña en la universidad durante décadas; parte al cielo la víspera de Navidad y descansa en la iglesia de Santa Ana."
+   },
+   "fr": {
+    "place": "Cracovia",
+    "note": "Enseña en la universidad durante décadas; parte al cielo la víspera de Navidad y descansa en la iglesia de Santa Ana."
+   },
+   "de": {
+    "place": "Cracovia",
+    "note": "Enseña en la universidad durante décadas; parte al cielo la víspera de Navidad y descansa en la iglesia de Santa Ana."
+   },
+   "la": {
+    "place": "Cracovia",
+    "note": "Enseña en la universidad durante décadas; parte al cielo la víspera de Navidad y descansa en la iglesia de Santa Ana."
+   }
+  },
+  {
+   "lat": 31.778,
+   "lon": 35.235,
+   "year": "s. XV",
+   "es": {
+    "place": "Jerusalén",
+    "note": "Peregrina a los lugares de Jesús."
+   },
+   "en": {
+    "place": "Jerusalem",
+    "note": "Goes on pilgrimage to the places of Jesus."
+   },
+   "it": {
+    "place": "Jerusalén",
+    "note": "Peregrina a los lugares de Jesús."
+   },
+   "pt": {
+    "place": "Jerusalén",
+    "note": "Peregrina a los lugares de Jesús."
+   },
+   "fr": {
+    "place": "Jerusalén",
+    "note": "Peregrina a los lugares de Jesús."
+   },
+   "de": {
+    "place": "Jerusalén",
+    "note": "Peregrina a los lugares de Jesús."
+   },
+   "la": {
+    "place": "Jerusalén",
+    "note": "Peregrina a los lugares de Jesús."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de hoy",
+   "lead": "La última antífona «Oh» y el himno que nació de las siete: «Veni, veni Emmanuel»."
+  },
+  "en": {
+   "title": "Today’s music",
+   "lead": "The last “O” antiphon and the hymn born from all seven: “Veni, veni Emmanuel.”"
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "O Emmanuel",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona «Oh» del 23 de diciembre",
+    "en": "“O” antiphon for December 23",
+    "it": "Antifona «O» del 23 dicembre",
+    "pt": "Antífona «Ó» de 23 de dezembro",
+    "fr": "Antienne « Ô » du 23 décembre",
+    "de": "O-Antiphon vom 23. Dezember",
+    "la": "Antiphona «O» diei XXIII Decembris"
+   },
+   "note": {
+    "es": "La última de las siete: ya no pide sabiduría ni luz, pide a Dios mismo, que venga a estar con nosotros.",
+    "en": "The last of the seven: no longer asking for wisdom or light, but for God himself to come and be with us.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "O Emmanuel,\nRex et legifer noster,\nexspectatio gentium,\net Salvator earum:\nveni ad salvandum nos,\nDomine Deus noster."
+   ],
+   "tr": {
+    "es": [
+     "Oh Emmanuel,\nRey y legislador nuestro,\nesperanza de las naciones\ny salvador de los pueblos:\nven a salvarnos,\nSeñor Dios nuestro."
+    ],
+    "en": [
+     "O Emmanuel,\nour King and Lawgiver,\nthe hope of the nations\nand their Saviour:\ncome and save us,\nO Lord our God."
+    ],
+    "it": [
+     "O Emmanuele,\nnostro re e legislatore,\nsperanza delle genti e loro salvatore:\nvieni a salvarci,\nSignore Dio nostro."
+    ],
+    "pt": [
+     "Ó Emanuel,\nnosso Rei e legislador,\nesperança das nações e seu Salvador:\nvinde salvar-nos,\nSenhor nosso Deus."
+    ],
+    "fr": [
+     "Ô Emmanuel,\nnotre Roi et législateur,\nespérance des nations et leur Sauveur :\nviens nous sauver,\nSeigneur notre Dieu."
+    ],
+    "de": [
+     "O Immanuel,\nunser König und Lehrer,\ndu Hoffnung und Heiland der Völker:\nkomm, eile und schaffe uns Hilfe,\ndu unser Herr und unser Gott."
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Polyphonia",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=rSZ0S7uUil0"
+    },
+    {
+     "by": "Coro de la catedral de St. Mark (Seattle)",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=7oGZvyiPs40"
+    }
+   ]
+  },
+  {
+   "title": "Veni, veni Emmanuel",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de Adviento basado en las antífonas «Oh»",
+    "en": "Advent hymn based on the “O” antiphons",
+    "it": "Inno d’Avvento",
+    "pt": "Hino do Advento",
+    "fr": "Hymne de l’Avent",
+    "de": "Adventshymnus",
+    "la": "Hymnus Adventus"
+   },
+   "note": {
+    "es": "Cada estrofa retoma una de las siete antífonas que hemos cantado desde el 17 de diciembre.",
+    "en": "Each verse takes up one of the seven antiphons sung since December 17.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "Veni, veni, Emmanuel;\ncaptivum solve Israel,\nqui gemit in exilio,\nprivatus Dei Filio.\nGaude! Gaude! Emmanuel\nnascetur pro te, Israel!"
+   ],
+   "tr": {
+    "es": [
+     "Ven, ven, Emmanuel,\nlibera al cautivo Israel,\nque gime en el destierro,\nprivado del Hijo de Dios.\n¡Alégrate! ¡Alégrate! Emmanuel\nnacerá para ti, Israel."
+    ],
+    "en": [
+     "O come, O come, Emmanuel,\nand ransom captive Israel,\nthat mourns in lonely exile here\nuntil the Son of God appear.\nRejoice! Rejoice! Emmanuel\nshall come to thee, O Israel."
+    ],
+    "it": [
+     "Vieni, vieni, Emmanuele."
+    ],
+    "pt": [
+     "Vem, vem, Emanuel."
+    ],
+    "fr": [
+     "Viens, viens, Emmanuel."
+    ],
+    "de": [
+     "O komm, o komm, Immanuel."
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Choir of Clare College, Cambridge",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=OJPWXBhKAJ8"
+    },
+    {
+     "by": "Christendom College Choir & Schola Gregoriana",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=ptp0fBtWu8Y"
+    }
+   ]
+  }
+ ],
+ "playlist": {
+  "id": "PLaFQVPqA9m5w",
+  "label": {
+   "es": "Lista en YouTube: Novena de Aguinaldos · gozos y villancicos",
+   "en": "YouTube playlist: Novena · carols",
+   "it": "Playlist su YouTube",
+   "pt": "Lista no YouTube",
+   "fr": "Liste YouTube",
+   "de": "YouTube-Playlist",
+   "la": "Index in YouTube"
+  }
+ },
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Deus caritas est, texto completo (vatican.va)",
+    "lang": "es",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html"
+   },
+   {
+    "label": "Benedict XVI · Deus caritas est, full text (vatican.va)",
+    "lang": "en",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html"
+   }
+  ],
+  "es": {
+   "title": "Deus caritas est, de Benedicto XVI (2005)",
+   "paras": [
+    "Quién la escribió. Benedicto XVI, elegido papa en abril de 2005, la firmó el 25 de diciembre de ese mismo año. Fue su primera encíclica, y eligió para ella el corazón de la fe: «Dios es amor» (1 Jn 4,16).",
+    "Por qué la escribió. En un mundo donde la palabra «amor» se usa para todo, y donde a veces se asocia el nombre de Dios con la violencia, el papa quiso mostrar que el Dios cristiano es amor, y que ese amor cambia la vida de quien lo recibe.",
+    "Cómo está hecha. Tiene dos partes. La primera es más teológica: explica qué es el amor, cómo el amor humano (eros) y el amor que se entrega (agapé) no se oponen sino que se purifican mutuamente, y cómo Dios nos amó primero. La segunda es práctica: habla de la caridad de la Iglesia como comunidad de amor.",
+    "La idea central. Al comienzo dice que no se empieza a ser cristiano por una decisión ética o una gran idea, sino por el encuentro con una Persona, Jesucristo, que da a la vida un nuevo horizonte. De ese encuentro nace todo lo demás.",
+    "La caridad no es opcional. Benedicto XVI enseña que la Iglesia tiene tres tareas que no se pueden separar: anunciar la Palabra, celebrar los sacramentos y servir en la caridad. Ayudar al necesitado no es un añadido: es parte de su naturaleza.",
+    "Por qué encaja con hoy. San Juan de Kenty fue un profesor brillante, pero lo recordamos por el abrigo que regalaba. La encíclica dice lo mismo: el amor a Dios y el amor al prójimo van juntos, y la fe se nota en las manos.",
+    "Para leerla hoy. En un cuarto de hora lee el número 1 (el encuentro con Cristo) y los números 25 y 31 (la caridad de la Iglesia y del cristiano). Y esta noche, como pide la oración del atardecer, piensa en una persona a la que puedas ayudar mañana."
+   ]
+  },
+  "en": {
+   "title": "Deus caritas est, by Benedict XVI (2005)",
+   "paras": [
+    "Who wrote it. Benedict XVI, elected pope in April 2005, signed it on 25 December that same year. It was his first encyclical, and he chose for it the heart of the faith: “God is love” (1 Jn 4:16).",
+    "Why he wrote it. In a world where “love” is used for everything, and where God’s name is sometimes linked to violence, the pope wanted to show that the Christian God is love, and that this love changes the life of those who receive it.",
+    "How it is built. Two parts. The first is theological: what love is, how human love (eros) and self-giving love (agape) are not opposed but purify each other, and how God loved us first. The second is practical: the charity of the Church as a community of love.",
+    "The central idea. It opens by saying that being Christian is not the result of an ethical choice or a lofty idea, but of the encounter with a Person, Jesus Christ, which gives life a new horizon.",
+    "Charity is not optional. The Church has three inseparable tasks: proclaiming the Word, celebrating the sacraments and serving in charity. Helping those in need is not an extra: it belongs to her very nature.",
+    "Why it fits today. Saint John Cantius was a brilliant teacher, but we remember him for the cloak he gave away. The encyclical says the same: love of God and love of neighbour go together, and faith shows in our hands.",
+    "Reading it today. In fifteen minutes read number 1 (the encounter with Christ) and numbers 25 and 31 (the charity of the Church and of each Christian)."
+   ]
+  }
+ }
+}
