@@ -244,6 +244,7 @@ function hymnBlock(s, L) {
   const t = T[L], br = x => esc(x).replace(/\n/g, '<br>');
   return `<section class="hymns band"><h2>${esc(s.hymnsIntro?.[L]?.title || t.hymnsTitle)}</h2><p class="lead">${esc(s.hymnsIntro?.[L]?.lead || t.hymnsLead)}</p>
 ${s.playlist ? `<p><a class="playlist-link" href="https://www.youtube.com/playlist?list=${esc(s.playlist.id)}" rel="noopener">▶ ${esc(s.playlist.label[L])}</a></p>` : ''}
+${(s.extraPlaylists||[]).map(x => `<p><a class="playlist-link" href="${esc(x.url)}" rel="noopener">▶ ${esc(x.label[L]||x.label.es)}</a></p>`).join('')}
 ${s.hymns.map(h => `<article class="hymn">
   <h3 lang="${h.lang || 'la'}">${esc(h.title)}</h3><p class="hymn-sub">${esc(h.sub[L])}</p><p>${esc(h.note[L])}</p>
   ${h.latin ? `<div class="hymn-text${L === (h.lang || 'la') ? ' solo' : ''}">${h.latin.map((st, i) => `<p class="la" lang="${h.lang || 'la'}">${br(st)}</p>${L === (h.lang || 'la') ? '' : `<p class="tr">${br(h.tr[L][i])}</p>`}`).join('')}</div>` : ''}

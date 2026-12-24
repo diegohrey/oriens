@@ -434,6 +434,136 @@
      "url": "https://www.youtube.com/watch?v=TmetkHF8xYw"
     }
    ]
+  },
+  {
+   "title": "Villancicos para la Nochebuena",
+   "lang": "es",
+   "sub": {
+    "es": "Los villancicos de la Novena y de la noche de Navidad",
+    "en": "The carols of the Novena and of Christmas night",
+    "it": "I canti della Novena e della notte di Natale",
+    "pt": "Os cânticos da Novena e da noite de Natal",
+    "fr": "Les chants de la Neuvaine et de la nuit de Noël",
+    "de": "Die Lieder der Novene und der Heiligen Nacht",
+    "la": "Cantus Novenae et noctis Nativitatis"
+   },
+   "note": {
+    "es": "Para cantar en familia junto al pesebre: de «Dulce Jesús mío» y «Tutaina» a «Noche de paz».",
+    "en": "To sing as a family by the crib: from “Dulce Jesús mío” and “Tutaina” to “Silent Night.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [],
+   "tr": {},
+   "listen": [
+    {
+     "by": "Dulce Jesús mío · Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=FedA9fdjwy4"
+    },
+    {
+     "by": "Tutaina · Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=ymyJ2uuBNRg"
+    },
+    {
+     "by": "Los peces en el río · Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=XMMOkT79syc"
+    },
+    {
+     "by": "Mi burrito sabanero (Hugo Blanco) · Coro Infantil Venezuela",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=MON9_NZSgzM"
+    },
+    {
+     "by": "La canción del tamborilero · Raphael",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=I0GXdGyHWSM"
+    },
+    {
+     "by": "Campana sobre campana · Rolando Villazón y The Tabernacle Choir",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=ezqXAEFOXho"
+    },
+    {
+     "by": "Noche de paz · Coro Integración, Universidad Nacional de Colombia",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=MmT6vBdxpuw"
+    },
+    {
+     "by": "Adeste fideles · Choir of King’s College, Cambridge",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=TmetkHF8xYw"
+    }
+   ]
   }
  ],
  "playlist": {
@@ -485,5 +615,19 @@
     "Reading it today. It is a short letter of about ten numbers that can be read in fifteen minutes. If you have less time, read number 2 (Greccio) and numbers 4 to 8 (the figures), then read them aloud by the crib with the children at home."
    ]
   }
- }
+ },
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=FedA9fdjwy4,ymyJ2uuBNRg,XMMOkT79syc,MON9_NZSgzM,I0GXdGyHWSM,ezqXAEFOXho,MmT6vBdxpuw,TmetkHF8xYw",
+   "label": {
+    "es": "Villancicos para la Nochebuena: escúchalos todos seguidos",
+    "en": "Christmas Eve carols: play them all",
+    "it": "Canti di Natale: ascoltali tutti",
+    "pt": "Cânticos de Natal: ouve todos",
+    "fr": "Chants de Noël : écoute-les tous",
+    "de": "Weihnachtslieder: alle anhören",
+    "la": "Cantus natalicii: omnes audi"
+   }
+  }
+ ]
 }

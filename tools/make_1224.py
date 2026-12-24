@@ -71,3 +71,14 @@ d['bookDeep']={'links':[{'label':'Francisco · Admirabile signum, texto completo
  'Reading it today. It is a short letter of about ten numbers that can be read in fifteen minutes. If you have less time, read number 2 (Greccio) and numbers 4 to 8 (the figures), then read them aloud by the crib with the children at home.']}}
 json.dump(d,open('/home/claude/oriens/content/saints/2026-12-24-nochebuena.json','w'),ensure_ascii=False,indent=1)
 print('ok')
+d=json.load(open('/home/claude/oriens/content/saints/2026-12-24-nochebuena.json'))
+V=[('Dulce Jesús mío','Los Niños Cantores de Navidad','FedA9fdjwy4'),('Tutaina','Los Niños Cantores de Navidad','ymyJ2uuBNRg'),('Los peces en el río','Los Niños Cantores de Navidad','XMMOkT79syc'),('Mi burrito sabanero (Hugo Blanco)','Coro Infantil Venezuela','MON9_NZSgzM'),('La canción del tamborilero','Raphael','I0GXdGyHWSM'),('Campana sobre campana','Rolando Villazón y The Tabernacle Choir','ezqXAEFOXho'),('Noche de paz','Coro Integración, Universidad Nacional de Colombia','MmT6vBdxpuw'),('Adeste fideles','Choir of King’s College, Cambridge','TmetkHF8xYw')]
+VK=k('villancico','carol','canto natalizio','canção de Natal','chant de Noël','Weihnachtslied','cantus natalicius')
+d['hymns']=[h for h in d['hymns'] if h['title']!='Villancicos para la Nochebuena']
+d['hymns'].append({'title':'Villancicos para la Nochebuena','lang':'es','sub':k('Los villancicos de la Novena y de la noche de Navidad','The carols of the Novena and of Christmas night','I canti della Novena e della notte di Natale','Os cânticos da Novena e da noite de Natal','Les chants de la Neuvaine et de la nuit de Noël','Die Lieder der Novene und der Heiligen Nacht','Cantus Novenae et noctis Nativitatis'),
+ 'note':k('Para cantar en familia junto al pesebre: de «Dulce Jesús mío» y «Tutaina» a «Noche de paz».','To sing as a family by the crib: from “Dulce Jesús mío” and “Tutaina” to “Silent Night.”','','','','',''),
+ 'latin':[],'tr':{},
+ 'listen':[{'by':f'{t} · {b}','kind':VK,'url':f'https://www.youtube.com/watch?v={i}'} for t,b,i in V]})
+d['extraPlaylists']=[{'url':'https://www.youtube.com/watch_videos?video_ids='+','.join(i for _,_,i in V),'label':k('Villancicos para la Nochebuena: escúchalos todos seguidos','Christmas Eve carols: play them all','Canti di Natale: ascoltali tutti','Cânticos de Natal: ouve todos','Chants de Noël : écoute-les tous','Weihnachtslieder: alle anhören','Cantus natalicii: omnes audi')}]
+json.dump(d,open('/home/claude/oriens/content/saints/2026-12-24-nochebuena.json','w'),ensure_ascii=False,indent=1)
+print('villancicos ok')
