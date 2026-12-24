@@ -50,7 +50,7 @@ d['hymns']=[{'title':'Stille Nacht · Noche de paz','lang':'de','sub':k('Franz X
  'latin':['Adeste fideles, laeti triumphantes,\nvenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nvenite adoremus Dominum.'],
  'tr':{'es':['Vengan, fieles, alegres y triunfantes,\nvengan, vengan a Belén.\nVean al nacido, Rey de los ángeles:\nvengan, adoremos al Señor.'],'en':['O come, all ye faithful, joyful and triumphant,\nO come ye, O come ye to Bethlehem.\nCome and behold him, born the King of angels:\nO come, let us adore him, Christ the Lord.'],'it':['Venite, fedeli, lieti e trionfanti.'],'pt':['Vinde, fiéis, alegres e triunfantes.'],'fr':['Peuple fidèle, le Seigneur t’appelle.'],'de':['Herbei, o ihr Gläub’gen.'],'la':['']},
  'listen':[{'by':'Choir of King’s College, Cambridge','kind':CH,'url':'https://www.youtube.com/watch?v=TmetkHF8xYw'}]}]
-d['playlist']={'id':'','label':k('Lista en YouTube: Nochebuena','YouTube playlist: Christmas Eve','Playlist su YouTube','Lista no YouTube','Liste YouTube','YouTube-Playlist','Index in YouTube')}
+d['playlist']={'id':'PLCVYvEMdFHIM','label':k('Lista en YouTube: Nochebuena','YouTube playlist: Christmas Eve','Playlist su YouTube','Lista no YouTube','Liste YouTube','YouTube-Playlist','Index in YouTube')}
 U='https://www.vatican.va/content/francesco/{}/apost_letters/documents/papa-francesco-lettera-ap_20191201_admirabile-signum.html'
 d['bookDeep']={'links':[{'label':'Francisco · Admirabile signum, texto completo (vatican.va)','lang':'es','url':U.format('es')},{'label':'Francis · Admirabile signum, full text (vatican.va)','lang':'en','url':U.format('en')}],
 'es':{'title':'Admirabile signum, del papa Francisco (2019)','paras':[
