@@ -20,6 +20,7 @@ ART_NOTE = 'Dibujado a mano por Consuelo de los Ríos · oriens.today'
 KIND = {'choir': ('coro', 'choir', 'coro', 'coro', 'chœur', 'Chor', 'chorus'),
         'chant': ('canto gregoriano', 'Gregorian chant', 'canto gregoriano', 'canto gregoriano', 'chant grégorien', 'Gregorianischer Choral', 'cantus Gregorianus'),
         'polyphony': ('polifonía', 'polyphony', 'polifonia', 'polifonia', 'polyphonie', 'Polyphonie', 'polyphonia'),
+        'organ': ('órgano', 'organ', 'organo', 'órgão', 'orgue', 'Orgel', 'organum'),
         'orchestra': ('coro y orquesta', 'choir and orchestra', 'coro e orchestra', 'coro e orquestra', 'chœur et orchestre', 'Chor und Orchester', 'chorus et orchestra')}
 
 
