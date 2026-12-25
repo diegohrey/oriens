@@ -1,9 +1,13 @@
 // Cloudflare Workers con archivos estáticos: sirve la carpeta dist/ que genera build.mjs.
+// worker.js corre antes que los archivos y oculta los días que aún no llegan (lista en schedule.json, la escribe build.mjs).
 {
   "name": "oriens",
   "compatibility_date": "2026-12-05",
+  "main": "worker.js",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
   }
 }

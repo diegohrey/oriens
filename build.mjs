@@ -498,6 +498,8 @@ function write(rel, html) {
 }
 
 fs.rmSync(OUT, { recursive: true, force: true });
+// Días futuros para worker.js (no va en dist/: no se publica).
+fs.writeFileSync(path.join(ROOT, 'schedule.json'), JSON.stringify(saints.filter(s => s.date >= new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10)).map(s => ({ date: s.date, slug: s.slug }))));
 fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
 if (fs.existsSync(path.join(ROOT, 'img'))) fs.cpSync(path.join(ROOT, 'img'), path.join(OUT, 'img'), { recursive: true });
 if (fs.existsSync(path.join(ROOT, 'audio'))) fs.cpSync(path.join(ROOT, 'audio'), path.join(OUT, 'audio'), { recursive: true });
