@@ -1,0 +1,702 @@
+{
+ "date": "2026-12-25",
+ "slug": "navidad",
+ "kind": "feast",
+ "image": "img/2026-12-25-navidad.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia mientras llega el dibujo de Consuelo de los Ríos.",
+  "en": "Reference image until Consuelo de los Ríos's drawing arrives.",
+  "it": "Immagine di riferimento.",
+  "pt": "Imagem de referência.",
+  "fr": "Image de référence.",
+  "de": "Referenzbild.",
+  "la": "Imago ad exemplum."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "Natividad del Señor",
+  "title": "«Hoy nos ha nacido un Salvador» · Navidad",
+  "liturgy": "Solemnidad de la Natividad del Señor · primer día de la Octava de Navidad",
+  "virtue": "La gratitud de quien se sabe hijo de Dios",
+  "gesture": "Hoy llama o visita a alguien que pasa esta Navidad solo, y dile su nombre con cariño.",
+  "prayer": "Niño Jesús, hoy sale el sol y ya estás aquí. María te envuelve en pañales, José vela tu sueño, los pastores llegan corriendo. Dios se hizo pequeño para que no tuviéramos miedo de acercarnos. Te traemos lo que tenemos: nuestras alegrías, nuestros cansancios, los nombres de quienes amamos y de quienes ya no están en la mesa. Nace también en ellos, nace en nosotros. Gloria a Dios en el cielo, y en la tierra, paz. Amén.",
+  "life": [
+   "Hoy, 25 de diciembre, la Iglesia celebra el nacimiento de Jesús en Belén. Es una de las dos grandes fiestas del año, con la Pascua, y abre una octava: ocho días que se celebran como un solo día de fiesta.",
+   "Se celebran tres Misas: la de la noche, con el anuncio del ángel a los pastores (Lc 2,1-14); la de la aurora, la que coincide con nuestra hora, cuando los pastores llegan corriendo y encuentran a María, a José y al Niño (Lc 2,15-20); y la del día, con el prólogo de San Juan: «el Verbo se hizo carne y habitó entre nosotros» (Jn 1,1-18).",
+   "En Colombia es el día de la familia reunida, del pesebre ya completo con el Niño en su lugar y de los regalos que trae el Niño Dios.",
+   "Como predicaba San León Magno, la alegría de hoy es para todos: nadie queda fuera, porque Dios se hizo pequeño para que nadie tuviera miedo de acercarse."
+  ],
+  "facts": [
+   "«Navidad» viene del latín nativitas, «nacimiento».",
+   "La fiesta del 25 de diciembre ya se celebraba en Roma en el año 336, según el calendario llamado Cronógrafo de 354.",
+   "San León Magno predicó sus sermones de Navidad en Roma hace dieciséis siglos, entre 440 y 461."
+  ],
+  "book": {
+   "title": "Sermones de Navidad",
+   "author": "San León Magno, siglo V",
+   "quote": "Reconoce, cristiano, tu dignidad.",
+   "cite": "Sermón 21, 3",
+   "note": "Las homilías que el papa León predicaba al pueblo de Roma cada Navidad; la Iglesia lee hoy el primero en el Oficio de lectura."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/25.html"
+   },
+   {
+    "label": "ACI Prensa · Evangelio de la Misa del día (Jn 1,1-18)",
+    "url": "https://www.aciprensa.com/lectura2000/25dicl.htm"
+   }
+  ],
+  "nameNote": "«Navidad» no es nombre de persona: es «nacimiento», el nacimiento de Jesús."
+ },
+ "en": {
+  "name": "The Nativity of the Lord",
+  "title": "“Today a Savior is born for us” · Christmas",
+  "liturgy": "Solemnity of the Nativity of the Lord · first day of the Christmas Octave",
+  "virtue": "The gratitude of one who knows they are a child of God",
+  "gesture": "Today call or visit someone spending this Christmas alone, and say their name with love.",
+  "prayer": "Child Jesus, today the sun rises and you are already here. Mary wraps you in swaddling clothes, Joseph watches over your sleep, the shepherds come running. God became small so that we would not be afraid to come near. We bring you what we have: our joys, our weariness, the names of those we love and of those no longer at our table. Be born in them too, be born in us. Glory to God in the highest, and on earth, peace. Amen.",
+  "life": [
+   "Today, December 25, the Church celebrates the birth of Jesus in Bethlehem. With Easter it is one of the two great feasts of the year, and it opens an octave: eight days celebrated as a single feast day.",
+   "Three Masses are celebrated: the Mass during the Night, with the angel’s announcement to the shepherds (Lk 2:1-14); the Mass at Dawn, at our hour, when the shepherds come running and find Mary, Joseph and the Child (Lk 2:15-20); and the Mass during the Day, with the prologue of Saint John: “the Word became flesh and dwelt among us” (Jn 1:1-18).",
+   "In Colombia it is the day of the family gathered, of the nativity scene complete with the Child in his place, and of the gifts brought by the Child Jesus.",
+   "As Saint Leo the Great preached, today’s joy is for everyone: no one is left out, because God became small so that no one would be afraid to come near."
+  ],
+  "facts": [
+   "“Christmas” is “Christ’s Mass”; the Spanish “Navidad” comes from Latin nativitas, “birth.”",
+   "The feast of December 25 was already kept in Rome in 336, according to the calendar known as the Chronograph of 354.",
+   "Saint Leo the Great preached his Christmas sermons in Rome sixteen centuries ago, between 440 and 461."
+  ],
+  "book": {
+   "title": "Christmas Sermons",
+   "author": "Saint Leo the Great, 5th century",
+   "quote": "Christian, acknowledge your dignity.",
+   "cite": "Sermon 21, 3",
+   "note": "The homilies Pope Leo preached to the people of Rome every Christmas; the Church reads the first today in the Office of Readings."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/25.html"
+   }
+  ],
+  "nameNote": "“Navidad” is not a person’s name: it means “birth,” the birth of Jesus."
+ },
+ "it": {
+  "name": "Natale del Signore",
+  "title": "«Oggi è nato per noi il Salvatore»",
+  "liturgy": "",
+  "virtue": "La gratitudine dei figli di Dio",
+  "gesture": "Chiama o visita qualcuno che passa il Natale da solo.",
+  "prayer": "Gesù Bambino, oggi sorge il sole e tu sei già qui. Dio si è fatto piccolo perché non avessimo paura di avvicinarci. Nasci anche in noi. Gloria a Dio nell’alto dei cieli e pace in terra. Amen.",
+  "life": [
+   "Oggi la Chiesa celebra la nascita di Gesù a Betlemme: «il Verbo si fece carne» (Gv 1,14)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sermones de Nativitate",
+   "author": "San Leone Magno",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/25.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Natal do Senhor",
+  "title": "«Hoje nasceu para nós o Salvador»",
+  "liturgy": "",
+  "virtue": "A gratidão dos filhos de Deus",
+  "gesture": "Liga ou visita alguém que passa o Natal sozinho.",
+  "prayer": "Menino Jesus, hoje nasce o sol e já estás aqui. Deus fez-se pequeno para não termos medo de nos aproximar. Nasce também em nós. Glória a Deus nas alturas e paz na terra. Amém.",
+  "life": [
+   "Hoje a Igreja celebra o nascimento de Jesus em Belém: «o Verbo fez-se carne» (Jo 1,14)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sermones de Nativitate",
+   "author": "São Leão Magno",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/25.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Nativité du Seigneur",
+  "title": "« Aujourd’hui nous est né un Sauveur »",
+  "liturgy": "",
+  "virtue": "La gratitude des enfants de Dieu",
+  "gesture": "Appelle ou visite quelqu’un qui passe Noël seul.",
+  "prayer": "Enfant Jésus, aujourd’hui le soleil se lève et tu es déjà là. Dieu s’est fait petit pour que nous n’ayons pas peur d’approcher. Nais aussi en nous. Gloire à Dieu au plus haut des cieux et paix sur la terre. Amen.",
+  "life": [
+   "Aujourd’hui l’Église célèbre la naissance de Jésus à Bethléem : « le Verbe s’est fait chair » (Jn 1,14)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sermones de Nativitate",
+   "author": "Saint Léon le Grand",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/25.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Geburt des Herrn",
+  "title": "„Heute ist uns der Retter geboren“",
+  "liturgy": "",
+  "virtue": "Die Dankbarkeit der Kinder Gottes",
+  "gesture": "Ruf jemanden an oder besuche jemanden, der Weihnachten allein verbringt.",
+  "prayer": "Jesuskind, heute geht die Sonne auf und du bist schon da. Gott ist klein geworden, damit wir keine Angst haben, uns zu nähern. Werde auch in uns geboren. Ehre sei Gott in der Höhe und Friede auf Erden. Amen.",
+  "life": [
+   "Heute feiert die Kirche die Geburt Jesu in Betlehem: „Das Wort ist Fleisch geworden“ (Joh 1,14)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sermones de Nativitate",
+   "author": "Leo der Große",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/25.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Nativitas Domini",
+  "title": "«Hodie natus est nobis Salvator»",
+  "liturgy": "",
+  "virtue": "Gratia filiorum Dei",
+  "gesture": "Visita aliquem qui Nativitatem solus agit.",
+  "prayer": "Iesu Puer, hodie oritur sol et iam ades. Deus parvus factus est ne timeremus accedere. Nascere et in nobis. Gloria in excelsis Deo et in terra pax. Amen.",
+  "life": [
+   "«Et Verbum caro factum est, et habitavit in nobis» (Io 1,14)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sermones de Nativitate",
+   "author": "S. Leo Magnus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/25.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «Navidad»",
+  "la": "Quid significet «Nativitas»",
+  "en": "What “Christmas” means",
+  "it": "Che cosa significa «Natale»",
+  "pt": "O que significa «Natal»",
+  "fr": "Ce que signifie « Noël »",
+  "de": "Was „Weihnachten“ bedeutet",
+  "pl": "Co znaczy „Boże Narodzenie”",
+  "tl": "Ano ang kahulugan ng «Pasko»",
+  "sw": "Maana ya «Noeli»"
+ },
+ "names": {
+  "la": "Nativitas Domini · Natalis Domini",
+  "es": "Navidad · Natividad del Señor",
+  "it": "Natale · Natività del Signore",
+  "pt": "Natal · Natividade do Senhor",
+  "fr": "Noël · Nativité du Seigneur",
+  "en": "Christmas · Nativity of the Lord",
+  "de": "Weihnachten · Geburt des Herrn",
+  "pl": "Boże Narodzenie",
+  "tl": "Pasko · Araw ng Pasko",
+  "sw": "Noeli · Krismasi"
+ },
+ "feast": {
+  "es": "25 de diciembre",
+  "en": "December 25",
+  "it": "25 dicembre",
+  "pt": "25 de dezembro",
+  "fr": "25 décembre",
+  "de": "25. Dezember",
+  "la": "Die XXV Decembris"
+ },
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de Navidad",
+   "lead": "Del canto gregoriano que abre la Misa del día al villancico de casa: cuatro cantos para el 25 de diciembre."
+  },
+  "en": {
+   "title": "Christmas Day music",
+   "lead": "From the Gregorian chant that opens the Mass of the day to the carol sung at home: four songs for December 25."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Puer natus est nobis",
+   "lang": "la",
+   "sub": {
+    "es": "Introito de la Misa del día de Navidad",
+    "en": "Introit of the Mass of Christmas Day",
+    "it": "Introito della Messa del giorno di Natale",
+    "pt": "Intróito da Missa do dia de Natal",
+    "fr": "Introït de la messe du jour de Noël",
+    "de": "Introitus der Messe am Weihnachtstag",
+    "la": "Introitus Missae in die Nativitatis"
+   },
+   "note": {
+    "es": "«Un niño nos ha nacido»: con estas palabras de Isaías empieza desde hace siglos la Misa del día de Navidad.",
+    "en": "“A child is born to us”: with these words of Isaiah the Mass of Christmas Day has begun for centuries.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "Puer natus est nobis,\net filius datus est nobis:\ncuius imperium super humerum eius:\net vocabitur nomen eius,\nmagni consilii Angelus."
+   ],
+   "tr": {
+    "es": [
+     "Un niño nos ha nacido,\nun hijo se nos ha dado:\nlleva a hombros el principado,\ny se llamará su nombre\nÁngel del gran consejo."
+    ],
+    "en": [
+     "A child is born to us,\na son is given to us:\nupon his shoulder is dominion,\nand his name shall be called\nAngel of great counsel."
+    ],
+    "it": [
+     "Un bambino è nato per noi,\nci è stato dato un figlio."
+    ],
+    "pt": [
+     "Um menino nasceu para nós,\num filho nos foi dado."
+    ],
+    "fr": [
+     "Un enfant nous est né,\nun fils nous a été donné."
+    ],
+    "de": [
+     "Ein Kind ist uns geboren,\nein Sohn ist uns geschenkt."
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Monjes de Glenstal Abbey",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=f4iR0qxeiLg"
+    }
+   ]
+  },
+  {
+   "title": "Adeste fideles",
+   "lang": "la",
+   "sub": {
+    "es": "Himno latino del siglo XVIII",
+    "en": "18th-century Latin hymn",
+    "it": "Inno latino del XVIII secolo",
+    "pt": "Hino latino do século XVIII",
+    "fr": "Hymne latine du XVIIIe siècle",
+    "de": "Lateinischer Hymnus, 18. Jh.",
+    "la": "Hymnus Latinus saeculi XVIII"
+   },
+   "note": {
+    "es": "La invitación de la Misa de Nochebuena: «Vengan, fieles, alegres y triunfantes, vengan a Belén».",
+    "en": "The invitation of Christmas night: “Come, faithful, joyful and triumphant, come to Bethlehem.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "Adeste fideles, laeti triumphantes,\nvenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nvenite adoremus Dominum."
+   ],
+   "tr": {
+    "es": [
+     "Vengan, fieles, alegres y triunfantes,\nvengan, vengan a Belén.\nVean al nacido, Rey de los ángeles:\nvengan, adoremos al Señor."
+    ],
+    "en": [
+     "O come, all ye faithful, joyful and triumphant,\nO come ye, O come ye to Bethlehem.\nCome and behold him, born the King of angels:\nO come, let us adore him, Christ the Lord."
+    ],
+    "it": [
+     "Venite, fedeli, lieti e trionfanti."
+    ],
+    "pt": [
+     "Vinde, fiéis, alegres e triunfantes."
+    ],
+    "fr": [
+     "Peuple fidèle, le Seigneur t’appelle."
+    ],
+    "de": [
+     "Herbei, o ihr Gläub’gen."
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Choir of King’s College, Cambridge",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=TmetkHF8xYw"
+    }
+   ]
+  },
+  {
+   "title": "Stille Nacht · Noche de paz",
+   "lang": "de",
+   "sub": {
+    "es": "Franz Xaver Gruber y Joseph Mohr, Oberndorf, 1818",
+    "en": "Franz Xaver Gruber and Joseph Mohr, Oberndorf, 1818",
+    "it": "Gruber e Mohr, 1818",
+    "pt": "Gruber e Mohr, 1818",
+    "fr": "Gruber et Mohr, 1818",
+    "de": "Gruber und Mohr, 1818",
+    "la": "Gruber et Mohr, MDCCCXVIII"
+   },
+   "note": {
+    "es": "Nació en una pequeña iglesia de Austria la Nochebuena de 1818 y hoy se canta en cientos de lenguas.",
+    "en": "Born in a small Austrian church on Christmas Eve 1818, it is now sung in hundreds of languages.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "Stille Nacht, heilige Nacht!\nAlles schläft; einsam wacht\nnur das traute hochheilige Paar.\nHolder Knabe im lockigen Haar,\nschlaf in himmlischer Ruh!"
+   ],
+   "tr": {
+    "es": [
+     "Noche de paz, noche santa:\ntodo duerme; solo velan\nlos santos esposos.\nDulce Niño de cabellos rizados,\nduerme en paz del cielo."
+    ],
+    "en": [
+     "Silent night, holy night!\nAll is asleep; alone keep watch\nonly the dear, most holy pair.\nLovely boy with curly hair,\nsleep in heavenly peace!"
+    ],
+    "it": [
+     "Notte silenziosa, notte santa."
+    ],
+    "pt": [
+     "Noite silenciosa, noite santa."
+    ],
+    "fr": [
+     "Douce nuit, sainte nuit."
+    ],
+    "de": [
+     ""
+    ],
+    "la": [
+     "Nox silens, nox sancta."
+    ]
+   },
+   "listen": [
+    {
+     "by": "Wiener Sängerknaben",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=JTTZ4fN7SVo"
+    },
+    {
+     "by": "Coro Integración, Universidad Nacional de Colombia",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=MmT6vBdxpuw"
+    },
+    {
+     "by": "Coro «Ars Cantus» y Orquesta de la Universidad de Burgos",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=YQYLhMIcV9w"
+    }
+   ]
+  },
+  {
+   "title": "Villancicos de Navidad",
+   "lang": "es",
+   "sub": {
+    "es": "Los villancicos de la Novena y de la noche de Navidad",
+    "en": "The carols of the Novena and of Christmas night",
+    "it": "I canti della Novena e della notte di Natale",
+    "pt": "Os cânticos da Novena e da noite de Natal",
+    "fr": "Les chants de la Neuvaine et de la nuit de Noël",
+    "de": "Die Lieder der Novene und der Heiligen Nacht",
+    "la": "Cantus Novenae et noctis Nativitatis"
+   },
+   "note": {
+    "es": "Para seguir cantando hoy en familia junto al pesebre: de «Dulce Jesús mío» y «Tutaina» a «Noche de paz».",
+    "en": "To keep singing today as a family by the crib: from “Dulce Jesús mío” and “Tutaina” to “Silent Night.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [],
+   "tr": {},
+   "listen": [
+    {
+     "by": "Dulce Jesús mío · Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=FedA9fdjwy4"
+    },
+    {
+     "by": "Tutaina · Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=ymyJ2uuBNRg"
+    },
+    {
+     "by": "Los peces en el río · Los Niños Cantores de Navidad",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=XMMOkT79syc"
+    },
+    {
+     "by": "Mi burrito sabanero (Hugo Blanco) · Coro Infantil Venezuela",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=MON9_NZSgzM"
+    },
+    {
+     "by": "La canción del tamborilero · Raphael",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=I0GXdGyHWSM"
+    },
+    {
+     "by": "Campana sobre campana · Rolando Villazón y The Tabernacle Choir",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=ezqXAEFOXho"
+    },
+    {
+     "by": "Noche de paz · Coro Integración, Universidad Nacional de Colombia",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=MmT6vBdxpuw"
+    },
+    {
+     "by": "Adeste fideles · Choir of King’s College, Cambridge",
+     "kind": {
+      "es": "villancico",
+      "en": "carol",
+      "it": "canto natalizio",
+      "pt": "canção de Natal",
+      "fr": "chant de Noël",
+      "de": "Weihnachtslied",
+      "la": "cantus natalicius"
+     },
+     "url": "https://www.youtube.com/watch?v=TmetkHF8xYw"
+    }
+   ]
+  }
+ ],
+ "playlist": {
+  "id": "PLCVYvEMdFHIM",
+  "label": {
+   "es": "Lista en YouTube: Nochebuena",
+   "en": "YouTube playlist: Christmas Eve",
+   "it": "Playlist su YouTube",
+   "pt": "Lista no YouTube",
+   "fr": "Liste YouTube",
+   "de": "YouTube-Playlist",
+   "la": "Index in YouTube"
+  }
+ },
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=FedA9fdjwy4,ymyJ2uuBNRg,XMMOkT79syc,MON9_NZSgzM,I0GXdGyHWSM,ezqXAEFOXho,MmT6vBdxpuw,TmetkHF8xYw",
+   "label": {
+    "es": "Villancicos de Navidad: escúchalos todos seguidos",
+    "en": "Christmas carols: play them all",
+    "it": "Canti di Natale: ascoltali tutti",
+    "pt": "Cânticos de Natal: ouve todos",
+    "fr": "Chants de Noël : écoute-les tous",
+    "de": "Weihnachtslieder: alle anhören",
+    "la": "Cantus natalicii: omnes audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "San León Magno · «Reconoce, cristiano, tu dignidad», Sermón 1 de Navidad (ACI Prensa)",
+    "lang": "es",
+    "url": "https://www.aciprensa.com/navidad/magno.htm"
+   },
+   {
+    "label": "Leo the Great · Sermon 21, On the Feast of the Nativity I (New Advent)",
+    "lang": "en",
+    "url": "https://www.newadvent.org/fathers/360321.htm"
+   },
+   {
+    "label": "Benedicto XVI · Catequesis sobre San León Magno, 5 de marzo de 2008 (vatican.va)",
+    "lang": "es",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080305.html"
+   },
+   {
+    "label": "Benedict XVI · Catechesis on Saint Leo the Great, March 5, 2008 (vatican.va)",
+    "lang": "en",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080305.html"
+   }
+  ],
+  "es": {
+   "title": "Sermones de Navidad, de San León Magno",
+   "paras": [
+    "San León Magno fue obispo de Roma de 440 a 461, más de veintiún años en un tiempo de invasiones y de discusiones sobre quién es Jesucristo. Diácono de Roma y consejero de confianza antes de ser papa, salió en 452 al encuentro de Atila en Mantua y lo convenció de no seguir hacia Roma, y su carta sobre Cristo fue aclamada en el concilio de Calcedonia (451): «Pedro ha hablado por boca de León». Es doctor de la Iglesia y uno de los pocos papas llamados «Magno».",
+    "Sus Sermones de Navidad no son un libro escrito de una vez: son homilías que él mismo predicaba al pueblo de Roma cada 25 de diciembre, y que se copiaron después. Se conservan casi cien sermones suyos en latín, y varios son de Navidad (en la numeración usual empiezan con el 21). Son breves, de frases rítmicas, hechas para oírse en voz alta en la basílica.",
+    "La idea central cabe en una línea: en el Niño de Belén Dios y hombre se unen sin mezclarse, y por eso la Navidad no es solo un recuerdo, sino algo que sucede hoy y cambia quiénes somos. De ahí su frase más famosa, en el primer sermón: «Reconoce, cristiano, tu dignidad y, puesto que has sido hecho partícipe de la naturaleza divina», no vuelvas a la vieja bajeza. Y enseguida: «Piensa de qué cabeza y de qué cuerpo eres miembro».",
+    "El Sermón 21, el primero de Navidad, tiene tres partes. La primera dice que la alegría de este día es para todos: para el santo, para el pecador y para el que todavía no cree, porque nadie queda excluido. La segunda explica que Dios hecho hombre es motivo de fiesta para los ángeles y para los hombres. La tercera saca la consecuencia: si Cristo es la Cabeza, el cristiano vive a la altura de su Cabeza. Los demás sermones vuelven sobre el mismo misterio desde otros ángulos.",
+    "Tres ideas que siguen sirviendo. Primera: la alegría de la Navidad no depende de cómo nos fue en el año; se ofrece también al que llega cansado o con culpas. Segunda: la dignidad es regalo antes que logro, y por eso se cuida; no se trata de sentirse más que otros, sino de no volver a lo que nos rebaja. Tercera: lo que la Iglesia celebra en la liturgia no es solo pasado; como explicó Benedicto XVI hablando de León, la fiesta hace presente lo que recuerda.",
+    "Encaja con este día por partida doble. Es el libro que fija el Calendario de fin de año, y la Liturgia de las Horas lee este mismo sermón en el Oficio de lectura de Navidad: millones de sacerdotes, religiosos y laicos lo rezan hoy. Y le habla a Oriens: León predicaba en una Roma donde algunos cristianos, en las escaleras de San Pedro, todavía se inclinaban ante el sol que salía; él los corrigió en otro sermón de Navidad (Sermón 27) y les recordó que el sol es una señal, y que el verdadero Sol que nace de lo alto es Cristo.",
+    "Para hoy, un cuarto de hora: leer completo el Sermón 21; son tres capítulos cortos. Mejor en voz alta, en familia, antes del almuerzo de Navidad, y detenerse en el capítulo tercero. Después, cada uno puede decir una cosa por la que se sabe amado por Dios."
+   ]
+  },
+  "en": {
+   "title": "Christmas Sermons, by Saint Leo the Great",
+   "paras": [
+    "Saint Leo the Great was bishop of Rome from 440 to 461, more than twenty-one years in an age of invasions and of disputes over who Jesus Christ is. A deacon of Rome and a trusted counsellor before he became pope, in 452 he went out to meet Attila at Mantua and persuaded him not to march on Rome, and his letter on Christ was acclaimed at the Council of Chalcedon (451): “Peter has spoken through Leo.” He is a Doctor of the Church and one of the few popes called “the Great.”",
+    "His Christmas Sermons are not a book written in one go: they are homilies he preached himself to the people of Rome every December 25, later copied down. Nearly a hundred of his sermons survive in Latin, and several are for Christmas (in the usual numbering they begin with number 21). They are short, with rhythmic sentences, made to be heard aloud in the basilica.",
+    "The central idea fits in a line: in the Child of Bethlehem God and man are united without being mixed, so Christmas is not just a memory but something that happens today and changes who we are. Hence his most famous words, in the first sermon: “Christian, acknowledge your dignity, and becoming a partner in the Divine nature, refuse to return to the old baseness.” And then: remember whose Head and whose Body you are a member of.",
+    "Sermon 21, the first for Christmas, has three parts. The first says that the joy of this day is for everyone: the saint, the sinner and the one who does not yet believe, because no one is shut out. The second explains that God made man is cause for celebration for angels and for people alike. The third draws the conclusion: if Christ is the Head, the Christian lives up to the Head. The other sermons return to the same mystery from other angles.",
+    "Three ideas that still help. First: the joy of Christmas does not depend on how our year went; it is offered also to the one who arrives tired or burdened with guilt. Second: dignity is a gift before it is an achievement, so it is guarded; it is not about feeling above others, but about not going back to what lowers us. Third: what the Church celebrates in the liturgy is not only past; as Benedict XVI explained speaking of Leo, the feast makes present what it remembers.",
+    "It fits this day twice over. It is the book set by the year-end Calendar, and the Liturgy of the Hours reads this very sermon in the Office of Readings for Christmas: millions of priests, religious and lay people pray it today. And it speaks to Oriens: Leo preached in a Rome where some Christians, on the steps of Saint Peter’s, still bowed to the rising sun; he corrected them in another Christmas sermon (Sermon 27) and reminded them that the sun is a sign, and that the true Dayspring from on high is Christ.",
+    "For today, fifteen minutes: read the whole of Sermon 21; it has three short chapters. Better aloud, as a family, before Christmas lunch, lingering on the third chapter. Then each one can name one thing by which they know they are loved by God."
+   ]
+  }
+ }
+}
