@@ -21,6 +21,8 @@ KIND = {'choir': ('coro', 'choir', 'coro', 'coro', 'chœur', 'Chor', 'chorus'),
         'chant': ('canto gregoriano', 'Gregorian chant', 'canto gregoriano', 'canto gregoriano', 'chant grégorien', 'Gregorianischer Choral', 'cantus Gregorianus'),
         'polyphony': ('polifonía', 'polyphony', 'polifonia', 'polifonia', 'polyphonie', 'Polyphonie', 'polyphonia'),
         'organ': ('órgano', 'organ', 'organo', 'órgão', 'orgue', 'Orgel', 'organum'),
+        'voice': ('voz', 'voice', 'voce', 'voz', 'voix', 'Stimme', 'vox'),
+        'eastern': ('canto oriental', 'Eastern chant', 'canto orientale', 'canto oriental', 'chant oriental', 'ostkirchlicher Gesang', 'cantus orientalis'),
         'orchestra': ('coro y orquesta', 'choir and orchestra', 'coro e orchestra', 'coro e orquestra', 'chœur et orchestre', 'Chor und Orchester', 'chorus et orchestra')}
 
 

@@ -1,0 +1,553 @@
+{
+ "date": "2027-01-17",
+ "slug": "ii-domingo-del-tiempo-ordinario",
+ "kind": "feast",
+ "image": "img/2027-01-17-ii-domingo-del-tiempo-ordinario.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "II Domingo del Tiempo Ordinario",
+  "title": "Con San Antonio abad",
+  "liturgy": "II Domingo del tiempo ordinario, ciclo B · 1 Sam 3; Sal 40; 1 Cor 6; Jn 1,35-42 · se recuerda a San Antonio abad",
+  "virtue": "La disponibilidad",
+  "gesture": "Hoy invita a alguien a la misa del domingo, o cuéntale a alguien por qué sigues a Jesús.",
+  "prayer": "Señor Jesús, hoy es domingo, y en el Evangelio Juan Bautista te señala: este es el Cordero de Dios. Dos discípulos te siguieron, y tú les preguntaste: ¿qué buscan? Ellos quisieron saber dónde vivías, y tú les dijiste: vengan y verán. Esta mañana también te buscamos. Muéstranos dónde vives, en tu Palabra, en la Eucaristía, en los pobres. Como el niño Samuel, queremos decirte: habla, Señor, que tu siervo escucha. Hoy la Iglesia recuerda a San Antonio abad, que oyó tu Evangelio en la iglesia y lo dejó todo para seguirte. Danos un corazón disponible, sin miedo a lo que nos pidas, y, como Andrés, ganas de llevar a otros hasta ti. Amén.",
+  "life": [
+   "En el Evangelio de este domingo, Juan Bautista ve pasar a Jesús y dice a dos de sus discípulos: «Éste es el Cordero de Dios». Ellos lo siguen. Jesús se vuelve y les pregunta qué buscan; ellos le preguntan dónde vive, y él responde: «Venid y veréis». Uno de los dos era Andrés.",
+   "Andrés va enseguida a buscar a su hermano Simón y le dice: «Hemos hallado al Mesías». Lo lleva a Jesús, que le da un nombre nuevo, Pedro. La primera lectura cuenta la vocación del niño Samuel, que aprende a responder: «Habla, Señor, que tu siervo escucha».",
+   "Este domingo cae el 17 de enero, día de San Antonio abad. Según su biógrafo San Atanasio, Antonio tenía unos dieciocho o veinte años cuando fallecieron sus padres. Poco después oyó en la iglesia las palabras de Jesús: «Si quieres ser perfecto, ve, vende lo que tienes y dalo a los pobres». Repartió entre los vecinos las tierras de su familia y confió a su hermana a un grupo de vírgenes consagradas.",
+   "Después se retiró al desierto de Egipto para vivir de oración y trabajo, y muchos fueron a buscarlo como padre espiritual. Por eso se le llama padre de los monjes. Su vida, escrita por San Atanasio, inspiró a generaciones de cristianos."
+  ],
+  "facts": [
+   "El Evangelio de este domingo, ciclo B, es Juan 1,35-42: la llamada de los primeros discípulos.",
+   "Benedicto XVI recordó que la liturgia bizantina llama a Andrés «protóclito», el primer llamado.",
+   "Según San Atanasio, Antonio oyó en la iglesia el Evangelio de Mateo 19,21 y repartió sus tierras entre los vecinos."
+  ],
+  "book": {
+   "title": "Los apóstoles: Andrés, el protóclito",
+   "author": "Benedicto XVI, catequesis de 2006",
+   "quote": "Andrés, por tanto, fue el primero de los Apóstoles en ser llamado a seguir a Jesús.",
+   "cite": "Benedicto XVI, 14 de junio de 2006",
+   "note": "Una de las catequesis de Benedicto XVI sobre los apóstoles. Cuenta la historia de Andrés, el discípulo del Evangelio de hoy."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 17 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-17"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 14 de junio de 2006: Andrés, el protóclito (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20060614.html"
+   },
+   {
+    "label": "San Atanasio · Vida de San Antonio (New Advent, en inglés)",
+    "url": "https://www.newadvent.org/fathers/2811.htm"
+   }
+  ],
+  "nameNote": "«Cordero de Dios» traduce el latín Agnus Dei; Juan Bautista lo dice de Jesús en el Evangelio de hoy."
+ },
+ "en": {
+  "name": "Second Sunday in Ordinary Time",
+  "title": "With Saint Antony the Abbot",
+  "liturgy": "Second Sunday in Ordinary Time, Year B · 1 Sam 3; Ps 40; 1 Cor 6; Jn 1:35-42 · Saint Antony the Abbot is remembered",
+  "virtue": "Readiness",
+  "gesture": "Today invite someone to Sunday Mass, or tell someone why you follow Jesus.",
+  "prayer": "Lord Jesus, today is Sunday, and in the Gospel John the Baptist points to you: behold the Lamb of God. Two disciples followed you, and you asked them, what are you looking for? They wanted to know where you lived, and you told them, come and see. This morning we are looking for you too. Show us where you live: in your Word, in the Eucharist, in the poor. Like the boy Samuel we want to say to you: speak, Lord, your servant is listening. Today the Church remembers Saint Antony the Abbot, who heard your Gospel in church and left everything to follow you. Give us a willing heart and, like Andrew, the desire to bring others to you. Amen.",
+  "life": [
+   "In this Sunday’s Gospel, John the Baptist sees Jesus pass by and says to two of his disciples, “Behold, the Lamb of God.” They follow him. Jesus turns and asks what they are looking for; they ask where he is staying, and he answers, “Come and see.” One of the two was Andrew.",
+   "Andrew goes straight to find his brother Simon and tells him, “We have found the Messiah.” He brings him to Jesus, who gives him a new name, Peter. The first reading tells of the call of the boy Samuel, who learns to answer, “Speak, Lord, for your servant is listening.”",
+   "This Sunday falls on January 17, the day of Saint Antony the Abbot. According to his biographer Saint Athanasius, Antony was about eighteen or twenty when his parents died. Soon after, he heard in church the words of Jesus, “If you would be perfect, go and sell what you have and give to the poor.” He gave his family’s land to the villagers and entrusted his sister to a group of consecrated virgins.",
+   "Then he withdrew into the Egyptian desert to live by prayer and work, and many came to him as a spiritual father. That is why he is called the father of monks. His life, written by Saint Athanasius, inspired generations of Christians."
+  ],
+  "facts": [
+   "This Sunday’s Gospel, Year B, is John 1:35-42: the call of the first disciples.",
+   "Benedict XVI recalled that the Byzantine liturgy calls Andrew “Protoclete,” the first called.",
+   "According to Saint Athanasius, Antony heard Matthew 19:21 read in church and gave his land to the villagers."
+  ],
+  "book": {
+   "title": "The Apostles: Andrew, the Protoclete",
+   "author": "Benedict XVI, catechesis of 2006",
+   "quote": "",
+   "cite": "",
+   "note": "One of Benedict XVI’s catecheses on the apostles. It tells the story of Andrew, the disciple in today’s Gospel."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience of June 14, 2006: Andrew, the Protoclete (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060614.html"
+   },
+   {
+    "label": "Athanasius · Life of Antony (New Advent)",
+    "url": "https://www.newadvent.org/fathers/2811.htm"
+   }
+  ],
+  "nameNote": "“Lamb of God” translates the Latin Agnus Dei; John the Baptist says it of Jesus in today’s Gospel."
+ },
+ "it": {
+  "name": "II Domenica del Tempo Ordinario",
+  "title": "Con sant’Antonio abate",
+  "liturgy": "",
+  "virtue": "La disponibilità",
+  "gesture": "Oggi invita qualcuno alla Messa.",
+  "prayer": "Signore Gesù, mostraci dove abiti. Parla, Signore, il tuo servo ti ascolta. Amen.",
+  "life": [
+   "«Ecco l’Agnello di Dio»: Andrea segue Gesù e porta a lui suo fratello Pietro."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De Andrea Apostolo",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 17 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "II Domingo do Tempo Comum",
+  "title": "Com Santo Antão abade",
+  "liturgy": "",
+  "virtue": "A disponibilidade",
+  "gesture": "Hoje convida alguém para a Missa.",
+  "prayer": "Senhor Jesus, mostra-nos onde moras. Fala, Senhor, que o teu servo escuta. Amém.",
+  "life": [
+   "«Eis o Cordeiro de Deus»: André segue Jesus e leva-lhe o irmão Pedro."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De Andrea Apostolo",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 17 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "IIe dimanche du Temps ordinaire",
+  "title": "Avec saint Antoine le Grand",
+  "liturgy": "",
+  "virtue": "La disponibilité",
+  "gesture": "Aujourd’hui, invite quelqu’un à la messe.",
+  "prayer": "Seigneur Jésus, montre-nous où tu demeures. Parle, Seigneur, ton serviteur écoute. Amen.",
+  "life": [
+   "« Voici l’Agneau de Dieu » : André suit Jésus et lui amène son frère Pierre."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De Andrea Apostolo",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 17 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Zweiter Sonntag im Jahreskreis",
+  "title": "Mit dem heiligen Antonius dem Großen",
+  "liturgy": "",
+  "virtue": "Bereitschaft",
+  "gesture": "Lade heute jemanden zur Messe ein.",
+  "prayer": "Herr Jesus, zeige uns, wo du wohnst. Rede, Herr, dein Diener hört. Amen.",
+  "life": [
+   "„Seht, das Lamm Gottes“: Andreas folgt Jesus und bringt seinen Bruder Petrus zu ihm."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De Andrea Apostolo",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 17 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Dominica II per annum",
+  "title": "Cum S. Antonio abbate",
+  "liturgy": "",
+  "virtue": "Promptitudo",
+  "gesture": "Hodie aliquem ad Missam invita.",
+  "prayer": "Domine Iesu, ostende nobis ubi manes. Loquere, Domine, quia audit servus tuus. Amen.",
+  "life": [
+   "«Ecce Agnus Dei»: Andreas Iesum sequitur."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De Andrea Apostolo",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 17 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «Cordero de Dios»",
+  "la": "Quid significet «Agnus Dei»",
+  "en": "What “Lamb of God” means",
+  "it": "Che cosa significa «Agnello di Dio»",
+  "pt": "O que significa «Cordeiro de Deus»",
+  "fr": "Ce que signifie « Agneau de Dieu »",
+  "de": "Was „Lamm Gottes“ bedeutet",
+  "pl": "Co znaczy „Baranek Boży”",
+  "tl": "Ano ang kahulugan ng «Kordero ng Diyos»",
+  "sw": "Maana ya «Mwanakondoo wa Mungu»"
+ },
+ "names": {
+  "la": "Agnus Dei",
+  "es": "Cordero de Dios",
+  "it": "Agnello di Dio",
+  "pt": "Cordeiro de Deus",
+  "fr": "Agneau de Dieu",
+  "en": "Lamb of God",
+  "de": "Lamm Gottes",
+  "pl": "Baranek Boży",
+  "tl": "Kordero ng Diyos",
+  "sw": "Mwanakondoo wa Mungu"
+ },
+ "feast": {
+  "es": "Domingo 17 de enero de 2027",
+  "en": "Sunday, January 17, 2027",
+  "it": "Domenica 17 gennaio 2027",
+  "pt": "Domingo, 17 de janeiro de 2027",
+  "fr": "Dimanche 17 janvier 2027",
+  "de": "Sonntag, 17. Januar 2027",
+  "la": "Dominica XVII Ianuarii MMXXVII"
+ },
+ "places": [
+  {
+   "lat": 31.837,
+   "lon": 35.55,
+   "year": "s. I",
+   "es": {
+    "place": "Río Jordán",
+    "note": "Juan señala a Jesús: este es el Cordero de Dios."
+   },
+   "en": {
+    "place": "Jordan River",
+    "note": "John points to Jesus: behold the Lamb of God."
+   },
+   "it": {
+    "place": "Fiume Giordano",
+    "note": "Ecco l’Agnello di Dio."
+   },
+   "pt": {
+    "place": "Rio Jordão",
+    "note": "Eis o Cordeiro de Deus."
+   },
+   "fr": {
+    "place": "Jourdain",
+    "note": "Voici l’Agneau de Dieu."
+   },
+   "de": {
+    "place": "Jordan",
+    "note": "Seht, das Lamm Gottes."
+   },
+   "la": {
+    "place": "Iordanes",
+    "note": "Ecce Agnus Dei."
+   }
+  },
+  {
+   "lat": 28.925,
+   "lon": 32.348,
+   "year": "s. IV",
+   "es": {
+    "place": "Desierto de Egipto",
+    "note": "San Antonio vive de oración y trabajo."
+   },
+   "en": {
+    "place": "Egyptian desert",
+    "note": "Saint Antony lives by prayer and work."
+   },
+   "it": {
+    "place": "Deserto d’Egitto",
+    "note": "Sant’Antonio, padre dei monaci."
+   },
+   "pt": {
+    "place": "Deserto do Egito",
+    "note": "Santo Antão, pai dos monges."
+   },
+   "fr": {
+    "place": "Désert d’Égypte",
+    "note": "Saint Antoine, père des moines."
+   },
+   "de": {
+    "place": "Ägyptische Wüste",
+    "note": "Antonius, Vater der Mönche."
+   },
+   "la": {
+    "place": "Desertum Aegypti",
+    "note": "S. Antonius, pater monachorum."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del II domingo",
+   "lead": "El Agnus Dei gregoriano, el coral de Bach «Cristo, Cordero de Dios», y un himno copto de Egipto, la tierra de San Antonio abad."
+  },
+  "en": {
+   "title": "Music for the Second Sunday",
+   "lead": "The Gregorian Agnus Dei, Bach’s chorale “Christ, Lamb of God,” and a Coptic hymn from Egypt, the land of Saint Antony the Abbot."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Agnus Dei · Missa de Angelis",
+   "lang": "la",
+   "sub": {
+    "es": "Canto gregoriano de la misa",
+    "en": "Gregorian chant of the Mass",
+    "it": "Canto gregoriano della Messa",
+    "pt": "Canto gregoriano da Missa",
+    "fr": "Chant grégorien de la messe",
+    "de": "Gregorianischer Gesang der Messe",
+    "la": "Cantus Missae"
+   },
+   "note": {
+    "es": "Las palabras de Juan Bautista en el Evangelio de hoy, que la Iglesia canta en cada misa antes de la comunión.",
+    "en": "John the Baptist’s words in today’s Gospel, which the Church sings at every Mass before communion.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "Agnus Dei, qui tollis peccata mundi,\nmiserere nobis.\nAgnus Dei, qui tollis peccata mundi,\ndona nobis pacem."
+   ],
+   "tr": {
+    "es": [
+     "Cordero de Dios, que quitas el pecado del mundo,\nten piedad de nosotros.\nCordero de Dios, que quitas el pecado del mundo,\ndanos la paz."
+    ],
+    "en": [
+     "Lamb of God, you take away the sins of the world,\nhave mercy on us.\nLamb of God, you take away the sins of the world,\ngrant us peace."
+    ],
+    "it": [
+     ""
+    ],
+    "pt": [
+     ""
+    ],
+    "fr": [
+     ""
+    ],
+    "de": [
+     ""
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Schola Gregoriana Mediolanensis",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=Gv77Jtes9nY"
+    }
+   ]
+  },
+  {
+   "title": "Christe, du Lamm Gottes · Bach",
+   "lang": "de",
+   "sub": {
+    "es": "Coral de la cantata BWV 23",
+    "en": "Chorale from Cantata BWV 23",
+    "it": "Corale della cantata BWV 23",
+    "pt": "Coral da cantata BWV 23",
+    "fr": "Choral de la cantate BWV 23",
+    "de": "Choral aus der Kantate BWV 23",
+    "la": "Choralis"
+   },
+   "note": {
+    "es": "«Cristo, Cordero de Dios, que quitas los pecados del mundo»: el Agnus Dei en el alemán de Lutero, en la música de Bach.",
+    "en": "“Christ, Lamb of God, who takes away the sins of the world”: the Agnus Dei in German, set by Bach.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Kay Johannsen",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=ITijw0-ZIl0"
+    }
+   ]
+  },
+  {
+   "title": "Tai Shori",
+   "lang": "cop",
+   "sub": {
+    "es": "Himno copto del incensario",
+    "en": "Coptic Hymn of the Censer",
+    "it": "Inno copto dell’incensiere",
+    "pt": "Hino copta do incensário",
+    "fr": "Hymne copte de l’encensoir",
+    "de": "Koptischer Weihrauchhymnus",
+    "la": "Hymnus Copticus"
+   },
+   "note": {
+    "es": "Un canto de la Iglesia copta de Egipto, la tierra de San Antonio, interpretado en una parroquia que lleva su nombre.",
+    "en": "A chant of the Coptic Church of Egypt, Saint Antony’s land, sung in a parish that bears his name.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Saint Anthony Coptic Orthodox Church",
+     "kind": {
+      "es": "canto oriental",
+      "en": "Eastern chant",
+      "it": "canto orientale",
+      "pt": "canto oriental",
+      "fr": "chant oriental",
+      "de": "ostkirchlicher Gesang",
+      "la": "cantus orientalis"
+     },
+     "url": "https://www.youtube.com/watch?v=XQUwnU-osuI"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=Gv77Jtes9nY,ITijw0-ZIl0,XQUwnU-osuI",
+   "label": {
+    "es": "II domingo: escucha las tres piezas seguidas",
+    "en": "Second Sunday: play all three pieces",
+    "it": "II domenica: ascolta tutti i brani",
+    "pt": "II domingo: ouve todas as peças",
+    "fr": "IIe dimanche : écoute les trois pièces",
+    "de": "Zweiter Sonntag: alle Stücke anhören",
+    "la": "Dominica II: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 14 de junio de 2006: Andrés, el protóclito (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20060614.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience of June 14, 2006: Andrew, the Protoclete (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060614.html",
+    "lang": "en"
+   },
+   {
+    "label": "EWTN · Lecturas del domingo 17 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-17",
+    "lang": "es"
+   }
+  ],
+  "es": {
+   "title": "Los apóstoles: Andrés, el protóclito",
+   "paras": [
+    "Entre 2006 y 2007, Benedicto XVI dedicó sus audiencias de los miércoles a los apóstoles y a los primeros discípulos de Jesús. La del 14 de junio de 2006 está dedicada a Andrés, el discípulo que aparece en el Evangelio de este domingo.",
+    "El Papa recuerda que Andrés era hermano de Pedro, que los dos eran pescadores, y que antes había sido discípulo de Juan Bautista. Fue Juan quien le señaló a Jesús como el Cordero de Dios.",
+    "Andrés fue el primero de los apóstoles en ser llamado a seguir a Jesús. Por eso la liturgia bizantina lo llama «protóclito», que quiere decir «el primer llamado».",
+    "Lo primero que hace después de conocer a Jesús es ir a buscar a su hermano: «Hemos hallado al Mesías». El Papa ve en esto el corazón de la misión: quien encuentra a Cristo no se lo guarda.",
+    "La catequesis cuenta también que Andrés y Felipe llevaron a Jesús a unos griegos que querían verlo, y que, según la tradición, Andrés fue crucificado en Patrás, en Grecia, en una cruz en forma de X. Recuerda que Roma y Constantinopla se llaman Iglesias hermanas por la hermandad de Pedro y Andrés.",
+    "Siguen sirviendo dos ideas: que la fe se contagia de persona a persona, como de Andrés a Pedro; y que a veces nuestro trabajo es solo llevar a alguien hasta Jesús.",
+    "Para un cuarto de hora, lee esta catequesis, gratis en la página del Vaticano, y después vuelve a leer el Evangelio de hoy."
+   ]
+  },
+  "en": {
+   "title": "The Apostles: Andrew, the Protoclete",
+   "paras": [
+    "Between 2006 and 2007, Benedict XVI devoted his Wednesday audiences to the apostles and first disciples of Jesus. The one of June 14, 2006, is about Andrew, the disciple in this Sunday’s Gospel.",
+    "The Pope recalls that Andrew was Peter’s brother, that both were fishermen, and that he had first been a disciple of John the Baptist. It was John who pointed Jesus out to him as the Lamb of God.",
+    "Andrew was the first of the apostles to be called to follow Jesus. That is why the Byzantine liturgy calls him “Protoclete,” meaning “the first called.”",
+    "The first thing he does after meeting Jesus is to go and find his brother: “We have found the Messiah.” The Pope sees here the heart of mission: whoever finds Christ does not keep him to himself.",
+    "The catechesis also tells how Andrew and Philip brought some Greeks who wanted to see Jesus, and that, according to tradition, Andrew was crucified at Patras, in Greece, on an X-shaped cross. It recalls that Rome and Constantinople call each other sister Churches because of the brotherhood of Peter and Andrew.",
+    "Two ideas still help: faith spreads from person to person, as from Andrew to Peter; and sometimes our task is simply to bring someone to Jesus.",
+    "For a quarter of an hour, read this catechesis, free on the Vatican website, and then read today’s Gospel again."
+   ]
+  }
+ }
+}
