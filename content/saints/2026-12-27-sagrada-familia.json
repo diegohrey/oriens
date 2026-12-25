@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-27",
+ "slug": "sagrada-familia",
+ "kind": "feast",
+ "image": "img/2026-12-27-sagrada-familia.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "Sagrada Familia de Jesús, María y José",
+  "title": "Domingo de la Sagrada Familia",
+  "liturgy": "Fiesta de la Sagrada Familia · domingo de la Octava de Navidad (este año no se celebra San Juan Evangelista)",
+  "virtue": "La paciencia que hace hogar",
+  "gesture": "Hoy di en casa «permiso», «gracias» y «perdón», y siéntate a la mesa sin el celular.",
+  "prayer": "Jesús, María y José, familia de Nazaret, también ustedes conocieron el camino largo, el exilio, el trabajo de cada día y la angustia de buscar al Hijo perdido. Miren hoy a nuestras familias tal como son: las unidas y las heridas, las grandes y las de una sola persona. Enséñennos a perdonarnos pronto, a escucharnos sin prisa y a sentarnos juntos a la mesa. José, cuida a los papás que trabajan y a los que buscan trabajo. María, acompaña a las mamás cansadas y a los abuelos que esperan una visita. Niño Jesús, bendice a los niños de nuestra casa y a los que hoy no tienen casa. Que en cada casa haya un poco de Nazaret. Amén.",
+  "life": [
+   "El domingo que sigue a la Navidad, la Iglesia mira a Jesús, María y José juntos. El Hijo de Dios no llegó al mundo solo: nació en una familia, aprendió a hablar con María y a trabajar con José, y creció en un pueblo pequeño de Galilea llamado Nazaret.",
+   "El Evangelio de hoy (Lc 2,22.39-40) cuenta que, cumplido lo que mandaba la ley, volvieron a Nazaret, y que el niño «crecía y se fortalecía, lleno de sabiduría». La primera lectura recuerda a Abraham y Sara, que recibieron un hijo cuando ya no lo esperaban.",
+   "Fue una familia que conoció el camino y la prueba: el viaje a Belén, el nacimiento lejos de casa, la huida a Egipto, el trabajo de cada día y la angustia de buscar al hijo perdido en Jerusalén. No fue una familia sin dificultades, sino una familia unida en Dios.",
+   "Por eso hoy se reza por todas las familias tal como son. El papa Francisco recordó en Amoris laetitia que el amor de la familia se cuida con gestos pequeños, como pedir permiso, dar las gracias y pedir perdón."
+  ],
+  "facts": [
+   "La fiesta nació en Canadá en el siglo XIX y se extendió a toda la Iglesia desde 1920, según Vatican News.",
+   "Se celebra el domingo que sigue a la Navidad; cuando entre el 25 de diciembre y el 1 de enero no hay domingo, pasa al 30 de diciembre.",
+   "Este año coincide con el 27 de diciembre, día de San Juan Evangelista, que por eso no se celebra."
+  ],
+  "book": {
+   "title": "Amoris laetitia",
+   "author": "Francisco, 2016",
+   "quote": "",
+   "cite": "",
+   "note": "La exhortación del papa Francisco sobre el amor en la familia, nacida de dos sínodos de obispos: nueve capítulos que hablan de la familia real, no de una familia ideal."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (Lc 2,22.39-40)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/27.html"
+   },
+   {
+    "label": "Vatican News · Sagrada Familia de Nazaret",
+    "url": "https://www.vaticannews.va/es/fiestas-liturgicas/sagrada-familia-de-nazaret.html"
+   },
+   {
+    "label": "EWTN Noticias · Calendario litúrgico de diciembre de 2026",
+    "url": "https://www.ewtnnews.com/es/eventos/calendario-liturgico-diciembre-2026"
+   }
+  ],
+  "nameNote": "«Sagrada Familia» no es nombre de una persona: son Jesús, María y José, juntos."
+ },
+ "en": {
+  "name": "The Holy Family of Jesus, Mary and Joseph",
+  "title": "Holy Family Sunday",
+  "liturgy": "Feast of the Holy Family · Sunday within the Christmas Octave (Saint John the Evangelist is not celebrated this year)",
+  "virtue": "The patience that makes a home",
+  "gesture": "Today say “please,” “thank you” and “sorry” at home, and sit down at table without your phone.",
+  "prayer": "Jesus, Mary and Joseph, family of Nazareth, you too knew the long road, exile, daily work and the anguish of searching for the lost Son. Look today at our families just as they are: united and wounded, large and those of a single person. Teach us to forgive each other quickly, to listen without hurry and to sit down together at table. Joseph, look after parents who work and those looking for work. Mary, stay with tired mothers and with grandparents waiting for a visit. Child Jesus, bless the children of our home and those who have no home today. May every home have a little of Nazareth. Amen.",
+  "life": [
+   "On the Sunday after Christmas the Church looks at Jesus, Mary and Joseph together. The Son of God did not come into the world alone: he was born into a family, learned to speak with Mary and to work with Joseph, and grew up in a small village in Galilee called Nazareth.",
+   "Today’s Gospel (Lk 2:22, 39-40) tells that, after doing what the law required, they returned to Nazareth, and that the child “grew and became strong, filled with wisdom.” The first reading recalls Abraham and Sarah, who received a son when they no longer expected one.",
+   "It was a family that knew the road and the trial: the journey to Bethlehem, the birth far from home, the flight into Egypt, daily work and the anguish of searching for the lost son in Jerusalem. It was not a family without difficulties, but a family united in God.",
+   "That is why today we pray for all families just as they are. Pope Francis recalled in Amoris laetitia that love in the family is cared for with small gestures, like asking permission, saying thank you and saying sorry."
+  ],
+  "facts": [
+   "The feast began in Canada in the 19th century and spread to the whole Church from 1920, according to Vatican News.",
+   "It is kept on the Sunday after Christmas; when there is no Sunday between December 25 and January 1, it moves to December 30.",
+   "This year it falls on December 27, the day of Saint John the Evangelist, who is therefore not celebrated."
+  ],
+  "book": {
+   "title": "Amoris laetitia",
+   "author": "Pope Francis, 2016",
+   "quote": "",
+   "cite": "",
+   "note": "Pope Francis’s exhortation on love in the family, born of two synods of bishops: nine chapters about real families, not an ideal one."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Sagrada Familia de Nazaret",
+    "url": "https://www.vaticannews.va/es/fiestas-liturgicas/sagrada-familia-de-nazaret.html"
+   },
+   {
+    "label": "EWTN Noticias · Calendario litúrgico de diciembre de 2026",
+    "url": "https://www.ewtnnews.com/es/eventos/calendario-liturgico-diciembre-2026"
+   }
+  ],
+  "nameNote": "“Holy Family” is not a person’s name: it is Jesus, Mary and Joseph together."
+ },
+ "it": {
+  "name": "Santa Famiglia di Gesù, Maria e Giuseppe",
+  "title": "Domenica della Santa Famiglia",
+  "liturgy": "",
+  "virtue": "La pazienza che fa casa",
+  "gesture": "Oggi in casa di’ «permesso», «grazie» e «scusa».",
+  "prayer": "Gesù, Maria e Giuseppe, guardate le nostre famiglie così come sono. Insegnateci a perdonarci presto e a sederci insieme a tavola. Amen.",
+  "life": [
+   "Il Figlio di Dio è cresciuto in una famiglia, a Nazaret, «pieno di sapienza» (Lc 2,40)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Amoris laetitia",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (Lc 2,22.39-40)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/27.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Sagrada Família de Jesus, Maria e José",
+  "title": "Domingo da Sagrada Família",
+  "liturgy": "",
+  "virtue": "A paciência que faz lar",
+  "gesture": "Hoje diz em casa «com licença», «obrigado» e «desculpa».",
+  "prayer": "Jesus, Maria e José, olhai para as nossas famílias tal como são. Ensinai-nos a perdoar depressa e a sentar-nos juntos à mesa. Amém.",
+  "life": [
+   "O Filho de Deus cresceu numa família, em Nazaré, «cheio de sabedoria» (Lc 2,40)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Amoris laetitia",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (Lc 2,22.39-40)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/27.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Sainte Famille de Jésus, Marie et Joseph",
+  "title": "Dimanche de la Sainte Famille",
+  "liturgy": "",
+  "virtue": "La patience qui fait un foyer",
+  "gesture": "Aujourd’hui, dis à la maison « s’il te plaît », « merci » et « pardon ».",
+  "prayer": "Jésus, Marie et Joseph, regardez nos familles telles qu’elles sont. Apprenez-nous à nous pardonner vite et à nous asseoir ensemble à table. Amen.",
+  "life": [
+   "Le Fils de Dieu a grandi dans une famille, à Nazareth, « rempli de sagesse » (Lc 2,40)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Amoris laetitia",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (Lc 2,22.39-40)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/27.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heilige Familie Jesus, Maria und Josef",
+  "title": "Sonntag der Heiligen Familie",
+  "liturgy": "",
+  "virtue": "Die Geduld, die ein Zuhause schafft",
+  "gesture": "Sag heute zu Hause „bitte“, „danke“ und „Entschuldigung“.",
+  "prayer": "Jesus, Maria und Josef, schaut auf unsere Familien, wie sie sind. Lehrt uns, einander schnell zu vergeben und gemeinsam am Tisch zu sitzen. Amen.",
+  "life": [
+   "Der Sohn Gottes wuchs in einer Familie in Nazaret auf, „erfüllt mit Weisheit“ (Lk 2,40)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Amoris laetitia",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (Lc 2,22.39-40)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/27.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sacra Familia Iesu, Mariae et Ioseph",
+  "title": "Dominica Sacrae Familiae",
+  "liturgy": "",
+  "virtue": "Patientia quae domum facit",
+  "gesture": "Hodie domi dic «quaeso», «gratias» et «ignosce».",
+  "prayer": "Iesu, Maria et Ioseph, respicite familias nostras sicut sunt. Docete nos cito ignoscere et simul ad mensam sedere. Amen.",
+  "life": [
+   "«Puer autem crescebat et confortabatur plenus sapientia» (Lc 2,40)."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Amoris laetitia",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (Lc 2,22.39-40)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/27.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «Sagrada Familia»",
+  "la": "Quid significet «Sacra Familia»",
+  "en": "What “Holy Family” means",
+  "it": "Che cosa significa «Santa Famiglia»",
+  "pt": "O que significa «Sagrada Família»",
+  "fr": "Ce que signifie « Sainte Famille »",
+  "de": "Was „Heilige Familie“ bedeutet",
+  "pl": "Co znaczy „Święta Rodzina”",
+  "tl": "Ano ang kahulugan ng «Banal na Mag-anak»",
+  "sw": "Maana ya «Familia Takatifu»"
+ },
+ "names": {
+  "la": "Sacra Familia",
+  "es": "Sagrada Familia",
+  "it": "Santa Famiglia",
+  "pt": "Sagrada Família",
+  "fr": "Sainte Famille",
+  "en": "Holy Family",
+  "de": "Heilige Familie",
+  "pl": "Święta Rodzina",
+  "tl": "Banal na Mag-anak",
+  "sw": "Familia Takatifu"
+ },
+ "feast": {
+  "es": "Domingo después de Navidad · 27 de diciembre de 2026",
+  "en": "Sunday after Christmas · December 27, 2026",
+  "it": "Domenica dopo Natale · 27 dicembre 2026",
+  "pt": "Domingo depois do Natal · 27 de dezembro de 2026",
+  "fr": "Dimanche après Noël · 27 décembre 2026",
+  "de": "Sonntag nach Weihnachten · 27. Dezember 2026",
+  "la": "Dominica post Nativitatem · die XXVII Decembris"
+ },
+ "places": [
+  {
+   "lat": 31.7054,
+   "lon": 35.2024,
+   "year": "",
+   "es": {
+    "place": "Belén",
+    "note": "Nace Jesús, lejos de casa, y María y José lo reciben en un pesebre."
+   },
+   "en": {
+    "place": "Bethlehem",
+    "note": "Jesus is born far from home, and Mary and Joseph lay him in a manger."
+   },
+   "it": {
+    "place": "Betlemme",
+    "note": "Nasce Gesù, lontano da casa."
+   },
+   "pt": {
+    "place": "Belém",
+    "note": "Nasce Jesus, longe de casa."
+   },
+   "fr": {
+    "place": "Bethléem",
+    "note": "Jésus naît loin de la maison."
+   },
+   "de": {
+    "place": "Betlehem",
+    "note": "Jesus wird fern von zu Hause geboren."
+   },
+   "la": {
+    "place": "Bethlehem",
+    "note": "Iesus procul a domo nascitur."
+   }
+  },
+  {
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "year": "",
+   "short": true,
+   "es": {
+    "place": "Egipto",
+    "note": "La familia huye de Herodes y vive un tiempo como extranjera (Mt 2,13-15)."
+   },
+   "en": {
+    "place": "Egypt",
+    "note": "The family flees Herod and lives for a time as foreigners (Mt 2:13-15)."
+   },
+   "it": {
+    "place": "Egitto",
+    "note": "La famiglia fugge da Erode."
+   },
+   "pt": {
+    "place": "Egito",
+    "note": "A família foge de Herodes."
+   },
+   "fr": {
+    "place": "Égypte",
+    "note": "La famille fuit Hérode."
+   },
+   "de": {
+    "place": "Ägypten",
+    "note": "Die Familie flieht vor Herodes."
+   },
+   "la": {
+    "place": "Aegyptus",
+    "note": "Familia Herodem fugit."
+   }
+  },
+  {
+   "lat": 32.7019,
+   "lon": 35.2971,
+   "year": "",
+   "es": {
+    "place": "Nazaret",
+    "note": "Jesús crece en casa, junto al taller de José, «lleno de sabiduría» (Lc 2,40)."
+   },
+   "en": {
+    "place": "Nazareth",
+    "note": "Jesus grows up at home, beside Joseph’s workshop, “filled with wisdom” (Lk 2:40)."
+   },
+   "it": {
+    "place": "Nazaret",
+    "note": "Gesù cresce in casa, accanto alla bottega di Giuseppe."
+   },
+   "pt": {
+    "place": "Nazaré",
+    "note": "Jesus cresce em casa, junto da oficina de José."
+   },
+   "fr": {
+    "place": "Nazareth",
+    "note": "Jésus grandit à la maison, près de l’atelier de Joseph."
+   },
+   "de": {
+    "place": "Nazaret",
+    "note": "Jesus wächst zu Hause neben Josefs Werkstatt auf."
+   },
+   "la": {
+    "place": "Nazareth",
+    "note": "Iesus domi crescit."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de la Sagrada Familia",
+   "lead": "Los pastores se despiden de la familia que parte a Egipto, María canta una nana con José, y un villancico de cuna en español."
+  },
+  "en": {
+   "title": "Music for the Holy Family",
+   "lead": "The shepherds say goodbye to the family leaving for Egypt, Mary sings a lullaby with Joseph, and a Spanish cradle carol."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "L'adieu des bergers · Hector Berlioz",
+   "lang": "fr",
+   "sub": {
+    "es": "De La infancia de Cristo, 1854",
+    "en": "From L'enfance du Christ, 1854",
+    "it": "Da L'infanzia di Cristo, 1854",
+    "pt": "De A infância de Cristo, 1854",
+    "fr": "Extrait de L'enfance du Christ, 1854",
+    "de": "Aus L'enfance du Christ, 1854",
+    "la": "Ex «Infantia Christi», 1854"
+   },
+   "note": {
+    "es": "Los pastores se despiden de José, María y el Niño cuando la Sagrada Familia parte hacia Egipto. Una despedida llena de ternura para el domingo de la Sagrada Familia.",
+    "en": "The shepherds bid farewell to Joseph, Mary and the Child as the Holy Family leaves for Egypt. A tender farewell for Holy Family Sunday.",
+    "it": "I pastori salutano Giuseppe, Maria e il Bambino mentre la Santa Famiglia parte per l'Egitto. Un addio pieno di tenerezza per la domenica della Santa Famiglia.",
+    "pt": "Os pastores despedem-se de José, Maria e o Menino quando a Sagrada Família parte para o Egito. Uma despedida cheia de ternura para o domingo da Sagrada Família.",
+    "fr": "Les bergers disent adieu à Joseph, Marie et l'Enfant quand la Sainte Famille part pour l'Égypte. Un adieu plein de tendresse pour le dimanche de la Sainte Famille.",
+    "de": "Die Hirten verabschieden Josef, Maria und das Kind, als die Heilige Familie nach Ägypten aufbricht. Ein zärtlicher Abschied für den Sonntag der Heiligen Familie.",
+    "la": "Pastores Ioseph, Mariae et Puero valedicunt, cum Sacra Familia in Aegyptum proficiscitur."
+   },
+   "listen": [
+    {
+     "by": "Chœurs René Duclos · André Cluytens",
+     "kind": {
+      "es": "coro y orquesta",
+      "en": "choir and orchestra",
+      "it": "coro e orchestra",
+      "pt": "coro e orquestra",
+      "fr": "chœur et orchestre",
+      "de": "Chor und Orchester",
+      "la": "chorus et orchestra"
+     },
+     "url": "https://www.youtube.com/watch?v=0_2euHpvCVo"
+    }
+   ]
+  },
+  {
+   "title": "Joseph, lieber Joseph mein",
+   "lang": "de",
+   "sub": {
+    "es": "Canción de cuna alemana, siglo XIV",
+    "en": "German cradle song, 14th century",
+    "it": "Ninna nanna tedesca, XIV secolo",
+    "pt": "Canção de embalar alemã, século XIV",
+    "fr": "Berceuse allemande, XIVᵉ siècle",
+    "de": "Deutsches Wiegenlied, 14. Jahrhundert",
+    "la": "Cantilena Germanica, saeculo XIV"
+   },
+   "note": {
+    "es": "María le pide a José que la ayude a mecer al Niño, y José responde que lo hará con gusto. Una nana de la Edad Media que muestra a la Sagrada Familia en casa.",
+    "en": "Mary asks Joseph to help her rock the Child, and Joseph answers that he gladly will. A medieval lullaby showing the Holy Family at home.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Leonard Bernstein (grabación)",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=C6Et9g9FCYk"
+    }
+   ]
+  },
+  {
+   "title": "A la nanita nana",
+   "lang": "es",
+   "sub": {
+    "es": "Villancico de cuna en español",
+    "en": "Spanish cradle carol",
+    "it": "Canto natalizio spagnolo",
+    "pt": "Cântico de embalar espanhol",
+    "fr": "Chant de Noël espagnol",
+    "de": "Spanisches Wiegenlied",
+    "la": "Cantio Hispanica"
+   },
+   "note": {
+    "es": "La nana que se canta en tantas casas de España y América junto al pesebre: «duérmete, niño mío». Hoy, para cantarla en familia.",
+    "en": "The lullaby sung in so many homes of Spain and the Americas beside the crib: “sleep, my child.” Today, to sing as a family.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro de La Presentación de Guadix",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=uNHEbyzh9Hc"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=0_2euHpvCVo,C6Et9g9FCYk,uNHEbyzh9Hc",
+   "label": {
+    "es": "Sagrada Familia: escucha las tres piezas seguidas",
+    "en": "Holy Family: play all three pieces",
+    "it": "Santa Famiglia: ascolta tutti i brani",
+    "pt": "Sagrada Família: ouve todas as peças",
+    "fr": "Sainte Famille : écoute les trois pièces",
+    "de": "Heilige Familie: alle Stücke anhören",
+    "la": "Sacra Familia: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Amoris laetitia · texto completo en español (vatican.va)",
+    "lang": "es",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html"
+   },
+   {
+    "label": "Amoris laetitia · full text in English, PDF (vatican.va)",
+    "lang": "en",
+    "url": "https://www.vatican.va/content/dam/francesco/pdf/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia_en.pdf"
+   },
+   {
+    "label": "Vatican News · Sagrada Familia de Nazaret",
+    "url": "https://www.vaticannews.va/es/fiestas-liturgicas/sagrada-familia-de-nazaret.html",
+    "lang": "es"
+   }
+  ],
+  "es": {
+   "title": "Amoris laetitia, del papa Francisco",
+   "paras": [
+    "Amoris laetitia, «La alegría del amor», es la exhortación apostólica del papa Francisco sobre el amor en la familia. Lleva fecha del 19 de marzo de 2016, fiesta de San José, y recoge lo que trabajaron los obispos del mundo en dos sínodos sobre la familia, en 2014 y 2015.",
+    "Nació de una pregunta pastoral: cómo acompañar a las familias de hoy, con sus alegrías y sus heridas, sin rebajar el Evangelio y sin dejar a nadie fuera. Por eso el papa empieza mirando la realidad tal como es, y no una familia ideal que no existe.",
+    "Su idea central es que el amor de la familia es un camino que se recorre cada día. No basta con casarse o tener hijos: el amor se cuida, se educa y crece con el tiempo, con paciencia, con perdón y con muchos gestos pequeños.",
+    "Está hecha en nueve capítulos. Empieza con la Palabra de Dios, sigue con la situación actual y la enseñanza de la Iglesia, y llega a su corazón en el capítulo cuarto, un comentario frase por frase del himno al amor de San Pablo (1 Co 13). Luego habla de los hijos, de la educación y de cómo acompañar a quienes viven situaciones difíciles.",
+    "Dos o tres ideas siguen sirviendo: que en casa hacen falta tres palabras, permiso, gracias y perdón; que no hay que terminar el día enojados; y que la familia es una escuela de ternura donde se aprende a mirar al otro con los ojos de Dios.",
+    "Encaja con el domingo de la Sagrada Familia porque la familia de Nazaret tampoco fue perfecta a los ojos del mundo: conoció la pobreza, el exilio y la incertidumbre. Lo que la hizo santa fue vivir unida en Dios, y eso está al alcance de cualquier casa.",
+    "Para un cuarto de hora: lee el capítulo cuarto, desde el número 89, donde el papa comenta «el amor es paciente, es servicial». Es un texto para leer despacio y, si se puede, en voz alta con la familia."
+   ]
+  },
+  "en": {
+   "title": "Amoris laetitia, by Pope Francis",
+   "paras": [
+    "Amoris laetitia, “The Joy of Love,” is Pope Francis’s apostolic exhortation on love in the family. It is dated March 19, 2016, the feast of Saint Joseph, and gathers the work of the world’s bishops in two synods on the family, in 2014 and 2015.",
+    "It was born of a pastoral question: how to accompany families today, with their joys and their wounds, without watering down the Gospel and without leaving anyone out. So the pope begins by looking at reality as it is, not at an ideal family that does not exist.",
+    "Its central idea is that love in the family is a path walked every day. Marrying or having children is not enough: love is cared for, educated and grows over time, with patience, forgiveness and many small gestures.",
+    "It has nine chapters. It begins with the Word of God, moves to today’s situation and the teaching of the Church, and reaches its heart in chapter four, a phrase-by-phrase commentary on Saint Paul’s hymn to love (1 Cor 13). Then it speaks of children, education and how to accompany those in difficult situations.",
+    "Two or three ideas still help: that a home needs three words, please, thank you and sorry; that the day should not end in anger; and that the family is a school of tenderness where we learn to see one another with God’s eyes.",
+    "It fits Holy Family Sunday because the family of Nazareth was not perfect in the eyes of the world either: it knew poverty, exile and uncertainty. What made it holy was living united in God, and that is within reach of any home.",
+    "For a quarter of an hour: read chapter four, from number 89, where the pope comments on “love is patient, love is kind.” It is a text to read slowly and, if possible, aloud with the family."
+   ]
+  }
+ }
+}

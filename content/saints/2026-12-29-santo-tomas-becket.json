@@ -1,0 +1,574 @@
+{
+ "date": "2026-12-29",
+ "slug": "santo-tomas-becket",
+ "kind": "saint",
+ "image": "img/2026-12-29-santo-tomas-becket.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "Santo Tomás Becket",
+  "title": "Arzobispo de Canterbury y mártir",
+  "liturgy": "Quinto día de la Octava de Navidad · memoria libre de Santo Tomás Becket, obispo y mártir",
+  "virtue": "La fortaleza de una conciencia recta",
+  "gesture": "Hoy di la verdad con amabilidad en algo donde te sería más cómodo callar.",
+  "prayer": "Santo Tomás Becket, tú elegiste a Dios antes que la comodidad del poder. Fuiste amigo del rey y lo tenías todo. Pero cuando te hicieron pastor, aprendiste a orar, a ayunar y a servir a los pobres. Y en tu catedral, al caer la tarde, entregaste la vida por la Iglesia. Ruega por los que gobiernan y por los que tienen que decir la verdad aunque les cueste. Ruega también por nuestros obispos y sacerdotes, para que sean buenos pastores. Danos un corazón firme y una conciencia limpia. Que hoy no cambiemos la verdad por un aplauso, ni la fe por un poco de comodidad. Seguimos en Navidad: que el Niño de Belén nos haga valientes. Amén.",
+  "life": [
+   "Tomás nació en Londres hacia 1118, hijo de una familia de comerciantes. Trabajó al servicio del arzobispo de Canterbury y llegó a ser canciller del rey Enrique II de Inglaterra, su gran amigo: un hombre brillante, rico y poderoso.",
+   "En 1162 el rey quiso que fuera arzobispo de Canterbury, pensando que así tendría a la Iglesia de su lado. Tomás fue ordenado sacerdote y consagrado obispo, y cambió de vida: rezaba, ayunaba, servía a los pobres y defendía la libertad de la Iglesia frente al poder del rey.",
+   "La amistad se rompió. Tomás pasó seis años en el exilio, en Francia. A comienzos de diciembre de 1170 volvió a Canterbury, y el 29 de diciembre, a la hora de vísperas, cuatro caballeros del rey le quitaron la vida dentro de su catedral. Según el relato de Edward Grim, que estaba a su lado, dijo que estaba dispuesto a dar la vida por el nombre de Jesús y por la defensa de la Iglesia.",
+   "El papa Alejandro III lo declaró santo en 1173, apenas tres años después. Su tumba se volvió uno de los grandes lugares de peregrinación de Europa, y el mismo rey Enrique hizo penitencia pública. Su fiesta cae en la Octava de Navidad, junto a los otros testigos del Niño de Belén."
+  ],
+  "facts": [
+   "Fue consagrado obispo el 3 de junio de 1162, un día después de ser ordenado sacerdote.",
+   "El papa Alejandro III lo canonizó en 1173, tres años después de su martirio.",
+   "Su santuario de Canterbury fue destruido en 1538, por orden del rey Enrique VIII."
+  ],
+  "book": {
+   "title": "Asesinato en la catedral",
+   "author": "T. S. Eliot, 1935",
+   "quote": "",
+   "cite": "",
+   "note": "El drama en verso que el poeta T. S. Eliot escribió para el festival de la catedral de Canterbury: los últimos días de Tomás y sus tentaciones."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (1 Jn 2,3-11 · Lc 2,22-35)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/29.html"
+   },
+   {
+    "label": "EWTN · Santo Tomás Becket",
+    "url": "https://www.ewtn.com/es/catolicismo/santos/tomas-becket-15096"
+   },
+   {
+    "label": "Edward Grim · The Murder of Thomas Becket (Fordham, Medieval Sourcebook)",
+    "url": "https://sourcebooks.web.fordham.edu/source/Grim-becket.asp"
+   }
+  ],
+  "nameNote": "«Tomás» viene del arameo Te’oma, «gemelo», como el apóstol Tomás, llamado Dídimo (Jn 11,16)."
+ },
+ "en": {
+  "name": "Saint Thomas Becket",
+  "title": "Archbishop of Canterbury and martyr",
+  "liturgy": "Fifth day of the Christmas Octave · optional memorial of Saint Thomas Becket, bishop and martyr",
+  "virtue": "The fortitude of an upright conscience",
+  "gesture": "Today tell the truth kindly in something where it would be easier to stay silent.",
+  "prayer": "Saint Thomas Becket, you chose God over the comfort of power. You were the king’s friend and had everything. But when you were made a shepherd, you learned to pray, to fast and to serve the poor. And in your cathedral, as evening fell, you gave your life for the Church. Pray for those who govern and for those who must tell the truth even when it costs them. Pray also for our bishops and priests, that they may be good shepherds. Give us a firm heart and a clean conscience. May we not trade the truth for applause today, nor our faith for a little comfort. It is still Christmas: may the Child of Bethlehem make us brave. Amen.",
+  "life": [
+   "Thomas was born in London around 1118 into a merchant family. He served the Archbishop of Canterbury and became chancellor to King Henry II of England, his close friend: a brilliant, wealthy and powerful man.",
+   "In 1162 the king wanted him to be Archbishop of Canterbury, thinking that this would keep the Church on his side. Thomas was ordained priest and consecrated bishop, and his life changed: he prayed, fasted, served the poor and defended the freedom of the Church against the king’s power.",
+   "The friendship broke. Thomas spent six years in exile in France. In early December 1170 he returned to Canterbury, and on December 29, at the hour of vespers, four of the king’s knights took his life inside his cathedral. According to Edward Grim, who stood beside him, he said: “For the name of Jesus and the protection of the church I am ready to embrace death.”",
+   "Pope Alexander III declared him a saint in 1173, only three years later. His tomb became one of the great pilgrimage places of Europe, and King Henry himself did public penance. His feast falls in the Christmas Octave, beside the other witnesses of the Child of Bethlehem."
+  ],
+  "facts": [
+   "He was consecrated bishop on June 3, 1162, the day after his ordination to the priesthood.",
+   "Pope Alexander III canonized him in 1173, three years after his martyrdom.",
+   "His shrine at Canterbury was destroyed in 1538 on the orders of King Henry VIII."
+  ],
+  "book": {
+   "title": "Murder in the Cathedral",
+   "author": "T. S. Eliot, 1935",
+   "quote": "",
+   "cite": "",
+   "note": "The verse drama T. S. Eliot wrote for the Canterbury Cathedral festival: Thomas’s last days and his temptations."
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Thomas Becket (New Advent)",
+    "url": "https://www.newadvent.org/cathen/14676a.htm"
+   },
+   {
+    "label": "Edward Grim · The Murder of Thomas Becket (Fordham, Medieval Sourcebook)",
+    "url": "https://sourcebooks.web.fordham.edu/source/Grim-becket.asp"
+   }
+  ],
+  "nameNote": "“Thomas” comes from the Aramaic Te’oma, “twin,” like the apostle Thomas, called Didymus (Jn 11:16)."
+ },
+ "it": {
+  "name": "San Tommaso Becket",
+  "title": "Arcivescovo di Canterbury e martire",
+  "liturgy": "",
+  "virtue": "La fortezza di una coscienza retta",
+  "gesture": "Oggi di’ la verità con gentilezza, anche se sarebbe più comodo tacere.",
+  "prayer": "San Tommaso Becket, tu hai scelto Dio prima della comodità del potere. Donaci un cuore saldo e una coscienza pulita. Amen.",
+  "life": [
+   "Cancelliere e amico del re, poi arcivescovo: diede la vita nella sua cattedrale il 29 dicembre 1170."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Murder in the Cathedral",
+   "author": "T. S. Eliot",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (1 Jn 2,3-11 · Lc 2,22-35)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/29.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Tomás Becket",
+  "title": "Arcebispo de Cantuária e mártir",
+  "liturgy": "",
+  "virtue": "A fortaleza de uma consciência reta",
+  "gesture": "Hoje diz a verdade com amabilidade, mesmo quando seria mais cómodo calar.",
+  "prayer": "São Tomás Becket, tu escolheste Deus antes do conforto do poder. Dá-nos um coração firme e uma consciência limpa. Amém.",
+  "life": [
+   "Chanceler e amigo do rei, depois arcebispo: deu a vida na sua catedral a 29 de dezembro de 1170."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Murder in the Cathedral",
+   "author": "T. S. Eliot",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (1 Jn 2,3-11 · Lc 2,22-35)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/29.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Thomas Becket",
+  "title": "Archevêque de Cantorbéry et martyr",
+  "liturgy": "",
+  "virtue": "La force d’une conscience droite",
+  "gesture": "Aujourd’hui, dis la vérité avec douceur, là où il serait plus confortable de te taire.",
+  "prayer": "Saint Thomas Becket, tu as choisi Dieu plutôt que le confort du pouvoir. Donne-nous un cœur ferme et une conscience pure. Amen.",
+  "life": [
+   "Chancelier et ami du roi, puis archevêque : il donna sa vie dans sa cathédrale le 29 décembre 1170."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Murder in the Cathedral",
+   "author": "T. S. Eliot",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (1 Jn 2,3-11 · Lc 2,22-35)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/29.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Thomas Becket",
+  "title": "Erzbischof von Canterbury und Märtyrer",
+  "liturgy": "",
+  "virtue": "Die Stärke eines aufrechten Gewissens",
+  "gesture": "Sag heute freundlich die Wahrheit, wo Schweigen bequemer wäre.",
+  "prayer": "Heiliger Thomas Becket, du hast Gott der Bequemlichkeit der Macht vorgezogen. Schenke uns ein festes Herz und ein reines Gewissen. Amen.",
+  "life": [
+   "Kanzler und Freund des Königs, dann Erzbischof: er gab am 29. Dezember 1170 in seiner Kathedrale sein Leben."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Murder in the Cathedral",
+   "author": "T. S. Eliot",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (1 Jn 2,3-11 · Lc 2,22-35)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/29.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Thomas Becket",
+  "title": "Archiepiscopus Cantuariensis et martyr",
+  "liturgy": "",
+  "virtue": "Fortitudo rectae conscientiae",
+  "gesture": "Hodie veritatem benigne dic, ubi tacere commodius esset.",
+  "prayer": "Sancte Thoma, Deum praetulisti commodis potestatis. Da nobis cor firmum et conscientiam puram. Amen.",
+  "life": [
+   "Die XXIX Decembris MCLXX in ecclesia sua cathedrali vitam pro Ecclesia dedit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Murder in the Cathedral",
+   "author": "T. S. Eliot",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Evangelio del día (1 Jn 2,3-11 · Lc 2,22-35)",
+    "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/29.html"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Thomas Cantuariensis",
+  "es": "Tomás Becket · Tomás de Canterbury",
+  "it": "Tommaso Becket",
+  "pt": "Tomás Becket",
+  "fr": "Thomas Becket",
+  "en": "Thomas Becket · Thomas of Canterbury",
+  "de": "Thomas Becket",
+  "pl": "Tomasz Becket",
+  "tl": "Tomas Becket",
+  "sw": "Thomas Becket"
+ },
+ "feast": {
+  "es": "29 de diciembre",
+  "en": "December 29",
+  "it": "29 dicembre",
+  "pt": "29 de dezembro",
+  "fr": "29 décembre",
+  "de": "29. Dezember",
+  "la": "Die XXIX Decembris"
+ },
+ "places": [
+  {
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "year": "c. 1118",
+   "es": {
+    "place": "Londres",
+    "note": "Nace en una familia de comerciantes."
+   },
+   "en": {
+    "place": "London",
+    "note": "Born into a merchant family."
+   },
+   "it": {
+    "place": "Londra",
+    "note": "Nasce in una famiglia di mercanti."
+   },
+   "pt": {
+    "place": "Londres",
+    "note": "Nasce numa família de comerciantes."
+   },
+   "fr": {
+    "place": "Londres",
+    "note": "Naît dans une famille de marchands."
+   },
+   "de": {
+    "place": "London",
+    "note": "Geboren in einer Kaufmannsfamilie."
+   },
+   "la": {
+    "place": "Londinium",
+    "note": "Nascitur."
+   }
+  },
+  {
+   "lat": 47.9097,
+   "lon": 3.7128,
+   "year": "1164",
+   "es": {
+    "place": "Pontigny",
+    "note": "Vive en el exilio en esta abadía cisterciense de Francia."
+   },
+   "en": {
+    "place": "Pontigny",
+    "note": "Lives in exile at this Cistercian abbey in France."
+   },
+   "it": {
+    "place": "Pontigny",
+    "note": "In esilio in questa abbazia cistercense."
+   },
+   "pt": {
+    "place": "Pontigny",
+    "note": "No exílio nesta abadia cisterciense."
+   },
+   "fr": {
+    "place": "Pontigny",
+    "note": "En exil dans cette abbaye cistercienne."
+   },
+   "de": {
+    "place": "Pontigny",
+    "note": "Im Exil in dieser Zisterzienserabtei."
+   },
+   "la": {
+    "place": "Pontiniacum",
+    "note": "In exsilio."
+   }
+  },
+  {
+   "lat": 51.2798,
+   "lon": 1.0828,
+   "year": "1170",
+   "es": {
+    "place": "Canterbury",
+    "note": "Arzobispo desde 1162; entrega la vida en su catedral el 29 de diciembre de 1170."
+   },
+   "en": {
+    "place": "Canterbury",
+    "note": "Archbishop from 1162; gives his life in his cathedral on December 29, 1170."
+   },
+   "it": {
+    "place": "Canterbury",
+    "note": "Dà la vita nella sua cattedrale."
+   },
+   "pt": {
+    "place": "Cantuária",
+    "note": "Dá a vida na sua catedral."
+   },
+   "fr": {
+    "place": "Cantorbéry",
+    "note": "Donne sa vie dans sa cathédrale."
+   },
+   "de": {
+    "place": "Canterbury",
+    "note": "Gibt sein Leben in seiner Kathedrale."
+   },
+   "la": {
+    "place": "Cantuaria",
+    "note": "Vitam in ecclesia cathedrali dat."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de Santo Tomás Becket",
+   "lead": "Un motete inglés del siglo XIV escrito en su honor, el canto del Buen Pastor que da la vida y un villancico para seguir en Navidad."
+  },
+  "en": {
+   "title": "Music for Saint Thomas Becket",
+   "lead": "A fourteenth-century English motet in his honor, the chant of the Good Shepherd who lays down his life, and a carol to stay in Christmas."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Thomas gemma Cantuariae / Thomas caesus in Doveria",
+   "sub": {
+    "es": "Motete inglés del siglo XIV",
+    "en": "English motet, 14th century",
+    "it": "Mottetto inglese del XIV secolo",
+    "pt": "Moteto inglês do século XIV",
+    "fr": "Motet anglais du XIVᵉ siècle",
+    "de": "Englische Motette, 14. Jahrhundert",
+    "la": "Motetus Anglicus, saeculo XIV"
+   },
+   "note": {
+    "es": "Dos voces cantan a la vez dos textos: una alaba a Tomás Becket, «joya de Canterbury», que entregó la vida en su catedral; la otra, a otro Tomás, un monje de Dover.",
+    "en": "Two voices sing two texts at once: one praises Thomas Becket, “jewel of Canterbury,” who gave his life in his cathedral; the other, another Thomas, a monk of Dover.",
+    "it": "Due voci cantano insieme due testi: una loda Tommaso Becket, «gemma di Canterbury», ucciso nella sua cattedrale; l'altra un altro Tommaso, monaco ucciso a Dover.",
+    "pt": "Duas vozes cantam ao mesmo tempo dois textos: uma louva Tomás Becket, «joia de Cantuária», morto na sua catedral; a outra, outro Tomás, monge morto em Dover.",
+    "fr": "Deux voix chantent ensemble deux textes : l'une loue Thomas Becket, « joyau de Canterbury », tué dans sa cathédrale ; l'autre, un autre Thomas, moine tué à Douvres.",
+    "de": "Zwei Stimmen singen zugleich zwei Texte: eine preist Thomas Becket, „Edelstein von Canterbury“, ermordet in seiner Kathedrale; die andere einen anderen Thomas, einen in Dover getöteten Mönch.",
+    "la": "Duae voces simul duos textus canunt: altera Thomam Becket, «gemmam Cantuariae», in sua cathedrali occisum, altera alium Thomam, monachum Doveriae occisum laudat."
+   },
+   "listen": [
+    {
+     "by": "Motete anónimo, siglo XIV",
+     "kind": {
+      "es": "voces",
+      "en": "voices",
+      "it": "voci",
+      "pt": "vozes",
+      "fr": "voix",
+      "de": "Stimmen",
+      "la": "voces"
+     },
+     "url": "https://www.youtube.com/watch?v=9Ud-XDJi_ac"
+    }
+   ],
+   "lang": "la"
+  },
+  {
+   "title": "Ego sum pastor bonus",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona de comunión en canto gregoriano",
+    "en": "Gregorian communion antiphon",
+    "it": "Antifona di comunione, canto gregoriano",
+    "pt": "Antífona de comunhão, canto gregoriano",
+    "fr": "Antienne de communion, chant grégorien",
+    "de": "Communio, Gregorianischer Choral",
+    "la": "Antiphona ad communionem"
+   },
+   "note": {
+    "es": "«Yo soy el buen pastor»: las palabras de Jesús (Jn 10) que Tomás vivió hasta el final, como pastor que da la vida por sus ovejas.",
+    "en": "“I am the good shepherd”: the words of Jesus (Jn 10) that Thomas lived to the end, as a shepherd who lays down his life for his sheep.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "Ego sum pastor bonus, alleluia:\net cognosco oves meas,\net cognoscunt me meae, alleluia."
+   ],
+   "tr": {
+    "es": [
+     "Yo soy el buen pastor, aleluya:\nconozco a mis ovejas\ny las mías me conocen, aleluya."
+    ],
+    "en": [
+     "I am the good shepherd, alleluia:\nI know my sheep,\nand mine know me, alleluia."
+    ],
+    "it": [
+     "Io sono il buon pastore, alleluia."
+    ],
+    "pt": [
+     "Eu sou o bom pastor, aleluia."
+    ],
+    "fr": [
+     "Je suis le bon pasteur, alléluia."
+    ],
+    "de": [
+     "Ich bin der gute Hirte, Halleluja."
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Monjes benedictinos de Kansas (KansasMonks)",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=eM7G9XKmpYM"
+    }
+   ]
+  },
+  {
+   "title": "In dulci jubilo",
+   "lang": "la",
+   "sub": {
+    "es": "Villancico alemán y latino, siglo XIV",
+    "en": "German-Latin carol, 14th century",
+    "it": "Canto natalizio tedesco e latino, XIV secolo",
+    "pt": "Cântico alemão e latino, século XIV",
+    "fr": "Chant de Noël allemand et latin, XIVᵉ siècle",
+    "de": "Deutsch-lateinisches Weihnachtslied, 14. Jahrhundert",
+    "la": "Cantio natalicia saeculi XIV"
+   },
+   "note": {
+    "es": "Seguimos en la Octava de Navidad: un villancico de la misma época que el motete de Becket, que mezcla alemán y latín para cantar la alegría del Niño.",
+    "en": "We are still in the Christmas Octave: a carol from the same age as the Becket motet, mixing German and Latin to sing the joy of the Child.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Choir of King’s College, Cambridge",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=LoRaL3m2xt8"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=9Ud-XDJi_ac,eM7G9XKmpYM,LoRaL3m2xt8",
+   "label": {
+    "es": "Santo Tomás Becket: escucha las tres piezas seguidas",
+    "en": "Saint Thomas Becket: play all three pieces",
+    "it": "San Tommaso Becket: ascolta tutti i brani",
+    "pt": "São Tomás Becket: ouve todas as peças",
+    "fr": "Saint Thomas Becket : écoute les trois pièces",
+    "de": "Hl. Thomas Becket: alle Stücke anhören",
+    "la": "S. Thomas Becket: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "EWTN · Santo Tomás Becket",
+    "url": "https://www.ewtn.com/es/catolicismo/santos/tomas-becket-15096",
+    "lang": "es"
+   },
+   {
+    "label": "Edward Grim · The Murder of Thomas Becket (Fordham, Medieval Sourcebook)",
+    "url": "https://sourcebooks.web.fordham.edu/source/Grim-becket.asp",
+    "lang": "en"
+   },
+   {
+    "label": "Catholic Encyclopedia · St. Thomas Becket (New Advent)",
+    "url": "https://www.newadvent.org/cathen/14676a.htm",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Asesinato en la catedral, de T. S. Eliot",
+   "paras": [
+    "Asesinato en la catedral es un drama en verso del poeta T. S. Eliot, estrenado en 1935 en la sala capitular de la catedral de Canterbury, a pocos pasos del lugar donde Tomás entregó la vida. Eliot, poeta nacido en Estados Unidos y bautizado en la Iglesia de Inglaterra, lo escribió por encargo del festival de la catedral.",
+    "La obra no cuenta toda la vida de Tomás: empieza cuando vuelve del exilio, en diciembre de 1170, y termina con su martirio. Todo pasa en pocos días y en un solo lugar, como en las tragedias antiguas.",
+    "La idea central es una pregunta: por qué se hace el bien. A Tomás lo visitan cuatro tentadores. Los primeros le ofrecen placer, poder y alianzas políticas; el último, el más peligroso, le propone ser mártir para ganar gloria. Tomás descubre que la peor traición es hacer lo correcto por una razón equivocada, y se entrega solo a la voluntad de Dios.",
+    "Está hecha en dos partes, separadas por un interludio que es un sermón de Navidad: Tomás predica en su catedral la mañana del 25 de diciembre y habla de la paz de Cristo y de los mártires. Un coro de mujeres pobres de Canterbury acompaña toda la obra con su miedo y su fe.",
+    "Dos o tres ideas siguen sirviendo: que las tentaciones más finas se disfrazan de cosas buenas; que la santidad es dejar que Dios decida; y que la Iglesia no debe convertirse en una fortaleza cerrada, sino quedar con las puertas abiertas.",
+    "Encaja con el día de hoy porque la Iglesia celebra a Tomás en la Octava de Navidad, y el mismo Eliot puso en el centro de la obra un sermón de Navidad: el Niño de Belén y el mártir de Canterbury hablan de la misma paz, que no es la del mundo.",
+    "El drama todavía tiene derechos de autor y no se puede leer gratis en línea; se consigue en bibliotecas y librerías. Para un cuarto de hora gratis: lee el relato de Edward Grim, que estaba al lado de Tomás aquella tarde (en inglés), o la vida del santo en EWTN."
+   ]
+  },
+  "en": {
+   "title": "Murder in the Cathedral, by T. S. Eliot",
+   "paras": [
+    "Murder in the Cathedral is a verse drama by the poet T. S. Eliot, first performed in 1935 in the chapter house of Canterbury Cathedral, a few steps from where Thomas gave his life. Eliot, an American-born poet baptized in the Church of England, wrote it for the cathedral festival.",
+    "The play does not tell Thomas’s whole life: it begins when he returns from exile in December 1170 and ends with his martyrdom. Everything happens in a few days and in one place, as in the ancient tragedies.",
+    "The central idea is a question: why do we do good? Thomas is visited by four tempters. The first offer pleasure, power and political alliances; the last, the most dangerous, suggests he become a martyr for glory. Thomas discovers that the worst betrayal is to do the right thing for the wrong reason, and gives himself only to the will of God.",
+    "It is built in two parts, separated by an interlude that is a Christmas sermon: Thomas preaches in his cathedral on the morning of December 25 about the peace of Christ and the martyrs. A chorus of poor women of Canterbury accompanies the whole play with their fear and their faith.",
+    "Two or three ideas still help: that the subtlest temptations come dressed as good things; that holiness is letting God decide; and that the Church must not become a closed fortress but keep its doors open.",
+    "It fits today because the Church keeps Thomas’s feast in the Christmas Octave, and Eliot himself placed a Christmas sermon at the center of the play: the Child of Bethlehem and the martyr of Canterbury speak of the same peace, which is not the world’s.",
+    "The play is still under copyright and cannot be read free online; it can be found in libraries and bookshops. For a free quarter of an hour: read Edward Grim’s account (he stood beside Thomas that evening) or the Catholic Encyclopedia’s life of the saint."
+   ]
+  }
+ }
+}
