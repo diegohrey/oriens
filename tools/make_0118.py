@@ -59,9 +59,9 @@ D = {'date': '2027-01-18', 'slug': 'santa-margarita-de-hungria', 'kind': 'saint'
  'names': {'la': 'Margarita', 'es': 'Margarita', 'it': 'Margherita', 'pt': 'Margarida', 'fr': 'Marguerite', 'en': 'Margaret', 'de': 'Margareta', 'pl': 'Małgorzata', 'tl': 'Margarita', 'sw': 'Margareta'},
  'feast': k('18 de enero', 'January 18', '18 gennaio', '18 de janeiro', '18 janvier', '18. Januar', 'Die XVIII Ianuarii'),
  'places': [
-  {'lat': 47.0930, 'lon': 17.9110, 'year': 1246, **{L: {'place': p, 'note': n} for L, p, n in [
+  {'lat': 47.0930, 'lon': 17.9110, 'year': '1246', **{L: {'place': p, 'note': n} for L, p, n in [
     ('es', 'Veszprém', 'De niña vive con las dominicas.'), ('en', 'Veszprém', 'As a child she lives with the Dominican nuns.'), ('it', 'Veszprém', 'Bambina presso le domenicane.'), ('pt', 'Veszprém', 'Criança junto das dominicanas.'), ('fr', 'Veszprém', 'Enfant chez les dominicaines.'), ('de', 'Veszprém', 'Als Kind bei den Dominikanerinnen.'), ('la', 'Vesprimium', 'Puella apud moniales.')]}},
-  {'lat': 47.5270, 'lon': 19.0470, 'year': 1270, **{L: {'place': p, 'note': n} for L, p, n in [
+  {'lat': 47.5270, 'lon': 19.0470, 'year': '1270', **{L: {'place': p, 'note': n} for L, p, n in [
     ('es', 'Isla Margarita, Budapest', 'Vive y parte hacia Dios en el convento de la isla.'), ('en', 'Margaret Island, Budapest', 'Lives and goes home to God in the island convent.'), ('it', 'Isola Margherita, Budapest', 'Vive nel convento dell’isola.'), ('pt', 'Ilha Margarida, Budapeste', 'Vive no convento da ilha.'), ('fr', 'Île Marguerite, Budapest', 'Vit au couvent de l’île.'), ('de', 'Margareteninsel, Budapest', 'Lebt im Inselkloster.'), ('la', 'Insula Margaritae', 'In monasterio insulae vivit.')]}}],
  'hymnsIntro': {'es': {'title': 'La música de Santa Margarita de Hungría', 'lead': 'La Salve de los dominicos, un antiguo canto húngaro a la Virgen y el canto de Taizé que reúne a cristianos de muchas iglesias.'},
                 'en': {'title': 'Music for Saint Margaret of Hungary', 'lead': 'The Dominican Salve Regina, an old Hungarian hymn to the Virgin, and the Taizé chant that gathers Christians of many churches.'}},

@@ -248,7 +248,7 @@
   {
    "lat": 51.6776,
    "lon": 6.1617,
-   "year": 1837,
+   "year": "1837",
    "es": {
     "place": "Goch",
     "note": "Nace en un pueblo pequeño de la Baja Renania."
@@ -281,7 +281,7 @@
   {
    "lat": 51.3333,
    "lon": 6.1667,
-   "year": 1875,
+   "year": "1875",
    "es": {
     "place": "Steyl",
     "note": "Abre la casa misionera junto al río Mosa."

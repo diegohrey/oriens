@@ -248,7 +248,7 @@
   {
    "lat": 47.093,
    "lon": 17.911,
-   "year": 1246,
+   "year": "1246",
    "es": {
     "place": "Veszprém",
     "note": "De niña vive con las dominicas."
@@ -281,7 +281,7 @@
   {
    "lat": 47.527,
    "lon": 19.047,
-   "year": 1270,
+   "year": "1270",
    "es": {
     "place": "Isla Margarita, Budapest",
     "note": "Vive y parte hacia Dios en el convento de la isla."

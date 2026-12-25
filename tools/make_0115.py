@@ -58,9 +58,9 @@ D = {'date': '2027-01-15', 'slug': 'san-arnoldo-janssen', 'kind': 'saint', 'era'
  'names': {'la': 'Arnoldus', 'es': 'Arnoldo', 'it': 'Arnoldo', 'pt': 'Arnaldo', 'fr': 'Arnold', 'en': 'Arnold', 'de': 'Arnold', 'pl': 'Arnold', 'tl': 'Arnoldo', 'sw': 'Arnoldi'},
  'feast': k('15 de enero', 'January 15', '15 gennaio', '15 de janeiro', '15 janvier', '15. Januar', 'Die XV Ianuarii'),
  'places': [
-  {'lat': 51.6776, 'lon': 6.1617, 'year': 1837, **{L: {'place': p, 'note': n} for L, p, n in [
+  {'lat': 51.6776, 'lon': 6.1617, 'year': '1837', **{L: {'place': p, 'note': n} for L, p, n in [
     ('es', 'Goch', 'Nace en un pueblo pequeño de la Baja Renania.'), ('en', 'Goch', 'Born in a small Lower Rhine town.'), ('it', 'Goch', 'Nasce nella Bassa Renania.'), ('pt', 'Goch', 'Nasce na Baixa Renânia.'), ('fr', 'Goch', 'Naît en Basse-Rhénanie.'), ('de', 'Goch', 'Geboren am Niederrhein.'), ('la', 'Goch', 'Nascitur.')]}},
-  {'lat': 51.3333, 'lon': 6.1667, 'year': 1875, **{L: {'place': p, 'note': n} for L, p, n in [
+  {'lat': 51.3333, 'lon': 6.1667, 'year': '1875', **{L: {'place': p, 'note': n} for L, p, n in [
     ('es', 'Steyl', 'Abre la casa misionera junto al río Mosa.'), ('en', 'Steyl', 'Opens the mission house by the river Maas.'), ('it', 'Steyl', 'Apre la casa missionaria.'), ('pt', 'Steyl', 'Abre a casa missionária.'), ('fr', 'Steyl', 'Ouvre la maison missionnaire.'), ('de', 'Steyl', 'Eröffnet das Missionshaus.'), ('la', 'Steyl', 'Domum missionariam aperit.')]}}],
  'hymnsIntro': {'es': {'title': 'La música de San Arnoldo Janssen', 'lead': 'Dos cantos al Espíritu Santo, a quien Arnoldo confiaba sus obras, y la gran fantasía de Bach sobre el coral alemán «Ven, Espíritu Santo».'},
                 'en': {'title': 'Music for Saint Arnold Janssen', 'lead': 'Two chants to the Holy Spirit, to whom Arnold entrusted his works, and Bach’s great fantasia on the German chorale “Come, Holy Spirit.”'}},
