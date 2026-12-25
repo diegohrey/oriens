@@ -9,9 +9,9 @@ OR43 = {'label': 'Gregory Nazianzen · Oration 43, on Basil the Great (New Adven
 
 AM = ('Santos Basilio y Gregorio, / amigos en Dios, // ustedes estudiaron juntos / y conocían dos caminos: / el que llevaba a la iglesia / y el que llevaba a los maestros. / Y eligieron primero el de Dios. // '
       'Gracias por su amistad, / tan fuerte que parecían una sola alma en dos cuerpos. // '
-      'Bendigan hoy a nuestros amigos, / a los de siempre / y a los que están lejos. / Que nuestras amistades nos acerquen a ti. // '
-      'Rueguen por los que estudian / y por los que enseñan, / para que busquen la verdad / con humildad. // Y que la fe que ustedes defendieron / la recemos hoy en el Credo con amor. // '
-      'Y danos, como a Basilio, / manos abiertas para los pobres. // Amén.')
+      'Bendigan hoy a nuestros amigos, / a los de siempre / y a los que están lejos. / Que nuestras amistades nos acerquen a Dios. // '
+      'Rueguen por los que estudian / y por los que enseñan, / para que busquen la verdad / con humildad. // Que la fe que ustedes defendieron / la recemos hoy en el Credo con amor. // '
+      'Y pidan para nosotros, / como Basilio, / manos abiertas para los pobres. // Amén.')
 PM = ('Se pone el sol en Bucaramanga. / Te acompañamos en tus sueños. // '
       'San Basilio cuenta que los cristianos / saludaban la luz de la tarde / con un himno muy antiguo: / «Luz gozosa». // '
       'Esta noche, / al encender una lámpara en casa, / da gracias por la luz de Cristo / que no se apaga. // '
@@ -19,8 +19,8 @@ PM = ('Se pone el sol en Bucaramanga. / Te acompañamos en tus sueños. // '
       'Basilio y Gregorio, / rueguen por nosotros / y por nuestros amigos. // Que el Señor guarde nuestro descanso. / Duerme en paz. // Amén.')
 PR_EN = ('Saints Basil and Gregory, friends in God, you studied together and knew two roads: the one that led to the church and the one that led to the teachers. '
          'And you chose God’s road first. Thank you for your friendship, so strong that you seemed to be one soul in two bodies. Bless our friends today, old friends '
-         'and those far away. May our friendships bring us closer to you. Pray for those who study and those who teach, that they may seek the truth with humility. And may we pray the faith you defended in the Creed today with love. '
-         'And give us, like Basil, open hands for the poor. Amen.')
+         'and those far away. May our friendships bring us closer to God. Pray for those who study and those who teach, that they may seek the truth with humility. May we pray the faith you defended in the Creed today with love. '
+         'And ask for us, like Basil, open hands for the poor. Amen.')
 
 D = {'date': '2027-01-02', 'slug': 'san-basilio-y-san-gregorio', 'kind': 'saint', 'era': 'antigua',
  'es': {'name': 'Santos Basilio Magno y Gregorio Nacianceno', 'title': 'Obispos y doctores de la Iglesia', 'am': AM, 'pm': PM,
