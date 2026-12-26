@@ -20,7 +20,7 @@ D = {'date': '2027-04-04', 'slug': 'domingo-de-la-divina-misericordia', 'kind': 
  'es': {'name': 'Domingo de la Divina Misericordia', 'title': 'Señor mío y Dios mío', 'am': AM, 'pm': PM,
   'liturgy': 'II Domingo de Pascua o de la Divina Misericordia · Hch 4,32-35; Sal 117; 1 Jn 5,1-6; Jn 20,19-31',
   'virtue': 'Confianza',
-  'gesture': 'Hoy perdona a alguien, o pide perdón, sin esperar a mañana.',
+  'gesture': 'Hoy perdona a alguien sin esperar a mañana.',
   'life': ['El segundo domingo de Pascua cierra la octava. El Evangelio cuenta que, al anochecer del día de la Resurrección, los discípulos estaban encerrados por miedo. Jesús entró, se puso en medio y les dijo: paz a vosotros. Les mostró las manos y el costado, sopló sobre ellos y les dio el Espíritu Santo para perdonar los pecados.',
            'Tomás no estaba, y no quiso creer: si no meto mi mano en su costado, no lo creeré. A los ocho días Jesús volvió, lo invitó a tocar sus llagas, y Tomás hizo la confesión de fe más alta del Evangelio: Señor mío y Dios mío. Jesús le dijo: dichosos los que crean sin haber visto. La primera lectura cuenta que los creyentes tenían un solo corazón y una sola alma, y nadie pasaba necesidad.',
            'Desde el año 2000 este domingo se llama también de la Divina Misericordia. San Juan Pablo II lo estableció el día en que canonizó a Santa Faustina Kowalska, una religiosa polaca que escribió en su Diario lo que Jesús le pidió: dar a conocer su misericordia, con la imagen de Jesús misericordioso y las palabras «Jesús, en ti confío».',
