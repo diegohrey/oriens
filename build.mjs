@@ -195,6 +195,21 @@ ${body}
 const isMystery = s => s.kind === 'feast';
 const readLabel = (s, t) => isMystery(s) ? t.readStory : t.readLife;
 
+// Saludo y palabra del día: un recuadro legible sobre el cielo, con su significado y la invitación a corregir.
+function helloBlock(s, L, link) {
+  const g = saludo(s.date), p = palabra(s.date), t = T[L], h = t.helpLang;
+  if (!g && !p) return '';
+  const meaning = g ? (L === 'es' ? `«Buenos días» en ${g.es}${g.where ? ' · ' + g.where : ''}` : L === 'en' ? `“Good morning” in ${g.lang}${g.where ? ' · ' + g.where : ''}` : g.lang) : '';
+  const gl = `<p class="hello-greet"><span class="hello-label">${esc(t.greetingLabel)}</span><strong lang="${g.code}">${esc(g.am)}</strong><span class="hello-meaning">${esc(meaning)}</span></p>`;
+  let wl = '';
+  if (p) {
+    const tr = p.w[L] || p.w.en, root = L === 'es' ? (p.w.root ? 'viene del ' + [p.w.root, p.w.mean].filter(Boolean).join(', ') : p.w.mean || '') : L === 'en' ? p.w.mean_en : '';
+    wl = `<p class="hello-word"><span class="hello-label">${esc(t.wotdLabel)}</span><strong lang="${p.g.code}">${esc(p.word)}</strong>${p.pron && p.g.code !== L ? ` <span class="pron">(${esc(p.pron)})</span>` : ''}${tr && tr !== p.word ? ` <span class="eq">= ${esc(tr)}</span>` : ''}${root ? `<span class="hello-root">${esc(root.charAt(0).toUpperCase() + root.slice(1))}</span>` : ''}</p>`;
+  }
+  const links = `<p class="hello-links"><a href="${link('es/dios-en-idiomas/')}">${esc(t.wotdPlay)} →</a>${h && p ? `<br>🙏 ${esc(h.text)} <a href="${wa(h.msg + `${p.g.lang}: ${p.g.am} / ${p.word} — `)}" rel="noopener">${esc(h.cta)}</a>` : ''}</p>`;
+  return `<div class="hello">${gl}${wl}${links}</div>`;
+}
+
 // Bloque principal de un santo: cielo, dibujo saliendo del horizonte, nombre y oración. Sin venta: la compañía va primero.
 function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   const c = s[L], t = T[L];
@@ -202,8 +217,7 @@ function saintHero(s, L, link, { headingTag = 'h1', ficha = true } = {}) {
   <div class="sky-text">
     <p class="masthead" data-f="edition">${esc(editionLabel(s.date, L))}</p>
     ${ficha ? `<p class="vow">${esc(t.vow)}</p>` : ''}
-    ${(g => g ? `<p class="greeting"><span class="quiet">${esc(t.greetingLabel)}:</span> <strong lang="${g.code}">${esc(g.am)}</strong> <span class="quiet">· ${esc(g.lang)}</span></p>` : '')(saludo(s.date))}
-    ${(p => p ? `<p class="greeting wotd"><span class="quiet">${esc(t.wotdLabel)}:</span> <strong lang="${p.g.code}">${esc(p.word)}</strong>${p.pron && p.g.code !== L ? ` <span class="quiet">(${esc(p.pron)})</span>` : ''} <span class="quiet">· ${esc(p.g.lang)}</span>${(p.w[L] || p.w.en) !== p.word ? ` = <em>${esc(p.w[L] || p.w.en)}</em>` : ''}${L === 'es' || L === 'en' ? ` <span class="quiet">— ${esc(L === 'es' ? p.w.root : '')}${L === 'es' ? ', ' : ''}${esc(L === 'es' ? p.w.mean : p.w.mean_en)}</span>` : ''} <a class="wotd-play" href="${link('es/dios-en-idiomas/')}">${esc(t.wotdPlay)} →</a></p>${helpLang(L, `${p.g.lang}: ${p.g.am} / ${p.word} — `)}` : '')(palabra(s.date))}
+    ${helloBlock(s, L, link)}
     ${(d => d ? `<p class="novena-link"><a href="${link(novenaPath(L))}#dia-${d.n}">🕯️ ${esc(novenaOf(L).ui.heroLink.replace('{n}', d.n))}</a></p>` : '')(NOVENA.days.find(d => d.date === s.date))}
     <p class="dateline"><span data-f="date">${esc(dateLabel(s, L))}</span></p>
     <p class="litline" data-f="lit">${litLine(s.date, L, s)}</p>

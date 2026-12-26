@@ -23,7 +23,7 @@ export const LT = {
     ranks: ranks(['Solemnidad', 'Fiesta', 'Memoria', 'Memoria libre']),
     colors: cols(['morado', 'rosa', 'blanco', 'rojo', 'verde'], ['espera y conversión', 'alegría en medio de la espera (Gaudete y Laetare)', 'gloria y alegría: el Señor, la Virgen y los santos no mártires', 'el fuego del Espíritu, la Pasión y los mártires', 'esperanza: la vida que crece día a día']),
     symbols: syms(['La corona: una vela más cada domingo, hasta la Navidad.', 'La estrella de Belén: Dios con nosotros.', 'La espiga: la Palabra que madura en la vida de cada día.', 'La cruz y la ceniza: cuarenta días de conversión.', 'La palma: del Domingo de Ramos a la cruz y al sepulcro.', 'El cirio pascual: Cristo resucitado, luz del mundo, durante cincuenta días.']),
-    edition: (y, n) => `Año ${R(y)} · N.º ${n}`, num: n => `N.º ${n}`, colorWord: 'color',
+    edition: (y, n) => `Oriens · día ${n} · año ${R(y)}`, num: n => `N.º ${n}`, colorWord: 'color',
     cal: { lead: 'El calendario de Oriens: cada amanecer un santo, dentro del año litúrgico de la Iglesia, con su tiempo, su color y sus símbolos.', year: (a, b, s, w) => `Año litúrgico ${a}–${b} · ciclo dominical ${s} · ferial ${w}`, colorsTitle: 'Los colores de la liturgia', seasonsTitle: 'Los tiempos y sus símbolos', note: 'Calendario Romano General, con la Epifanía, la Ascensión y el Corpus Christi en domingo, como se celebran en Colombia. El color es el de la celebración del día.', today: 'Hoy', galleryTitle: 'Todos los santos de Oriens', galleryLead: 'Del más reciente al primero.' }
   },
   en: {
@@ -34,7 +34,7 @@ export const LT = {
     ranks: ranks(['Solemnity', 'Feast', 'Memorial', 'Optional memorial']),
     colors: cols(['violet', 'rose', 'white', 'red', 'green'], ['waiting and conversion', 'joy amid the waiting (Gaudete and Laetare)', 'glory and joy: the Lord, Our Lady and saints who were not martyrs', 'the fire of the Spirit, the Passion and the martyrs', 'hope: life growing day by day']),
     symbols: syms(['The wreath: one more candle each Sunday until Christmas.', 'The star of Bethlehem: God with us.', 'The ear of wheat: the Word ripening in everyday life.', 'The cross and the ashes: forty days of conversion.', 'The palm: from Palm Sunday to the cross and the tomb.', 'The paschal candle: the risen Christ, light of the world, for fifty days.']),
-    edition: (y, n) => `Year ${R(y)} · No. ${n}`, num: n => `No. ${n}`, colorWord: 'colour',
+    edition: (y, n) => `Oriens · day ${n} · year ${R(y)}`, num: n => `No. ${n}`, colorWord: 'colour',
     cal: { lead: 'The Oriens calendar: a saint at every sunrise, set within the Church’s liturgical year, with its seasons, colours and symbols.', year: (a, b, s, w) => `Liturgical year ${a}–${b} · Sunday cycle ${s} · weekday cycle ${w}`, colorsTitle: 'The colours of the liturgy', seasonsTitle: 'The seasons and their symbols', note: 'General Roman Calendar, with Epiphany, Ascension and Corpus Christi kept on Sunday, as in Colombia. The colour is that of the day’s celebration.', today: 'Today', galleryTitle: 'Every saint in Oriens', galleryLead: 'Newest first.' }
   },
   it: {
