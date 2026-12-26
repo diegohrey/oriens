@@ -1,0 +1,510 @@
+{
+ "date": "2027-02-13",
+ "slug": "beato-jordan-de-sajonia",
+ "kind": "saint",
+ "image": "img/2027-02-13-beato-jordan-de-sajonia.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "Beato Jordán de Sajonia",
+  "title": "Sacerdote dominico, sucesor de Santo Domingo",
+  "liturgy": "Sábado después de Ceniza · Martirologio: Beato Jordán de Sajonia, presbítero · Is 58,9b-14; Sal 86; Lc 5,27-32",
+  "virtue": "La alegría de llamar a otros a Cristo",
+  "gesture": "Hoy dile a un joven que Dios cuenta con él.",
+  "prayer": "Beato Jordán de Sajonia, eras estudiante en París cuando conociste a Santo Domingo. Al año siguiente te hiciste fraile predicador. Después guiaste la Orden de Domingo, y tu palabra encendía a los jóvenes: bajo tu cuidado, los frailes pasaron de unos trescientos a cuatro mil. Tu regla de vida era sencilla: vivir honestamente, amar y enseñar. Y la viviste con alegría hasta el final. Hoy el Evangelio cuenta que Jesús llamó a Leví, un cobrador de impuestos, y le dijo: sígueme. Y Leví lo dejó todo y lo siguió. Señor, llama hoy a muchos jóvenes a seguirte. Y a nosotros danos un corazón disponible, para responder sin miedo cuando nos llames. Amén.",
+  "life": [
+   "Jordán nació en Westfalia, en Alemania, a finales del siglo doce. Poco se sabe de sus primeros años. Estudiaba en París cuando, en 1219, conoció a Santo Domingo de Guzmán, que lo eligió como confesor. Al año siguiente, en 1220, tomó el hábito de los frailes predicadores.",
+   "Fue provincial de Lombardía y, tras la partida de Santo Domingo al cielo en 1221, quedó al frente de la Orden como su sucesor. Trabajó en las primeras Constituciones de los dominicos y escribió un librito sobre los comienzos de la Orden, que hoy es la fuente principal para conocer a Santo Domingo.",
+   "Fue un gran predicador, sobre todo entre los estudiantes de las universidades, y durante unos veinte años recorrió Europa predicando. Bajo su guía, los frailes pasaron de unos trescientos a cuatro mil, y los conventos de treinta a trescientos. Se conservan sus cartas a la beata Diana de Andaló, una monja dominica de Bolonia. Según la tradición dominicana, fue él quien introdujo el canto de la Salve después de Completas.",
+   "Su lema era «vivir honestamente, amar, enseñar». Volviendo de una peregrinación a Tierra Santa, partió al cielo en un naufragio cerca de Acre, en 1237. Los frailes encontraron su cuerpo y lo sepultaron en su iglesia. La Iglesia lo venera como beato."
+  ],
+  "facts": [
+   "Santo Domingo lo eligió como confesor en París, en 1219.",
+   "Bajo su guía los dominicos pasaron de unos trescientos a cuatro mil frailes.",
+   "Escribió el primer relato de los comienzos de la Orden de Predicadores."
+  ],
+  "book": {
+   "title": "Santo Domingo de Guzmán",
+   "author": "Benedicto XVI, catequesis de 2010",
+   "quote": "Hablaba siempre con Dios y de Dios.",
+   "cite": "Benedicto XVI, 3 de febrero de 2010, recordando las palabras de Jordán sobre Domingo",
+   "note": "La catequesis de Benedicto XVI sobre Santo Domingo, que se apoya en lo que escribió de él el beato Jordán."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de febrero de 2027: sábado después de Ceniza",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-13"
+   },
+   {
+    "label": "Vatican News · Beato Jordán de Sajonia, sacerdote dominico",
+    "url": "https://www.vaticannews.va/es/santos/02/13/b--jordan-de-saxonia--sacerdote-dominico.html"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 3 de febrero de 2010: Santo Domingo de Guzmán (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100203.html"
+   }
+  ],
+  "nameNote": "«Jordán» viene del río Jordán, donde Jesús fue bautizado. En alemán se dice Jordan."
+ },
+ "en": {
+  "name": "Blessed Jordan of Saxony",
+  "title": "Dominican priest, successor of Saint Dominic",
+  "liturgy": "Saturday after Ash Wednesday · Roman Martyrology: Blessed Jordan of Saxony, priest · Is 58:9b-14; Ps 86; Lk 5:27-32",
+  "virtue": "The joy of calling others to Christ",
+  "gesture": "Today tell a young person that God is counting on them.",
+  "prayer": "Blessed Jordan of Saxony, you were a student in Paris when you met Saint Dominic. The following year you became a friar preacher. Later you led Dominic’s Order, and your words set young people on fire: under your care, the friars grew from about three hundred to four thousand. Your rule of life was simple: live honestly, love and teach. And you lived it joyfully to the end. Today the Gospel tells how Jesus called Levi, a tax collector, and said to him: follow me. And Levi left everything and followed him. Lord, call many young people to follow you today. And give us a willing heart, to answer without fear when you call. Amen.",
+  "life": [
+   "Jordan was born in Westphalia, Germany, at the end of the twelfth century. Little is known of his early years. He was studying in Paris when, in 1219, he met Saint Dominic, who chose him as his confessor. The following year, 1220, he took the habit of the Friars Preachers.",
+   "He was provincial of Lombardy and, after Saint Dominic went to heaven in 1221, he led the Order as his successor. He worked on the first Dominican Constitutions and wrote a small book on the beginnings of the Order, which today is the main source for knowing Saint Dominic.",
+   "He was a great preacher, above all among university students, and for some twenty years he travelled Europe preaching. Under his guidance the friars grew from about three hundred to four thousand, and the houses from thirty to three hundred. His letters to Blessed Diana d’Andalò, a Dominican nun of Bologna, survive. According to Dominican tradition, he introduced the singing of the Salve Regina after Compline.",
+   "His motto was “live honestly, love, teach.” Returning from a pilgrimage to the Holy Land, he went to heaven in a shipwreck near Acre in 1237. The friars found his body and buried it in their church. The Church honors him as Blessed."
+  ],
+  "facts": [
+   "Saint Dominic chose him as his confessor in Paris in 1219.",
+   "Under his guidance the Dominicans grew from about three hundred to four thousand friars.",
+   "He wrote the first account of the beginnings of the Order of Preachers."
+  ],
+  "book": {
+   "title": "Saint Dominic",
+   "author": "Benedict XVI, catechesis of 2010",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI’s catechesis on Saint Dominic, which draws on what Blessed Jordan wrote about him."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Blessed Jordan of Saxony, Dominican",
+    "url": "https://www.vaticannews.va/en/saints/02/13/b--jordan-of-saxony--dominican-.html"
+   },
+   {
+    "label": "Benedict XVI · General audience of February 3, 2010: Saint Dominic (vatican.va, in Spanish)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100203.html"
+   }
+  ],
+  "nameNote": "“Jordan” comes from the river Jordan, where Jesus was baptized."
+ },
+ "it": {
+  "name": "Beato Giordano di Sassonia",
+  "title": "Domenicano",
+  "liturgy": "",
+  "virtue": "Gioia di chiamare a Cristo",
+  "gesture": "Oggi di’ a un giovane che Dio conta su di lui.",
+  "prayer": "Beato Giordano, prega per noi. Amen.",
+  "life": [
+   "Successore di san Domenico, salito al cielo nel 1237."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De sancto Dominico, MMX",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de febrero de 2027: sábado después de Ceniza",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Beato Jordão da Saxónia",
+  "title": "Dominicano",
+  "liturgy": "",
+  "virtue": "Alegria de chamar a Cristo",
+  "gesture": "Hoje diz a um jovem que Deus conta com ele.",
+  "prayer": "Beato Jordão, roga por nós. Amém.",
+  "life": [
+   "Sucessor de São Domingos."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De sancto Dominico, MMX",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de febrero de 2027: sábado después de Ceniza",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Bienheureux Jourdain de Saxe",
+  "title": "Dominicain",
+  "liturgy": "",
+  "virtue": "La joie d’appeler au Christ",
+  "gesture": "Aujourd’hui, dis à un jeune que Dieu compte sur lui.",
+  "prayer": "Bienheureux Jourdain, prie pour nous. Amen.",
+  "life": [
+   "Successeur de saint Dominique."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De sancto Dominico, MMX",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de febrero de 2027: sábado después de Ceniza",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Seliger Jordan von Sachsen",
+  "title": "Dominikaner",
+  "liturgy": "",
+  "virtue": "Freude, zu Christus zu rufen",
+  "gesture": "Sage heute einem jungen Menschen, dass Gott auf ihn zählt.",
+  "prayer": "Seliger Jordan, bitte für uns. Amen.",
+  "life": [
+   "Nachfolger des heiligen Dominikus."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De sancto Dominico, MMX",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de febrero de 2027: sábado después de Ceniza",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Beatus Iordanus de Saxonia",
+  "title": "Ordinis Praedicatorum",
+  "liturgy": "",
+  "virtue": "Gaudium vocandi ad Christum",
+  "gesture": "Hodie iuveni dic Deum in eo confidere.",
+  "prayer": "Beate Iordane, ora pro nobis. Amen.",
+  "life": [
+   "Successor sancti Dominici."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De sancto Dominico, MMX",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de febrero de 2027: sábado después de Ceniza",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Iordanus",
+  "es": "Jordán",
+  "it": "Giordano",
+  "pt": "Jordão",
+  "fr": "Jourdain",
+  "en": "Jordan",
+  "de": "Jordan",
+  "pl": "Jordan",
+  "tl": "Jordan",
+  "sw": "Yordani"
+ },
+ "feast": {
+  "es": "13 de febrero",
+  "en": "February 13",
+  "it": "13 febbraio",
+  "pt": "13 de fevereiro",
+  "fr": "13 février",
+  "de": "13. Februar",
+  "la": "Idibus Februariis"
+ },
+ "places": [
+  {
+   "lat": 48.853,
+   "lon": 2.3499,
+   "year": "1219",
+   "es": {
+    "place": "París",
+    "note": "Conoce a Santo Domingo."
+   },
+   "en": {
+    "place": "Paris",
+    "note": "Meets Saint Dominic."
+   },
+   "it": {
+    "place": "Parigi",
+    "note": "Incontra san Domenico."
+   },
+   "pt": {
+    "place": "Paris",
+    "note": "Conhece São Domingos."
+   },
+   "fr": {
+    "place": "Paris",
+    "note": "Rencontre saint Dominique."
+   },
+   "de": {
+    "place": "Paris",
+    "note": "Begegnung mit Dominikus."
+   },
+   "la": {
+    "place": "Lutetia",
+    "note": "Sanctum Dominicum convenit."
+   }
+  },
+  {
+   "lat": 32.9271,
+   "lon": 35.0818,
+   "year": "1237",
+   "es": {
+    "place": "Acre",
+    "note": "Parte al cielo en un naufragio."
+   },
+   "en": {
+    "place": "Acre",
+    "note": "Goes to heaven in a shipwreck."
+   },
+   "it": {
+    "place": "Acri",
+    "note": "Naufragio."
+   },
+   "pt": {
+    "place": "Acre",
+    "note": "Naufrágio."
+   },
+   "fr": {
+    "place": "Saint-Jean-d’Acre",
+    "note": "Naufrage."
+   },
+   "de": {
+    "place": "Akko",
+    "note": "Schiffbruch."
+   },
+   "la": {
+    "place": "Ptolemais",
+    "note": "Naufragium."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del beato Jordán de Sajonia",
+   "lead": "La Salve dominicana, que según la tradición él hizo cantar cada noche, la antífona «O lumen Ecclesiae» a Santo Domingo, y el salmo 86 del día, «Inclina, Señor, tu oído», en el canto propio de los dominicos."
+  },
+  "en": {
+   "title": "Music for Blessed Jordan of Saxony",
+   "lead": "The Dominican Salve Regina, which tradition says he had sung each night, the antiphon “O lumen Ecclesiae” to Saint Dominic, and the day’s Psalm 86, “Incline your ear, O Lord,” in the Dominicans’ own chant."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Salve Regina, canto dominicano",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona mariana de la noche",
+    "en": "Marian antiphon of the night",
+    "it": "Antifona mariana della notte",
+    "pt": "Antífona mariana da noite",
+    "fr": "Antienne mariale du soir",
+    "de": "Marianische Nachtantiphon",
+    "la": "Antiphona"
+   },
+   "note": {
+    "es": "Los dominicos la cantan cada noche en procesión al final de Completas, una costumbre que la tradición atribuye al beato Jordán.",
+    "en": "The Dominicans sing it each night in procession at the end of Compline, a custom tradition attributes to Blessed Jordan.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "DominicanaVideo",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=PwM3C0_WpTw"
+    }
+   ]
+  },
+  {
+   "title": "O lumen Ecclesiae",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona a Santo Domingo",
+    "en": "Antiphon to Saint Dominic",
+    "it": "Antifona a san Domenico",
+    "pt": "Antífona a São Domingos",
+    "fr": "Antienne à saint Dominique",
+    "de": "Antiphon an den heiligen Dominikus",
+    "la": "Antiphona"
+   },
+   "note": {
+    "es": "«Oh luz de la Iglesia, doctor de la verdad»: el canto de los dominicos a su fundador, el padre a quien Jordán sucedió.",
+    "en": "“O light of the Church, teacher of truth”: the Dominicans’ song to their founder, the father Jordan succeeded.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Frailes dominicos de Inglaterra (Godzdogz)",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=Ic2SFS1LbrM"
+    }
+   ]
+  },
+  {
+   "title": "Inclina, Domine",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 86, canto dominicano",
+    "en": "Psalm 86, Dominican chant",
+    "it": "Salmo 86, canto domenicano",
+    "pt": "Salmo 86, canto dominicano",
+    "fr": "Psaume 86, chant dominicain",
+    "de": "Psalm 86, dominikanischer Choral",
+    "la": "Psalmus LXXXV"
+   },
+   "note": {
+    "es": "El salmo responsorial de hoy, «Inclina tu oído, Señor, y respóndeme», en el canto propio de la Orden de Predicadores.",
+    "en": "Today’s responsorial psalm, “Incline your ear, O Lord, and answer me,” in the chant of the Order of Preachers.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "OPChant",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=onOyRR_Z644"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=PwM3C0_WpTw,Ic2SFS1LbrM,onOyRR_Z644",
+   "label": {
+    "es": "Beato Jordán de Sajonia: escucha las tres piezas seguidas",
+    "en": "Blessed Jordan of Saxony: play all three pieces",
+    "it": "Beato Giordano: ascolta tutti i brani",
+    "pt": "Beato Jordão: ouve todas as peças",
+    "fr": "Bienheureux Jourdain : écoute les trois pièces",
+    "de": "Seliger Jordan: alle Stücke anhören",
+    "la": "Beatus Iordanus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 3 de febrero de 2010: Santo Domingo de Guzmán (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2010/documents/hf_ben-xvi_aud_20100203.html",
+    "lang": "es"
+   },
+   {
+    "label": "Vatican News · Blessed Jordan of Saxony, Dominican",
+    "url": "https://www.vaticannews.va/en/saints/02/13/b--jordan-of-saxony--dominican-.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Santo Domingo de Guzmán",
+   "paras": [
+    "El 3 de febrero de 2010 Benedicto XVI dedicó su catequesis de los miércoles a Santo Domingo de Guzmán, dentro de una serie sobre las órdenes que renovaron la Iglesia en la Edad Media.",
+    "Empieza con una oración del beato Jordán de Sajonia, su sucesor, que decía de Domingo que hablaba siempre con Dios y de Dios. En los santos, comenta el Papa, el amor a Dios y el amor al prójimo van siempre juntos.",
+    "Cuenta su vida: nació en Caleruega, en Castilla, hacia 1170; estudió en Palencia, y en un tiempo de hambre vendió sus libros, que eran valiosísimos, para dar de comer a los pobres. Como canónigo de Osma vivió su cargo como servicio y no como ocasión de prestigio.",
+    "Acompañando a su obispo, Diego de Osma, descubrió dos necesidades: pueblos que no conocían a Cristo y cristianos divididos en el sur de Francia. Respondió con una vida pobre y sencilla, con la predicación y con el diálogo.",
+    "Así nació la Orden de Predicadores: frailes sin grandes propiedades, libres para estudiar y predicar, con una vida de comunidad y de oración. Domingo envió a sus frailes a las universidades, y el Papa cita de nuevo el libro de Jordán para mostrar cómo Domingo acogía a todos con caridad.",
+    "El lema de la Orden resume su espíritu: contemplar y dar a otros lo contemplado. Domingo partió al cielo en Bolonia en 1221, y sus hijos difundieron el rezo del rosario.",
+    "La catequesis está gratis en la página del Vaticano y se lee en un cuarto de hora. Es la mejor puerta para conocer a Domingo a través de los ojos de Jordán."
+   ]
+  },
+  "en": {
+   "title": "Saint Dominic",
+   "paras": [
+    "On February 3, 2010, Benedict XVI devoted his Wednesday catechesis to Saint Dominic, within a series on the orders that renewed the Church in the Middle Ages.",
+    "He begins with a prayer by Blessed Jordan of Saxony, Dominic’s successor, who said that Dominic always spoke with God and about God. In the saints, the Pope comments, love of God and love of neighbor always go together.",
+    "He tells his life: born in Caleruega, in Castile, around 1170; he studied in Palencia, and in a time of famine he sold his very valuable books to feed the poor. As a canon of Osma he lived his post as service, not as a chance for prestige.",
+    "Travelling with his bishop, Diego of Osma, he discovered two needs: peoples who did not know Christ, and Christians divided in southern France. He answered with a poor and simple life, with preaching and with dialogue.",
+    "So the Order of Preachers was born: friars without large properties, free to study and preach, with a life of community and prayer. Dominic sent his friars to the universities, and the Pope again cites Jordan’s book to show how Dominic welcomed everyone with charity.",
+    "The Order’s motto sums up its spirit: to contemplate and to give to others what has been contemplated. Dominic went to heaven in Bologna in 1221, and his sons spread the prayer of the rosary.",
+    "The catechesis is free on the Vatican website and takes about fifteen minutes to read. It is the best door for meeting Dominic through Jordan’s eyes."
+   ]
+  }
+ }
+}
