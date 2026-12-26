@@ -1,0 +1,510 @@
+{
+ "date": "2027-02-01",
+ "slug": "santa-brigida-de-kildare",
+ "kind": "saint",
+ "image": "img/2027-02-01-santa-brigida-de-kildare.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "Santa Brígida de Kildare",
+  "title": "Abadesa, patrona de Irlanda",
+  "liturgy": "Lunes de la IV semana del tiempo ordinario · el Martirologio recuerda a Santa Brígida, abadesa de Kildare · Heb 11,32-40; Sal 31; Mc 5,1-20",
+  "virtue": "La hospitalidad generosa",
+  "gesture": "Hoy comparte algo tuyo con alguien que lo necesite, sin esperar nada.",
+  "prayer": "Santa Brígida de Kildare, naciste en Irlanda, hija de un jefe y de una esclava, y desde niña diste a los pobres lo que tenías. Cuentan que un día batiste la mantequilla, la repartiste en partes para los apóstoles y para Cristo, y luego la regalaste toda a los necesitados. Bajo un gran roble fundaste un monasterio, y aquel lugar se llamó la iglesia del roble, Kildare. Allí recibías a los peregrinos, a los enfermos y a los pobres como si fueran el mismo Cristo. Hoy el Evangelio cuenta que Jesús liberó a un hombre atormentado y lo mandó a su casa a contar lo que Dios había hecho por él. Señor, danos un corazón generoso como el de Brígida, y manos abiertas para los que llegan a nuestra puerta. Amén.",
+  "life": [
+   "Brígida nació hacia el año 452 en Faughart, cerca de Dundalk, en el este de Irlanda. Su padre, Dubhthach, era un jefe de Leinster, y según varias de sus vidas antiguas su madre era una esclava de su casa. Rechazó varias propuestas de matrimonio para consagrarse a Dios.",
+   "Recibió el velo de manos de un obispo, que la tradición llama San Macaille, y se cuenta que San Mel de Ardagh la confirmó como abadesa. Junto a un gran roble fundó un monasterio que se llamó Cill-Dara, «la iglesia del roble», el actual Kildare.",
+   "Kildare fue un monasterio doble, de mujeres y de hombres, y Brígida eligió a San Conleth como su pastor. Tuvo una escuela de arte y un taller de copistas, de donde salió el Libro de Kildare, un evangeliario muy elogiado que se perdió en el siglo XVI.",
+   "Partió al cielo en Kildare el 1 de febrero de 525. Hacia el año 878 sus restos fueron llevados a Downpatrick y puestos en la tumba de San Patricio y San Columba. Sus vidas antiguas están llenas de relatos difíciles de comprobar, pero todas la recuerdan por su generosidad con los pobres. Es patrona de Irlanda."
+  ],
+  "facts": [
+   "Nació hacia el año 452 en Faughart, cerca de Dundalk.",
+   "Kildare viene de Cill-Dara, «la iglesia del roble».",
+   "Sus restos fueron llevados a Downpatrick, a la tumba de San Patricio y San Columba."
+  ],
+  "book": {
+   "title": "Vida de Santa Brígida",
+   "author": "Vida irlandesa antigua, anónima",
+   "quote": "",
+   "cite": "",
+   "note": "Una de las vidas medievales de Brígida, llena de relatos sencillos sobre su generosidad, como el de la mantequilla repartida entre los pobres."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de febrero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-01"
+   },
+   {
+    "label": "Catholic Encyclopedia · St. Brigid of Ireland (New Advent)",
+    "url": "https://www.newadvent.org/cathen/02784b.htm"
+   },
+   {
+    "label": "On the Life of St. Brigit, vida irlandesa antigua, traducción de Whitley Stokes, 1876 (CELT, University College Cork, en inglés)",
+    "url": "https://celt.ucc.ie/published/T201010.html"
+   }
+  ],
+  "nameNote": "El nombre «Brígida» viene del irlandés antiguo Brigit. Su sentido se suele explicar como «la elevada» o «la fuerte»."
+ },
+ "en": {
+  "name": "Saint Brigid of Kildare",
+  "title": "Abbess, patroness of Ireland",
+  "liturgy": "Monday of the Fourth Week in Ordinary Time · the Martyrology remembers Saint Brigid, abbess of Kildare · Heb 11:32-40; Ps 31; Mk 5:1-20",
+  "virtue": "Generous hospitality",
+  "gesture": "Today share something of yours with someone who needs it, expecting nothing back.",
+  "prayer": "Saint Brigid of Kildare, you were born in Ireland, daughter of a chieftain and a slave, and from childhood you gave the poor what you had. They say that one day you churned the butter, divided it into shares for the apostles and for Christ, and then gave it all to the needy. Under a great oak you founded a monastery, and that place was called the church of the oak, Kildare. There you welcomed pilgrims, the sick and the poor as if they were Christ himself. Today the Gospel tells how Jesus freed a tormented man and sent him home to tell what God had done for him. Lord, give us a generous heart like Brigid’s, and open hands for those who come to our door. Amen.",
+  "life": [
+   "Brigid was born around the year 452 at Faughart, near Dundalk, in eastern Ireland. Her father, Dubhthach, was a chieftain of Leinster, and according to several of her ancient lives her mother was a slave in his household. She refused several offers of marriage in order to consecrate herself to God.",
+   "She received the veil from a bishop whom tradition calls Saint Macaille, and it is said that Saint Mel of Ardagh confirmed her as abbess. Beside a great oak she founded a monastery called Cill-Dara, “the church of the oak,” today’s Kildare.",
+   "Kildare was a double monastery, of women and of men, and Brigid chose Saint Conleth as its pastor. It had a school of art and a scriptorium, from which came the Book of Kildare, a much-praised Gospel book lost in the sixteenth century.",
+   "She went to heaven at Kildare on February 1, 525. Around the year 878 her remains were taken to Downpatrick and placed in the tomb of Saint Patrick and Saint Columba. Her ancient lives are full of stories that are hard to verify, but all remember her generosity to the poor. She is a patroness of Ireland."
+  ],
+  "facts": [
+   "She was born around the year 452 at Faughart, near Dundalk.",
+   "Kildare comes from Cill-Dara, “the church of the oak.”",
+   "Her remains were taken to Downpatrick, to the tomb of Saint Patrick and Saint Columba."
+  ],
+  "book": {
+   "title": "Life of Saint Brigid",
+   "author": "Old Irish Life, anonymous",
+   "quote": "",
+   "cite": "",
+   "note": "One of the medieval lives of Brigid, full of simple stories about her generosity, like the butter shared out among the poor."
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Brigid of Ireland (New Advent)",
+    "url": "https://www.newadvent.org/cathen/02784b.htm"
+   },
+   {
+    "label": "On the Life of St. Brigit, Old Irish Life, translated by Whitley Stokes, 1876 (CELT, University College Cork)",
+    "url": "https://celt.ucc.ie/published/T201010.html"
+   }
+  ],
+  "nameNote": "The name “Brigid” comes from the Old Irish Brigit. Its meaning is usually explained as “the exalted one” or “the strong one.”"
+ },
+ "it": {
+  "name": "Santa Brigida di Kildare",
+  "title": "Badessa, patrona d’Irlanda",
+  "liturgy": "",
+  "virtue": "L’ospitalità generosa",
+  "gesture": "Oggi condividi qualcosa con chi ne ha bisogno.",
+  "prayer": "Santa Brigida, prega per noi. Amen.",
+  "life": [
+   "Fondò il monastero di Kildare, «la chiesa della quercia»."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Vita Sanctae Brigidae",
+   "author": "Anonymus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de febrero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santa Brígida de Kildare",
+  "title": "Abadessa, padroeira da Irlanda",
+  "liturgy": "",
+  "virtue": "A hospitalidade generosa",
+  "gesture": "Hoje partilha algo com quem precisa.",
+  "prayer": "Santa Brígida, roga por nós. Amém.",
+  "life": [
+   "Fundou o mosteiro de Kildare, «a igreja do carvalho»."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Vita Sanctae Brigidae",
+   "author": "Anonymus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de febrero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Sainte Brigitte de Kildare",
+  "title": "Abbesse, patronne de l’Irlande",
+  "liturgy": "",
+  "virtue": "L’hospitalité généreuse",
+  "gesture": "Aujourd’hui, partage quelque chose avec qui en a besoin.",
+  "prayer": "Sainte Brigitte, prie pour nous. Amen.",
+  "life": [
+   "Elle fonda le monastère de Kildare, « l’église du chêne »."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Vita Sanctae Brigidae",
+   "author": "Anonymus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de febrero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heilige Brigida von Kildare",
+  "title": "Äbtissin, Patronin Irlands",
+  "liturgy": "",
+  "virtue": "Großzügige Gastfreundschaft",
+  "gesture": "Teile heute etwas mit jemandem, der es braucht.",
+  "prayer": "Heilige Brigida, bitte für uns. Amen.",
+  "life": [
+   "Sie gründete das Kloster Kildare, „die Kirche der Eiche“."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Vita Sanctae Brigidae",
+   "author": "Anonymus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de febrero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sancta Brigida Kildariensis",
+  "title": "Abbatissa",
+  "liturgy": "",
+  "virtue": "Hospitalitas larga",
+  "gesture": "Hodie aliquid cum egente communica.",
+  "prayer": "Sancta Brigida, ora pro nobis. Amen.",
+  "life": [
+   "Monasterium Cill-Dara, «ecclesiam quercus», condidit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Vita Sanctae Brigidae",
+   "author": "Anonymus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de febrero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Brigida",
+  "es": "Brígida",
+  "it": "Brigida",
+  "pt": "Brígida",
+  "fr": "Brigitte",
+  "en": "Brigid",
+  "de": "Brigida",
+  "pl": "Brygida",
+  "tl": "Brigida",
+  "sw": "Brigida"
+ },
+ "feast": {
+  "es": "1 de febrero",
+  "en": "February 1",
+  "it": "1 febbraio",
+  "pt": "1 de fevereiro",
+  "fr": "1er février",
+  "de": "1. Februar",
+  "la": "Kalendis Februariis"
+ },
+ "places": [
+  {
+   "lat": 54.0517,
+   "lon": -6.3758,
+   "year": "452",
+   "es": {
+    "place": "Faughart",
+    "note": "Nace cerca de Dundalk."
+   },
+   "en": {
+    "place": "Faughart",
+    "note": "Born near Dundalk."
+   },
+   "it": {
+    "place": "Faughart",
+    "note": "Nasce vicino a Dundalk."
+   },
+   "pt": {
+    "place": "Faughart",
+    "note": "Nasce perto de Dundalk."
+   },
+   "fr": {
+    "place": "Faughart",
+    "note": "Naît près de Dundalk."
+   },
+   "de": {
+    "place": "Faughart",
+    "note": "Geboren bei Dundalk."
+   },
+   "la": {
+    "place": "Fochart",
+    "note": "Nascitur."
+   }
+  },
+  {
+   "lat": 53.1589,
+   "lon": -6.9097,
+   "year": "s. V",
+   "es": {
+    "place": "Kildare",
+    "note": "Funda la iglesia del roble."
+   },
+   "en": {
+    "place": "Kildare",
+    "note": "Founds the church of the oak."
+   },
+   "it": {
+    "place": "Kildare",
+    "note": "Fonda la chiesa della quercia."
+   },
+   "pt": {
+    "place": "Kildare",
+    "note": "Funda a igreja do carvalho."
+   },
+   "fr": {
+    "place": "Kildare",
+    "note": "Fonde l’église du chêne."
+   },
+   "de": {
+    "place": "Kildare",
+    "note": "Gründet die Kirche der Eiche."
+   },
+   "la": {
+    "place": "Cill-Dara",
+    "note": "Ecclesiam quercus condit."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de Santa Brígida",
+   "lead": "Un canto tradicional irlandés en su honor, «Alabo a Brígida»; la coraza de San Patricio, el otro gran santo de Irlanda; y el responsorio de las santas consagradas, «El reino del mundo»."
+  },
+  "en": {
+   "title": "Music for Saint Brigid",
+   "lead": "A traditional Irish hymn in her honor, “I praise Brigid”; Saint Patrick’s Breastplate, from Ireland’s other great saint; and the responsory of consecrated women saints, “The kingdom of the world.”"
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Gabhaim Molta Bríde",
+   "lang": "ga",
+   "sub": {
+    "es": "Canto tradicional irlandés a Santa Brígida",
+    "en": "Traditional Irish hymn to Saint Brigid",
+    "it": "Canto tradizionale irlandese",
+    "pt": "Canto tradicional irlandês",
+    "fr": "Chant traditionnel irlandais",
+    "de": "Traditionelles irisches Lied",
+    "la": "Cantus Hibernicus"
+   },
+   "note": {
+    "es": "«Alabo a Brígida»: un canto en irlandés que la llama perla de Irlanda, cantado por Áine Minogue.",
+    "en": "“I praise Brigid”: a song in Irish that calls her the pearl of Ireland, sung by Áine Minogue.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Áine Minogue",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=x_-WtdNS3FE"
+    }
+   ]
+  },
+  {
+   "title": "St Patrick’s Breastplate",
+   "lang": "en",
+   "sub": {
+    "es": "La coraza de San Patricio",
+    "en": "Saint Patrick’s Breastplate",
+    "it": "La corazza di san Patrizio",
+    "pt": "A couraça de São Patrício",
+    "fr": "La cuirasse de saint Patrick",
+    "de": "Der Brustpanzer des hl. Patrick",
+    "la": "Lorica Sancti Patricii"
+   },
+   "note": {
+    "es": "La oración atribuida a San Patricio, «Cristo conmigo, Cristo delante de mí», cantada por el coro del Keble College de Oxford.",
+    "en": "The prayer attributed to Saint Patrick, “Christ with me, Christ before me,” sung by the Choir of Keble College, Oxford.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro del Keble College, Oxford",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=FOtuA7RYO5o"
+    }
+   ]
+  },
+  {
+   "title": "Regnum mundi",
+   "lang": "la",
+   "sub": {
+    "es": "Responsorio de las santas consagradas",
+    "en": "Responsory for consecrated women saints",
+    "it": "Responsorio",
+    "pt": "Responsório",
+    "fr": "Répons",
+    "de": "Responsorium",
+    "la": "Responsorium"
+   },
+   "note": {
+    "es": "«Desprecié el reino del mundo y todo su adorno por amor de mi Señor Jesucristo»: las palabras que la Iglesia pone en boca de las santas que lo dejaron todo.",
+    "en": "“I have despised the kingdom of the world and all its splendor for love of my Lord Jesus Christ”: the words the Church gives to the holy women who left everything.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Key2Singing",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=maiKvshlons"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=x_-WtdNS3FE,FOtuA7RYO5o,maiKvshlons",
+   "label": {
+    "es": "Santa Brígida: escucha las tres piezas seguidas",
+    "en": "Saint Brigid: play all three pieces",
+    "it": "Santa Brigida: ascolta tutti i brani",
+    "pt": "Santa Brígida: ouve todas as peças",
+    "fr": "Sainte Brigitte : écoute les trois pièces",
+    "de": "Heilige Brigida: alle Stücke anhören",
+    "la": "Sancta Brigida: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "On the Life of St. Brigit, vida irlandesa antigua, traducción de Whitley Stokes, 1876 (CELT, University College Cork, en inglés)",
+    "url": "https://celt.ucc.ie/published/T201010.html",
+    "lang": "en"
+   },
+   {
+    "label": "Catholic Encyclopedia · St. Brigid of Ireland (New Advent)",
+    "url": "https://www.newadvent.org/cathen/02784b.htm",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Vida de Santa Brígida",
+   "paras": [
+    "De Santa Brígida se escribieron varias vidas en la Edad Media, en latín y en irlandés. Una de ellas, en irlandés antiguo, fue traducida al inglés por Whitley Stokes en 1876, y hoy se puede leer gratis en la biblioteca digital de textos irlandeses de la Universidad de Cork.",
+    "Hay que leerla como lo que es: una vida de santo de aquella época, escrita para alabar a Dios en ella. Está llena de prodigios y de escenas sencillas que no se pueden comprobar, y la Iglesia no pide creer cada detalle como si fuera historia.",
+    "Lo que sí muestra con claridad es cómo la recordaban. Cuenta que, la primera vez que batió la mantequilla, la repartió en doce partes por los apóstoles y una más grande por Cristo, y después lo regaló todo a los pobres.",
+    "Cuenta también que en casa de su padre daba a los hambrientos lo que estaba preparado para los invitados, y que repartía el ganado y la comida sin medida. Una y otra vez aparece la misma idea: en el pobre, Brígida veía a Cristo.",
+    "La vida recoge además curaciones de enfermos y ciegos, y tantos hechos que el autor dice que no se podrían contar todos. Detrás de esa abundancia está la fama de una mujer que abrió su casa a todos.",
+    "Para hoy deja una pregunta sencilla: ¿qué tengo yo que podría repartir? No hace falta un monasterio: basta una mesa, una visita, un rato de escucha.",
+    "El texto está en inglés en la página del CELT, de la Universidad de Cork. Se puede leer a trozos, como se leían antes las vidas de los santos."
+   ]
+  },
+  "en": {
+   "title": "Life of Saint Brigid",
+   "paras": [
+    "Several lives of Saint Brigid were written in the Middle Ages, in Latin and in Irish. One of them, in Old Irish, was translated into English by Whitley Stokes in 1876, and today it can be read free in the digital library of Irish texts at University College Cork.",
+    "It should be read for what it is: a saint’s life of that age, written to praise God in her. It is full of wonders and simple scenes that cannot be verified, and the Church does not ask us to believe every detail as history.",
+    "What it does show clearly is how she was remembered. It tells how, the first time she churned butter, she divided it into twelve shares for the apostles and a larger one for Christ, and then gave it all to the poor.",
+    "It also tells how in her father’s house she gave the hungry what had been prepared for guests, and shared out cattle and food without measure. Again and again the same idea appears: in the poor, Brigid saw Christ.",
+    "The life also records healings of the sick and the blind, and so many deeds that the author says they could not all be told. Behind that abundance lies the fame of a woman who opened her house to all.",
+    "For today it leaves a simple question: what do I have that I could share? No monastery is needed: a table, a visit, a while spent listening will do.",
+    "The text is in English on the CELT website of University College Cork. It can be read a little at a time, as saints’ lives used to be read."
+   ]
+  }
+ }
+}
