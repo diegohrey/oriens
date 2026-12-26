@@ -1,0 +1,517 @@
+{
+ "date": "2027-03-14",
+ "slug": "v-domingo-de-cuaresma",
+ "kind": "feast",
+ "image": "img/2027-03-14-v-domingo-de-cuaresma.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "V Domingo de Cuaresma",
+  "title": "El grano de trigo que da mucho fruto",
+  "liturgy": "V Domingo de Cuaresma · Martirologio: Santa Matilde, reina · Jer 31,31-34; Sal 51; Hb 5,7-9; Jn 12,20-33",
+  "virtue": "Entregarse para dar fruto",
+  "gesture": "Hoy entrega algo tuyo sin esperar nada a cambio.",
+  "prayer": "Señor Jesús, hoy unos griegos se acercan a Felipe y le dicen: queremos ver a Jesús. Y tú respondes: ha llegado la hora. El grano de trigo que cae en tierra y se deshace en ella, no se queda solo: da mucho fruto. Y cuando yo sea levantado de la tierra, atraeré a todos hacia mí. Por el profeta Jeremías, Dios promete una alianza nueva: pondré mi ley en su interior y la escribiré en su corazón. Hoy recordamos también a Santa Matilde, reina de Alemania, que quiso ser santa más que rica, y ayudó con generosidad a los pobres. Señor, enséñanos a entregarnos como el grano de trigo, para dar fruto en ti. Amén.",
+  "life": [
+   "El quinto domingo de Cuaresma abre las dos últimas semanas antes de la Pascua. El canto de entrada empieza con las palabras «Iudica me, Deus», «hazme justicia, oh Dios», y por eso este domingo se llamaba antes domingo «Iudica».",
+   "La primera lectura, de Jeremías, anuncia una alianza nueva: Dios ya no escribirá su ley en tablas de piedra, sino en el corazón de su pueblo. El salmo 51 pide justamente eso: oh Dios, crea en mí un corazón puro.",
+   "En el evangelio, unos griegos que han subido a Jerusalén para la fiesta piden ver a Jesús. Jesús responde con la imagen del grano de trigo que cae en tierra y se deshace en ella para dar mucho fruto, y anuncia que cuando sea levantado en la cruz atraerá a todos hacia él.",
+   "Este domingo cae el día de Santa Matilde, reina del siglo X. Se casó con el duque de Sajonia, que llegó a ser rey de Alemania, y de ella descendieron cuatro emperadores. Pero, como dice Vatican News, más que aspirar a la riqueza, Matilde quería ser santa."
+  ],
+  "facts": [
+   "El quinto domingo de Cuaresma se llamaba domingo «Iudica».",
+   "Jeremías anuncia una alianza escrita en el corazón.",
+   "Santa Matilde es especialmente venerada en Alemania."
+  ],
+  "book": {
+   "title": "Catecismo de la Iglesia Católica: la Ley nueva",
+   "author": "Catecismo de la Iglesia Católica, 1992",
+   "quote": "La Ley nueva es la gracia del Espíritu Santo dada a los fieles mediante la fe en Cristo.",
+   "cite": "Catecismo, 1966",
+   "note": "Los números del Catecismo sobre la ley moral y la Ley nueva, la ley escrita en el corazón que anuncia Jeremías."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 14 de marzo de 2027: V domingo de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-14"
+   },
+   {
+    "label": "Vatican News · Santos del 14 de marzo: Santa Matilde, reina",
+    "url": "https://www.vaticannews.va/es/santos/03/14.html"
+   },
+   {
+    "label": "Catecismo de la Iglesia Católica · La ley moral y la Ley nueva, números 1950-1986 (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html"
+   }
+  ],
+  "nameNote": "«Grano» viene del latín granum, la semilla. Jesús usa la imagen del grano de trigo para hablar de su entrega."
+ },
+ "en": {
+  "name": "Fifth Sunday of Lent",
+  "title": "The grain of wheat that bears much fruit",
+  "liturgy": "Fifth Sunday of Lent · Roman Martyrology: Saint Matilda, queen · Jer 31:31-34; Ps 51; Heb 5:7-9; Jn 12:20-33",
+  "virtue": "Giving oneself to bear fruit",
+  "gesture": "Today give something of yours without expecting anything back.",
+  "prayer": "Lord Jesus, today some Greeks come to Philip and say: we wish to see Jesus. And you answer: the hour has come. The grain of wheat that falls into the earth and gives itself up there does not remain alone: it bears much fruit. And when I am lifted up from the earth, I will draw all people to myself. Through the prophet Jeremiah, God promises a new covenant: I will put my law within them and write it on their hearts. Today we also remember Saint Matilda, queen of Germany, who wanted to be a saint more than to be rich, and helped the poor generously. Lord, teach us to give ourselves like the grain of wheat, so as to bear fruit in you. Amen.",
+  "life": [
+   "The Fifth Sunday of Lent opens the last two weeks before Easter. The entrance chant begins with the words “Iudica me, Deus,” “give me justice, O God,” and so this Sunday used to be called “Iudica” Sunday.",
+   "The first reading, from Jeremiah, announces a new covenant: God will no longer write his law on tablets of stone, but on the heart of his people. Psalm 51 asks for exactly that: create a clean heart in me, O God.",
+   "In the Gospel, some Greeks who have come up to Jerusalem for the feast ask to see Jesus. Jesus answers with the image of the grain of wheat that falls into the earth and gives itself up to bear much fruit, and announces that when he is lifted up on the cross he will draw all people to himself.",
+   "This Sunday falls on the day of Saint Matilda, a tenth-century queen. She married the Duke of Saxony, who became king of Germany, and four emperors descended from her. But, as Vatican News says, more than seeking wealth, Matilda wanted to be a saint."
+  ],
+  "facts": [
+   "The Fifth Sunday of Lent used to be called “Iudica” Sunday.",
+   "Jeremiah announces a covenant written on the heart.",
+   "Saint Matilda is especially venerated in Germany."
+  ],
+  "book": {
+   "title": "Catechism of the Catholic Church: the New Law",
+   "author": "Catechism of the Catholic Church, 1992",
+   "quote": "",
+   "cite": "",
+   "note": "The Catechism’s numbers on the moral law and the New Law, the law written on the heart that Jeremiah announces."
+  },
+  "sources": [
+   {
+    "label": "Catechism of the Catholic Church · The moral law and the New Law, 1950-1986 (vatican.va, in Spanish)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html"
+   },
+   {
+    "label": "Vatican News · Santos del 14 de marzo: Santa Matilde, reina",
+    "url": "https://www.vaticannews.va/es/santos/03/14.html"
+   }
+  ],
+  "nameNote": "“Grain” comes from the Latin granum, seed. Jesus uses the image of the grain of wheat to speak of his self-giving."
+ },
+ "it": {
+  "name": "V Domenica di Quaresima",
+  "title": "Il chicco di grano che porta molto frutto",
+  "liturgy": "",
+  "virtue": "Donarsi per portare frutto",
+  "gesture": "Oggi dona qualcosa senza aspettare nulla.",
+  "prayer": "Signore, insegnaci a donarci come il chicco di grano. Amen.",
+  "life": [
+   "Gesù parla del chicco di grano."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 14 de marzo de 2027: V domingo de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-14"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "V Domingo da Quaresma",
+  "title": "O grão de trigo que dá muito fruto",
+  "liturgy": "",
+  "virtue": "Dar-se para dar fruto",
+  "gesture": "Hoje dá algo sem esperar nada em troca.",
+  "prayer": "Senhor, ensina-nos a dar-nos como o grão de trigo. Amém.",
+  "life": [
+   "Jesus fala do grão de trigo."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 14 de marzo de 2027: V domingo de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-14"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Ve dimanche de Carême",
+  "title": "Le grain de blé qui porte beaucoup de fruit",
+  "liturgy": "",
+  "virtue": "Se donner pour porter du fruit",
+  "gesture": "Aujourd’hui, donne sans rien attendre en retour.",
+  "prayer": "Seigneur, apprends-nous à nous donner comme le grain de blé. Amen.",
+  "life": [
+   "Jésus parle du grain de blé."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 14 de marzo de 2027: V domingo de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-14"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Fünfter Fastensonntag",
+  "title": "Das Weizenkorn, das reiche Frucht bringt",
+  "liturgy": "",
+  "virtue": "Sich hingeben, um Frucht zu bringen",
+  "gesture": "Gib heute etwas, ohne etwas zurückzuerwarten.",
+  "prayer": "Herr, lehre uns, uns hinzugeben wie das Weizenkorn. Amen.",
+  "life": [
+   "Jesus spricht vom Weizenkorn."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 14 de marzo de 2027: V domingo de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-14"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Dominica V in Quadragesima",
+  "title": "Granum frumenti fructum affert",
+  "liturgy": "",
+  "virtue": "Se dare ut fructum ferat",
+  "gesture": "Hodie da sine mercede.",
+  "prayer": "Domine, doce nos ut granum frumenti nos dare. Amen.",
+  "life": [
+   "Iesus de grano frumenti loquitur."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 14 de marzo de 2027: V domingo de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-14"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «grano»",
+  "la": "Quid significet «granum»",
+  "en": "What “grain” means",
+  "it": "Che cosa significa «chicco»",
+  "pt": "O que significa «grão»",
+  "fr": "Ce que signifie « grain »",
+  "de": "Was „Korn“ bedeutet",
+  "pl": "Co znaczy „ziarno”",
+  "tl": "Ano ang kahulugan ng «butil»",
+  "sw": "Maana ya «punje»"
+ },
+ "names": {
+  "la": "Granum",
+  "es": "Grano",
+  "it": "Chicco",
+  "pt": "Grão",
+  "fr": "Grain",
+  "en": "Grain",
+  "de": "Korn",
+  "pl": "Ziarno",
+  "tl": "Butil",
+  "sw": "Punje"
+ },
+ "feast": {
+  "es": "V Domingo de Cuaresma, 14 de marzo de 2027",
+  "en": "Fifth Sunday of Lent, March 14, 2027",
+  "it": "V Domenica di Quaresima, 14 marzo 2027",
+  "pt": "V Domingo da Quaresma, 14 de março de 2027",
+  "fr": "Ve dimanche de Carême, 14 mars 2027",
+  "de": "Fünfter Fastensonntag, 14. März 2027",
+  "la": "Dominica V in Quadragesima"
+ },
+ "places": [
+  {
+   "lat": 31.7781,
+   "lon": 35.2354,
+   "year": "30",
+   "es": {
+    "place": "Jerusalén",
+    "note": "Unos griegos piden ver a Jesús."
+   },
+   "en": {
+    "place": "Jerusalem",
+    "note": "Some Greeks ask to see Jesus."
+   },
+   "it": {
+    "place": "Gerusalemme",
+    "note": "Alcuni greci vogliono vedere Gesù."
+   },
+   "pt": {
+    "place": "Jerusalém",
+    "note": "Uns gregos querem ver Jesus."
+   },
+   "fr": {
+    "place": "Jérusalem",
+    "note": "Des Grecs veulent voir Jésus."
+   },
+   "de": {
+    "place": "Jerusalem",
+    "note": "Griechen wollen Jesus sehen."
+   },
+   "la": {
+    "place": "Hierosolyma",
+    "note": "Graeci Iesum videre volunt."
+   }
+  },
+  {
+   "lat": 51.7887,
+   "lon": 11.1418,
+   "year": "968",
+   "es": {
+    "place": "Quedlinburg",
+    "note": "Santa Matilde, reina."
+   },
+   "en": {
+    "place": "Quedlinburg",
+    "note": "Saint Matilda, queen."
+   },
+   "it": {
+    "place": "Quedlinburg",
+    "note": "Santa Matilde."
+   },
+   "pt": {
+    "place": "Quedlinburg",
+    "note": "Santa Matilde."
+   },
+   "fr": {
+    "place": "Quedlinbourg",
+    "note": "Sainte Mathilde."
+   },
+   "de": {
+    "place": "Quedlinburg",
+    "note": "Heilige Mathilde."
+   },
+   "la": {
+    "place": "Quedlinburgum",
+    "note": "S. Mathildis."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del V domingo de Cuaresma",
+   "lead": "El canto de entrada de este domingo, «Iudica me, Deus», el salmo 51 del día, «Crea en mí un corazón puro», en la música de Johannes Brahms, y el himno de la cruz «Vexilla regis», porque Jesús anuncia hoy que será levantado."
+  },
+  "en": {
+   "title": "Music for the Fifth Sunday of Lent",
+   "lead": "This Sunday’s entrance chant, “Iudica me, Deus,” the day’s Psalm 51, “Create in me a clean heart,” set by Johannes Brahms, and the hymn of the cross “Vexilla regis,” because today Jesus announces that he will be lifted up."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Iudica me, Deus",
+   "lang": "la",
+   "sub": {
+    "es": "Introito gregoriano del V domingo de Cuaresma",
+    "en": "Gregorian introit, Fifth Sunday of Lent",
+    "it": "Introito gregoriano",
+    "pt": "Intróito gregoriano",
+    "fr": "Introït grégorien",
+    "de": "Gregorianischer Introitus",
+    "la": "Introitus"
+   },
+   "note": {
+    "es": "«Hazme justicia, oh Dios»: el canto de entrada que daba nombre a este domingo.",
+    "en": "“Give me justice, O God”: the entrance chant that gave this Sunday its name.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "St. John Cantius",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=Og3KOSvdif0"
+    }
+   ]
+  },
+  {
+   "title": "Schaffe in mir, Gott · Brahms",
+   "lang": "de",
+   "sub": {
+    "es": "Motete sobre el salmo 51",
+    "en": "Motet on Psalm 51",
+    "it": "Mottetto sul Salmo 51",
+    "pt": "Motete sobre o Salmo 51",
+    "fr": "Motet sur le psaume 51",
+    "de": "Motette über Psalm 51",
+    "la": "Motectum"
+   },
+   "note": {
+    "es": "«Crea en mí, oh Dios, un corazón puro»: el salmo responsorial de hoy en la música de Johannes Brahms.",
+    "en": "“Create in me, O God, a clean heart”: today’s responsorial psalm set by Johannes Brahms.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Pacific Chorale",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=3qGARDlYdJ0"
+    }
+   ]
+  },
+  {
+   "title": "Vexilla regis",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de la cruz, de Venancio Fortunato",
+    "en": "Hymn of the cross, by Venantius Fortunatus",
+    "it": "Inno della croce",
+    "pt": "Hino da cruz",
+    "fr": "Hymne de la croix",
+    "de": "Kreuzhymnus",
+    "la": "Hymnus de cruce"
+   },
+   "note": {
+    "es": "«Avanzan los estandartes del Rey, resplandece el misterio de la cruz»: el himno de las últimas semanas de Cuaresma.",
+    "en": "“The royal banners forward go, the cross shines forth in mystic glow”: the hymn of the last weeks of Lent.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Schola Gregoriana Mediolanensis · Giovanni Vianini",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=fhzmE5elEEI"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=Og3KOSvdif0,3qGARDlYdJ0,fhzmE5elEEI",
+   "label": {
+    "es": "V domingo de Cuaresma: escucha las tres piezas seguidas",
+    "en": "Fifth Sunday of Lent: play all three pieces",
+    "it": "V Domenica di Quaresima: ascolta tutti i brani",
+    "pt": "V Domingo da Quaresma: ouve todas as peças",
+    "fr": "Ve dimanche de Carême : écoute les trois pièces",
+    "de": "Fünfter Fastensonntag: alle Stücke anhören",
+    "la": "Dominica V in Quadragesima: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Catecismo de la Iglesia Católica · La ley moral y la Ley nueva, números 1950-1986 (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html",
+    "lang": "es"
+   }
+  ],
+  "es": {
+   "title": "La ley moral y la Ley nueva, en el Catecismo",
+   "paras": [
+    "El Catecismo de la Iglesia Católica dedica los números 1950 a 1986 a la ley moral. Es la parte que mejor explica la promesa de Jeremías que escuchamos hoy: una ley escrita en el corazón.",
+    "Empieza explicando que la ley moral es obra de la Sabiduría de Dios, una enseñanza de padre que indica los caminos que llevan a la felicidad y los que alejan de ella.",
+    "Después habla de la ley natural, que todos llevamos inscrita en la conciencia, y de la Ley antigua, la que Dios dio a Moisés en el Sinaí, resumida en los diez mandamientos.",
+    "El número 1965 presenta la Ley nueva o Ley evangélica como la perfección de la ley divina, y cita la profecía de Jeremías: pondré mis leyes en su mente, en sus corazones las grabaré.",
+    "El número 1966 explica en qué consiste: la Ley nueva es la gracia del Espíritu Santo dada a los fieles mediante la fe en Cristo. Se expresa sobre todo en el Sermón de la Montaña.",
+    "Es lo que pide el salmo de hoy: un corazón nuevo. Y es lo que Jesús hace posible entregándose como el grano de trigo.",
+    "El texto está gratis en la página del Vaticano. La parte sobre la Ley nueva se lee en un cuarto de hora."
+   ]
+  },
+  "en": {
+   "title": "The moral law and the New Law, in the Catechism",
+   "paras": [
+    "The Catechism of the Catholic Church devotes numbers 1950 to 1986 to the moral law. It is the part that best explains Jeremiah’s promise we hear today: a law written on the heart.",
+    "It begins by explaining that the moral law is the work of God’s Wisdom, a fatherly instruction that shows the ways that lead to happiness and those that lead away from it.",
+    "Then it speaks of the natural law, which we all carry written in our conscience, and of the Old Law, the one God gave Moses on Sinai, summed up in the Ten Commandments.",
+    "Number 1965 presents the New Law or Law of the Gospel as the perfection of the divine law, and quotes Jeremiah’s prophecy: I will put my laws into their minds, and write them on their hearts.",
+    "Number 1966 explains what it consists of: the New Law is the grace of the Holy Spirit given to the faithful through faith in Christ. It is expressed above all in the Sermon on the Mount.",
+    "It is what today’s psalm asks for: a new heart. And it is what Jesus makes possible by giving himself like the grain of wheat.",
+    "The text is free on the Vatican website, in Spanish. The part on the New Law can be read in a quarter of an hour."
+   ]
+  }
+ }
+}

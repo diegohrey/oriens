@@ -1,0 +1,509 @@
+{
+ "date": "2027-03-12",
+ "slug": "san-inocencio-i",
+ "kind": "saint",
+ "image": "img/2027-03-12-san-inocencio-i.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Inocencio I",
+  "title": "Papa",
+  "liturgy": "Viernes de la IV semana de Cuaresma · Martirologio: San Inocencio I, papa · Sab 2,1a.12-22; Sal 34; Jn 7,1-2.10.25-30",
+  "virtue": "Confiar en la gracia de Dios",
+  "gesture": "Hoy reza un momento por el Papa.",
+  "prayer": "San Inocencio, naciste en Albano, cerca de Roma, y fuiste elegido papa en años muy difíciles. Cuando los ejércitos rodearon Roma, fuiste a Rávena a pedir la paz al emperador. Defendiste a San Juan Crisóstomo, que había sido desterrado injustamente, y respondiste a San Agustín y a los obispos de África confirmando la fe de la Iglesia: sin la gracia de Dios no podemos salvarnos. Y en tus cartas a los obispos cuidaste la liturgia de la Iglesia. Hoy el libro de la Sabiduría habla del justo que es perseguido, y Jesús sube a Jerusalén, aunque lo buscan, porque todavía no había llegado su hora. Señor, que hoy confiemos en tu gracia más que en nuestras fuerzas. Amén.",
+  "life": [
+   "Inocencio nació en Albano, cerca de Roma, y era hijo de un hombre llamado también Inocencio. Cuando el papa Anastasio partió al cielo, en diciembre de 401, fue elegido por unanimidad obispo de Roma.",
+   "Le tocó un tiempo muy duro. Los godos de Alarico sitiaron Roma, y Inocencio fue con una embajada a Rávena para pedir al emperador Honorio que buscara la paz. Las negociaciones fracasaron, el Papa no pudo volver a tiempo, y en el año 410 Roma fue saqueada.",
+   "Defendió a San Juan Crisóstomo, el obispo de Constantinopla desterrado injustamente, y no aceptó la sentencia contra él. Cuando los obispos de África, entre ellos San Agustín, le escribieron sobre las ideas de Pelagio, que no daba su lugar a la gracia de Dios, Inocencio confirmó su condena y la fe de la Iglesia.",
+   "Partió al cielo el 12 de marzo de 417 y fue sepultado en una basílica sobre la catacumba de Ponciano, en Roma, donde lo veneraron como santo. Sus cartas a los obispos ayudaron a ordenar la disciplina y la liturgia de la Iglesia."
+  ],
+  "facts": [
+   "Fue a Rávena a pedir la paz durante el asedio de Roma.",
+   "Defendió a San Juan Crisóstomo.",
+   "Confirmó la fe de la Iglesia en la gracia frente a Pelagio."
+  ],
+  "book": {
+   "title": "Catecismo de la Iglesia Católica: gracia y justificación",
+   "author": "Catecismo de la Iglesia Católica, 1992",
+   "quote": "Nuestra justificación es obra de la gracia de Dios.",
+   "cite": "Catecismo, 1996",
+   "note": "Los números del Catecismo sobre la gracia, la fe que Inocencio defendió con San Agustín."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de marzo de 2027: viernes de la IV semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-12"
+   },
+   {
+    "label": "Vatican News · Santos del 12 de marzo: San Inocencio I, papa",
+    "url": "https://www.vaticannews.va/es/santos/03/12.html"
+   },
+   {
+    "label": "Catholic Encyclopedia · Pope Innocent I (New Advent, en inglés)",
+    "url": "https://www.newadvent.org/cathen/08011a.htm"
+   },
+   {
+    "label": "Catecismo de la Iglesia Católica · Gracia y justificación, números 1987-2029 (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s1c3a2_sp.html"
+   }
+  ],
+  "nameNote": "«Inocencio» viene del latín innocens, «el que no hace daño», el inocente."
+ },
+ "en": {
+  "name": "Saint Innocent I",
+  "title": "Pope",
+  "liturgy": "Friday of the Fourth Week of Lent · Roman Martyrology: Saint Innocent I, pope · Wis 2:1a, 12-22; Ps 34; Jn 7:1-2, 10, 25-30",
+  "virtue": "Trusting in God’s grace",
+  "gesture": "Today pray for a moment for the Pope.",
+  "prayer": "Saint Innocent, you were born in Albano, near Rome, and were elected pope in very hard years. When armies surrounded Rome, you went to Ravenna to ask the emperor for peace. You defended Saint John Chrysostom, unjustly exiled, and answered Saint Augustine and the bishops of Africa by confirming the faith of the Church: without God’s grace we cannot be saved. And in your letters to bishops you cared for the liturgy of the Church. Today the Book of Wisdom speaks of the just man who is persecuted, and Jesus goes up to Jerusalem, though they seek him, because his hour had not yet come. Lord, may we trust your grace today more than our own strength. Amen.",
+  "life": [
+   "Innocent was born in Albano, near Rome, the son of a man also named Innocent. When Pope Anastasius went to heaven, in December 401, he was unanimously elected bishop of Rome.",
+   "His was a very hard time. Alaric’s Goths besieged Rome, and Innocent went with an embassy to Ravenna to ask Emperor Honorius to seek peace. The talks failed, the Pope could not return in time, and in 410 Rome was sacked.",
+   "He defended Saint John Chrysostom, the bishop of Constantinople unjustly exiled, and refused to accept the sentence against him. When the bishops of Africa, Saint Augustine among them, wrote to him about the ideas of Pelagius, who did not give God’s grace its place, Innocent confirmed their condemnation and the faith of the Church.",
+   "He went to heaven on March 12, 417, and was buried in a basilica above the catacomb of Pontianus, in Rome, where he was venerated as a saint. His letters to bishops helped order the discipline and liturgy of the Church."
+  ],
+  "facts": [
+   "He went to Ravenna to seek peace during the siege of Rome.",
+   "He defended Saint John Chrysostom.",
+   "He confirmed the Church’s faith in grace against Pelagius."
+  ],
+  "book": {
+   "title": "Catechism of the Catholic Church: grace and justification",
+   "author": "Catechism of the Catholic Church, 1992",
+   "quote": "",
+   "cite": "",
+   "note": "The Catechism’s numbers on grace, the faith Innocent defended with Saint Augustine."
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · Pope Innocent I (New Advent)",
+    "url": "https://www.newadvent.org/cathen/08011a.htm"
+   },
+   {
+    "label": "Catechism of the Catholic Church · Grace and justification, 1987-2029 (vatican.va, in Spanish)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s1c3a2_sp.html"
+   }
+  ],
+  "nameNote": "“Innocent” comes from the Latin innocens, “one who does no harm.”"
+ },
+ "it": {
+  "name": "Sant’Innocenzo I",
+  "title": "Papa",
+  "liturgy": "",
+  "virtue": "Confidare nella grazia",
+  "gesture": "Oggi prega un momento per il Papa.",
+  "prayer": "Sant’Innocenzo, prega per la Chiesa. Amen.",
+  "life": [
+   "Difese la grazia di Dio con sant’Agostino."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de marzo de 2027: viernes de la IV semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Inocêncio I",
+  "title": "Papa",
+  "liturgy": "",
+  "virtue": "Confiar na graça",
+  "gesture": "Hoje reza um momento pelo Papa.",
+  "prayer": "Santo Inocêncio, rogai pela Igreja. Amém.",
+  "life": [
+   "Defendeu a graça de Deus com Santo Agostinho."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de marzo de 2027: viernes de la IV semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Innocent Ier",
+  "title": "Pape",
+  "liturgy": "",
+  "virtue": "Se fier à la grâce",
+  "gesture": "Aujourd’hui, prie un instant pour le Pape.",
+  "prayer": "Saint Innocent, prie pour l’Église. Amen.",
+  "life": [
+   "Il défendit la grâce de Dieu avec saint Augustin."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de marzo de 2027: viernes de la IV semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Innozenz I.",
+  "title": "Papst",
+  "liturgy": "",
+  "virtue": "Auf die Gnade vertrauen",
+  "gesture": "Bete heute einen Moment für den Papst.",
+  "prayer": "Heiliger Innozenz, bitte für die Kirche. Amen.",
+  "life": [
+   "Er verteidigte mit Augustinus die Gnade Gottes."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de marzo de 2027: viernes de la IV semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Innocentius I",
+  "title": "Papa",
+  "liturgy": "",
+  "virtue": "Gratiae confidere",
+  "gesture": "Hodie pro Papa paulisper ora.",
+  "prayer": "Sancte Innocenti, ora pro Ecclesia. Amen.",
+  "life": [
+   "Gratiam Dei cum Augustino defendit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae",
+   "author": "Ecclesia",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de marzo de 2027: viernes de la IV semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Innocentius",
+  "es": "Inocencio",
+  "it": "Innocenzo",
+  "pt": "Inocêncio",
+  "fr": "Innocent",
+  "en": "Innocent",
+  "de": "Innozenz",
+  "pl": "Innocenty",
+  "tl": "Inocencio",
+  "sw": "Inosenti"
+ },
+ "feast": {
+  "es": "12 de marzo",
+  "en": "March 12",
+  "it": "12 marzo",
+  "pt": "12 de março",
+  "fr": "12 mars",
+  "de": "12. März",
+  "la": "IV Idus Martias"
+ },
+ "places": [
+  {
+   "lat": 41.7317,
+   "lon": 12.6589,
+   "year": "401",
+   "es": {
+    "place": "Albano",
+    "note": "Allí nació."
+   },
+   "en": {
+    "place": "Albano",
+    "note": "He was born here."
+   },
+   "it": {
+    "place": "Albano Laziale",
+    "note": "Nascita."
+   },
+   "pt": {
+    "place": "Albano",
+    "note": "Nascimento."
+   },
+   "fr": {
+    "place": "Albano",
+    "note": "Naissance."
+   },
+   "de": {
+    "place": "Albano",
+    "note": "Geburtsort."
+   },
+   "la": {
+    "place": "Albanum",
+    "note": "Natus."
+   }
+  },
+  {
+   "lat": 44.4184,
+   "lon": 12.2035,
+   "year": "409",
+   "es": {
+    "place": "Rávena",
+    "note": "Fue a pedir la paz al emperador."
+   },
+   "en": {
+    "place": "Ravenna",
+    "note": "He went to ask the emperor for peace."
+   },
+   "it": {
+    "place": "Ravenna",
+    "note": "Ambasceria di pace."
+   },
+   "pt": {
+    "place": "Ravena",
+    "note": "Embaixada de paz."
+   },
+   "fr": {
+    "place": "Ravenne",
+    "note": "Ambassade de paix."
+   },
+   "de": {
+    "place": "Ravenna",
+    "note": "Friedensgesandtschaft."
+   },
+   "la": {
+    "place": "Ravenna",
+    "note": "Legatio pacis."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Inocencio I",
+   "lead": "El salmo 34 del día, «Gustad y ved qué bueno es el Señor», en la música de Ralph Vaughan Williams, el «Te Deum», que la tradición atribuyó a San Ambrosio y San Agustín, y el «Christus factus est» de Bruckner, sobre la hora de Jesús."
+  },
+  "en": {
+   "title": "Music for Saint Innocent I",
+   "lead": "The day’s Psalm 34, “O taste and see how gracious the Lord is,” set by Ralph Vaughan Williams, the “Te Deum,” which tradition attributed to Saints Ambrose and Augustine, and Bruckner’s “Christus factus est,” on the hour of Jesus."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "O taste and see · Vaughan Williams",
+   "lang": "en",
+   "sub": {
+    "es": "Motete sobre el salmo 34",
+    "en": "Motet on Psalm 34",
+    "it": "Mottetto sul Salmo 34",
+    "pt": "Motete sobre o Salmo 34",
+    "fr": "Motet sur le psaume 34",
+    "de": "Motette über Psalm 34",
+    "la": "Motectum"
+   },
+   "note": {
+    "es": "«Gustad y ved qué bueno es el Señor»: el salmo responsorial de hoy, sobre el Dios que está cerca de los atribulados.",
+    "en": "“O taste and see how gracious the Lord is”: today’s responsorial psalm, on the God who is near the brokenhearted.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=3bpggDDg2ro"
+    }
+   ]
+  },
+  {
+   "title": "Te Deum",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de acción de gracias",
+    "en": "Hymn of thanksgiving",
+    "it": "Inno di ringraziamento",
+    "pt": "Hino de ação de graças",
+    "fr": "Hymne d’action de grâce",
+    "de": "Dankhymnus",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«A ti, oh Dios, te alabamos»: el himno de la Iglesia de Roma en tiempos de Inocencio y Agustín.",
+    "en": "“We praise you, O God”: the hymn of the Church of Rome in the time of Innocent and Augustine.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Cantus Planus Gregorian",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=N88eBGitrxA"
+    }
+   ]
+  },
+  {
+   "title": "Christus factus est · Bruckner",
+   "lang": "la",
+   "sub": {
+    "es": "Gradual de la Semana Santa",
+    "en": "Holy Week gradual",
+    "it": "Graduale della Settimana Santa",
+    "pt": "Gradual da Semana Santa",
+    "fr": "Graduel de la Semaine sainte",
+    "de": "Graduale der Karwoche",
+    "la": "Graduale"
+   },
+   "note": {
+    "es": "«Cristo se hizo obediente hasta la cruz»: la hora de Jesús, que en el evangelio de hoy todavía no ha llegado.",
+    "en": "“Christ became obedient unto the cross”: the hour of Jesus, which in today’s Gospel has not yet come.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "S:t Jacobs Vokalensemble",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=_mVwruFeog0"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=3bpggDDg2ro,N88eBGitrxA,_mVwruFeog0",
+   "label": {
+    "es": "San Inocencio I: escucha las tres piezas seguidas",
+    "en": "Saint Innocent I: play all three pieces",
+    "it": "Sant’Innocenzo I: ascolta tutti i brani",
+    "pt": "Santo Inocêncio I: ouve todas as peças",
+    "fr": "Saint Innocent Ier : écoute les trois pièces",
+    "de": "Heiliger Innozenz I.: alle Stücke anhören",
+    "la": "Sanctus Innocentius: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Catecismo de la Iglesia Católica · Gracia y justificación, números 1987-2029 (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s1c3a2_sp.html",
+    "lang": "es"
+   }
+  ],
+  "es": {
+   "title": "Gracia y justificación, en el Catecismo",
+   "paras": [
+    "El Catecismo de la Iglesia Católica dedica los números 1987 a 2029 a la gracia y a la justificación. Es la enseñanza que San Inocencio defendió junto con San Agustín frente a las ideas de Pelagio.",
+    "Empieza explicando qué es la justificación: la gracia del Espíritu Santo nos purifica de nuestros pecados y nos comunica la justicia de Dios por la fe en Jesucristo y por el bautismo.",
+    "El número 1996 lo dice en una frase breve: nuestra justificación es obra de la gracia de Dios. La gracia es el favor, el auxilio gratuito que Dios nos da para responder a su llamada.",
+    "El número 2001 añade algo consolador: la preparación del hombre para acoger la gracia es ya una obra de la gracia. Dios empieza en nosotros lo que él mismo lleva a término.",
+    "La última parte habla del mérito y de la santidad cristiana: todos estamos llamados a la plenitud de la vida cristiana, y el camino pasa por la cruz y por la alegría.",
+    "Pelagio pensaba que el hombre podía salvarse casi solo con su esfuerzo. La Iglesia, con Inocencio y Agustín, enseñó que todo empieza con el regalo de Dios.",
+    "El texto está gratis en la página del Vaticano. Estos números se leen en veinte minutos."
+   ]
+  },
+  "en": {
+   "title": "Grace and justification, in the Catechism",
+   "paras": [
+    "The Catechism of the Catholic Church devotes numbers 1987 to 2029 to grace and justification. It is the teaching that Saint Innocent defended together with Saint Augustine against the ideas of Pelagius.",
+    "It begins by explaining what justification is: the grace of the Holy Spirit cleanses us from our sins and communicates to us the righteousness of God through faith in Jesus Christ and through baptism.",
+    "Number 1996 says it in one short sentence: our justification comes from the grace of God. Grace is the favor, the free help God gives us to respond to his call.",
+    "Number 2001 adds something consoling: the preparation of man for the reception of grace is already a work of grace. God begins in us what he himself brings to completion.",
+    "The last part speaks of merit and Christian holiness: all are called to the fullness of Christian life, and the way passes through the cross and through joy.",
+    "Pelagius thought man could be saved almost by his own effort alone. The Church, with Innocent and Augustine, taught that everything begins with God’s gift.",
+    "The text is free on the Vatican website, in Spanish. These numbers can be read in twenty minutes."
+   ]
+  }
+ }
+}
