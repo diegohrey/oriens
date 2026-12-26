@@ -1,0 +1,502 @@
+{
+ "date": "2027-04-07",
+ "slug": "san-juan-bautista-de-la-salle",
+ "kind": "saint",
+ "image": "img/2027-04-07-san-juan-bautista-de-la-salle.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "moderna",
+ "es": {
+  "name": "San Juan Bautista de La Salle",
+  "title": "Escuelas para los niños pobres",
+  "liturgy": "Memoria de San Juan Bautista de La Salle, presbítero · Hch 5,17-26; Sal 33; Jn 3,16-21",
+  "virtue": "Paciencia",
+  "gesture": "Hoy da las gracias a un maestro que te enseñó algo importante.",
+  "prayer": "Señor Jesús, tanto amó Dios al mundo, que entregó a su Hijo único, para que todo el que crea en él no se pierda, sino que tenga vida eterna. Dios no mandó a su Hijo al mundo para juzgar al mundo, sino para que el mundo se salve por él. La luz vino al mundo, y quien obra la verdad se acerca a la luz. Hoy San Juan Bautista de La Salle nos recuerda a los niños que aprenden y a los maestros que enseñan con paciencia y con amor. Él dejó su comodidad para abrir escuelas a los niños pobres. Señor, bendice hoy a nuestros maestros, a los niños y jóvenes de nuestras escuelas, y haz que todos caminemos en tu luz. Amén.",
+  "life": [
+   "Juan Bautista de La Salle nació en Reims, en Francia, en 1651, en una familia acomodada. Fue ordenado sacerdote y era canónigo de la catedral, con una vida cómoda y asegurada.",
+   "Un encuentro con un laico que quería abrir escuelas para niños pobres cambió su vida. Empezó a ayudar a unos maestros, los recibió en su casa y poco a poco renunció a su cargo y a su fortuna para vivir como ellos.",
+   "Con ellos fundó los Hermanos de las Escuelas Cristianas, religiosos laicos dedicados a enseñar gratis a los niños pobres. Enseñaban en francés, no en latín, agrupaban a los alumnos por niveles y preparaban a los maestros para su tarea.",
+   "Pasó muchas dificultades y oposiciones, pero su obra se extendió por Francia y después por todo el mundo. Partió a la casa del Padre en Ruan el 7 de abril de 1719, Viernes Santo. León XIII lo canonizó en 1900, y Pío XII lo declaró en 1950 patrono de los educadores."
+  ],
+  "facts": [
+   "San Juan Bautista de La Salle fundó los Hermanos de las Escuelas Cristianas.",
+   "En sus escuelas se enseñaba en francés y no en latín.",
+   "Pío XII lo declaró en 1950 patrono de los educadores."
+  ],
+  "book": {
+   "title": "Gravissimum educationis",
+   "author": "Concilio Vaticano II, 1965",
+   "quote": "La presencia de la Iglesia en la tarea de la enseñanza se manifiesta, sobre todo, por la escuela católica.",
+   "cite": "Gravissimum educationis, 8",
+   "note": "La declaración del Concilio sobre la educación cristiana, el gran tema de la vida de San Juan Bautista de La Salle."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 7 de abril de 2027: San Juan Bautista de La Salle",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-07"
+   },
+   {
+    "label": "Concilio Vaticano II · Gravissimum educationis, declaración sobre la educación cristiana, 28 de octubre de 1965 (vatican.va)",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_gravissimum-educationis_sp.html"
+   }
+  ],
+  "nameNote": "Juan viene del hebreo Yohanán, «Dios es misericordioso»; Bautista recuerda a San Juan el Bautista. La Salle es su apellido familiar."
+ },
+ "en": {
+  "name": "Saint John Baptist de La Salle",
+  "title": "Schools for poor children",
+  "liturgy": "Memorial of Saint John Baptist de La Salle, priest · Acts 5:17-26; Ps 34; Jn 3:16-21",
+  "virtue": "Patience",
+  "gesture": "Today thank a teacher who taught you something important.",
+  "prayer": "Lord Jesus, God so loved the world that he gave his only Son, so that everyone who believes in him might not perish but have eternal life. God did not send his Son into the world to condemn the world, but that the world might be saved through him. The light came into the world, and whoever lives the truth comes to the light. Today Saint John Baptist de La Salle reminds us of the children who learn and the teachers who teach with patience and love. He left his comfort to open schools for poor children. Lord, bless our teachers today, the children and young people of our schools, and make us all walk in your light. Amen.",
+  "life": [
+   "John Baptist de La Salle was born in Reims, France, in 1651, into a well-off family. He was ordained a priest and was a canon of the cathedral, with a comfortable, secure life.",
+   "A meeting with a layman who wanted to open schools for poor children changed his life. He began to help some teachers, took them into his house, and little by little gave up his position and his fortune to live as they did.",
+   "With them he founded the Brothers of the Christian Schools, lay religious devoted to teaching poor children free of charge. They taught in French, not Latin, grouped pupils by level and trained teachers for their work.",
+   "He went through many difficulties and much opposition, but his work spread through France and then the whole world. He went home to the Father in Rouen on April 7, 1719, Good Friday. Leo XIII canonized him in 1900, and Pius XII declared him patron of teachers in 1950."
+  ],
+  "facts": [
+   "Saint John Baptist de La Salle founded the Brothers of the Christian Schools.",
+   "His schools taught in French, not Latin.",
+   "Pius XII declared him patron of teachers in 1950."
+  ],
+  "book": {
+   "title": "Gravissimum educationis",
+   "author": "Second Vatican Council, 1965",
+   "quote": "The influence of the Church in the field of education is shown in a special manner by the Catholic school.",
+   "cite": "Gravissimum educationis, 8",
+   "note": "The Council’s declaration on Christian education, the great theme of Saint John Baptist de La Salle’s life."
+  },
+  "sources": [
+   {
+    "label": "Second Vatican Council · Gravissimum educationis, Declaration on Christian Education, October 28, 1965 (vatican.va)",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_gravissimum-educationis_en.html"
+   }
+  ],
+  "nameNote": "John comes from the Hebrew Yohanan, “God is merciful”; Baptist recalls Saint John the Baptist. La Salle is his family name."
+ },
+ "it": {
+  "name": "San Giovanni Battista de La Salle",
+  "title": "Scuole per i bambini poveri",
+  "liturgy": "",
+  "virtue": "Pazienza",
+  "gesture": "Oggi ringrazia un maestro che ti ha insegnato qualcosa di importante.",
+  "prayer": "Signore, benedici i nostri maestri e i bambini delle nostre scuole. Amen.",
+  "life": [
+   "Fondò i Fratelli delle Scuole Cristiane."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gravissimum educationis",
+   "author": "Concilium Vaticanum II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 7 de abril de 2027: San Juan Bautista de La Salle",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-07"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São João Batista de La Salle",
+  "title": "Escolas para as crianças pobres",
+  "liturgy": "",
+  "virtue": "Paciência",
+  "gesture": "Hoje agradece a um professor que te ensinou algo importante.",
+  "prayer": "Senhor, abençoa os nossos professores e as crianças das nossas escolas. Amém.",
+  "life": [
+   "Fundou os Irmãos das Escolas Cristãs."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gravissimum educationis",
+   "author": "Concilium Vaticanum II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 7 de abril de 2027: San Juan Bautista de La Salle",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-07"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Jean-Baptiste de La Salle",
+  "title": "Des écoles pour les enfants pauvres",
+  "liturgy": "",
+  "virtue": "Patience",
+  "gesture": "Aujourd’hui, remercie un maître qui t’a appris quelque chose d’important.",
+  "prayer": "Seigneur, bénis nos maîtres et les enfants de nos écoles. Amen.",
+  "life": [
+   "Il fonda les Frères des Écoles chrétiennes."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gravissimum educationis",
+   "author": "Concilium Vaticanum II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 7 de abril de 2027: San Juan Bautista de La Salle",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-07"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Johannes Baptist de La Salle",
+  "title": "Schulen für arme Kinder",
+  "liturgy": "",
+  "virtue": "Geduld",
+  "gesture": "Danke heute einem Lehrer, der dir etwas Wichtiges beigebracht hat.",
+  "prayer": "Herr, segne unsere Lehrer und die Kinder unserer Schulen. Amen.",
+  "life": [
+   "Er gründete die Brüder der christlichen Schulen."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gravissimum educationis",
+   "author": "Concilium Vaticanum II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 7 de abril de 2027: San Juan Bautista de La Salle",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-07"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Ioannes Baptista de La Salle",
+  "title": "Scholae pro pueris pauperibus",
+  "liturgy": "",
+  "virtue": "Patientia",
+  "gesture": "Hodie magistro gratias age.",
+  "prayer": "Domine, benedic magistris et pueris. Amen.",
+  "life": [
+   "Fratres Scholarum Christianarum condidit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gravissimum educationis",
+   "author": "Concilium Vaticanum II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 7 de abril de 2027: San Juan Bautista de La Salle",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-07"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Ioannes Baptista de La Salle",
+  "es": "Juan Bautista de La Salle",
+  "it": "Giovanni Battista de La Salle",
+  "pt": "João Batista de La Salle",
+  "fr": "Jean-Baptiste de La Salle",
+  "en": "John Baptist de La Salle",
+  "de": "Johannes Baptist de La Salle",
+  "pl": "Jan Chrzciciel de La Salle",
+  "tl": "Juan Bautista de La Salle",
+  "sw": "Yohane Mbatizaji wa La Salle"
+ },
+ "feast": {
+  "es": "7 de abril",
+  "en": "April 7",
+  "it": "7 aprile",
+  "pt": "7 de abril",
+  "fr": "7 avril",
+  "de": "7. April",
+  "la": "VII Idus Apriles"
+ },
+ "places": [
+  {
+   "lat": 49.2583,
+   "lon": 4.0317,
+   "year": "1651",
+   "es": {
+    "place": "Reims, Francia",
+    "note": "Nace y funda las primeras escuelas."
+   },
+   "en": {
+    "place": "Reims, France",
+    "note": "He is born and founds the first schools."
+   },
+   "it": {
+    "place": "Reims, Francia",
+    "note": "Nasce e fonda le prime scuole."
+   },
+   "pt": {
+    "place": "Reims, França",
+    "note": "Nasce e funda as primeiras escolas."
+   },
+   "fr": {
+    "place": "Reims",
+    "note": "Il naît et fonde les premières écoles."
+   },
+   "de": {
+    "place": "Reims, Frankreich",
+    "note": "Geburt und erste Schulen."
+   },
+   "la": {
+    "place": "Remi",
+    "note": "Nascitur et scholas condit."
+   }
+  },
+  {
+   "lat": 49.4432,
+   "lon": 1.0999,
+   "year": "1719",
+   "es": {
+    "place": "Ruan, Francia",
+    "note": "Parte a la casa del Padre el Viernes Santo de 1719."
+   },
+   "en": {
+    "place": "Rouen, France",
+    "note": "He goes home to the Father on Good Friday 1719."
+   },
+   "it": {
+    "place": "Rouen, Francia",
+    "note": "Torna al Padre nel 1719."
+   },
+   "pt": {
+    "place": "Ruão, França",
+    "note": "Parte para o Pai em 1719."
+   },
+   "fr": {
+    "place": "Rouen",
+    "note": "Il rejoint le Père en 1719."
+   },
+   "de": {
+    "place": "Rouen, Frankreich",
+    "note": "Heimgang 1719."
+   },
+   "la": {
+    "place": "Rotomagus",
+    "note": "Ad Patrem migrat MDCCXIX."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Juan Bautista de La Salle",
+   "lead": "«God so loved the world», «tanto amó Dios al mundo», el Evangelio de hoy en la música de John Stainer; la misma frase en la cantata BWV 68 de Bach, con el aria «Mein gläubiges Herze», y el salmo «Laudate pueri Dominum», «alabad, niños, al Señor», de William Byrd, para el santo de los niños y sus maestros."
+  },
+  "en": {
+   "title": "Music for Saint John Baptist de La Salle",
+   "lead": "“God so loved the world,” today’s Gospel in John Stainer’s setting; the same words in Bach’s cantata BWV 68, with the aria “Mein gläubiges Herze”; and the psalm “Laudate pueri Dominum,” “praise the Lord, you children,” by William Byrd, for the saint of children and their teachers."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "God so loved the world · Stainer",
+   "lang": "en",
+   "sub": {
+    "es": "De The Crucifixion, sobre Juan 3,16",
+    "en": "From The Crucifixion, on John 3:16",
+    "it": "Da The Crucifixion",
+    "pt": "De The Crucifixion",
+    "fr": "Extrait de The Crucifixion",
+    "de": "Aus The Crucifixion",
+    "la": "Ex The Crucifixion"
+   },
+   "note": {
+    "es": "El versículo más conocido del Evangelio de Juan, el de hoy, en un coro sencillo y profundo.",
+    "en": "The best-known verse of John’s Gospel, today’s, in a simple and deep chorus.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Choir of the Basilica of the National Shrine",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=0RkDG11kOU8"
+    }
+   ]
+  },
+  {
+   "title": "Mein gläubiges Herze, BWV 68 · Bach",
+   "lang": "de",
+   "sub": {
+    "es": "Cantata «Also hat Gott die Welt geliebt»",
+    "en": "Cantata “Also hat Gott die Welt geliebt”",
+    "it": "Cantata BWV 68",
+    "pt": "Cantata BWV 68",
+    "fr": "Cantate BWV 68",
+    "de": "Kantate BWV 68",
+    "la": "Cantata"
+   },
+   "note": {
+    "es": "«Corazón mío, alégrate, canta, porque tu Jesús está aquí»: el aria más alegre de la cantata sobre Juan 3,16.",
+    "en": "“My believing heart, rejoice, sing, for your Jesus is here”: the most joyful aria of the cantata on John 3:16.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Oslo Circles",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=HFO5BZR54oo"
+    }
+   ]
+  },
+  {
+   "title": "Laudate pueri Dominum · Byrd",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 112, de las Cantiones sacrae de 1575",
+    "en": "Psalm 113, from the 1575 Cantiones sacrae",
+    "it": "Salmo 113",
+    "pt": "Salmo 113",
+    "fr": "Psaume 113",
+    "de": "Psalm 113",
+    "la": "Psalmus CXII"
+   },
+   "note": {
+    "es": "«Alabad, niños, al Señor»: un salmo para las escuelas y para quienes enseñan.",
+    "en": "“Praise the Lord, you children”: a psalm for schools and for those who teach.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Deller Consort",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=oeJao63D3bM"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=0RkDG11kOU8,HFO5BZR54oo,oeJao63D3bM",
+   "label": {
+    "es": "San Juan Bautista de La Salle: escucha las tres piezas seguidas",
+    "en": "Saint John Baptist de La Salle: play all three pieces",
+    "it": "San Giovanni Battista de La Salle: ascolta tutti i brani",
+    "pt": "São João Batista de La Salle: ouve todas as peças",
+    "fr": "Saint Jean-Baptiste de La Salle : écoute les trois pièces",
+    "de": "Hl. Johannes Baptist de La Salle: alle Stücke anhören",
+    "la": "S. Ioannes Baptista de La Salle: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Concilio Vaticano II · Gravissimum educationis, declaración sobre la educación cristiana, 28 de octubre de 1965 (vatican.va)",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_gravissimum-educationis_sp.html",
+    "lang": "es"
+   },
+   {
+    "label": "Second Vatican Council · Gravissimum educationis, Declaration on Christian Education, October 28, 1965 (vatican.va)",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_gravissimum-educationis_en.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Gravissimum educationis",
+   "paras": [
+    "El 28 de octubre de 1965, San Pablo VI promulgó la declaración Gravissimum educationis del Concilio Vaticano II, sobre la educación cristiana. Es un texto breve, de doce números.",
+    "Empieza afirmando que todos los hombres, de cualquier raza, condición y edad, tienen derecho a una educación que responda a su dignidad, y que la educación es tarea de toda la sociedad.",
+    "Después explica qué es la educación cristiana: no solo formar a la persona, sino ayudar a los bautizados a conocer cada vez más el misterio de la salvación y a vivir como hijos de Dios.",
+    "Recuerda que los padres son los primeros y principales educadores de sus hijos, y que la familia es la primera escuela de las virtudes. La Iglesia y la sociedad deben ayudarles en esa tarea.",
+    "Dedica varios números a la escuela, y especialmente a la escuela católica, que quiere crear un ambiente animado por el espíritu del Evangelio, de libertad y de caridad. Pide un cuidado especial por los más pobres y por quienes están lejos de la fe.",
+    "Habla con gran respeto de los maestros: su vocación es hermosa y de suma importancia, y exige una preparación cuidadosa y un testimonio de vida. Es exactamente lo que soñó San Juan Bautista de La Salle.",
+    "El texto está gratis en la página del Vaticano y se lee en veinte minutos."
+   ]
+  },
+  "en": {
+   "title": "Gravissimum educationis",
+   "paras": [
+    "On October 28, 1965, Saint Paul VI promulgated the Second Vatican Council’s declaration Gravissimum educationis, on Christian education. It is a short text of twelve sections.",
+    "It begins by stating that all people, of every race, condition and age, have a right to an education suited to their dignity, and that education is the task of the whole of society.",
+    "Then it explains what Christian education is: not only forming the person, but helping the baptized to know ever more deeply the mystery of salvation and to live as children of God.",
+    "It recalls that parents are the first and principal educators of their children, and that the family is the first school of the virtues. The Church and society must help them in this task.",
+    "It devotes several sections to schools, and especially to the Catholic school, which seeks to create an atmosphere enlivened by the Gospel spirit of freedom and charity. It asks for special care for the poorest and for those far from the faith.",
+    "It speaks with great respect of teachers: their vocation is beautiful and of great importance, and it demands careful preparation and the witness of a life. That is exactly what Saint John Baptist de La Salle dreamed of.",
+    "The text is free on the Vatican website and takes twenty minutes to read."
+   ]
+  }
+ }
+}
