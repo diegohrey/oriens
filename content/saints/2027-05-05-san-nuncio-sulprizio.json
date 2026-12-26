@@ -1,0 +1,506 @@
+{
+ "date": "2027-05-05",
+ "slug": "san-nuncio-sulprizio",
+ "kind": "saint",
+ "image": "img/2027-05-05-san-nuncio-sulprizio.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "moderna",
+ "es": {
+  "name": "San Nuncio Sulprizio",
+  "title": "El joven obrero que ofreció su dolor",
+  "liturgy": "Miércoles de la VI semana de Pascua · Hch 17,15.22–18,1; Sal 148; Jn 16,12-15",
+  "virtue": "Paciencia",
+  "gesture": "Hoy visita o llama a un enfermo.",
+  "prayer": "Señor Jesús, tú nos dices hoy: muchas cosas me quedan por deciros, pero no podéis cargar con ellas por ahora. Cuando venga él, el Espíritu de la verdad, os guiará hasta la verdad plena. Él me glorificará, porque recibirá de lo mío y os lo anunciará. Y Pablo dijo hoy en Atenas: Dios creó el mundo y todo lo que contiene. Él da a todos la vida, el aliento y todas las cosas. Dios no está lejos de ninguno de nosotros, porque en él vivimos, nos movemos y existimos. Señor, envíame hoy tu Espíritu. Guíame hasta la verdad, y enséñame a descubrirte cerca, en mi trabajo, en mi cansancio y en las personas que encuentre. Amén.",
+  "life": [
+   "Nuncio Sulprizio nació en 1817 en Pescosansonesco, un pueblo de los Abruzos, en Italia. Quedó huérfano de padre y madre siendo niño, y lo crió su abuela.",
+   "Después lo recibió un tío herrero, que lo puso a trabajar en su taller desde muy pequeño, con jornadas largas y duras. Una herida en el pie se infectó y le causó una enfermedad grave en la pierna.",
+   "En Nápoles lo atendieron en el hospital de los incurables, y un militar de buen corazón lo acogió como a un hijo. Nuncio rezaba, consolaba a los otros enfermos y ofrecía a Dios su sufrimiento con paciencia y alegría.",
+   "Partió a la casa del Padre en Nápoles el 5 de mayo de 1836, con diecinueve años. San Pablo VI lo beatificó durante el Concilio Vaticano II, y el papa Francisco lo canonizó el 14 de octubre de 2018, en el Sínodo de los jóvenes. Es patrono de los trabajadores jóvenes y de las víctimas de accidentes laborales."
+  ],
+  "facts": [
+   "Trabajó desde niño en la herrería de un tío.",
+   "Partió a la casa del Padre en Nápoles en 1836, con diecinueve años.",
+   "Francisco lo canonizó en 2018, durante el Sínodo de los jóvenes."
+  ],
+  "book": {
+   "title": "Homilía de la misa de canonización, 2018",
+   "author": "Francisco, 2018",
+   "quote": "La tristeza es la prueba del amor inacabado.",
+   "cite": "Homilía del 14 de octubre de 2018",
+   "note": "La homilía de la misa en que Francisco canonizó a Pablo VI, a Óscar Romero, a Nuncio Sulprizio y a otros cuatro santos."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 5 de mayo de 2027: miércoles de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-05"
+   },
+   {
+    "label": "Vatican News · Santos del 5 de mayo: San Nuncio Sulprizio, joven obrero de Nápoles",
+    "url": "https://www.vaticannews.va/es/santos/05/05.html"
+   },
+   {
+    "label": "Francisco · Homilía de la misa de canonización, 14 de octubre de 2018 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/homilies/2018/documents/papa-francesco_20181014_omelia-canonizzazione.html"
+   }
+  ],
+  "nameNote": "Nuncio viene del latín «nuntius»: mensajero, el que trae una noticia."
+ },
+ "en": {
+  "name": "Saint Nunzio Sulprizio",
+  "title": "The young worker who offered his pain",
+  "liturgy": "Wednesday of the Sixth Week of Easter · Acts 17:15, 22–18:1; Ps 148; Jn 16:12-15",
+  "virtue": "Patience",
+  "gesture": "Today visit or call someone who is sick.",
+  "prayer": "Lord Jesus, you tell us today: I have much more to tell you, but you cannot bear it now. But when he comes, the Spirit of truth, he will guide you to all truth. He will glorify me, because he will take from what is mine and declare it to you. And Paul said today in Athens: God made the world and everything in it. He gives to everyone life and breath and everything. God is not far from any one of us, for in him we live and move and have our being. Lord, send me your Spirit today. Guide me to the truth, and teach me to find you close by, in my work, in my weariness and in the people I meet. Amen.",
+  "life": [
+   "Nunzio Sulprizio was born in 1817 at Pescosansonesco, a village in the Abruzzi, in Italy. He lost both his father and his mother as a child, and his grandmother raised him.",
+   "Later an uncle who was a blacksmith took him in and put him to work in his shop from a very young age, with long, hard days. A wound in his foot became infected and caused a serious illness in his leg.",
+   "In Naples he was cared for at the hospital of the incurables, and a kind-hearted army officer welcomed him like a son. Nunzio prayed, comforted the other sick people and offered his suffering to God with patience and joy.",
+   "He went home to the Father in Naples on May 5, 1836, at nineteen. Saint Paul VI beatified him during the Second Vatican Council, and Pope Francis canonized him on October 14, 2018, during the Synod on young people. He is patron of young workers and of victims of workplace accidents."
+  ],
+  "facts": [
+   "He worked from childhood in an uncle’s blacksmith shop.",
+   "He went home to the Father in Naples in 1836, at nineteen.",
+   "Francis canonized him in 2018, during the Synod on young people."
+  ],
+  "book": {
+   "title": "Homily at the canonization Mass, 2018",
+   "author": "Pope Francis, 2018",
+   "quote": "",
+   "cite": "",
+   "note": "The homily of the Mass in which Francis canonized Paul VI, Óscar Romero, Nunzio Sulprizio and four other saints."
+  },
+  "sources": [
+   {
+    "label": "Pope Francis · Homily at the canonization Mass, October 14, 2018 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20181014_omelia-canonizzazione.html"
+   }
+  ],
+  "nameNote": "Nunzio comes from the Latin “nuntius”: messenger, one who brings news."
+ },
+ "it": {
+  "name": "San Nunzio Sulprizio",
+  "title": "Il giovane operaio che offrì il suo dolore",
+  "liturgy": "",
+  "virtue": "Pazienza",
+  "gesture": "Oggi visita o chiama un malato.",
+  "prayer": "Signore, guidami alla verità. Amen.",
+  "life": [
+   "Lavorò da bambino in una ferriera."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia canonizationis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 5 de mayo de 2027: miércoles de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-05"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Núncio Sulprizio",
+  "title": "O jovem operário que ofereceu a sua dor",
+  "liturgy": "",
+  "virtue": "Paciência",
+  "gesture": "Hoje visita ou liga a um doente.",
+  "prayer": "Senhor, guia-me para a verdade. Amém.",
+  "life": [
+   "Trabalhou desde criança numa ferraria."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia canonizationis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 5 de mayo de 2027: miércoles de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-05"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Nunzio Sulprizio",
+  "title": "Le jeune ouvrier qui offrit sa douleur",
+  "liturgy": "",
+  "virtue": "Patience",
+  "gesture": "Aujourd’hui, visite ou appelle un malade.",
+  "prayer": "Seigneur, conduis-moi vers la vérité. Amen.",
+  "life": [
+   "Il travailla enfant dans une forge."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia canonizationis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 5 de mayo de 2027: miércoles de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-05"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Nunzio Sulprizio",
+  "title": "Der junge Arbeiter, der sein Leiden schenkte",
+  "liturgy": "",
+  "virtue": "Geduld",
+  "gesture": "Besuch oder ruf heute einen Kranken an.",
+  "prayer": "Herr, führe mich zur Wahrheit. Amen.",
+  "life": [
+   "Als Kind arbeitete er in einer Schmiede."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia canonizationis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 5 de mayo de 2027: miércoles de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-05"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Nuntius Sulprizio",
+  "title": "Iuvenis opifex",
+  "liturgy": "",
+  "virtue": "Patientia",
+  "gesture": "Hodie aegrotum visita.",
+  "prayer": "Domine, duc me in veritatem. Amen.",
+  "life": [
+   "Puer in officina ferraria laboravit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia canonizationis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 5 de mayo de 2027: miércoles de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-05"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Nuntius",
+  "es": "Nuncio",
+  "it": "Nunzio",
+  "pt": "Núncio",
+  "fr": "Nonce",
+  "en": "Nunzio",
+  "de": "Nunzio",
+  "pl": "Nuncjusz",
+  "tl": "Nuncio",
+  "sw": "Nunzio"
+ },
+ "feast": {
+  "es": "5 de mayo",
+  "en": "May 5",
+  "it": "5 maggio",
+  "pt": "5 de maio",
+  "fr": "5 mai",
+  "de": "5. Mai",
+  "la": "III Nonas Maias"
+ },
+ "places": [
+  {
+   "lat": 42.255,
+   "lon": 13.885,
+   "year": "1817",
+   "es": {
+    "place": "Pescosansonesco",
+    "note": "Su pueblo natal."
+   },
+   "en": {
+    "place": "Pescosansonesco",
+    "note": "His birthplace."
+   },
+   "it": {
+    "place": "Pescosansonesco",
+    "note": "Paese natale."
+   },
+   "pt": {
+    "place": "Pescosansonesco",
+    "note": "Terra natal."
+   },
+   "fr": {
+    "place": "Pescosansonesco",
+    "note": "Village natal."
+   },
+   "de": {
+    "place": "Pescosansonesco",
+    "note": "Geburtsort."
+   },
+   "la": {
+    "place": "Pescosansonescum",
+    "note": "Patria."
+   }
+  },
+  {
+   "lat": 40.8518,
+   "lon": 14.2681,
+   "year": "1836",
+   "es": {
+    "place": "Nápoles",
+    "note": "Donde lo cuidaron y partió al Padre."
+   },
+   "en": {
+    "place": "Naples",
+    "note": "Where he was cared for and went home to God."
+   },
+   "it": {
+    "place": "Napoli",
+    "note": "Vi fu curato."
+   },
+   "pt": {
+    "place": "Nápoles",
+    "note": "Ali foi cuidado."
+   },
+   "fr": {
+    "place": "Naples",
+    "note": "Il y fut soigné."
+   },
+   "de": {
+    "place": "Neapel",
+    "note": "Hier wurde er gepflegt."
+   },
+   "la": {
+    "place": "Neapolis",
+    "note": "Hic curatus."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Nuncio Sulprizio",
+   "lead": "«Veni Sancte Spiritus», porque Jesús promete hoy el Espíritu de la verdad; «There is a balm in Gilead», un espiritual que habla de un bálsamo que cura las heridas, y «O quam gloriosum», de Victoria, sobre la gloria de los santos."
+  },
+  "en": {
+   "title": "Music for Saint Nunzio Sulprizio",
+   "lead": "“Veni Sancte Spiritus,” because today Jesus promises the Spirit of truth; “There is a balm in Gilead,” a spiritual about a balm that heals wounds; and Victoria’s “O quam gloriosum,” on the glory of the saints."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Veni Sancte Spiritus",
+   "lang": "la",
+   "sub": {
+    "es": "Secuencia de Pentecostés",
+    "en": "Pentecost sequence",
+    "it": "Sequenza di Pentecoste",
+    "pt": "Sequência de Pentecostes",
+    "fr": "Séquence de Pentecôte",
+    "de": "Pfingstsequenz",
+    "la": "Sequentia"
+   },
+   "note": {
+    "es": "«Ven, Espíritu Santo», que nos guía hasta la verdad plena: el Evangelio de hoy.",
+    "en": "“Come, Holy Spirit,” who guides us to all truth: today’s Gospel.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Introibo",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=5V1q8-Cc3Eo"
+    }
+   ]
+  },
+  {
+   "title": "There is a balm in Gilead",
+   "lang": "en",
+   "sub": {
+    "es": "Espiritual afroamericano",
+    "en": "African American spiritual",
+    "it": "Spiritual afroamericano",
+    "pt": "Spiritual afro-americano",
+    "fr": "Spiritual afro-américain",
+    "de": "Afroamerikanisches Spiritual",
+    "la": "Cantus"
+   },
+   "note": {
+    "es": "«Hay un bálsamo que sana al herido»: para un joven que sufrió y consoló a otros.",
+    "en": "“There is a balm to make the wounded whole”: for a young man who suffered and comforted others.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Houston Chamber Choir",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=P-43jV8mmLY"
+    }
+   ]
+  },
+  {
+   "title": "O quam gloriosum est regnum · Victoria",
+   "lang": "la",
+   "sub": {
+    "es": "Motete de Todos los Santos",
+    "en": "All Saints motet",
+    "it": "Mottetto di Ognissanti",
+    "pt": "Moteto de Todos os Santos",
+    "fr": "Motet de la Toussaint",
+    "de": "Allerheiligenmotette",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Qué glorioso es el reino donde los santos se alegran con Cristo».",
+    "en": "“How glorious is the kingdom where the saints rejoice with Christ.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Choir of King’s College, Cambridge",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=c8YctlsYBXg"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=5V1q8-Cc3Eo,P-43jV8mmLY,c8YctlsYBXg",
+   "label": {
+    "es": "San Nuncio Sulprizio: escucha las tres piezas seguidas",
+    "en": "Saint Nunzio Sulprizio: play all three pieces",
+    "it": "San Nunzio Sulprizio: ascolta tutti i brani",
+    "pt": "São Núncio Sulprizio: ouve todas as peças",
+    "fr": "Saint Nunzio Sulprizio : écoute les trois pièces",
+    "de": "Hl. Nunzio Sulprizio: alle Stücke anhören",
+    "la": "S. Nuntius: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Francisco · Homilía de la misa de canonización, 14 de octubre de 2018 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/homilies/2018/documents/papa-francesco_20181014_omelia-canonizzazione.html",
+    "lang": "es"
+   },
+   {
+    "label": "Pope Francis · Homily at the canonization Mass, October 14, 2018 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2018/documents/papa-francesco_20181014_omelia-canonizzazione.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Homilía de la misa de canonización, 2018",
+   "paras": [
+    "El 14 de octubre de 2018, en la plaza de San Pedro, el papa Francisco canonizó a siete santos: Pablo VI, Óscar Romero, Francisco Spinelli, Vicente Romano, María Catalina Kasper, Nazaria Ignacia de Santa Teresa de Jesús y Nuncio Sulprizio.",
+    "La homilía comenta el Evangelio del joven rico, que preguntó a Jesús qué tenía que hacer para heredar la vida eterna y se fue triste porque tenía muchos bienes.",
+    "El Papa explica que Jesús lleva a aquel hombre de cumplir normas a una relación de amor, en la que uno se da entero. Los bienes pueden ocupar el lugar de Dios y de los demás en el corazón.",
+    "Jesús no pide una parte de nuestra vida: pide un corazón entero. O todo o nada. Y cuando uno se queda a medias, llega la tristeza: la tristeza es la prueba del amor inacabado.",
+    "La alegría, en cambio, nace del encuentro con Jesús y de dejarlo todo para seguirlo. La Iglesia, dice el Papa, no es solo una maestra de normas, sino una esposa enamorada del Señor.",
+    "De Nuncio Sulprizio dice que fue un joven santo, valiente y humilde, que supo encontrar a Jesús en el sufrimiento, en el silencio y en la entrega de sí mismo.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Homily at the canonization Mass, 2018",
+   "paras": [
+    "On October 14, 2018, in Saint Peter’s Square, Pope Francis canonized seven saints: Paul VI, Óscar Romero, Francesco Spinelli, Vincenzo Romano, Maria Katharina Kasper, Nazaria Ignacia of Saint Teresa of Jesus and Nunzio Sulprizio.",
+    "The homily comments on the Gospel of the rich young man, who asked Jesus what he must do to inherit eternal life and went away sad because he had many possessions.",
+    "The Pope explains that Jesus leads that man from keeping rules to a relationship of love, in which one gives oneself entirely. Possessions can take the place of God and of others in the heart.",
+    "Jesus does not ask for part of our life: he asks for an undivided heart. All or nothing. And when we stop halfway, sadness comes: sadness is the proof of unfinished love.",
+    "Joy, on the other hand, comes from meeting Jesus and leaving everything to follow him. The Church, the Pope says, is not only a teacher of rules but a bride in love with the Lord.",
+    "Of Nunzio Sulprizio he says he was a young saint, brave and humble, who found Jesus in suffering, in silence and in the gift of himself.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}

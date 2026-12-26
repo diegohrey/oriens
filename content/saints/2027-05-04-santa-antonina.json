@@ -1,0 +1,473 @@
+{
+ "date": "2027-05-04",
+ "slug": "santa-antonina",
+ "kind": "saint",
+ "image": "img/2027-05-04-santa-antonina.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "Santa Antonina, mártir",
+  "title": "La mártir de Nicea",
+  "liturgy": "Martes de la VI semana de Pascua · Hch 16,22-34; Sal 137; Jn 16,5-11",
+  "virtue": "Fortaleza",
+  "gesture": "Hoy reza por los cristianos que sufren por su fe.",
+  "prayer": "Señor Jesús, hoy Pablo y Silas estaban en la cárcel de Filipos, con los pies sujetos en el cepo. A medianoche oraban y cantaban himnos a Dios, y los presos los escuchaban. De pronto tembló la tierra, se abrieron las puertas, y el carcelero, temblando, les preguntó: ¿qué tengo que hacer para salvarme? Y ellos le dijeron: cree en el Señor Jesús, y te salvarás tú y tu casa. Señor, tú nos dices hoy: os conviene que yo me vaya, porque si no me voy, no vendrá a vosotros el Defensor. Que en mis noches más oscuras también yo sepa cantarte. Envíame tu Espíritu, y dame tu fortaleza, como a los mártires. Amén.",
+  "life": [
+   "Santa Antonina fue una cristiana de los primeros siglos, probablemente de Nicea, en Bitinia, en la actual Turquía. Es la ciudad donde años después se reuniría el gran concilio que nos dio el Credo.",
+   "Vivió en tiempos de la persecución del emperador Diocleciano, a comienzos del siglo IV, la más dura que sufrieron los cristianos del Imperio romano.",
+   "Según el Martirologio, pasó dos años en la cárcel. Soportó con firmeza los tormentos y no renegó de Cristo. Al final dio la vida por su fe en su propia ciudad.",
+   "Sabemos muy poco de ella, pero la Iglesia ha guardado su nombre durante diecisiete siglos. Su memoria nos recuerda a los cristianos que hoy son perseguidos y a todos los que sufren en la cárcel."
+  ],
+  "facts": [
+   "Santa Antonina era probablemente de Nicea, en Bitinia.",
+   "Vivió en la persecución de Diocleciano.",
+   "Según el Martirologio, pasó dos años en la cárcel."
+  ],
+  "book": {
+   "title": "Catecismo de la Iglesia Católica: las virtudes",
+   "author": "Catecismo de la Iglesia Católica, 1992",
+   "quote": "La fortaleza es la virtud moral que asegura en las dificultades la firmeza y la constancia en la búsqueda del bien.",
+   "cite": "Catecismo de la Iglesia Católica, 1808",
+   "note": "El artículo del Catecismo sobre las virtudes, para el día de una mártir que vivió la fortaleza."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de mayo de 2027: martes de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-04"
+   },
+   {
+    "label": "Vatican News · Santos del 4 de mayo: Santa Antonina, mártir de Nicea",
+    "url": "https://www.vaticannews.va/es/santos/05/04.html"
+   },
+   {
+    "label": "Catecismo de la Iglesia Católica, 1803-1845: las virtudes (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html"
+   }
+  ],
+  "nameNote": "Antonina es el femenino de Antonino, de la familia romana Antonia."
+ },
+ "en": {
+  "name": "Saint Antonina, Martyr",
+  "title": "The martyr of Nicaea",
+  "liturgy": "Tuesday of the Sixth Week of Easter · Acts 16:22-34; Ps 138; Jn 16:5-11",
+  "virtue": "Fortitude",
+  "gesture": "Today pray for Christians who suffer for their faith.",
+  "prayer": "Lord Jesus, today Paul and Silas were in the prison at Philippi, their feet secured to a stake. About midnight they were praying and singing hymns to God, and the prisoners were listening. Suddenly there was an earthquake, the doors flew open, and the jailer, trembling, asked them: what must I do to be saved? And they said: believe in the Lord Jesus and you and your household will be saved. Lord, you tell us today: it is better for you that I go, for if I do not go, the Advocate will not come to you. In my darkest nights may I also sing to you. Send me your Spirit, and give me your strength, as you gave it to the martyrs. Amen.",
+  "life": [
+   "Saint Antonina was a Christian of the early centuries, probably from Nicaea in Bithynia, in present-day Turkey. It is the city where, years later, the great council would meet that gave us the Creed.",
+   "She lived in the time of the persecution of the emperor Diocletian, at the beginning of the fourth century, the harshest the Christians of the Roman Empire endured.",
+   "According to the Martyrology, she spent two years in prison. She bore the torments firmly and did not deny Christ. In the end she gave her life for her faith in her own city.",
+   "We know very little of her, but the Church has kept her name for seventeen centuries. Her memory reminds us of the Christians who are persecuted today and of all who suffer in prison."
+  ],
+  "facts": [
+   "Saint Antonina was probably from Nicaea, in Bithynia.",
+   "She lived in the persecution of Diocletian.",
+   "According to the Martyrology, she spent two years in prison."
+  ],
+  "book": {
+   "title": "Catechism of the Catholic Church: the virtues",
+   "author": "Catechism of the Catholic Church, 1992",
+   "quote": "",
+   "cite": "",
+   "note": "The Catechism’s article on the virtues, for the day of a martyr who lived fortitude."
+  },
+  "sources": [
+   {
+    "label": "Catechism of the Catholic Church, 1804-1811: the human virtues (vatican.va)",
+    "url": "https://www.vatican.va/archive/ENG0015/__P65.HTM"
+   }
+  ],
+  "nameNote": "Antonina is the feminine of Antoninus, from the Roman family Antonia."
+ },
+ "it": {
+  "name": "Santa Antonina, martire",
+  "title": "La martire di Nicea",
+  "liturgy": "",
+  "virtue": "Fortezza",
+  "gesture": "Oggi prega per i cristiani che soffrono per la fede.",
+  "prayer": "Signore, dammi la tua fortezza. Amen.",
+  "life": [
+   "Passò due anni in carcere."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: de virtutibus",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de mayo de 2027: martes de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santa Antonina, mártir",
+  "title": "A mártir de Niceia",
+  "liturgy": "",
+  "virtue": "Fortaleza",
+  "gesture": "Hoje reza pelos cristãos que sofrem pela fé.",
+  "prayer": "Senhor, dá-me a tua fortaleza. Amém.",
+  "life": [
+   "Passou dois anos na prisão."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: de virtutibus",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de mayo de 2027: martes de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Sainte Antonine, martyre",
+  "title": "La martyre de Nicée",
+  "liturgy": "",
+  "virtue": "Force",
+  "gesture": "Aujourd’hui, prie pour les chrétiens qui souffrent pour leur foi.",
+  "prayer": "Seigneur, donne-moi ta force. Amen.",
+  "life": [
+   "Elle passa deux ans en prison."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: de virtutibus",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de mayo de 2027: martes de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heilige Antonina, Märtyrin",
+  "title": "Die Märtyrin von Nizäa",
+  "liturgy": "",
+  "virtue": "Tapferkeit",
+  "gesture": "Bete heute für die Christen, die für ihren Glauben leiden.",
+  "prayer": "Herr, gib mir deine Stärke. Amen.",
+  "life": [
+   "Sie war zwei Jahre im Gefängnis."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: de virtutibus",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de mayo de 2027: martes de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sancta Antonina, martyr",
+  "title": "Martyr Nicaena",
+  "liturgy": "",
+  "virtue": "Fortitudo",
+  "gesture": "Hodie pro christianis persecutis ora.",
+  "prayer": "Domine, da mihi fortitudinem. Amen.",
+  "life": [
+   "Biennium in carcere."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: de virtutibus",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de mayo de 2027: martes de la VI semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Antonina",
+  "es": "Antonina",
+  "it": "Antonina",
+  "pt": "Antonina",
+  "fr": "Antonine",
+  "en": "Antonina",
+  "de": "Antonina",
+  "pl": "Antonina",
+  "tl": "Antonina",
+  "sw": "Antonina"
+ },
+ "feast": {
+  "es": "4 de mayo",
+  "en": "May 4",
+  "it": "4 maggio",
+  "pt": "4 de maio",
+  "fr": "4 mai",
+  "de": "4. Mai",
+  "la": "IV Nonas Maias"
+ },
+ "places": [
+  {
+   "lat": 40.4292,
+   "lon": 29.7211,
+   "year": "304",
+   "es": {
+    "place": "Nicea (İznik)",
+    "note": "Su ciudad."
+   },
+   "en": {
+    "place": "Nicaea (İznik)",
+    "note": "Her city."
+   },
+   "it": {
+    "place": "Nicea (İznik)",
+    "note": "La sua città."
+   },
+   "pt": {
+    "place": "Niceia (İznik)",
+    "note": "Sua cidade."
+   },
+   "fr": {
+    "place": "Nicée (İznik)",
+    "note": "Sa ville."
+   },
+   "de": {
+    "place": "Nizäa (İznik)",
+    "note": "Ihre Stadt."
+   },
+   "la": {
+    "place": "Nicaea",
+    "note": "Patria."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de Santa Antonina",
+   "lead": "«Iesu, corona virginum», el himno de las santas vírgenes; «Deus tuorum militum», el himno de los mártires, y «Laudate Dominum», de Taizé, porque Pablo y Silas cantaban a Dios en la cárcel."
+  },
+  "en": {
+   "title": "Music for Saint Antonina",
+   "lead": "“Iesu, corona virginum,” the hymn of holy virgins; “Deus tuorum militum,” the hymn of martyrs; and Taizé’s “Laudate Dominum,” because Paul and Silas sang to God in prison."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Iesu, corona virginum",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de las santas vírgenes",
+    "en": "Hymn of holy virgins",
+    "it": "Inno delle vergini",
+    "pt": "Hino das virgens",
+    "fr": "Hymne des vierges",
+    "de": "Hymnus der Jungfrauen",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«Jesús, corona de las vírgenes»: un himno antiguo, atribuido a San Ambrosio.",
+    "en": "“Jesus, crown of virgins”: an ancient hymn attributed to Saint Ambrose.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Studio Giovanni Vianini, Milán",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=7st3Qthm3HI"
+    }
+   ]
+  },
+  {
+   "title": "Deus tuorum militum",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de los mártires",
+    "en": "Hymn of martyrs",
+    "it": "Inno dei martiri",
+    "pt": "Hino dos mártires",
+    "fr": "Hymne des martyrs",
+    "de": "Märtyrerhymnus",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«Oh Dios, corona de tus soldados»: el himno de los que dieron testimonio de Cristo.",
+    "en": "“O God, crown of your soldiers”: the hymn of those who bore witness to Christ.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Quodlibet",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=YaKOJmpIGaw"
+    }
+   ]
+  },
+  {
+   "title": "Laudate Dominum · Taizé",
+   "lang": "la",
+   "sub": {
+    "es": "Canto de Taizé",
+    "en": "Taizé chant",
+    "it": "Canto di Taizé",
+    "pt": "Canto de Taizé",
+    "fr": "Chant de Taizé",
+    "de": "Gesang aus Taizé",
+    "la": "Cantus"
+   },
+   "note": {
+    "es": "«Alabad al Señor, pueblos todos»: como Pablo y Silas, que cantaban en la cárcel a medianoche.",
+    "en": "“Praise the Lord, all peoples”: like Paul and Silas, singing in prison at midnight.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "OneWingedSeraphim",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=mwRMT2_pi9c"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=7st3Qthm3HI,YaKOJmpIGaw,mwRMT2_pi9c",
+   "label": {
+    "es": "Santa Antonina: escucha las tres piezas seguidas",
+    "en": "Saint Antonina: play all three pieces",
+    "it": "Santa Antonina: ascolta tutti i brani",
+    "pt": "Santa Antonina: ouve todas as peças",
+    "fr": "Sainte Antonine : écoute les trois pièces",
+    "de": "Hl. Antonina: alle Stücke anhören",
+    "la": "S. Antonina: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Catecismo de la Iglesia Católica, 1803-1845: las virtudes (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html",
+    "lang": "es"
+   },
+   {
+    "label": "Catechism of the Catholic Church, 1804-1811: the human virtues (vatican.va)",
+    "url": "https://www.vatican.va/archive/ENG0015/__P65.HTM",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Catecismo de la Iglesia Católica: las virtudes",
+   "paras": [
+    "El Catecismo dedica los números 1803 a 1845 a las virtudes: las disposiciones firmes del corazón que nos ayudan a hacer el bien con facilidad y con alegría.",
+    "Distingue las virtudes humanas, que se adquieren con el esfuerzo y la gracia, de las virtudes teologales, la fe, la esperanza y la caridad, que vienen directamente de Dios.",
+    "Entre las virtudes humanas hay cuatro principales, llamadas cardinales: la prudencia, la justicia, la fortaleza y la templanza.",
+    "El número 1808 define la fortaleza como la virtud moral que asegura en las dificultades la firmeza y la constancia en la búsqueda del bien.",
+    "Explica que la fortaleza ayuda a resistir las tentaciones, a vencer los obstáculos y el miedo, y a soportar las pruebas y las persecuciones. Puede llevar incluso a dar la vida por una causa justa, como hicieron los mártires.",
+    "Cita las palabras de Jesús: en el mundo tendréis tribulación, pero ¡ánimo!, yo he vencido al mundo. La fortaleza no es dureza: es confianza en el Señor que nos sostiene.",
+    "El texto está gratis en la página del Vaticano. Esta parte se lee en veinte minutos."
+   ]
+  },
+  "en": {
+   "title": "Catechism of the Catholic Church: the virtues",
+   "paras": [
+    "The Catechism devotes numbers 1803 to 1845 to the virtues: firm dispositions of the heart that help us do good easily and joyfully.",
+    "It distinguishes the human virtues, acquired by effort and grace, from the theological virtues, faith, hope and charity, which come directly from God.",
+    "Among the human virtues there are four principal ones, called cardinal: prudence, justice, fortitude and temperance.",
+    "Number 1808 defines fortitude as the moral virtue that ensures firmness in difficulties and constancy in the pursuit of the good.",
+    "It explains that fortitude helps us resist temptations, overcome obstacles and fear, and endure trials and persecutions. It can even lead us to give our lives for a just cause, as the martyrs did.",
+    "It quotes Jesus’ words: in the world you will have trouble, but take courage, I have conquered the world. Fortitude is not hardness: it is trust in the Lord who sustains us.",
+    "The text is free on the Vatican website. This part takes twenty minutes to read."
+   ]
+  }
+ }
+}
