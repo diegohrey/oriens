@@ -1,0 +1,481 @@
+{
+ "date": "2027-03-01",
+ "slug": "san-david-de-gales",
+ "kind": "saint",
+ "image": "img/2027-03-01-san-david-de-gales.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San David de Gales",
+  "title": "Obispo y monje, patrono de Gales",
+  "liturgy": "Lunes de la III semana de Cuaresma · Martirologio: San David, obispo · 2 Re 5,1-15; Sal 42-43; Lc 4,24-30",
+  "virtue": "La fidelidad en lo pequeño",
+  "gesture": "Hoy haz con amor una cosa pequeña que nadie note.",
+  "prayer": "San David, obispo y monje de Gales, viviste con tus hermanos una vida sencilla y dura: bebían agua, comían pan y verduras, y tiraban ellos mismos del arado, sin ayuda de animales. Según la tradición, tus últimas palabras fueron: hagan las cosas pequeñas, las que me han visto hacer. Hoy la primera lectura cuenta que Naamán, un general extranjero enfermo de lepra, se lavó siete veces en el río Jordán, como le dijo el profeta Eliseo, y quedó curado. Y Jesús lo recuerda en el Evangelio: la misericordia de Dios no tiene fronteras. Señor, enséñanos a confiar en lo sencillo, y a servirte en las cosas pequeñas de cada día, con alegría y con fe. Amén.",
+  "life": [
+   "David, en galés Dewi, vivió en el siglo VI en el sudoeste de Gales. Las noticias sobre su vida llegan sobre todo de una biografía escrita cinco siglos después, que mezcla historia y leyenda, y que conviene leer con cuidado.",
+   "Fue monje y fundó monasterios. Con sus hermanos llevaba una vida muy austera: según la tradición, bebían solo agua, comían pan y hierbas, y tiraban ellos mismos del arado, sin ayuda de animales. Fue obispo de Menevia, el lugar que hoy se llama St Davids, en Pembrokeshire, y tomó parte en el sínodo de Brefi.",
+   "Partió al cielo a finales del siglo VI, probablemente un 1 de marzo. Según la tradición, antes de partir dijo a sus monjes: «Hagan las cosas pequeñas, las que me han visto hacer». En galés esa frase es muy conocida.",
+   "El papa Calixto II lo canonizó en 1120. La catedral de St Davids, construida en su honor, fue uno de los grandes santuarios de la Edad Media. Es el patrono de Gales, y el 1 de marzo los galeses llevan en la solapa un puerro o un narciso."
+  ],
+  "facts": [
+   "Sus monjes tiraban del arado sin ayuda de animales, según la tradición.",
+   "El papa Calixto II lo canonizó en 1120.",
+   "El 1 de marzo los galeses llevan un puerro o un narciso en su honor."
+  ],
+  "book": {
+   "title": "Gaudete et exsultate",
+   "author": "Francisco, 2018",
+   "quote": "Esta santidad a la que el Señor te llama irá creciendo con pequeños gestos.",
+   "cite": "Gaudete et exsultate, 16",
+   "note": "La exhortación del papa Francisco sobre la santidad en la vida diaria, la de los «santos de la puerta de al lado»."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de marzo de 2027: lunes de la III semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-01"
+   },
+   {
+    "label": "Catholic Encyclopedia · St. David (New Advent, en inglés)",
+    "url": "https://www.newadvent.org/cathen/04640b.htm"
+   },
+   {
+    "label": "Cadw, patrimonio histórico de Gales · Saint David (en inglés)",
+    "url": "https://cadw.gov.wales/sites/default/files/2019-05/Saint_David_EN.pdf"
+   }
+  ],
+  "nameNote": "«David» viene del hebreo y significa «el amado». En galés se dice Dewi."
+ },
+ "en": {
+  "name": "Saint David of Wales",
+  "title": "Bishop and monk, patron of Wales",
+  "liturgy": "Monday of the Third Week of Lent · Roman Martyrology: Saint David, bishop · 2 Kgs 5:1-15; Ps 42-43; Lk 4:24-30",
+  "virtue": "Faithfulness in little things",
+  "gesture": "Today do one small thing with love that no one will notice.",
+  "prayer": "Saint David, bishop and monk of Wales, you lived with your brothers a simple, hard life: they drank water, ate bread and vegetables, and pulled the plough themselves, without the help of animals. According to tradition, your last words were: do the little things, the ones you have seen me do. Today the first reading tells how Naaman, a foreign general sick with leprosy, washed seven times in the river Jordan, as the prophet Elisha told him, and was healed. And Jesus recalls it in the Gospel: God’s mercy has no borders. Lord, teach us to trust in what is simple, and to serve you in the little things of each day, with joy and faith. Amen.",
+  "life": [
+   "David, in Welsh Dewi, lived in the sixth century in south-west Wales. What we know of his life comes mostly from a biography written five centuries later, which mixes history and legend and should be read with care.",
+   "He was a monk and founded monasteries. With his brothers he led a very austere life: according to tradition, they drank only water, ate bread and herbs, and pulled the plough themselves, without the help of animals. He was bishop of Menevia, the place now called St Davids, in Pembrokeshire, and took part in the synod of Brefi.",
+   "He went to heaven at the end of the sixth century, probably on a 1 March. According to tradition, before he went he told his monks: “Do the little things, the ones you have seen me do.” In Welsh this saying is very well known.",
+   "Pope Callistus II canonized him in 1120. St Davids Cathedral, built in his honor, was one of the great shrines of the Middle Ages. He is the patron of Wales, and on 1 March the Welsh wear a leek or a daffodil on their lapel."
+  ],
+  "facts": [
+   "His monks pulled the plough without the help of animals, according to tradition.",
+   "Pope Callistus II canonized him in 1120.",
+   "On 1 March the Welsh wear a leek or a daffodil in his honor."
+  ],
+  "book": {
+   "title": "Gaudete et exsultate",
+   "author": "Pope Francis, 2018",
+   "quote": "",
+   "cite": "",
+   "note": "Pope Francis’s exhortation on holiness in daily life, the holiness of “the saints next door.”"
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. David (New Advent)",
+    "url": "https://www.newadvent.org/cathen/04640b.htm"
+   },
+   {
+    "label": "Cadw, Welsh historic environment service · Saint David",
+    "url": "https://cadw.gov.wales/sites/default/files/2019-05/Saint_David_EN.pdf"
+   },
+   {
+    "label": "Pope Francis · Gaudete et exsultate, apostolic exhortation on the call to holiness, March 19, 2018 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html"
+   }
+  ],
+  "nameNote": "“David” comes from Hebrew and means “beloved.” In Welsh it is Dewi."
+ },
+ "it": {
+  "name": "San Davide del Galles",
+  "title": "Vescovo e monaco, patrono del Galles",
+  "liturgy": "",
+  "virtue": "La fedeltà nelle piccole cose",
+  "gesture": "Oggi fai con amore una piccola cosa che nessuno noterà.",
+  "prayer": "San Davide, prega per noi. Amen.",
+  "life": [
+   "Fate le piccole cose."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gaudete et exsultate",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de marzo de 2027: lunes de la III semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São David de Gales",
+  "title": "Bispo e monge, padroeiro do País de Gales",
+  "liturgy": "",
+  "virtue": "A fidelidade nas coisas pequenas",
+  "gesture": "Hoje faz com amor uma coisa pequena que ninguém note.",
+  "prayer": "São David, rogai por nós. Amém.",
+  "life": [
+   "Fazei as coisas pequenas."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gaudete et exsultate",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de marzo de 2027: lunes de la III semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint David du pays de Galles",
+  "title": "Évêque et moine, patron du pays de Galles",
+  "liturgy": "",
+  "virtue": "La fidélité dans les petites choses",
+  "gesture": "Aujourd’hui, fais avec amour une petite chose que personne ne verra.",
+  "prayer": "Saint David, prie pour nous. Amen.",
+  "life": [
+   "Faites les petites choses."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gaudete et exsultate",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de marzo de 2027: lunes de la III semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger David von Wales",
+  "title": "Bischof und Mönch, Patron von Wales",
+  "liturgy": "",
+  "virtue": "Treue im Kleinen",
+  "gesture": "Tu heute mit Liebe eine kleine Sache, die niemand bemerkt.",
+  "prayer": "Heiliger David, bitte für uns. Amen.",
+  "life": [
+   "Tut die kleinen Dinge."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gaudete et exsultate",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de marzo de 2027: lunes de la III semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus David Menevensis",
+  "title": "Episcopus et monachus, patronus Cambriae",
+  "liturgy": "",
+  "virtue": "Fidelitas in minimis",
+  "gesture": "Hodie rem parvam cum amore fac.",
+  "prayer": "Sancte David, ora pro nobis. Amen.",
+  "life": [
+   "Facite res parvas."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Gaudete et exsultate",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de marzo de 2027: lunes de la III semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "David",
+  "es": "David",
+  "it": "Davide",
+  "pt": "David",
+  "fr": "David",
+  "en": "David",
+  "de": "David",
+  "pl": "Dawid",
+  "tl": "David",
+  "sw": "Daudi"
+ },
+ "feast": {
+  "es": "1 de marzo",
+  "en": "March 1",
+  "it": "1 marzo",
+  "pt": "1 de março",
+  "fr": "1er mars",
+  "de": "1. März",
+  "la": "Kalendis Martiis"
+ },
+ "places": [
+  {
+   "lat": 51.8818,
+   "lon": -5.2694,
+   "year": "589",
+   "es": {
+    "place": "St Davids, Gales",
+    "note": "Su sede y su catedral."
+   },
+   "en": {
+    "place": "St Davids, Wales",
+    "note": "His see and cathedral."
+   },
+   "it": {
+    "place": "St Davids",
+    "note": "Cattedrale."
+   },
+   "pt": {
+    "place": "St Davids",
+    "note": "Catedral."
+   },
+   "fr": {
+    "place": "St Davids",
+    "note": "Cathédrale."
+   },
+   "de": {
+    "place": "St Davids",
+    "note": "Kathedrale."
+   },
+   "la": {
+    "place": "Menevia",
+    "note": "Cathedralis."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San David",
+   "lead": "El himno galés «Calon Lân», «Un corazón puro», cantado por un coro de hombres de Gales, el salmo 42 del día, «Como busca la cierva», en la música de Palestrina, y el «Asperges me», que recuerda el baño de Naamán en el Jordán."
+  },
+  "en": {
+   "title": "Music for Saint David",
+   "lead": "The Welsh hymn “Calon Lân,” “A pure heart,” sung by a Welsh male voice choir, the day’s Psalm 42, “As the deer longs,” set by Palestrina, and the “Asperges me,” which recalls Naaman’s washing in the Jordan."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Calon Lân",
+   "lang": "cy",
+   "sub": {
+    "es": "Himno galés",
+    "en": "Welsh hymn",
+    "it": "Inno gallese",
+    "pt": "Hino galês",
+    "fr": "Hymne gallois",
+    "de": "Walisische Hymne",
+    "la": "Hymnus Cambricus"
+   },
+   "note": {
+    "es": "«No pido una vida de lujos, sino un corazón puro»: uno de los himnos más queridos de Gales.",
+    "en": "“I don’t ask for a life of luxury, but a pure heart”: one of the best-loved hymns of Wales.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Dowlais Male Choir",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=ZfWiDA9_ch0"
+    }
+   ]
+  },
+  {
+   "title": "Sicut cervus · Palestrina",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 42",
+    "en": "Psalm 42",
+    "it": "Salmo 42",
+    "pt": "Salmo 42",
+    "fr": "Psaume 42",
+    "de": "Psalm 42",
+    "la": "Psalmus XLI"
+   },
+   "note": {
+    "es": "«Como busca la cierva corrientes de agua, así mi alma te busca a ti, Dios mío»: el salmo de hoy, en la polifonía de Palestrina.",
+    "en": "“As the deer longs for running streams, so my soul longs for you, O God”: today’s psalm, in Palestrina’s polyphony.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=P7j1JEXWP3g"
+    }
+   ]
+  },
+  {
+   "title": "Asperges me",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona gregoriana",
+    "en": "Gregorian antiphon",
+    "it": "Antifona gregoriana",
+    "pt": "Antífona gregoriana",
+    "fr": "Antienne grégorienne",
+    "de": "Gregorianische Antiphon",
+    "la": "Antiphona"
+   },
+   "note": {
+    "es": "«Rocíame, Señor, y quedaré limpio»: el canto del agua que purifica, como el Jordán que curó a Naamán.",
+    "en": "“Sprinkle me, Lord, and I shall be clean”: the song of the water that purifies, like the Jordan that healed Naaman.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Chants of a Lifetime",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=pTElhpQOnG0"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=ZfWiDA9_ch0,P7j1JEXWP3g,pTElhpQOnG0",
+   "label": {
+    "es": "San David: escucha las tres piezas seguidas",
+    "en": "Saint David: play all three pieces",
+    "it": "San Davide: ascolta tutti i brani",
+    "pt": "São David: ouve todas as peças",
+    "fr": "Saint David : écoute les trois pièces",
+    "de": "Heiliger David: alle Stücke anhören",
+    "la": "Sanctus David: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Francisco · Gaudete et exsultate, exhortación apostólica sobre la llamada a la santidad, 19 de marzo de 2018 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html",
+    "lang": "es"
+   },
+   {
+    "label": "Pope Francis · Gaudete et exsultate, apostolic exhortation on the call to holiness, March 19, 2018 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Gaudete et exsultate",
+   "paras": [
+    "El 19 de marzo de 2018, fiesta de San José, el papa Francisco publicó esta exhortación sobre la llamada a la santidad en el mundo actual. Su título, «Alégrense y regocíjense», viene de las bienaventuranzas.",
+    "Su idea central es que la santidad no es solo para unos pocos, sino para todos, en la vida de cada día. El Papa habla de los «santos de la puerta de al lado»: padres que crían a sus hijos con amor, personas que trabajan para llevar el pan a casa, enfermos, religiosas ancianas que siguen sonriendo.",
+    "En el número dieciséis dice que la santidad crece con pequeños gestos, y pone un ejemplo: una señora va al mercado, se encuentra con una vecina, empiezan a hablar y vienen las críticas; pero ella dice en su interior: no, no hablaré mal de nadie. Eso es un paso en la santidad.",
+    "El segundo capítulo advierte contra dos enemigos sutiles de la santidad: creer que basta con saber, y creer que basta con el propio esfuerzo, sin la gracia.",
+    "El tercer capítulo recorre las bienaventuranzas y el capítulo veinticinco de San Mateo, sobre las obras de misericordia. El cuarto describe notas de la santidad hoy, como la alegría, el humor, la audacia y la vida en comunidad. El quinto habla del combate espiritual y del discernimiento.",
+    "La frase de San David, «hagan las cosas pequeñas», es casi un resumen de esta exhortación.",
+    "El texto está gratis en la página del Vaticano. El primer capítulo se lee en veinte minutos."
+   ]
+  },
+  "en": {
+   "title": "Gaudete et exsultate",
+   "paras": [
+    "On March 19, 2018, the feast of Saint Joseph, Pope Francis published this exhortation on the call to holiness in today’s world. Its title, “Rejoice and be glad,” comes from the Beatitudes.",
+    "Its central idea is that holiness is not only for a few, but for everyone, in daily life. The Pope speaks of “the saints next door”: parents who raise their children with love, people who work to bring bread home, the sick, elderly religious sisters who keep smiling.",
+    "In number sixteen he says that holiness grows through small gestures, and gives an example: a woman goes to the market, meets a neighbor, they begin to talk and the gossip starts; but she says inwardly: no, I will not speak badly of anyone. That is a step forward in holiness.",
+    "The second chapter warns against two subtle enemies of holiness: thinking that knowledge is enough, and thinking that one’s own effort is enough, without grace.",
+    "The third chapter goes through the Beatitudes and chapter twenty-five of Saint Matthew, on the works of mercy. The fourth describes signs of holiness today, such as joy, a sense of humor, boldness and life in community. The fifth speaks of spiritual combat and discernment.",
+    "Saint David’s words, “do the little things,” are almost a summary of this exhortation.",
+    "The text is free on the Vatican website, in English and Spanish. The first chapter can be read in twenty minutes."
+   ]
+  }
+ }
+}
