@@ -1,0 +1,506 @@
+{
+ "date": "2027-04-26",
+ "slug": "san-cleto",
+ "kind": "saint",
+ "image": "img/2027-04-26-san-cleto.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Cleto, papa",
+  "title": "El tercer sucesor de Pedro",
+  "liturgy": "Lunes de la V semana de Pascua · Hch 14,5-18; Sal 113B; Jn 14,21-26",
+  "virtue": "Fidelidad",
+  "gesture": "Hoy reza un padrenuestro por el papa.",
+  "prayer": "Señor Jesús, tú nos dices hoy: el que acepta mis mandamientos y los guarda, ese me ama; y al que me ama lo amará mi Padre, y yo también lo amaré y me manifestaré a él. El que me ama guardará mi palabra, y mi Padre lo amará, y vendremos a él y haremos morada en él. El Paráclito, el Espíritu Santo, que enviará el Padre en mi nombre, será quien os lo enseñe todo y os vaya recordando todo lo que os he dicho. Hoy en los Hechos, Pablo y Bernabé dicen a la gente: somos hombres como vosotros, y os anunciamos al Dios vivo. Señor, ven hoy a mi casa y quédate, y que tu Espíritu me recuerde tus palabras. Amén.",
+  "life": [
+   "Cleto, también llamado Anacleto, fue el tercer obispo de Roma después de San Pedro y San Lino. Así lo recuerdan las listas más antiguas de los papas, como la de San Ireneo de Lyon.",
+   "Vivió en el siglo I, cuando la Iglesia de Roma era todavía pequeña y había conocido la persecución de Nerón. Durante su pontificado, más o menos entre los años 80 y 90, se inauguró el Coliseo de Roma.",
+   "Sabemos muy poco de su vida. Según la tradición, cuidó la memoria del sepulcro de San Pedro en la colina del Vaticano y quiso ser sepultado cerca de él. La Iglesia lo venera como mártir.",
+   "Su nombre aparece en el Canon Romano de la misa, junto a Lino y Clemente: «Lino, Cleto, Clemente…». Cada vez que se reza esa plegaria, la Iglesia lo recuerda."
+  ],
+  "facts": [
+   "San Cleto fue el tercer obispo de Roma después de San Pedro.",
+   "Su nombre aparece en el Canon Romano de la misa.",
+   "Según la tradición, fue sepultado cerca de San Pedro."
+  ],
+  "book": {
+   "title": "Pedro, la roca",
+   "author": "Benedicto XVI, 2006",
+   "quote": "Sólo juntos podemos estar con Cristo, que es el Señor de todos.",
+   "cite": "Audiencia general del 7 de junio de 2006",
+   "note": "La catequesis de Benedicto XVI sobre San Pedro, la roca sobre la que Cristo edificó su Iglesia, para el día de uno de sus primeros sucesores."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de abril de 2027: lunes de la V semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-26"
+   },
+   {
+    "label": "Vatican News · Santos del 26 de abril: San Cleto, papa",
+    "url": "https://www.vaticannews.va/es/santos/04/26.html"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 7 de junio de 2006: Pedro, la roca (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20060607.html"
+   }
+  ],
+  "nameNote": "Cleto viene del griego «kletós»: llamado; Anacleto, «el que ha sido llamado de nuevo»."
+ },
+ "en": {
+  "name": "Saint Cletus, Pope",
+  "title": "The third successor of Peter",
+  "liturgy": "Monday of the Fifth Week of Easter · Acts 14:5-18; Ps 115; Jn 14:21-26",
+  "virtue": "Faithfulness",
+  "gesture": "Today pray an Our Father for the pope.",
+  "prayer": "Lord Jesus, you tell us today: whoever has my commandments and keeps them is the one who loves me; and whoever loves me will be loved by my Father, and I will love him and reveal myself to him. Whoever loves me will keep my word, and my Father will love him, and we will come to him and make our dwelling with him. The Advocate, the Holy Spirit, whom the Father will send in my name, will teach you everything and remind you of all that I told you. Today in the Acts, Paul and Barnabas tell the people: we are human beings like you, and we proclaim to you the living God. Lord, come to my house today and stay, and may your Spirit remind me of your words. Amen.",
+  "life": [
+   "Cletus, also called Anacletus, was the third bishop of Rome after Saint Peter and Saint Linus. So the oldest lists of popes remember him, such as that of Saint Irenaeus of Lyon.",
+   "He lived in the first century, when the Church of Rome was still small and had known Nero’s persecution. During his pontificate, roughly between the years 80 and 90, the Colosseum in Rome was inaugurated.",
+   "We know very little of his life. According to tradition, he cared for the memorial of Saint Peter’s tomb on the Vatican hill and wished to be buried near it. The Church venerates him as a martyr.",
+   "His name appears in the Roman Canon of the Mass, beside Linus and Clement: “Linus, Cletus, Clement…”. Each time that prayer is said, the Church remembers him."
+  ],
+  "facts": [
+   "Saint Cletus was the third bishop of Rome after Saint Peter.",
+   "His name appears in the Roman Canon of the Mass.",
+   "According to tradition, he was buried near Saint Peter."
+  ],
+  "book": {
+   "title": "Peter, the rock",
+   "author": "Benedict XVI, 2006",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI’s catechesis on Saint Peter, the rock on which Christ built his Church, for the day of one of his first successors."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience, June 7, 2006: Peter, the rock (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060607.html"
+   }
+  ],
+  "nameNote": "Cletus comes from the Greek “kletos”: called; Anacletus, “called again”."
+ },
+ "it": {
+  "name": "San Cleto, papa",
+  "title": "Il terzo successore di Pietro",
+  "liturgy": "",
+  "virtue": "Fedeltà",
+  "gesture": "Oggi prega un Padre nostro per il papa.",
+  "prayer": "Signore, vieni nella mia casa e rimani. Amen.",
+  "life": [
+   "Il suo nome è nel Canone romano."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus, petra",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de abril de 2027: lunes de la V semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Cleto, papa",
+  "title": "O terceiro sucessor de Pedro",
+  "liturgy": "",
+  "virtue": "Fidelidade",
+  "gesture": "Hoje reza um pai-nosso pelo papa.",
+  "prayer": "Senhor, vem à minha casa e fica. Amém.",
+  "life": [
+   "O seu nome está no Cânone romano."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus, petra",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de abril de 2027: lunes de la V semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Clet, pape",
+  "title": "Le troisième successeur de Pierre",
+  "liturgy": "",
+  "virtue": "Fidélité",
+  "gesture": "Aujourd’hui, prie un Notre Père pour le pape.",
+  "prayer": "Seigneur, viens dans ma maison et demeure. Amen.",
+  "life": [
+   "Son nom est dans le Canon romain."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus, petra",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de abril de 2027: lunes de la V semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Kletus, Papst",
+  "title": "Der dritte Nachfolger Petri",
+  "liturgy": "",
+  "virtue": "Treue",
+  "gesture": "Bete heute ein Vaterunser für den Papst.",
+  "prayer": "Herr, komm in mein Haus und bleibe. Amen.",
+  "life": [
+   "Sein Name steht im Römischen Kanon."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus, petra",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de abril de 2027: lunes de la V semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Cletus, papa",
+  "title": "Tertius Petri successor",
+  "liturgy": "",
+  "virtue": "Fidelitas",
+  "gesture": "Hodie pro papa ora.",
+  "prayer": "Domine, mane nobiscum. Amen.",
+  "life": [
+   "In Canone Romano nominatur."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus, petra",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de abril de 2027: lunes de la V semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Cletus",
+  "es": "Cleto",
+  "it": "Cleto",
+  "pt": "Cleto",
+  "fr": "Clet",
+  "en": "Cletus",
+  "de": "Kletus",
+  "pl": "Klet",
+  "tl": "Cleto",
+  "sw": "Kleto"
+ },
+ "feast": {
+  "es": "26 de abril",
+  "en": "April 26",
+  "it": "26 aprile",
+  "pt": "26 de abril",
+  "fr": "26 avril",
+  "de": "26. April",
+  "la": "VI Kalendas Maias"
+ },
+ "places": [
+  {
+   "lat": 41.9022,
+   "lon": 12.4539,
+   "year": "90",
+   "es": {
+    "place": "Roma, colina del Vaticano",
+    "note": "Junto al sepulcro de San Pedro."
+   },
+   "en": {
+    "place": "Rome, Vatican hill",
+    "note": "Beside Saint Peter’s tomb."
+   },
+   "it": {
+    "place": "Roma, Vaticano",
+    "note": "Presso la tomba di Pietro."
+   },
+   "pt": {
+    "place": "Roma, Vaticano",
+    "note": "Junto ao túmulo de Pedro."
+   },
+   "fr": {
+    "place": "Rome, Vatican",
+    "note": "Près du tombeau de Pierre."
+   },
+   "de": {
+    "place": "Rom, Vatikan",
+    "note": "Am Petrusgrab."
+   },
+   "la": {
+    "place": "Roma, Vaticanum",
+    "note": "Iuxta sepulcrum Petri."
+   }
+  },
+  {
+   "lat": 41.8902,
+   "lon": 12.4922,
+   "year": "80",
+   "es": {
+    "place": "Roma, el Coliseo",
+    "note": "Inaugurado en tiempos de su pontificado."
+   },
+   "en": {
+    "place": "Rome, the Colosseum",
+    "note": "Inaugurated during his pontificate."
+   },
+   "it": {
+    "place": "Roma, Colosseo",
+    "note": "Inaugurato in quegli anni."
+   },
+   "pt": {
+    "place": "Roma, Coliseu",
+    "note": "Inaugurado nesses anos."
+   },
+   "fr": {
+    "place": "Rome, Colisée",
+    "note": "Inauguré à cette époque."
+   },
+   "de": {
+    "place": "Rom, Kolosseum",
+    "note": "In dieser Zeit eröffnet."
+   },
+   "la": {
+    "place": "Roma, Colosseum",
+    "note": "Tunc dedicatum."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Cleto",
+   "lead": "«Non nobis, Domine», «no a nosotros, Señor, sino a tu nombre da la gloria», el salmo del día en el canon de William Byrd; «Veni Creator Spiritus», para el Paráclito que nos lo enseña todo, y «Ecce sacerdos magnus» de Anton Bruckner, para un pastor de la Iglesia de Roma."
+  },
+  "en": {
+   "title": "Music for Saint Cletus",
+   "lead": "“Non nobis, Domine,” “not to us, Lord, but to your name give glory,” the day’s psalm in William Byrd’s canon; “Veni Creator Spiritus,” for the Advocate who teaches us everything; and Anton Bruckner’s “Ecce sacerdos magnus,” for a shepherd of the Church of Rome."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Non nobis, Domine · Byrd",
+   "lang": "la",
+   "sub": {
+    "es": "Canon sobre el salmo 113B",
+    "en": "Canon on Psalm 115",
+    "it": "Canone sul salmo 115",
+    "pt": "Cânone sobre o salmo 115",
+    "fr": "Canon sur le psaume 115",
+    "de": "Kanon über Psalm 115",
+    "la": "Canon"
+   },
+   "note": {
+    "es": "El salmo de hoy: no a nosotros, Señor, sino a tu nombre da la gloria.",
+    "en": "Today’s psalm: not to us, Lord, but to your name give glory.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Sine Nomine: Renaissance Choir",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=n_PZmCuzyVo"
+    }
+   ]
+  },
+  {
+   "title": "Veni Creator Spiritus",
+   "lang": "la",
+   "sub": {
+    "es": "Himno al Espíritu Santo",
+    "en": "Hymn to the Holy Spirit",
+    "it": "Inno allo Spirito Santo",
+    "pt": "Hino ao Espírito Santo",
+    "fr": "Hymne à l’Esprit Saint",
+    "de": "Hymnus an den Heiligen Geist",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«Ven, Espíritu Creador»: el Paráclito que os lo enseñará todo.",
+    "en": "“Come, Creator Spirit”: the Advocate who will teach you everything.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Sacra Musica",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=zsPo3lNAZsY"
+    }
+   ]
+  },
+  {
+   "title": "Ecce sacerdos magnus · Bruckner",
+   "lang": "la",
+   "sub": {
+    "es": "Motete para la llegada de un obispo",
+    "en": "Motet for a bishop’s arrival",
+    "it": "Mottetto per un vescovo",
+    "pt": "Moteto para um bispo",
+    "fr": "Motet pour un évêque",
+    "de": "Motette zum Bischofsempfang",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«He aquí el gran sacerdote»: para uno de los primeros obispos de Roma.",
+    "en": "“Behold the great priest”: for one of the first bishops of Rome.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Eliot Gardiner",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=3cnO7FdWicc"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=n_PZmCuzyVo,zsPo3lNAZsY,3cnO7FdWicc",
+   "label": {
+    "es": "San Cleto: escucha las tres piezas seguidas",
+    "en": "Saint Cletus: play all three pieces",
+    "it": "San Cleto: ascolta tutti i brani",
+    "pt": "São Cleto: ouve todas as peças",
+    "fr": "Saint Clet : écoute les trois pièces",
+    "de": "Hl. Kletus: alle Stücke anhören",
+    "la": "S. Cletus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 7 de junio de 2006: Pedro, la roca (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20060607.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience, June 7, 2006: Peter, the rock (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060607.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Pedro, la roca",
+   "paras": [
+    "El 7 de junio de 2006, Benedicto XVI continuó en su audiencia general la serie de catequesis sobre San Pedro, el primero de los apóstoles.",
+    "El Papa recuerda que Jesús le cambió el nombre a Simón y lo llamó Cefas, que significa roca. En griego y en latín ese nombre se convirtió en Pedro, y era una misión más que un apodo.",
+    "Los Evangelios muestran el lugar especial de Pedro: Jesús se queda en su casa, sube a su barca, lo nombra el primero entre los Doce, y Pedro habla muchas veces en nombre de todos.",
+    "En Cesarea de Filipo, Pedro confiesa que Jesús es el Mesías, y Jesús le responde que sobre esa roca edificará su Iglesia y que le dará las llaves del Reino.",
+    "Después de la Resurrección, Pedro es el primero en ver al Señor resucitado y guía a la primera comunidad. El Papa une su misión a la Última Cena y a la Eucaristía: Pedro es el que guarda la comunión.",
+    "Al final pide rezar por la unidad de todos los cristianos, porque solo juntos podemos estar con Cristo, que es el Señor de todos. Los sucesores de Pedro, como San Cleto, sirven a esa unidad.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Peter, the rock",
+   "paras": [
+    "On June 7, 2006, Benedict XVI continued in his general audience the series of catecheses on Saint Peter, the first of the apostles.",
+    "The Pope recalls that Jesus changed Simon’s name and called him Cephas, which means rock. In Greek and Latin that name became Peter, and it was a mission more than a nickname.",
+    "The Gospels show Peter’s special place: Jesus stays at his house, gets into his boat, names him first among the Twelve, and Peter often speaks for all.",
+    "At Caesarea Philippi, Peter confesses that Jesus is the Messiah, and Jesus answers that on this rock he will build his Church and give him the keys of the Kingdom.",
+    "After the Resurrection, Peter is the first to see the risen Lord and guides the first community. The Pope links his mission to the Last Supper and the Eucharist: Peter is the one who guards communion.",
+    "At the end he asks us to pray for the unity of all Christians, because only together can we be with Christ, who is Lord of all. The successors of Peter, like Saint Cletus, serve that unity.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
