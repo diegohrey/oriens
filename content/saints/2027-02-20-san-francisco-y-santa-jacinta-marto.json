@@ -1,0 +1,526 @@
+{
+ "date": "2027-02-20",
+ "slug": "san-francisco-y-santa-jacinta-marto",
+ "kind": "saint",
+ "image": "img/2027-02-20-san-francisco-y-santa-jacinta-marto.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "contemporanea",
+ "es": {
+  "name": "San Francisco y Santa Jacinta Marto",
+  "title": "Pastorcitos de Fátima",
+  "liturgy": "Sábado de la I semana de Cuaresma · Conmemoración de San Francisco y Santa Jacinta Marto · Dt 26,16-19; Sal 119; Mt 5,43-48",
+  "virtue": "La oración por los demás",
+  "gesture": "Hoy reza por alguien que te cae mal.",
+  "prayer": "San Francisco y Santa Jacinta, pastorcitos de Fátima, en Portugal. Cuidaban las ovejas con su prima Lucía cuando la Virgen María se les mostró en la Cova da Iria. Francisco quería consolar a Jesús, y pasaba horas rezando junto a Jesús escondido en el Sagrario. Jacinta rezaba y ofrecía pequeños sacrificios por los pecadores y por el Papa. Los dos enfermaron siendo niños y partieron al cielo muy pronto, sin quejarse, con la paz de los que confían. Hoy Jesús nos pide: amen a sus enemigos y recen por los que los persiguen. Señor, danos un corazón de niño que rece por todos, también por los que nos hacen daño. Amén.",
+  "life": [
+   "Francisco y Jacinta Marto eran hermanos y vivían en Aljustrel, una aldea cerca de Fátima, en Portugal. Francisco nació en 1908 y Jacinta en 1910. Cuidaban las ovejas de la familia con su prima Lucía dos Santos.",
+   "Entre mayo y octubre de 1917 los tres niños contaron que la Virgen María se les había mostrado en la Cova da Iria. Les pidió rezar el rosario y ofrecer sacrificios por la conversión de los pecadores. La Iglesia aprobó estas apariciones como revelación privada, que no añade nada a la fe, pero ayuda a vivirla.",
+   "Francisco se dedicó sobre todo a consolar a Jesús: pasaba largos ratos rezando ante el Sagrario, al que llamaba «Jesús escondido». Jacinta, impresionada por lo que habían visto, rezaba y ofrecía pequeños sacrificios por los pecadores y por el Papa. Según contó San Juan Pablo II, a una señora que le preguntó quién le había enseñado tan buenos consejos, respondió: «Fue Nuestra Señora».",
+   "Los dos enfermaron en la gran epidemia de gripe que siguió a la Primera Guerra Mundial. Francisco partió al cielo en su casa el 4 de abril de 1919. Jacinta partió en un hospital de Lisboa el 20 de febrero de 1920. San Juan Pablo II los beatificó en Fátima el 13 de mayo de 2000, y el papa Francisco los canonizó allí el 13 de mayo de 2017."
+  ],
+  "facts": [
+   "Francisco llamaba al Sagrario «Jesús escondido».",
+   "Su prima Lucía, la tercera vidente, vivió como religiosa hasta 2005.",
+   "Fueron canonizados en el centenario de la primera aparición."
+  ],
+  "book": {
+   "title": "El mensaje de Fátima",
+   "author": "Congregación para la Doctrina de la Fe, 2000",
+   "quote": "El corazón abierto a Dios, purificado por la contemplación de Dios, es más fuerte que los fusiles.",
+   "cite": "Cardenal Joseph Ratzinger, comentario teológico",
+   "note": "El documento con que la Santa Sede publicó en el año 2000 el llamado secreto de Fátima, con el comentario del cardenal Ratzinger, que luego fue Benedicto XVI."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de febrero de 2027: sábado de la I semana de Cuaresma, con la conmemoración de los santos Francisco y Jacinta Marto",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-20"
+   },
+   {
+    "label": "Juan Pablo II · Homilía en la beatificación de Francisco y Jacinta, Fátima, 13 de mayo de 2000 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/2000/documents/hf_jp-ii_hom_20000513_beatification-fatima.html"
+   },
+   {
+    "label": "Francisco · Homilía en la canonización de Francisco y Jacinta, Fátima, 13 de mayo de 2017 (vatican.va)",
+    "url": "https://vatican.va/content/francesco/es/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html"
+   }
+  ],
+  "nameNote": "«Francisco» quiere decir «el francés», y «Jacinta» viene de la flor del jacinto. En Portugal los llaman «os Pastorinhos»."
+ },
+ "en": {
+  "name": "Saints Francisco and Jacinta Marto",
+  "title": "Little shepherds of Fatima",
+  "liturgy": "Saturday of the First Week of Lent · Commemoration of Saints Francisco and Jacinta Marto · Dt 26:16-19; Ps 119; Mt 5:43-48",
+  "virtue": "Praying for others",
+  "gesture": "Today pray for someone you find hard to like.",
+  "prayer": "Saint Francisco and Saint Jacinta, little shepherds of Fatima, in Portugal. You were tending the sheep with your cousin Lucia when the Virgin Mary showed herself to you at the Cova da Iria. Francisco wanted to console Jesus, and spent hours praying near the hidden Jesus in the tabernacle. Jacinta prayed and offered small sacrifices for sinners and for the Pope. Both fell ill as children and went to heaven very soon, without complaint, with the peace of those who trust. Today Jesus asks us: love your enemies and pray for those who persecute you. Lord, give us a child’s heart that prays for everyone, even for those who hurt us. Amen.",
+  "life": [
+   "Francisco and Jacinta Marto were brother and sister and lived in Aljustrel, a village near Fatima, in Portugal. Francisco was born in 1908 and Jacinta in 1910. They tended the family’s sheep with their cousin Lucia dos Santos.",
+   "Between May and October 1917 the three children said that the Virgin Mary had shown herself to them at the Cova da Iria. She asked them to pray the rosary and offer sacrifices for the conversion of sinners. The Church approved these apparitions as a private revelation, which adds nothing to the faith but helps us live it.",
+   "Francisco gave himself above all to consoling Jesus: he spent long hours praying before the tabernacle, which he called the “hidden Jesus.” Jacinta, deeply moved by what they had seen, prayed and offered small sacrifices for sinners and for the Pope. As Saint John Paul II recounted, when a lady asked her who had taught her such good advice, she answered: “It was Our Lady.”",
+   "Both fell ill in the great influenza epidemic that followed the First World War. Francisco went to heaven at home on April 4, 1919. Jacinta went to heaven in a Lisbon hospital on February 20, 1920. Saint John Paul II beatified them at Fatima on May 13, 2000, and Pope Francis canonized them there on May 13, 2017."
+  ],
+  "facts": [
+   "Francisco called the tabernacle the “hidden Jesus.”",
+   "Their cousin Lucia, the third seer, lived as a religious sister until 2005.",
+   "They were canonized on the centenary of the first apparition."
+  ],
+  "book": {
+   "title": "The Message of Fatima",
+   "author": "Congregation for the Doctrine of the Faith, 2000",
+   "quote": "",
+   "cite": "",
+   "note": "The document with which the Holy See published the so-called secret of Fatima in 2000, with the commentary of Cardinal Ratzinger, later Benedict XVI."
+  },
+  "sources": [
+   {
+    "label": "John Paul II · Homily at the beatification of Francisco and Jacinta, Fatima, May 13, 2000 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20000513_beatification-fatima.html"
+   },
+   {
+    "label": "Pope Francis · Homily at the canonization of Francisco and Jacinta, Fatima, May 13, 2017 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html"
+   },
+   {
+    "label": "Congregation for the Doctrine of the Faith · The Message of Fatima, June 26, 2000, with the theological commentary of Cardinal Joseph Ratzinger (vatican.va)",
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_en.html"
+   }
+  ],
+  "nameNote": "“Francisco” means “the Frenchman,” and “Jacinta” comes from the hyacinth flower. In Portugal they are called “os Pastorinhos,” the little shepherds."
+ },
+ "it": {
+  "name": "Santi Francesco e Giacinta Marto",
+  "title": "Pastorelli di Fatima",
+  "liturgy": "",
+  "virtue": "La preghiera per gli altri",
+  "gesture": "Oggi prega per qualcuno che ti è antipatico.",
+  "prayer": "Santi Francesco e Giacinta, pregate per noi. Amen.",
+  "life": [
+   "I due fratelli pastori di Fatima."
+  ],
+  "facts": [],
+  "book": {
+   "title": "El mensaje de Fátima",
+   "author": "Congregatio pro Doctrina Fidei",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de febrero de 2027: sábado de la I semana de Cuaresma, con la conmemoración de los santos Francisco y Jacinta Marto",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Francisco e Santa Jacinta Marto",
+  "title": "Pastorinhos de Fátima",
+  "liturgy": "",
+  "virtue": "A oração pelos outros",
+  "gesture": "Hoje reza por alguém de quem não gostas.",
+  "prayer": "São Francisco e Santa Jacinta, rogai por nós. Amém.",
+  "life": [
+   "Os dois irmãos pastores de Fátima."
+  ],
+  "facts": [],
+  "book": {
+   "title": "El mensaje de Fátima",
+   "author": "Congregatio pro Doctrina Fidei",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de febrero de 2027: sábado de la I semana de Cuaresma, con la conmemoración de los santos Francisco y Jacinta Marto",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saints François et Jacinthe Marto",
+  "title": "Petits bergers de Fatima",
+  "liturgy": "",
+  "virtue": "La prière pour les autres",
+  "gesture": "Aujourd’hui, prie pour quelqu’un qui t’agace.",
+  "prayer": "Saints François et Jacinthe, priez pour nous. Amen.",
+  "life": [
+   "Les deux petits bergers de Fatima."
+  ],
+  "facts": [],
+  "book": {
+   "title": "El mensaje de Fátima",
+   "author": "Congregatio pro Doctrina Fidei",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de febrero de 2027: sábado de la I semana de Cuaresma, con la conmemoración de los santos Francisco y Jacinta Marto",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heilige Francisco und Jacinta Marto",
+  "title": "Hirtenkinder von Fátima",
+  "liturgy": "",
+  "virtue": "Das Gebet für andere",
+  "gesture": "Bete heute für jemanden, den du nicht magst.",
+  "prayer": "Heilige Francisco und Jacinta, bittet für uns. Amen.",
+  "life": [
+   "Die beiden Hirtenkinder von Fátima."
+  ],
+  "facts": [],
+  "book": {
+   "title": "El mensaje de Fátima",
+   "author": "Congregatio pro Doctrina Fidei",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de febrero de 2027: sábado de la I semana de Cuaresma, con la conmemoración de los santos Francisco y Jacinta Marto",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sancti Franciscus et Hyacintha Marto",
+  "title": "Pastorculi Fatimenses",
+  "liturgy": "",
+  "virtue": "Oratio pro aliis",
+  "gesture": "Hodie ora pro eo qui tibi displicet.",
+  "prayer": "Sancti Francisce et Hyacintha, orate pro nobis. Amen.",
+  "life": [
+   "Duo fratres pastores Fatimae."
+  ],
+  "facts": [],
+  "book": {
+   "title": "El mensaje de Fátima",
+   "author": "Congregatio pro Doctrina Fidei",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de febrero de 2027: sábado de la I semana de Cuaresma, con la conmemoración de los santos Francisco y Jacinta Marto",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «pastorcitos»",
+  "la": "Quid significet «pastorculi»",
+  "en": "What “little shepherds” means",
+  "it": "Che cosa significa «pastorelli»",
+  "pt": "O que significa «pastorinhos»",
+  "fr": "Ce que signifie « petits bergers »",
+  "de": "Was „Hirtenkinder“ bedeutet",
+  "pl": "Co znaczy „pastuszkowie”",
+  "tl": "Ano ang kahulugan ng «maliliit na pastol»",
+  "sw": "Maana ya «wachungaji wadogo»"
+ },
+ "names": {
+  "la": "Pastorculi",
+  "es": "Pastorcitos",
+  "it": "Pastorelli",
+  "pt": "Pastorinhos",
+  "fr": "Petits bergers",
+  "en": "Little shepherds",
+  "de": "Hirtenkinder",
+  "pl": "Pastuszkowie",
+  "tl": "Maliliit na pastol",
+  "sw": "Wachungaji wadogo"
+ },
+ "feast": {
+  "es": "20 de febrero",
+  "en": "February 20",
+  "it": "20 febbraio",
+  "pt": "20 de fevereiro",
+  "fr": "20 février",
+  "de": "20. Februar",
+  "la": "X Kalendas Martias"
+ },
+ "places": [
+  {
+   "lat": 39.6317,
+   "lon": -8.6726,
+   "year": "1917",
+   "es": {
+    "place": "Fátima, Portugal",
+    "note": "La Cova da Iria, donde los tres niños vieron a la Virgen."
+   },
+   "en": {
+    "place": "Fatima, Portugal",
+    "note": "The Cova da Iria, where the three children saw the Virgin."
+   },
+   "it": {
+    "place": "Fatima",
+    "note": "Cova da Iria."
+   },
+   "pt": {
+    "place": "Fátima",
+    "note": "Cova da Iria."
+   },
+   "fr": {
+    "place": "Fatima",
+    "note": "Cova da Iria."
+   },
+   "de": {
+    "place": "Fátima",
+    "note": "Cova da Iria."
+   },
+   "la": {
+    "place": "Fatima",
+    "note": "Cova da Iria."
+   }
+  },
+  {
+   "lat": 38.7259,
+   "lon": -9.1364,
+   "year": "1920",
+   "es": {
+    "place": "Lisboa",
+    "note": "Allí partió al cielo Jacinta."
+   },
+   "en": {
+    "place": "Lisbon",
+    "note": "Jacinta went to heaven here."
+   },
+   "it": {
+    "place": "Lisbona",
+    "note": "Giacinta."
+   },
+   "pt": {
+    "place": "Lisboa",
+    "note": "Jacinta."
+   },
+   "fr": {
+    "place": "Lisbonne",
+    "note": "Jacinthe."
+   },
+   "de": {
+    "place": "Lissabon",
+    "note": "Jacinta."
+   },
+   "la": {
+    "place": "Olisipo",
+    "note": "Hyacintha."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de los pastorcitos",
+   "lead": "El «Avé de Fátima», que cantan los peregrinos en el santuario, la oración que el ángel enseñó a los tres niños, y el «Adoro te devote» ante Jesús escondido en el Sagrario, al que tanto rezaba Francisco."
+  },
+  "en": {
+   "title": "Music for the little shepherds",
+   "lead": "The “Avé de Fátima,” sung by pilgrims at the shrine, the prayer the angel taught the three children, and “Adoro te devote” before the hidden Jesus in the tabernacle, to whom Francisco prayed so much."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "A treze de Maio (Avé de Fátima)",
+   "lang": "pt",
+   "sub": {
+    "es": "Canto popular portugués",
+    "en": "Portuguese hymn",
+    "it": "Canto popolare portoghese",
+    "pt": "Cântico popular português",
+    "fr": "Cantique populaire portugais",
+    "de": "Portugiesisches Lied",
+    "la": "Canticum Lusitanum"
+   },
+   "note": {
+    "es": "«El trece de mayo, en la Cova da Iria»: el canto con estribillo de avemarías que acompaña las procesiones de las velas en Fátima.",
+    "en": "“On the thirteenth of May, at the Cova da Iria”: the hymn with its Ave Maria refrain that accompanies the candlelight processions at Fatima.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Paróquia Santo Afonso de Ligório, Belo Horizonte",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=9Fvp81W6HFk"
+    }
+   ]
+  },
+  {
+   "title": "Meu Deus, eu creio, adoro, espero e amo-vos",
+   "lang": "pt",
+   "sub": {
+    "es": "La oración del ángel",
+    "en": "The angel’s prayer",
+    "it": "La preghiera dell’angelo",
+    "pt": "A oração do anjo",
+    "fr": "La prière de l’ange",
+    "de": "Das Gebet des Engels",
+    "la": "Oratio angeli"
+   },
+   "note": {
+    "es": "Según las Memorias de Lucía, un ángel enseñó esta oración a los tres niños en 1916: «Dios mío, yo creo, adoro, espero y te amo».",
+    "en": "According to Lucia’s Memoirs, an angel taught this prayer to the three children in 1916: “My God, I believe, I adore, I hope and I love you.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Pedro Felipe",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=cZPTouFBYi8"
+    }
+   ]
+  },
+  {
+   "title": "Adoro te devote",
+   "lang": "la",
+   "sub": {
+    "es": "Himno eucarístico de Santo Tomás de Aquino",
+    "en": "Eucharistic hymn of Saint Thomas Aquinas",
+    "it": "Inno eucaristico di san Tommaso",
+    "pt": "Hino eucarístico de São Tomás",
+    "fr": "Hymne eucharistique de saint Thomas",
+    "de": "Eucharistischer Hymnus des hl. Thomas",
+    "la": "Hymnus eucharisticus"
+   },
+   "note": {
+    "es": "«Te adoro con devoción, Dios escondido»: el himno al Jesús escondido del Sagrario, a quien Francisco quería consolar.",
+    "en": "“I adore you devoutly, hidden God”: the hymn to the hidden Jesus of the tabernacle, whom Francisco wanted to console.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=SC9Ycn-cHBo"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=9Fvp81W6HFk,cZPTouFBYi8,SC9Ycn-cHBo",
+   "label": {
+    "es": "Pastorcitos de Fátima: escucha las tres piezas seguidas",
+    "en": "Little shepherds of Fatima: play all three pieces",
+    "it": "Pastorelli di Fatima: ascolta tutti i brani",
+    "pt": "Pastorinhos de Fátima: ouve todas as peças",
+    "fr": "Petits bergers de Fatima : écoute les trois pièces",
+    "de": "Hirtenkinder von Fátima: alle Stücke anhören",
+    "la": "Pastorculi Fatimenses: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Congregación para la Doctrina de la Fe · El mensaje de Fátima, 26 de junio de 2000, con el comentario teológico del cardenal Joseph Ratzinger (vatican.va)",
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_sp.html",
+    "lang": "es"
+   },
+   {
+    "label": "Congregation for the Doctrine of the Faith · The Message of Fatima, June 26, 2000, with the theological commentary of Cardinal Joseph Ratzinger (vatican.va)",
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_en.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "El mensaje de Fátima",
+   "paras": [
+    "El 26 de junio de 2000 la Congregación para la Doctrina de la Fe publicó este documento, después de que San Juan Pablo II beatificara a Francisco y Jacinta. En él la Santa Sede dio a conocer el texto completo de lo que se ha llamado el secreto de Fátima.",
+    "Lo presenta el entonces secretario de la Congregación, Tarcisio Bertone. Después vienen las tres partes del secreto, tal como las escribió Sor Lucía: las dos primeras en su tercera memoria, de 1941, y la tercera en una carta fechada en Tuy en 1944.",
+    "Siguen una carta de Juan Pablo II a Sor Lucía, el relato de un encuentro con ella en abril de 2000 y el comunicado que leyó en Fátima el cardenal Angelo Sodano el día de la beatificación.",
+    "La parte más larga es el comentario teológico del cardenal Joseph Ratzinger, que luego fue Benedicto XVI. Explica con sencillez qué es una revelación privada: no completa la Revelación de Cristo, sino que ayuda a vivirla mejor en un momento de la historia.",
+    "Ratzinger se detiene en el triple grito del ángel, «¡Penitencia, penitencia, penitencia!», como palabra clave del mensaje: una llamada a la conversión y a la fe. Y explica la promesa de la Virgen, «mi Corazón Inmaculado triunfará», con una frase luminosa: el corazón abierto a Dios, purificado por la contemplación de Dios, es más fuerte que los fusiles.",
+    "Para quien quiere conocer a los pastorcitos, el documento ayuda a mirar Fátima sin curiosidad ni miedo, con la mirada de la Iglesia: lo central es la oración, la conversión y la confianza en el amor de Dios.",
+    "El texto completo está gratis en la página del Vaticano. El comentario de Ratzinger se lee en media hora."
+   ]
+  },
+  "en": {
+   "title": "The Message of Fatima",
+   "paras": [
+    "On June 26, 2000, the Congregation for the Doctrine of the Faith published this document, after Saint John Paul II had beatified Francisco and Jacinta. In it the Holy See made known the full text of what has been called the secret of Fatima.",
+    "It is introduced by the then secretary of the Congregation, Tarcisio Bertone. Then come the three parts of the secret, as Sister Lucia wrote them: the first two in her third memoir, of 1941, and the third in a letter dated at Tuy in 1944.",
+    "There follow a letter from John Paul II to Sister Lucia, an account of a meeting with her in April 2000, and the communiqué read at Fatima by Cardinal Angelo Sodano on the day of the beatification.",
+    "The longest part is the theological commentary of Cardinal Joseph Ratzinger, later Benedict XVI. He explains simply what a private revelation is: it does not complete the Revelation of Christ, but helps us live it more fully at a given moment of history.",
+    "Ratzinger dwells on the angel’s threefold cry, “Penance, penance, penance!”, as the key word of the message: a call to conversion and faith. And he explains Our Lady’s promise, “my Immaculate Heart will triumph,” with a luminous sentence: the heart open to God, purified by the contemplation of God, is stronger than guns.",
+    "For anyone who wants to know the little shepherds, the document helps us look at Fatima without curiosity or fear, with the eyes of the Church: what matters is prayer, conversion and trust in God’s love.",
+    "The full text is free on the Vatican website, in English and Spanish. Ratzinger’s commentary can be read in half an hour."
+   ]
+  }
+ }
+}
