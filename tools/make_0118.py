@@ -24,7 +24,7 @@ PR_EN = ('Saint Margaret of Hungary, you were a king’s daughter, and you chose
          'You cooked, washed clothes and cared for the sick sisters as the least in the house. And when your father and your brother quarrelled, you worked to bring them to peace. '
          'Today the week of prayer for Christian unity begins. Pray that we who believe in Jesus may stop dividing ourselves and learn to pray together. Teach us to serve without seeking the first place, and to be bridges of peace in our family and our neighborhood. Amen.')
 
-D = {'date': '2027-01-18', 'slug': 'santa-margarita-de-hungria', 'kind': 'saint', 'era': 'medieval',
+D = {'date': '2027-01-18', 'slug': 'santa-margarita-de-hungria', 'kind': 'saint', 'era': 'media',
  'es': {'name': 'Santa Margarita de Hungría', 'title': 'Virgen, monja dominica', 'am': AM, 'pm': PM,
   'liturgy': 'Lunes de la II semana del tiempo ordinario · se recuerda a Santa Margarita de Hungría · empieza la Semana de oración por la unidad de los cristianos',
   'virtue': 'La humildad que hace la paz',

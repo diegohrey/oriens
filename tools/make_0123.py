@@ -23,7 +23,7 @@ PR_EN = ('Saint Ildephonsus of Toledo, your father did not want you to become a 
          'You loved the Virgin Mary deeply and wrote a whole book in her honor. You began it with a prayer: my Lady, Mother of my Lord. Today is Saturday, the day the Church dedicates to Mary. We want to pray to her with your same trust, like children speaking to their mother. '
          'Holy Mary, ask the Holy Spirit for us, so that we may know your Son and truly love him. Bless bishops and priests, and all who teach the faith with patience and love. Amen.')
 
-D = {'date': '2027-01-23', 'slug': 'san-ildefonso-de-toledo', 'kind': 'saint', 'era': 'medieval',
+D = {'date': '2027-01-23', 'slug': 'san-ildefonso-de-toledo', 'kind': 'saint', 'era': 'media',
  'es': {'name': 'San Ildefonso de Toledo', 'title': 'Obispo, devoto de la Virgen', 'am': AM, 'pm': PM,
   'liturgy': 'Sábado de la II semana del tiempo ordinario · memoria libre de Santa María en sábado · se recuerda a San Ildefonso, obispo de Toledo',
   'virtue': 'La devoción filial a María',
