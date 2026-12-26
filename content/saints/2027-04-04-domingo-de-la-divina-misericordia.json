@@ -1,0 +1,547 @@
+{
+ "date": "2027-04-04",
+ "slug": "domingo-de-la-divina-misericordia",
+ "kind": "feast",
+ "image": "img/2027-04-04-domingo-de-la-divina-misericordia.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "Domingo de la Divina Misericordia",
+  "title": "Señor mío y Dios mío",
+  "liturgy": "II Domingo de Pascua o de la Divina Misericordia · Hch 4,32-35; Sal 117; 1 Jn 5,1-6; Jn 20,19-31",
+  "virtue": "Confianza",
+  "gesture": "Hoy perdona a alguien, o pide perdón, sin esperar a mañana.",
+  "prayer": "Señor Jesús resucitado, al anochecer del primer día de la semana, los discípulos estaban con las puertas cerradas, por miedo. Y tú entraste, te pusiste en medio y les dijiste: paz a vosotros. Les mostraste las manos y el costado, soplaste sobre ellos y les diste el Espíritu Santo para perdonar los pecados. Tomás no estaba, y dijo: si no meto mi mano en su costado, no lo creeré. A los ocho días volviste y le dijiste: trae tu mano, y no seas incrédulo, sino creyente. Y Tomás respondió: ¡Señor mío y Dios mío! Señor, tú conoces nuestras dudas y nuestras puertas cerradas. Entra hoy en nuestra vida con tu misericordia. Jesús, en ti confío. Dichosos los que creen sin haber visto. Amén.",
+  "life": [
+   "El segundo domingo de Pascua cierra la octava. El Evangelio cuenta que, al anochecer del día de la Resurrección, los discípulos estaban encerrados por miedo. Jesús entró, se puso en medio y les dijo: paz a vosotros. Les mostró las manos y el costado, sopló sobre ellos y les dio el Espíritu Santo para perdonar los pecados.",
+   "Tomás no estaba, y no quiso creer: si no meto mi mano en su costado, no lo creeré. A los ocho días Jesús volvió, lo invitó a tocar sus llagas, y Tomás hizo la confesión de fe más alta del Evangelio: Señor mío y Dios mío. Jesús le dijo: dichosos los que crean sin haber visto. La primera lectura cuenta que los creyentes tenían un solo corazón y una sola alma, y nadie pasaba necesidad.",
+   "Desde el año 2000 este domingo se llama también de la Divina Misericordia. San Juan Pablo II lo estableció el día en que canonizó a Santa Faustina Kowalska, una religiosa polaca que escribió en su Diario lo que Jesús le pidió: dar a conocer su misericordia, con la imagen de Jesús misericordioso y las palabras «Jesús, en ti confío».",
+   "Hoy el Martirologio recuerda también a San Isidoro de Sevilla, obispo y doctor de la Iglesia. Sucedió a su hermano San Leandro como arzobispo de Sevilla hacia el año 600, presidió concilios y escribió las Etimologías, una enciclopedia en veinte libros con el saber de su tiempo, que se copió en toda Europa durante siglos. Partió a la casa del Padre en el año 636."
+  ],
+  "facts": [
+   "Tomás confesó: «Señor mío y Dios mío».",
+   "San Juan Pablo II estableció en el año 2000 el Domingo de la Divina Misericordia, al canonizar a Santa Faustina.",
+   "San Isidoro de Sevilla escribió las Etimologías, una enciclopedia en veinte libros."
+  ],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Juan Pablo II, 1980",
+   "quote": "La Iglesia vive una vida auténtica, cuando profesa y proclama la misericordia.",
+   "cite": "Dives in misericordia, 13",
+   "note": "La encíclica de San Juan Pablo II sobre Dios, rico en misericordia, escrita veinte años antes de que instituyera este domingo."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de abril de 2027: II Domingo de Pascua o de la Divina Misericordia",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-04"
+   },
+   {
+    "label": "Juan Pablo II · Dives in misericordia, sobre la misericordia divina, 30 de noviembre de 1980 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html"
+   }
+  ],
+  "nameNote": "Misericordia viene del latín: un corazón, «cor», que se conmueve ante la miseria del otro."
+ },
+ "en": {
+  "name": "Divine Mercy Sunday",
+  "title": "My Lord and my God",
+  "liturgy": "Second Sunday of Easter, or of Divine Mercy · Acts 4:32-35; Ps 118; 1 Jn 5:1-6; Jn 20:19-31",
+  "virtue": "Trust",
+  "gesture": "Today forgive someone, or ask forgiveness, without waiting for tomorrow.",
+  "prayer": "Risen Lord Jesus, on the evening of the first day of the week, the disciples were behind locked doors, for fear. And you came in, stood among them and said: peace be with you. You showed them your hands and your side, breathed on them and gave them the Holy Spirit to forgive sins. Thomas was not there, and said: unless I put my hand into his side, I will not believe. Eight days later you came again and said to him: bring your hand, and do not be unbelieving, but believe. And Thomas answered: my Lord and my God! Lord, you know our doubts and our locked doors. Come into our life today with your mercy. Jesus, I trust in you. Blessed are those who have not seen and have believed. Amen.",
+  "life": [
+   "The Second Sunday of Easter closes the octave. The Gospel tells how, on the evening of the day of the Resurrection, the disciples were locked in for fear. Jesus came in, stood among them and said: peace be with you. He showed them his hands and his side, breathed on them and gave them the Holy Spirit to forgive sins.",
+   "Thomas was not there, and would not believe: unless I put my hand into his side, I will not believe. Eight days later Jesus came again, invited him to touch his wounds, and Thomas made the highest confession of faith in the Gospel: my Lord and my God. Jesus said to him: blessed are those who have not seen and have believed. The first reading tells that the believers were of one heart and one soul, and no one among them was in need.",
+   "Since the year 2000 this Sunday is also called Divine Mercy Sunday. Saint John Paul II established it on the day he canonized Saint Faustina Kowalska, a Polish sister who wrote in her Diary what Jesus asked of her: to make his mercy known, with the image of the merciful Jesus and the words “Jesus, I trust in you.”",
+   "Today the Martyrology also remembers Saint Isidore of Seville, bishop and doctor of the Church. He succeeded his brother Saint Leander as archbishop of Seville around the year 600, presided over councils and wrote the Etymologies, an encyclopedia in twenty books with the learning of his time, copied throughout Europe for centuries. He went home to the Father in 636."
+  ],
+  "facts": [
+   "Thomas confessed: “My Lord and my God.”",
+   "Saint John Paul II established Divine Mercy Sunday in 2000, when he canonized Saint Faustina.",
+   "Saint Isidore of Seville wrote the Etymologies, an encyclopedia in twenty books."
+  ],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "John Paul II, 1980",
+   "quote": "The Church lives an authentic life when she professes and proclaims mercy.",
+   "cite": "Dives in misericordia, 13",
+   "note": "Saint John Paul II’s encyclical on God, rich in mercy, written twenty years before he instituted this Sunday."
+  },
+  "sources": [
+   {
+    "label": "John Paul II · Dives in misericordia, on the mercy of God, November 30, 1980 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html"
+   }
+  ],
+  "nameNote": "Mercy, “misericordia” in Latin, is a heart, “cor,” moved by another’s misery."
+ },
+ "it": {
+  "name": "Domenica della Divina Misericordia",
+  "title": "Mio Signore e mio Dio",
+  "liturgy": "",
+  "virtue": "Fiducia",
+  "gesture": "Oggi perdona qualcuno, o chiedi perdono, senza aspettare domani.",
+  "prayer": "Gesù, confido in te. Amen.",
+  "life": [
+   "Tommaso disse: Mio Signore e mio Dio."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de abril de 2027: II Domingo de Pascua o de la Divina Misericordia",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Domingo da Divina Misericórdia",
+  "title": "Meu Senhor e meu Deus",
+  "liturgy": "",
+  "virtue": "Confiança",
+  "gesture": "Hoje perdoa alguém, ou pede perdão, sem esperar por amanhã.",
+  "prayer": "Jesus, eu confio em vós. Amém.",
+  "life": [
+   "Tomé disse: Meu Senhor e meu Deus."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de abril de 2027: II Domingo de Pascua o de la Divina Misericordia",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Dimanche de la Divine Miséricorde",
+  "title": "Mon Seigneur et mon Dieu",
+  "liturgy": "",
+  "virtue": "Confiance",
+  "gesture": "Aujourd’hui, pardonne à quelqu’un, ou demande pardon, sans attendre demain.",
+  "prayer": "Jésus, j’ai confiance en toi. Amen.",
+  "life": [
+   "Thomas dit : Mon Seigneur et mon Dieu."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de abril de 2027: II Domingo de Pascua o de la Divina Misericordia",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Sonntag der Barmherzigkeit",
+  "title": "Mein Herr und mein Gott",
+  "liturgy": "",
+  "virtue": "Vertrauen",
+  "gesture": "Vergib heute jemandem oder bitte um Vergebung, ohne bis morgen zu warten.",
+  "prayer": "Jesus, ich vertraue auf dich. Amen.",
+  "life": [
+   "Thomas sagte: Mein Herr und mein Gott."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de abril de 2027: II Domingo de Pascua o de la Divina Misericordia",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Dominica II Paschae seu de divina Misericordia",
+  "title": "Dominus meus et Deus meus",
+  "liturgy": "",
+  "virtue": "Fiducia",
+  "gesture": "Hodie ignosce.",
+  "prayer": "Iesu, in te confido. Amen.",
+  "life": [
+   "Thomas dixit: Dominus meus et Deus meus."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 4 de abril de 2027: II Domingo de Pascua o de la Divina Misericordia",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-04"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «misericordia»",
+  "la": "Quid significet «misericordia»",
+  "en": "What “mercy” means",
+  "it": "Che cosa significa «misericordia»",
+  "pt": "O que significa «misericórdia»",
+  "fr": "Ce que signifie « miséricorde »",
+  "de": "Was „Barmherzigkeit“ bedeutet",
+  "pl": "Co znaczy „miłosierdzie”",
+  "tl": "Ano ang kahulugan ng «awa»",
+  "sw": "Maana ya «huruma»"
+ },
+ "names": {
+  "la": "Misericordia",
+  "es": "Misericordia",
+  "it": "Misericordia",
+  "pt": "Misericórdia",
+  "fr": "Miséricorde",
+  "en": "Mercy",
+  "de": "Barmherzigkeit",
+  "pl": "Miłosierdzie",
+  "tl": "Awa",
+  "sw": "Huruma"
+ },
+ "feast": {
+  "es": "II Domingo de Pascua o de la Divina Misericordia, 4 de abril de 2027",
+  "en": "Second Sunday of Easter, or of Divine Mercy, April 4, 2027",
+  "it": "II Domenica di Pasqua o della Divina Misericordia, 4 aprile 2027",
+  "pt": "II Domingo da Páscoa ou da Divina Misericórdia, 4 de abril de 2027",
+  "fr": "IIe dimanche de Pâques ou de la Divine Miséricorde, 4 avril 2027",
+  "de": "Zweiter Sonntag der Osterzeit, Sonntag der Barmherzigkeit, 4. April 2027",
+  "la": "Dominica II Paschae"
+ },
+ "places": [
+  {
+   "lat": 31.7717,
+   "lon": 35.229,
+   "year": "30",
+   "es": {
+    "place": "Jerusalén, el Cenáculo",
+    "note": "Jesús se aparece a los discípulos y a Tomás."
+   },
+   "en": {
+    "place": "Jerusalem, the Upper Room",
+    "note": "Jesus appears to the disciples and to Thomas."
+   },
+   "it": {
+    "place": "Gerusalemme, Cenacolo",
+    "note": "Gesù appare a Tommaso."
+   },
+   "pt": {
+    "place": "Jerusalém, Cenáculo",
+    "note": "Jesus aparece a Tomé."
+   },
+   "fr": {
+    "place": "Jérusalem, le Cénacle",
+    "note": "Jésus apparaît à Thomas."
+   },
+   "de": {
+    "place": "Jerusalem, Abendmahlssaal",
+    "note": "Jesus erscheint Thomas."
+   },
+   "la": {
+    "place": "Hierosolyma, Cenaculum",
+    "note": "Iesus Thomae apparet."
+   }
+  },
+  {
+   "lat": 50.0197,
+   "lon": 19.9339,
+   "year": "2000",
+   "es": {
+    "place": "Cracovia-Łagiewniki, Polonia",
+    "note": "Santuario de la Divina Misericordia, donde vivió Santa Faustina."
+   },
+   "en": {
+    "place": "Kraków-Łagiewniki, Poland",
+    "note": "Shrine of Divine Mercy, where Saint Faustina lived."
+   },
+   "it": {
+    "place": "Cracovia-Łagiewniki",
+    "note": "Santuario della Divina Misericordia."
+   },
+   "pt": {
+    "place": "Cracóvia-Łagiewniki",
+    "note": "Santuário da Divina Misericórdia."
+   },
+   "fr": {
+    "place": "Cracovie-Łagiewniki",
+    "note": "Sanctuaire de la Divine Miséricorde."
+   },
+   "de": {
+    "place": "Krakau-Łagiewniki",
+    "note": "Heiligtum der Barmherzigkeit."
+   },
+   "la": {
+    "place": "Cracovia",
+    "note": "Sanctuarium divinae Misericordiae."
+   }
+  },
+  {
+   "lat": 37.3891,
+   "lon": -5.9845,
+   "year": "636",
+   "es": {
+    "place": "Sevilla, España",
+    "note": "San Isidoro, arzobispo y doctor de la Iglesia."
+   },
+   "en": {
+    "place": "Seville, Spain",
+    "note": "Saint Isidore, archbishop and doctor of the Church."
+   },
+   "it": {
+    "place": "Siviglia",
+    "note": "Sant’Isidoro."
+   },
+   "pt": {
+    "place": "Sevilha",
+    "note": "Santo Isidoro."
+   },
+   "fr": {
+    "place": "Séville",
+    "note": "Saint Isidore."
+   },
+   "de": {
+    "place": "Sevilla",
+    "note": "Hl. Isidor."
+   },
+   "la": {
+    "place": "Hispalis",
+    "note": "Isidorus."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del Domingo de la Misericordia",
+   "lead": "«Jezu, ufam Tobie», «Jesús, en ti confío», el canto polaco de Paweł Bębenek con las palabras de la imagen de Santa Faustina; «Confitemini Domino», el salmo de hoy cantado en Taizé, y «O filii et filiae», el canto pascual que narra la duda y la fe de Tomás."
+  },
+  "en": {
+   "title": "Music for Divine Mercy Sunday",
+   "lead": "“Jezu, ufam Tobie,” “Jesus, I trust in you,” Paweł Bębenek’s Polish hymn on the words of Saint Faustina’s image; “Confitemini Domino,” today’s psalm as sung at Taizé; and “O filii et filiae,” the Easter carol that tells of Thomas’s doubt and faith."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Jezu, ufam Tobie · Bębenek",
+   "lang": "pl",
+   "sub": {
+    "es": "Canto polaco a la Divina Misericordia",
+    "en": "Polish hymn to Divine Mercy",
+    "it": "Canto polacco alla Divina Misericordia",
+    "pt": "Canto polaco à Divina Misericórdia",
+    "fr": "Chant polonais à la Divine Miséricorde",
+    "de": "Polnisches Lied zur Barmherzigkeit",
+    "la": "Cantus Polonicus"
+   },
+   "note": {
+    "es": "«Jesús, en ti confío»: las palabras que Santa Faustina pidió escribir al pie de la imagen.",
+    "en": "“Jesus, I trust in you”: the words Saint Faustina asked to be written under the image.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Zespół Miłosierni",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=Le3zrf9YxP0"
+    }
+   ]
+  },
+  {
+   "title": "Confitemini Domino · Taizé",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 117",
+    "en": "Psalm 118",
+    "it": "Salmo 118",
+    "pt": "Salmo 118",
+    "fr": "Psaume 118",
+    "de": "Psalm 118",
+    "la": "Psalmus CXVII"
+   },
+   "note": {
+    "es": "«Dad gracias al Señor porque es bueno»: el salmo de hoy, repetido como una oración del corazón.",
+    "en": "“Give thanks to the Lord, for he is good”: today’s psalm, repeated as a prayer of the heart.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Catholique de France",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=Roww5--J-58"
+    }
+   ]
+  },
+  {
+   "title": "O filii et filiae",
+   "lang": "la",
+   "sub": {
+    "es": "Canto pascual francés del siglo XV",
+    "en": "Fifteenth-century French Easter carol",
+    "it": "Canto pasquale",
+    "pt": "Canto pascal",
+    "fr": "Chant pascal",
+    "de": "Osterlied",
+    "la": "Canticum paschale"
+   },
+   "note": {
+    "es": "Sus estrofas cuentan la aparición a Tomás: «mira mis manos, mira mis pies».",
+    "en": "Its verses tell of the appearance to Thomas: “see my hands, see my feet.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Schola St. Leonhard",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=N3s1Q-wQ8GE"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=Le3zrf9YxP0,Roww5--J-58,N3s1Q-wQ8GE",
+   "label": {
+    "es": "Domingo de la Misericordia: escucha las tres piezas seguidas",
+    "en": "Divine Mercy Sunday: play all three pieces",
+    "it": "Domenica della Misericordia: ascolta tutti i brani",
+    "pt": "Domingo da Misericórdia: ouve todas as peças",
+    "fr": "Dimanche de la Miséricorde : écoute les trois pièces",
+    "de": "Sonntag der Barmherzigkeit: alle Stücke anhören",
+    "la": "Dominica Misericordiae: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Juan Pablo II · Dives in misericordia, sobre la misericordia divina, 30 de noviembre de 1980 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html",
+    "lang": "es"
+   },
+   {
+    "label": "John Paul II · Dives in misericordia, on the mercy of God, November 30, 1980 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Dives in misericordia",
+   "paras": [
+    "El 30 de noviembre de 1980, San Juan Pablo II publicó Dives in misericordia, su segunda encíclica. El título viene de San Pablo: Dios, rico en misericordia.",
+    "El primer capítulo parte de las palabras de Jesús a Felipe, «quien me ve a mí, ve al Padre»: en Cristo se hace visible el Padre misericordioso. El segundo muestra que la misericordia está en el corazón del mensaje de Jesús.",
+    "El tercero recorre el Antiguo Testamento, donde Dios se revela una y otra vez como el que perdona y vuelve a empezar con su pueblo.",
+    "El cuarto es una meditación sobre la parábola del hijo pródigo. El Papa se fija en el padre, que es fiel a su paternidad y al amor que siempre tuvo por su hijo, y que al abrazarlo le devuelve su dignidad.",
+    "El quinto contempla el misterio pascual: en la cruz y en la Resurrección se revela hasta dónde llega la misericordia. El Resucitado, que muestra sus llagas, como a Tomás en el Evangelio de hoy, es el signo de un amor más fuerte que el pecado.",
+    "Los últimos capítulos hablan de la Iglesia: vive una vida auténtica cuando profesa y proclama la misericordia, cuando acerca a las personas a sus fuentes, sobre todo al sacramento de la reconciliación, y cuando reza pidiendo misericordia para el mundo.",
+    "San Juan Pablo II partió a la casa del Padre el 2 de abril de 2005, la víspera del Domingo de la Misericordia. La encíclica está gratis en la página del Vaticano y es una buena lectura para hoy."
+   ]
+  },
+  "en": {
+   "title": "Dives in misericordia",
+   "paras": [
+    "On November 30, 1980, Saint John Paul II published Dives in misericordia, his second encyclical. The title comes from Saint Paul: God, rich in mercy.",
+    "The first chapter starts from Jesus’ words to Philip, “whoever has seen me has seen the Father”: in Christ the merciful Father becomes visible. The second shows that mercy is at the heart of Jesus’ message.",
+    "The third goes through the Old Testament, where God reveals himself again and again as the one who forgives and starts over with his people.",
+    "The fourth is a meditation on the parable of the prodigal son. The Pope looks at the father, faithful to his fatherhood and to the love he always had for his son, who in embracing him gives him back his dignity.",
+    "The fifth contemplates the paschal mystery: in the cross and the Resurrection we see how far mercy goes. The Risen One, who shows his wounds, as to Thomas in today’s Gospel, is the sign of a love stronger than sin.",
+    "The last chapters speak of the Church: she lives an authentic life when she professes and proclaims mercy, when she brings people to its sources, above all the sacrament of reconciliation, and when she prays for mercy upon the world.",
+    "Saint John Paul II went home to the Father on April 2, 2005, the eve of Divine Mercy Sunday. The encyclical is free on the Vatican website and is good reading for today."
+   ]
+  }
+ }
+}

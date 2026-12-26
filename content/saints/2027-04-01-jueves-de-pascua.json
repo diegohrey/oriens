@@ -1,0 +1,514 @@
+{
+ "date": "2027-04-01",
+ "slug": "jueves-de-pascua",
+ "kind": "feast",
+ "image": "img/2027-04-01-jueves-de-pascua.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "Jueves de Pascua",
+  "title": "Paz a vosotros",
+  "liturgy": "Jueves de la octava de Pascua · Hch 3,11-26; Sal 8; Lc 24,35-48",
+  "virtue": "Ser testigo",
+  "gesture": "Hoy saluda a alguien deseándole la paz de corazón.",
+  "prayer": "Señor Jesús resucitado, los discípulos de Emaús contaban a los once cómo te habían reconocido al partir el pan, y mientras hablaban, tú te presentaste en medio de ellos y les dijiste: paz a vosotros. Ellos, asustados, creían ver un fantasma. Pero tú les dijiste: ¿por qué os alarmáis? Mirad mis manos y mis pies: soy yo en persona. Tocadme y ved. Y como no acababan de creer por la alegría, les pediste algo de comer, y comiste delante de ellos un trozo de pez asado. Entonces les abriste el entendimiento para comprender las Escrituras, y les dijiste: vosotros sois testigos de esto. Señor, ponte hoy en medio de nosotros, danos tu paz y haznos testigos de tu alegría. Amén.",
+  "life": [
+   "El jueves de la octava de Pascua la Iglesia lee lo que pasó al volver los discípulos de Emaús a Jerusalén. Mientras contaban a los once cómo habían reconocido a Jesús al partir el pan, Jesús se presentó en medio de ellos y les dijo: paz a vosotros. Ellos, asustados, creían ver un fantasma.",
+   "Jesús les mostró las manos y los pies, les pidió que lo tocaran, y como seguían sin creer por la alegría, pidió algo de comer y comió delante de ellos un trozo de pez asado. Luego les abrió el entendimiento para comprender las Escrituras y les dijo: vosotros sois testigos de esto. El Catecismo explica que el Resucitado no es un fantasma: es el mismo Jesús, con su cuerpo verdadero, ahora glorioso.",
+   "En la primera lectura, Pedro habla al pueblo en el pórtico de Salomón, después de curar al paralítico de la puerta Hermosa. Les dice que no fue por su propio poder, sino por el nombre de Jesús, a quien Dios resucitó, y los invita a convertirse para que se borren sus pecados.",
+   "Hoy el Martirologio recuerda a San Hugo, obispo de Grenoble, en Francia, durante más de cincuenta años. En 1084 recibió a San Bruno y a seis compañeros que buscaban un lugar de soledad, y los llevó al macizo de la Chartreuse, en los Alpes. Allí nació la Orden de los Cartujos, que todavía vive en silencio y oración. Hugo partió a la casa del Padre en 1132."
+  ],
+  "facts": [
+   "Jesús comió un trozo de pez asado delante de los discípulos.",
+   "San Hugo fue obispo de Grenoble durante más de cincuenta años.",
+   "En 1084 San Hugo llevó a San Bruno al macizo de la Chartreuse, donde nacieron los cartujos."
+  ],
+  "book": {
+   "title": "Catecismo de la Iglesia Católica, 638-658",
+   "author": "Juan Pablo II, 1992",
+   "quote": "Jesús resucitado establece con sus discípulos relaciones directas mediante el tacto y el compartir la comida.",
+   "cite": "Catecismo de la Iglesia Católica, 645",
+   "note": "Las páginas del Catecismo que explican qué pasó en la Resurrección y qué significa para nosotros."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de abril de 2027: jueves de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-01"
+   },
+   {
+    "label": "Catecismo de la Iglesia Católica, 638-658: «Al tercer día resucitó» (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p122a5p2_sp.html"
+   }
+  ],
+  "nameNote": "En hebreo, el saludo de Jesús es «shalom»: no es solo ausencia de guerra, sino plenitud, que todo esté bien."
+ },
+ "en": {
+  "name": "Easter Thursday",
+  "title": "Peace be with you",
+  "liturgy": "Thursday within the Octave of Easter · Acts 3:11-26; Ps 8; Lk 24:35-48",
+  "virtue": "Being a witness",
+  "gesture": "Today greet someone wishing them peace from the heart.",
+  "prayer": "Risen Lord Jesus, the Emmaus disciples were telling the Eleven how they had recognized you in the breaking of the bread, and while they were speaking you stood among them and said: peace be with you. Frightened, they thought they were seeing a ghost. But you said to them: why are you troubled? Look at my hands and my feet: it is I myself. Touch me and see. And since they still could not believe for joy, you asked for something to eat, and ate a piece of baked fish in front of them. Then you opened their minds to understand the Scriptures and said: you are witnesses of these things. Lord, stand among us today, give us your peace and make us witnesses of your joy. Amen.",
+  "life": [
+   "On Thursday of the Easter octave the Church reads what happened when the Emmaus disciples returned to Jerusalem. While they were telling the Eleven how they had recognized Jesus in the breaking of the bread, Jesus stood among them and said: peace be with you. Frightened, they thought they were seeing a ghost.",
+   "Jesus showed them his hands and feet, asked them to touch him, and since they still could not believe for joy, he asked for something to eat and ate a piece of baked fish in front of them. Then he opened their minds to understand the Scriptures and said: you are witnesses of these things. The Catechism explains that the Risen One is no ghost: he is the same Jesus, with his true body, now glorious.",
+   "In the first reading, Peter speaks to the people in Solomon’s portico, after healing the lame man at the Beautiful Gate. He tells them it was not by his own power but by the name of Jesus, whom God raised, and invites them to repent so that their sins may be wiped away.",
+   "Today the Martyrology remembers Saint Hugh, bishop of Grenoble, in France, for more than fifty years. In 1084 he welcomed Saint Bruno and six companions who were looking for a place of solitude, and led them to the Chartreuse mountains in the Alps. There the Carthusian Order was born, which still lives in silence and prayer. Hugh went home to the Father in 1132."
+  ],
+  "facts": [
+   "Jesus ate a piece of baked fish in front of the disciples.",
+   "Saint Hugh was bishop of Grenoble for more than fifty years.",
+   "In 1084 Saint Hugh led Saint Bruno to the Chartreuse mountains, where the Carthusians began."
+  ],
+  "book": {
+   "title": "Catechism of the Catholic Church, 638-658",
+   "author": "John Paul II, 1992",
+   "quote": "",
+   "cite": "",
+   "note": "The pages of the Catechism that explain what happened at the Resurrection and what it means for us."
+  },
+  "sources": [
+   {
+    "label": "Catechism of the Catholic Church, 638-658: “On the third day he rose from the dead” (vatican.va)",
+    "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_5/paragraph_2_on_the_third_day_he_rose_from_the_dead.html"
+   }
+  ],
+  "nameNote": "In Hebrew, Jesus’ greeting is “shalom”: not only the absence of war, but fullness, everything being well."
+ },
+ "it": {
+  "name": "Giovedì di Pasqua",
+  "title": "Pace a voi",
+  "liturgy": "",
+  "virtue": "Essere testimoni",
+  "gesture": "Oggi saluta qualcuno augurandogli la pace del cuore.",
+  "prayer": "Signore risorto, mettiti in mezzo a noi e donaci la tua pace. Amen.",
+  "life": [
+   "Gesù mangiò un pezzo di pesce arrostito."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae, 638-658",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de abril de 2027: jueves de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Quinta-feira de Páscoa",
+  "title": "A paz esteja convosco",
+  "liturgy": "",
+  "virtue": "Ser testemunha",
+  "gesture": "Hoje cumprimenta alguém desejando-lhe a paz do coração.",
+  "prayer": "Senhor ressuscitado, põe-te no meio de nós e dá-nos a tua paz. Amém.",
+  "life": [
+   "Jesus comeu um pedaço de peixe assado."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae, 638-658",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de abril de 2027: jueves de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Jeudi de Pâques",
+  "title": "La paix soit avec vous",
+  "liturgy": "",
+  "virtue": "Être témoin",
+  "gesture": "Aujourd’hui, salue quelqu’un en lui souhaitant la paix du cœur.",
+  "prayer": "Seigneur ressuscité, tiens-toi au milieu de nous et donne-nous ta paix. Amen.",
+  "life": [
+   "Jésus mangea un morceau de poisson grillé."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae, 638-658",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de abril de 2027: jueves de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Donnerstag der Osteroktav",
+  "title": "Friede sei mit euch",
+  "liturgy": "",
+  "virtue": "Zeuge sein",
+  "gesture": "Grüße heute jemanden und wünsche ihm Frieden von Herzen.",
+  "prayer": "Auferstandener Herr, tritt in unsere Mitte und schenke uns deinen Frieden. Amen.",
+  "life": [
+   "Jesus aß ein Stück gebratenen Fisch."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae, 638-658",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de abril de 2027: jueves de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Feria V infra octavam Paschae",
+  "title": "Pax vobis",
+  "liturgy": "",
+  "virtue": "Testem esse",
+  "gesture": "Hodie alicui pacem opta.",
+  "prayer": "Domine, sta in medio nostrum et da nobis pacem. Amen.",
+  "life": [
+   "Partem piscis assi manducavit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus Catholicae Ecclesiae, 638-658",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de abril de 2027: jueves de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «paz»",
+  "la": "Quid significet «pax»",
+  "en": "What “peace” means",
+  "it": "Che cosa significa «pace»",
+  "pt": "O que significa «paz»",
+  "fr": "Ce que signifie « paix »",
+  "de": "Was „Friede“ bedeutet",
+  "pl": "Co znaczy „pokój”",
+  "tl": "Ano ang kahulugan ng «kapayapaan»",
+  "sw": "Maana ya «amani»"
+ },
+ "names": {
+  "la": "Pax",
+  "es": "Paz",
+  "it": "Pace",
+  "pt": "Paz",
+  "fr": "Paix",
+  "en": "Peace",
+  "de": "Friede",
+  "pl": "Pokój",
+  "tl": "Kapayapaan",
+  "sw": "Amani"
+ },
+ "feast": {
+  "es": "Jueves de la octava de Pascua, 1 de abril de 2027",
+  "en": "Thursday of the Easter octave, April 1, 2027",
+  "it": "Giovedì di Pasqua, 1 aprile 2027",
+  "pt": "Quinta-feira de Páscoa, 1 de abril de 2027",
+  "fr": "Jeudi de Pâques, 1er avril 2027",
+  "de": "Donnerstag der Osteroktav, 1. April 2027",
+  "la": "Feria V infra octavam Paschae"
+ },
+ "places": [
+  {
+   "lat": 31.7717,
+   "lon": 35.229,
+   "year": "30",
+   "es": {
+    "place": "Jerusalén",
+    "note": "Jesús se presenta en medio de los discípulos."
+   },
+   "en": {
+    "place": "Jerusalem",
+    "note": "Jesus stands among the disciples."
+   },
+   "it": {
+    "place": "Gerusalemme",
+    "note": "Gesù in mezzo ai discepoli."
+   },
+   "pt": {
+    "place": "Jerusalém",
+    "note": "Jesus no meio dos discípulos."
+   },
+   "fr": {
+    "place": "Jérusalem",
+    "note": "Jésus au milieu des disciples."
+   },
+   "de": {
+    "place": "Jerusalem",
+    "note": "Jesus in der Mitte der Jünger."
+   },
+   "la": {
+    "place": "Hierosolyma",
+    "note": "Iesus in medio discipulorum."
+   }
+  },
+  {
+   "lat": 45.3647,
+   "lon": 5.793,
+   "year": "1084",
+   "es": {
+    "place": "La Grande Chartreuse, Francia",
+    "note": "San Hugo lleva allí a San Bruno y a sus compañeros."
+   },
+   "en": {
+    "place": "La Grande Chartreuse, France",
+    "note": "Saint Hugh leads Saint Bruno and his companions there."
+   },
+   "it": {
+    "place": "Grande Certosa, Francia",
+    "note": "San Ugo vi conduce San Bruno."
+   },
+   "pt": {
+    "place": "Grande Cartuxa, França",
+    "note": "São Hugo leva para lá São Bruno."
+   },
+   "fr": {
+    "place": "La Grande Chartreuse",
+    "note": "Saint Hugues y conduit saint Bruno."
+   },
+   "de": {
+    "place": "Grande Chartreuse, Frankreich",
+    "note": "Der hl. Hugo führt den hl. Bruno dorthin."
+   },
+   "la": {
+    "place": "Magna Cartusia",
+    "note": "Hugo Brunonem ducit."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del jueves de Pascua",
+   "lead": "«Surrexit pastor bonus», «resucitó el buen pastor», en la polifonía de Orlando di Lasso; el canto pascual alemán más antiguo, «Christ ist erstanden», en la versión de Hans Leo Hassler, y la Salve de los monjes de la Gran Cartuja, la casa que San Hugo dio a San Bruno."
+  },
+  "en": {
+   "title": "Music for Easter Thursday",
+   "lead": "“Surrexit pastor bonus,” “the good shepherd is risen,” in Orlande de Lassus’s polyphony; the oldest German Easter hymn, “Christ ist erstanden,” in Hans Leo Hassler’s setting; and the Salve Regina of the monks of the Grande Chartreuse, the house Saint Hugh gave Saint Bruno."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Surrexit pastor bonus · Lasso",
+   "lang": "la",
+   "sub": {
+    "es": "Motete pascual",
+    "en": "Easter motet",
+    "it": "Mottetto pasquale",
+    "pt": "Moteto pascal",
+    "fr": "Motet pascal",
+    "de": "Ostermotette",
+    "la": "Motettum paschale"
+   },
+   "note": {
+    "es": "«Resucitó el buen pastor, que dio la vida por sus ovejas»: la alegría de la Pascua en voces entrelazadas.",
+    "en": "“The good shepherd is risen, who laid down his life for his sheep”: Easter joy in interwoven voices.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Music from St Andrews",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=50h2svTxeK0"
+    }
+   ]
+  },
+  {
+   "title": "Christ ist erstanden · Hassler",
+   "lang": "de",
+   "sub": {
+    "es": "Canto pascual alemán del siglo XII",
+    "en": "Twelfth-century German Easter hymn",
+    "it": "Canto pasquale tedesco",
+    "pt": "Canto pascal alemão",
+    "fr": "Chant pascal allemand",
+    "de": "Osterleis",
+    "la": "Canticum paschale"
+   },
+   "note": {
+    "es": "«Cristo ha resucitado»: el canto con que el pueblo alemán celebra la Pascua desde la Edad Media.",
+    "en": "“Christ is risen”: the hymn with which German-speaking people have celebrated Easter since the Middle Ages.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Psalm51V15",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=kmWqL9pHx5M"
+    }
+   ]
+  },
+  {
+   "title": "Salve Regina · Gran Cartuja",
+   "lang": "la",
+   "sub": {
+    "es": "Canto de los monjes cartujos",
+    "en": "Sung by the Carthusian monks",
+    "it": "Canto dei monaci certosini",
+    "pt": "Canto dos monges cartuxos",
+    "fr": "Chant des moines chartreux",
+    "de": "Gesang der Kartäusermönche",
+    "la": "Cantus Cartusianorum"
+   },
+   "note": {
+    "es": "Los hijos de San Bruno cantan a la Virgen en la casa que San Hugo les ayudó a fundar.",
+    "en": "The sons of Saint Bruno sing to the Virgin in the house Saint Hugh helped them found.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Sancta Crux",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=kW0Tcl3Du1A"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=50h2svTxeK0,kmWqL9pHx5M,kW0Tcl3Du1A",
+   "label": {
+    "es": "Jueves de Pascua: escucha las tres piezas seguidas",
+    "en": "Easter Thursday: play all three pieces",
+    "it": "Giovedì di Pasqua: ascolta tutti i brani",
+    "pt": "Quinta-feira de Páscoa: ouve todas as peças",
+    "fr": "Jeudi de Pâques : écoute les trois pièces",
+    "de": "Donnerstag der Osteroktav: alle Stücke anhören",
+    "la": "Feria V Paschae: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Catecismo de la Iglesia Católica, 638-658: «Al tercer día resucitó» (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p122a5p2_sp.html",
+    "lang": "es"
+   },
+   {
+    "label": "Catechism of the Catholic Church, 638-658: “On the third day he rose from the dead” (vatican.va)",
+    "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_5/paragraph_2_on_the_third_day_he_rose_from_the_dead.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Al tercer día resucitó",
+   "paras": [
+    "El Catecismo de la Iglesia Católica se publicó en 1992, con la constitución apostólica Fidei depositum de San Juan Pablo II. Los números 638 a 658 explican la frase del Credo «al tercer día resucitó».",
+    "Empieza con el anuncio de San Pablo en Antioquía: la promesa hecha a los padres, Dios la ha cumplido resucitando a Jesús. La Resurrección es la verdad culminante de nuestra fe en Cristo.",
+    "La primera parte presenta la Resurrección como un acontecimiento histórico y a la vez trascendente. Habla del sepulcro vacío, de las mujeres que fueron las primeras mensajeras, de Pedro, y de los apóstoles, que no esperaban nada y al principio no creyeron.",
+    "Precisamente esa incredulidad, dice el Catecismo, hace imposible pensar que se inventaron la Resurrección. Tomás conocerá la misma prueba de la duda. Y Jesús les muestra que es real: se deja tocar y come con ellos, como en el Evangelio de hoy.",
+    "Pero su cuerpo ya no es como antes: es un cuerpo glorioso, lleno del poder del Espíritu Santo, que no está sujeto al espacio ni al tiempo. Nadie vio el momento mismo de la Resurrección: es un misterio que supera la historia.",
+    "La segunda parte enseña que la Resurrección es obra de la Santísima Trinidad, y la tercera explica lo que significa para nosotros: confirma todo lo que Jesús hizo y enseñó, cumple las promesas, nos abre una vida nueva y es la fuente de nuestra propia resurrección.",
+    "El texto está gratis en la página del Vaticano y se lee en veinte minutos. Es una buena lectura para esta octava, cuando la Iglesia repite cada día que hoy es el día de la Resurrección."
+   ]
+  },
+  "en": {
+   "title": "On the third day he rose",
+   "paras": [
+    "The Catechism of the Catholic Church was published in 1992 with Saint John Paul II’s apostolic constitution Fidei depositum. Paragraphs 638 to 658 explain the Creed’s phrase “on the third day he rose from the dead.”",
+    "It begins with Saint Paul’s proclamation in Antioch: what God promised to the fathers, he has fulfilled by raising Jesus. The Resurrection is the crowning truth of our faith in Christ.",
+    "The first part presents the Resurrection as an event both historical and transcendent. It speaks of the empty tomb, of the women who were the first messengers, of Peter, and of the apostles, who expected nothing and at first did not believe.",
+    "That very disbelief, the Catechism says, makes it impossible to think they invented the Resurrection. Thomas will know the same test of doubt. And Jesus shows them he is real: he lets himself be touched and eats with them, as in today’s Gospel.",
+    "Yet his body is no longer as before: it is a glorious body, filled with the power of the Holy Spirit, not bound by space and time. No one saw the moment of the Resurrection itself: it is a mystery that goes beyond history.",
+    "The second part teaches that the Resurrection is the work of the Holy Trinity, and the third explains what it means for us: it confirms all that Jesus did and taught, fulfills the promises, opens a new life to us and is the source of our own resurrection.",
+    "The text is free on the Vatican website and takes twenty minutes to read. It is good reading for this octave, when the Church repeats every day that today is the day of the Resurrection."
+   ]
+  }
+ }
+}

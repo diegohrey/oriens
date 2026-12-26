@@ -1,0 +1,514 @@
+{
+ "date": "2027-04-02",
+ "slug": "viernes-de-pascua",
+ "kind": "feast",
+ "image": "img/2027-04-02-viernes-de-pascua.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "Viernes de Pascua",
+  "title": "Es el Señor",
+  "liturgy": "Viernes de la octava de Pascua · Hch 4,1-12; Sal 117; Jn 21,1-14",
+  "virtue": "Confiar en su palabra",
+  "gesture": "Hoy vuelve a intentar con paciencia algo que no te salió.",
+  "prayer": "Señor Jesús resucitado, Pedro dijo a los otros: me voy a pescar. Y salieron con él, pero aquella noche no pescaron nada. Al amanecer, tú estabas en la orilla, aunque ellos no sabían que eras tú. Les dijiste: echad la red a la derecha de la barca y encontraréis. La echaron, y ya no podían sacarla por la cantidad de peces. Entonces el discípulo amado dijo a Pedro: es el Señor. Y Pedro se tiró al agua. En la orilla había unas brasas, con pescado y pan, y tú les dijiste: venid a almorzar. Señor, cuando trabajamos toda la noche y no sacamos nada, ponte en la orilla de nuestra vida y dinos dónde echar la red. Amén.",
+  "life": [
+   "El viernes de la octava de Pascua la Iglesia lee la aparición de Jesús junto al lago de Tiberíades. Siete discípulos, con Pedro, salieron a pescar y no pescaron nada en toda la noche. Al amanecer, Jesús estaba en la orilla, pero no lo reconocieron.",
+   "Les dijo que echaran la red a la derecha de la barca, y la red se llenó de tal manera que no podían sacarla. El discípulo amado dijo: es el Señor, y Pedro se lanzó al agua. En la orilla había brasas con pescado y pan. Contaron ciento cincuenta y tres peces grandes, y la red no se rompió. Jesús les dijo: venid a almorzar, y les dio el pan y el pescado.",
+   "En la primera lectura, Pedro y Juan son llevados ante el Sanedrín por haber curado al paralítico. Pedro, lleno del Espíritu Santo, responde que el hombre está sano por el nombre de Jesús, la piedra que desecharon los constructores y que se ha convertido en piedra angular, y que no hay otro nombre bajo el cielo por el que podamos salvarnos.",
+   "Hoy el Martirologio recuerda a San Francisco de Paula, nacido en Calabria, en Italia, en 1416. Muy joven se retiró a vivir como ermitaño, y a él se unieron compañeros: así nació la Orden de los Mínimos, los más pequeños, que vivían una cuaresma todo el año y tenían por lema «Charitas», caridad. Según la tradición, cruzó el estrecho de Mesina sobre su manto. Es patrono de la gente de mar en Italia, y partió a la casa del Padre en Francia en 1507."
+  ],
+  "facts": [
+   "Los discípulos contaron ciento cincuenta y tres peces grandes, y la red no se rompió.",
+   "San Francisco de Paula fundó la Orden de los Mínimos, cuyo lema es «Charitas».",
+   "San Francisco de Paula es patrono de la gente de mar en Italia."
+  ],
+  "book": {
+   "title": "Pedro, el apóstol",
+   "author": "Benedicto XVI, 2006",
+   "quote": "Señor, te quiero como sé querer.",
+   "cite": "Audiencia general del 24 de mayo de 2006",
+   "note": "La catequesis en la que Benedicto XVI cuenta el camino de Pedro hasta el encuentro con Jesús a la orilla del lago de Tiberíades."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de abril de 2027: viernes de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-02"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 24 de mayo de 2006: Pedro, el apóstol (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20060524.html"
+   }
+  ],
+  "nameNote": "Los primeros cristianos dibujaban un pez porque en griego, «ichthys», sus letras son las iniciales de «Jesús, Cristo, Hijo de Dios, Salvador»."
+ },
+ "en": {
+  "name": "Easter Friday",
+  "title": "It is the Lord",
+  "liturgy": "Friday within the Octave of Easter · Acts 4:1-12; Ps 118; Jn 21:1-14",
+  "virtue": "Trusting his word",
+  "gesture": "Today patiently try again something that did not work out.",
+  "prayer": "Risen Lord Jesus, Peter said to the others: I am going fishing. And they went out with him, but that night they caught nothing. At daybreak you were standing on the shore, though they did not know it was you. You said to them: cast the net on the right side of the boat and you will find some. They cast it, and could no longer haul it in for the number of fish. Then the beloved disciple said to Peter: it is the Lord. And Peter jumped into the water. On the shore there was a charcoal fire, with fish and bread, and you said to them: come, have breakfast. Lord, when we work all night and catch nothing, stand on the shore of our life and tell us where to cast the net. Amen.",
+  "life": [
+   "On Friday of the Easter octave the Church reads Jesus’ appearance by the Sea of Tiberias. Seven disciples, with Peter, went out fishing and caught nothing all night. At daybreak Jesus was standing on the shore, but they did not recognize him.",
+   "He told them to cast the net on the right side of the boat, and the net filled so much that they could not haul it in. The beloved disciple said: it is the Lord, and Peter threw himself into the water. On the shore there was a charcoal fire with fish and bread. They counted a hundred and fifty-three large fish, and the net was not torn. Jesus said to them: come, have breakfast, and gave them the bread and the fish.",
+   "In the first reading, Peter and John are brought before the Sanhedrin for healing the lame man. Peter, filled with the Holy Spirit, answers that the man is healed by the name of Jesus, the stone rejected by the builders that has become the cornerstone, and that there is no other name under heaven by which we must be saved.",
+   "Today the Martyrology remembers Saint Francis of Paola, born in Calabria, Italy, in 1416. Very young he withdrew to live as a hermit, and companions joined him: so began the Order of Minims, the least ones, who lived a Lent all year round and took as their motto “Charitas,” charity. According to tradition, he crossed the Strait of Messina on his cloak. He is patron of seafarers in Italy, and went home to the Father in France in 1507."
+  ],
+  "facts": [
+   "The disciples counted a hundred and fifty-three large fish, and the net was not torn.",
+   "Saint Francis of Paola founded the Order of Minims, whose motto is “Charitas.”",
+   "Saint Francis of Paola is patron of seafarers in Italy."
+  ],
+  "book": {
+   "title": "Peter, the Apostle",
+   "author": "Benedict XVI, 2006",
+   "quote": "",
+   "cite": "",
+   "note": "The catechesis in which Benedict XVI tells Peter’s journey up to his meeting with Jesus on the shore of the Sea of Tiberias."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience, May 24, 2006: Peter, the Apostle (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060524.html"
+   }
+  ],
+  "nameNote": "The first Christians drew a fish because in Greek, “ichthys,” its letters are the initials of “Jesus, Christ, Son of God, Savior.”"
+ },
+ "it": {
+  "name": "Venerdì di Pasqua",
+  "title": "È il Signore",
+  "liturgy": "",
+  "virtue": "Fidarsi della sua parola",
+  "gesture": "Oggi riprova con pazienza qualcosa che non ti è riuscito.",
+  "prayer": "Signore, stai sulla riva della nostra vita e dicci dove gettare la rete. Amen.",
+  "life": [
+   "Contarono centocinquantatré grossi pesci."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus apostolus",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de abril de 2027: viernes de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Sexta-feira de Páscoa",
+  "title": "É o Senhor",
+  "liturgy": "",
+  "virtue": "Confiar na sua palavra",
+  "gesture": "Hoje tenta de novo, com paciência, algo que não deu certo.",
+  "prayer": "Senhor, fica na margem da nossa vida e diz-nos onde lançar a rede. Amém.",
+  "life": [
+   "Contaram cento e cinquenta e três peixes grandes."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus apostolus",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de abril de 2027: viernes de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Vendredi de Pâques",
+  "title": "C’est le Seigneur",
+  "liturgy": "",
+  "virtue": "Se fier à sa parole",
+  "gesture": "Aujourd’hui, réessaie avec patience ce qui n’a pas marché.",
+  "prayer": "Seigneur, tiens-toi sur le rivage de notre vie et dis-nous où jeter le filet. Amen.",
+  "life": [
+   "Ils comptèrent cent cinquante-trois gros poissons."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus apostolus",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de abril de 2027: viernes de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Freitag der Osteroktav",
+  "title": "Es ist der Herr",
+  "liturgy": "",
+  "virtue": "Seinem Wort vertrauen",
+  "gesture": "Versuche heute geduldig noch einmal, was nicht gelungen ist.",
+  "prayer": "Herr, steh am Ufer unseres Lebens und sag uns, wo wir das Netz auswerfen sollen. Amen.",
+  "life": [
+   "Sie zählten hundertdreiundfünfzig große Fische."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus apostolus",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de abril de 2027: viernes de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Feria VI infra octavam Paschae",
+  "title": "Dominus est",
+  "liturgy": "",
+  "virtue": "Verbo eius fidere",
+  "gesture": "Hodie patienter iterum conare.",
+  "prayer": "Domine, sta in litore vitae nostrae. Amen.",
+  "life": [
+   "Centum quinquaginta tres magni pisces."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Petrus apostolus",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de abril de 2027: viernes de la octava de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «ichthys»",
+  "la": "Quid significet «ichthys»",
+  "en": "What “ichthys” means",
+  "it": "Che cosa significa «ichthys»",
+  "pt": "O que significa «ichthys»",
+  "fr": "Ce que signifie « ichthys »",
+  "de": "Was „Ichthys“ bedeutet",
+  "pl": "Co znaczy „ichthys”",
+  "tl": "Ano ang kahulugan ng «ichthys»",
+  "sw": "Maana ya «ichthys»"
+ },
+ "names": {
+  "la": "Piscis",
+  "es": "Pez",
+  "it": "Pesce",
+  "pt": "Peixe",
+  "fr": "Poisson",
+  "en": "Fish",
+  "de": "Fisch",
+  "pl": "Ryba",
+  "tl": "Isda",
+  "sw": "Samaki"
+ },
+ "feast": {
+  "es": "Viernes de la octava de Pascua, 2 de abril de 2027",
+  "en": "Friday of the Easter octave, April 2, 2027",
+  "it": "Venerdì di Pasqua, 2 aprile 2027",
+  "pt": "Sexta-feira de Páscoa, 2 de abril de 2027",
+  "fr": "Vendredi de Pâques, 2 avril 2027",
+  "de": "Freitag der Osteroktav, 2. April 2027",
+  "la": "Feria VI infra octavam Paschae"
+ },
+ "places": [
+  {
+   "lat": 32.8722,
+   "lon": 35.5492,
+   "year": "30",
+   "es": {
+    "place": "Lago de Tiberíades",
+    "note": "Jesús espera a los discípulos en la orilla."
+   },
+   "en": {
+    "place": "Sea of Tiberias",
+    "note": "Jesus waits for the disciples on the shore."
+   },
+   "it": {
+    "place": "Lago di Tiberiade",
+    "note": "Gesù aspetta sulla riva."
+   },
+   "pt": {
+    "place": "Lago de Tiberíades",
+    "note": "Jesus espera na margem."
+   },
+   "fr": {
+    "place": "Lac de Tibériade",
+    "note": "Jésus attend sur le rivage."
+   },
+   "de": {
+    "place": "See von Tiberias",
+    "note": "Jesus wartet am Ufer."
+   },
+   "la": {
+    "place": "Mare Tiberiadis",
+    "note": "Iesus in litore."
+   }
+  },
+  {
+   "lat": 39.3615,
+   "lon": 16.0383,
+   "year": "1416",
+   "es": {
+    "place": "Paola, Calabria",
+    "note": "Allí nace San Francisco de Paula."
+   },
+   "en": {
+    "place": "Paola, Calabria",
+    "note": "Saint Francis of Paola is born there."
+   },
+   "it": {
+    "place": "Paola, Calabria",
+    "note": "Vi nasce san Francesco."
+   },
+   "pt": {
+    "place": "Paola, Calábria",
+    "note": "Ali nasce São Francisco."
+   },
+   "fr": {
+    "place": "Paola, Calabre",
+    "note": "Saint François y naît."
+   },
+   "de": {
+    "place": "Paola, Kalabrien",
+    "note": "Geburtsort des hl. Franz."
+   },
+   "la": {
+    "place": "Paula in Calabria",
+    "note": "Franciscus nascitur."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del viernes de Pascua",
+   "lead": "«Pescador de hombres», el canto de Cesáreo Gabaráin sobre Jesús en la orilla del lago; «Tu es Petrus», «tú eres Pedro», de Palestrina, en la voz del coro de la Capilla Sixtina, y el gradual gregoriano «Haec dies», con el salmo de hoy: este es el día en que actuó el Señor."
+  },
+  "en": {
+   "title": "Music for Easter Friday",
+   "lead": "“Pescador de hombres,” Cesáreo Gabaráin’s hymn on Jesus at the lakeshore; Palestrina’s “Tu es Petrus,” “you are Peter,” sung by the Sistine Chapel Choir; and the Gregorian gradual “Haec dies,” with today’s psalm: this is the day the Lord has made."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Pescador de hombres",
+   "lang": "es",
+   "sub": {
+    "es": "Canto de Cesáreo Gabaráin",
+    "en": "Hymn by Cesáreo Gabaráin",
+    "it": "Canto di Cesáreo Gabaráin",
+    "pt": "Canto de Cesáreo Gabaráin",
+    "fr": "Chant de Cesáreo Gabaráin",
+    "de": "Lied von Cesáreo Gabaráin",
+    "la": "Cantus"
+   },
+   "note": {
+    "es": "«Tú has venido a la orilla»: Jesús en la playa, como en el Evangelio de hoy, llamando a seguirlo.",
+    "en": "“You have come down to the lakeshore”: Jesus on the beach, as in today’s Gospel, calling us to follow him.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "EzerYah Producciones",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=CHK8tcBI2C4"
+    }
+   ]
+  },
+  {
+   "title": "Tu es Petrus · Palestrina",
+   "lang": "la",
+   "sub": {
+    "es": "Motete sobre Mateo 16,18",
+    "en": "Motet on Matthew 16:18",
+    "it": "Mottetto su Matteo 16,18",
+    "pt": "Moteto sobre Mateus 16,18",
+    "fr": "Motet sur Matthieu 16,18",
+    "de": "Motette über Matthäus 16,18",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "El pescador del lago se convierte en la roca: Palestrina lo canta a seis voces.",
+    "en": "The fisherman of the lake becomes the rock: Palestrina sings it in six voices.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro de la Capilla Sixtina",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=dPsMQwkDUdo"
+    }
+   ]
+  },
+  {
+   "title": "Haec dies",
+   "lang": "la",
+   "sub": {
+    "es": "Gradual gregoriano de la octava de Pascua",
+    "en": "Gregorian gradual of the Easter octave",
+    "it": "Graduale gregoriano",
+    "pt": "Gradual gregoriano",
+    "fr": "Graduel grégorien",
+    "de": "Gregorianisches Graduale",
+    "la": "Graduale"
+   },
+   "note": {
+    "es": "«Este es el día en que actuó el Señor»: el salmo 117 que se canta cada día de la octava.",
+    "en": "“This is the day the Lord has made”: Psalm 118, sung every day of the octave.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Ben Bloor",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=HjfIcdAFyfg"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=CHK8tcBI2C4,dPsMQwkDUdo,HjfIcdAFyfg",
+   "label": {
+    "es": "Viernes de Pascua: escucha las tres piezas seguidas",
+    "en": "Easter Friday: play all three pieces",
+    "it": "Venerdì di Pasqua: ascolta tutti i brani",
+    "pt": "Sexta-feira de Páscoa: ouve todas as peças",
+    "fr": "Vendredi de Pâques : écoute les trois pièces",
+    "de": "Freitag der Osteroktav: alle Stücke anhören",
+    "la": "Feria VI Paschae: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 24 de mayo de 2006: Pedro, el apóstol (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20060524.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience, May 24, 2006: Peter, the Apostle (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060524.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Pedro, el apóstol",
+   "paras": [
+    "El 24 de mayo de 2006, Benedicto XVI dedicó su audiencia general de los miércoles a San Pedro, dentro de una serie de catequesis sobre los apóstoles.",
+    "Retoma el camino de Pedro después de su llamada en el lago y de su primera confesión de fe. Tras la multiplicación de los panes, cuando muchos se van, Pedro responde por los Doce: Señor, ¿a quién vamos a ir? Tú tienes palabras de vida eterna.",
+    "El Papa muestra que la fe de Pedro todavía era frágil. Pensaba en un Mesías poderoso y no entendía el camino de la cruz. Por eso, en la noche de la Pasión, negó a Jesús.",
+    "Pero ese fracaso le enseñó la humildad. Pedro lloró, y su llanto le preparó para la misión. Ya no confiaba en sus propias fuerzas, sino en el amor de Jesús.",
+    "La catequesis se detiene después en el lago de Tiberíades, el mismo lugar del Evangelio de hoy. Allí Jesús le pregunta tres veces si lo ama, y el Papa explica que en griego se usan dos verbos distintos: Jesús pide un amor total, y Pedro responde con humildad con el amor que puede dar.",
+    "Jesús acepta esa respuesta y se adapta a Pedro. El Papa ve en eso una gran esperanza para cada discípulo: Jesús no nos pide lo imposible, sino que nos acompaña tal como somos, y nos hace crecer.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Peter, the Apostle",
+   "paras": [
+    "On May 24, 2006, Benedict XVI devoted his Wednesday general audience to Saint Peter, within a series of catecheses on the apostles.",
+    "He takes up Peter’s journey after his call by the lake and his first confession of faith. After the multiplication of the loaves, when many leave, Peter answers for the Twelve: Lord, to whom shall we go? You have the words of eternal life.",
+    "The Pope shows that Peter’s faith was still fragile. He imagined a powerful Messiah and did not understand the way of the cross. That is why, on the night of the Passion, he denied Jesus.",
+    "But that failure taught him humility. Peter wept, and his tears prepared him for the mission. He no longer trusted in his own strength, but in Jesus’ love.",
+    "The catechesis then pauses at the Sea of Tiberias, the very place of today’s Gospel. There Jesus asks him three times whether he loves him, and the Pope explains that the Greek uses two different verbs: Jesus asks for total love, and Peter humbly answers with the love he is able to give.",
+    "Jesus accepts that answer and adapts himself to Peter. The Pope sees in this a great hope for every disciple: Jesus does not ask the impossible of us, but walks with us as we are, and helps us grow.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
