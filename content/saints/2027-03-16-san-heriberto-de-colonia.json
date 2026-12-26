@@ -1,0 +1,510 @@
+{
+ "date": "2027-03-16",
+ "slug": "san-heriberto-de-colonia",
+ "kind": "saint",
+ "image": "img/2027-03-16-san-heriberto-de-colonia.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "San Heriberto de Colonia",
+  "title": "Arzobispo de Colonia",
+  "liturgy": "Martes de la V semana de Cuaresma · Martirologio: San Heriberto, obispo · Nm 21,4-9; Sal 102; Jn 8,21-30",
+  "virtue": "La lealtad que perdona",
+  "gesture": "Hoy sirve con lealtad a alguien que no confía en ti.",
+  "prayer": "San Heriberto, hijo de un duque de Worms, estudiaste junto a los monjes y fuiste canciller del emperador Otón. Te eligieron arzobispo de Colonia cuando estabas lejos, en Italia, y el papa Silvestre te dio el palio. Acompañaste los restos del joven emperador de vuelta a su tierra, y aunque el nuevo rey desconfió de ti, lo serviste con lealtad hasta que él mismo te pidió perdón. Fundaste la abadía de Deutz, junto al Rin, para que allí no faltara nunca la oración de los monjes. Hoy Jesús nos dice: cuando levantéis al Hijo del hombre, sabréis que yo soy. Señor, que sepamos servir con lealtad y perdonar sin rencor. Amén.",
+  "life": [
+   "Heriberto nació en Worms, en Alemania, hacia el año 970. Era hijo del duque Hugo de Worms. Estudió en la escuela de la catedral de su ciudad y pasó un tiempo como huésped en el monasterio de Gorze, donde aprendió a amar la vida de los monjes. En 994 fue ordenado sacerdote.",
+   "El joven emperador Otón III lo hizo su canciller, primero para Italia y luego para Alemania. En 999, mientras estaba en Italia, fue elegido arzobispo de Colonia. El papa Silvestre II le entregó el palio en Benevento, y fue consagrado en Colonia el día de Navidad.",
+   "Estuvo junto a Otón III cuando partió al cielo, en 1002, y acompañó sus restos de vuelta a Alemania. El nuevo rey, Enrique II, lo retuvo un tiempo y desconfió de él durante años, pero Heriberto lo sirvió con lealtad, y en 1021 el rey le pidió perdón.",
+   "Fundó y dotó la abadía benedictina de Deutz, a orillas del Rin, frente a Colonia, donde está sepultado. Partió al cielo en Colonia el 16 de marzo de 1021, y el papa San Gregorio VII lo canonizó pocos años después."
+  ],
+  "facts": [
+   "Fue canciller del emperador Otón III.",
+   "Fundó la abadía benedictina de Deutz, junto al Rin.",
+   "Lo canonizó el papa San Gregorio VII."
+  ],
+  "book": {
+   "title": "Pacem in terris",
+   "author": "Juan XXIII, 1963",
+   "quote": "La paz en la tierra, suprema aspiración de toda la humanidad a través de la historia…",
+   "cite": "Pacem in terris, 1",
+   "note": "La encíclica de San Juan XXIII sobre la paz, la verdad y la justicia entre los pueblos, una paz que Heriberto buscó entre emperadores."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de marzo de 2027: martes de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-16"
+   },
+   {
+    "label": "Catholic Encyclopedia · St. Heribert (New Advent, en inglés)",
+    "url": "https://www.newadvent.org/cathen/07264a.htm"
+   },
+   {
+    "label": "Juan XXIII · Pacem in terris, encíclica sobre la paz, 11 de abril de 1963 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-xxiii/es/encyclicals/documents/hf_j-xxiii_enc_11041963_pacem.html"
+   }
+  ],
+  "nameNote": "«Heriberto» viene del germánico heri, «ejército», y berht, «brillante»: «el que brilla en el ejército»."
+ },
+ "en": {
+  "name": "Saint Heribert of Cologne",
+  "title": "Archbishop of Cologne",
+  "liturgy": "Tuesday of the Fifth Week of Lent · Roman Martyrology: Saint Heribert, bishop · Nm 21:4-9; Ps 102; Jn 8:21-30",
+  "virtue": "Loyalty that forgives",
+  "gesture": "Today serve loyally someone who does not trust you.",
+  "prayer": "Saint Heribert, son of a duke of Worms, you studied alongside monks and became chancellor to Emperor Otto. You were elected archbishop of Cologne while far away in Italy, and Pope Sylvester gave you the pallium. You accompanied the remains of the young emperor back to his land, and though the new king distrusted you, you served him loyally until he himself asked your forgiveness. You founded the abbey of Deutz, by the Rhine, so that prayer would never be lacking there. Today Jesus tells us: when you lift up the Son of Man, you will know that I am. Lord, may we serve loyally and forgive without resentment. Amen.",
+  "life": [
+   "Heribert was born in Worms, in Germany, around 970. He was the son of Duke Hugo of Worms. He studied at the cathedral school of his city and spent time as a guest at the monastery of Gorze, where he learned to love monastic life. In 994 he was ordained a priest.",
+   "The young Emperor Otto III made him his chancellor, first for Italy and then for Germany. In 999, while in Italy, he was elected archbishop of Cologne. Pope Sylvester II gave him the pallium at Benevento, and he was consecrated in Cologne on Christmas Day.",
+   "He was beside Otto III when the emperor went to heaven, in 1002, and accompanied his remains back to Germany. The new king, Henry II, held him for a time and distrusted him for years, but Heribert served him loyally, and in 1021 the king asked his forgiveness.",
+   "He founded and endowed the Benedictine abbey of Deutz, on the bank of the Rhine opposite Cologne, where he is buried. He went to heaven in Cologne on March 16, 1021, and Pope Saint Gregory VII canonized him a few decades later."
+  ],
+  "facts": [
+   "He was chancellor to Emperor Otto III.",
+   "He founded the Benedictine abbey of Deutz, by the Rhine.",
+   "Pope Saint Gregory VII canonized him."
+  ],
+  "book": {
+   "title": "Pacem in terris",
+   "author": "John XXIII, 1963",
+   "quote": "",
+   "cite": "",
+   "note": "Saint John XXIII’s encyclical on peace, truth and justice among peoples, a peace Heribert sought among emperors."
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Heribert (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07264a.htm"
+   },
+   {
+    "label": "John XXIII · Pacem in terris, encyclical on peace, April 11, 1963 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-xxiii/en/encyclicals/documents/hf_j-xxiii_enc_11041963_pacem.html"
+   }
+  ],
+  "nameNote": "“Heribert” comes from the Germanic heri, “army,” and berht, “bright”: “bright in the army.”"
+ },
+ "it": {
+  "name": "Sant’Eriberto di Colonia",
+  "title": "Arcivescovo di Colonia",
+  "liturgy": "",
+  "virtue": "Lealtà che perdona",
+  "gesture": "Oggi servi con lealtà chi non si fida di te.",
+  "prayer": "Sant’Eriberto, prega per noi. Amen.",
+  "life": [
+   "Fu cancelliere dell’imperatore e uomo di pace."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Pacem in terris",
+   "author": "Ioannes XXIII",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de marzo de 2027: martes de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Heriberto de Colónia",
+  "title": "Arcebispo de Colónia",
+  "liturgy": "",
+  "virtue": "Lealdade que perdoa",
+  "gesture": "Hoje serve com lealdade quem não confia em ti.",
+  "prayer": "Santo Heriberto, rogai por nós. Amém.",
+  "life": [
+   "Foi chanceler do imperador e homem de paz."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Pacem in terris",
+   "author": "Ioannes XXIII",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de marzo de 2027: martes de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Héribert de Cologne",
+  "title": "Archevêque de Cologne",
+  "liturgy": "",
+  "virtue": "La loyauté qui pardonne",
+  "gesture": "Aujourd’hui, sers loyalement qui se méfie de toi.",
+  "prayer": "Saint Héribert, prie pour nous. Amen.",
+  "life": [
+   "Chancelier de l’empereur et homme de paix."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Pacem in terris",
+   "author": "Ioannes XXIII",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de marzo de 2027: martes de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Heribert von Köln",
+  "title": "Erzbischof von Köln",
+  "liturgy": "",
+  "virtue": "Treue, die vergibt",
+  "gesture": "Diene heute treu jemandem, der dir misstraut.",
+  "prayer": "Heiliger Heribert, bitte für uns. Amen.",
+  "life": [
+   "Kanzler des Kaisers und Mann des Friedens."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Pacem in terris",
+   "author": "Ioannes XXIII",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de marzo de 2027: martes de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Heribertus Coloniensis",
+  "title": "Archiepiscopus Coloniensis",
+  "liturgy": "",
+  "virtue": "Fidelitas quae ignoscit",
+  "gesture": "Hodie fideliter servi ei qui tibi diffidit.",
+  "prayer": "Sancte Heriberte, ora pro nobis. Amen.",
+  "life": [
+   "Cancellarius imperatoris, vir pacis."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Pacem in terris",
+   "author": "Ioannes XXIII",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de marzo de 2027: martes de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Heribertus",
+  "es": "Heriberto",
+  "it": "Eriberto",
+  "pt": "Heriberto",
+  "fr": "Héribert",
+  "en": "Heribert",
+  "de": "Heribert",
+  "pl": "Herybert",
+  "tl": "Heriberto",
+  "sw": "Heriberti"
+ },
+ "feast": {
+  "es": "16 de marzo",
+  "en": "March 16",
+  "it": "16 marzo",
+  "pt": "16 de março",
+  "fr": "16 mars",
+  "de": "16. März",
+  "la": "XVII Kalendas Apriles"
+ },
+ "places": [
+  {
+   "lat": 49.6341,
+   "lon": 8.3507,
+   "year": "970",
+   "es": {
+    "place": "Worms",
+    "note": "Allí nació."
+   },
+   "en": {
+    "place": "Worms",
+    "note": "He was born here."
+   },
+   "it": {
+    "place": "Worms",
+    "note": "Nascita."
+   },
+   "pt": {
+    "place": "Worms",
+    "note": "Nascimento."
+   },
+   "fr": {
+    "place": "Worms",
+    "note": "Naissance."
+   },
+   "de": {
+    "place": "Worms",
+    "note": "Geburtsort."
+   },
+   "la": {
+    "place": "Wormatia",
+    "note": "Natus."
+   }
+  },
+  {
+   "lat": 50.9375,
+   "lon": 6.975,
+   "year": "1021",
+   "es": {
+    "place": "Colonia y Deutz",
+    "note": "Su sede y su abadía, a orillas del Rin."
+   },
+   "en": {
+    "place": "Cologne and Deutz",
+    "note": "His see and his abbey, on the Rhine."
+   },
+   "it": {
+    "place": "Colonia e Deutz",
+    "note": "Sede e abbazia."
+   },
+   "pt": {
+    "place": "Colónia e Deutz",
+    "note": "Sé e abadia."
+   },
+   "fr": {
+    "place": "Cologne et Deutz",
+    "note": "Siège et abbaye."
+   },
+   "de": {
+    "place": "Köln und Deutz",
+    "note": "Bischofssitz und Abtei."
+   },
+   "la": {
+    "place": "Colonia et Tuitium",
+    "note": "Sedes et abbatia."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Heriberto",
+   "lead": "El salmo 102 del día, «Señor, escucha mi oración», en la música de Henry Purcell, el motete de Heinrich Schütz sobre la serpiente de bronce que Moisés levantó en el desierto, y el gran himno alemán de alabanza «Großer Gott, wir loben dich», en la tierra de Heriberto."
+  },
+  "en": {
+   "title": "Music for Saint Heribert",
+   "lead": "The day’s Psalm 102, “Hear my prayer, O Lord,” set by Henry Purcell, Heinrich Schütz’s motet on the bronze serpent Moses lifted up in the desert, and the great German hymn of praise “Großer Gott, wir loben dich,” in Heribert’s homeland."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Hear my prayer, O Lord · Purcell",
+   "lang": "en",
+   "sub": {
+    "es": "Motete sobre el salmo 102",
+    "en": "Anthem on Psalm 102",
+    "it": "Anthem sul Salmo 102",
+    "pt": "Anthem sobre o Salmo 102",
+    "fr": "Anthem sur le psaume 102",
+    "de": "Anthem über Psalm 102",
+    "la": "Motectum"
+   },
+   "note": {
+    "es": "«Señor, escucha mi oración, y que mi grito llegue a ti»: el salmo responsorial de hoy.",
+    "en": "“Hear my prayer, O Lord, and let my crying come unto thee”: today’s responsorial psalm.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=Nazoc1_CPIQ"
+    }
+   ]
+  },
+  {
+   "title": "Sicut Moses serpentem · Schütz",
+   "lang": "la",
+   "sub": {
+    "es": "Motete sobre Juan 3,14",
+    "en": "Motet on John 3:14",
+    "it": "Mottetto su Giovanni 3,14",
+    "pt": "Motete sobre João 3,14",
+    "fr": "Motet sur Jean 3,14",
+    "de": "Motette über Johannes 3,14",
+    "la": "Motectum"
+   },
+   "note": {
+    "es": "«Como Moisés levantó la serpiente en el desierto, así tiene que ser levantado el Hijo del hombre»: la primera lectura de hoy leída a la luz de la cruz.",
+    "en": "“As Moses lifted up the serpent in the desert, so must the Son of Man be lifted up”: today’s first reading in the light of the cross.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Evangelische Kantorei Bad Ems",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=np4opMjr658"
+    }
+   ]
+  },
+  {
+   "title": "Großer Gott, wir loben dich",
+   "lang": "de",
+   "sub": {
+    "es": "Himno alemán de alabanza, el «Te Deum» alemán",
+    "en": "German hymn of praise, the German “Te Deum”",
+    "it": "Inno tedesco di lode",
+    "pt": "Hino alemão de louvor",
+    "fr": "Hymne allemand de louange",
+    "de": "Deutsches Te Deum",
+    "la": "Hymnus Germanicus"
+   },
+   "note": {
+    "es": "«Gran Dios, te alabamos»: el canto con que las iglesias de Alemania alaban a Dios, en la tierra de Heriberto.",
+    "en": "“Holy God, we praise thy name”: the song with which the churches of Germany praise God, in Heribert’s land.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Chris Bartle, órgano",
+     "kind": {
+      "es": "órgano",
+      "en": "organ",
+      "it": "organo",
+      "pt": "órgão",
+      "fr": "orgue",
+      "de": "Orgel",
+      "la": "organum"
+     },
+     "url": "https://www.youtube.com/watch?v=Z4O3Ia_QlUY"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=Nazoc1_CPIQ,np4opMjr658,Z4O3Ia_QlUY",
+   "label": {
+    "es": "San Heriberto: escucha las tres piezas seguidas",
+    "en": "Saint Heribert: play all three pieces",
+    "it": "Sant’Eriberto: ascolta tutti i brani",
+    "pt": "Santo Heriberto: ouve todas as peças",
+    "fr": "Saint Héribert : écoute les trois pièces",
+    "de": "Heiliger Heribert: alle Stücke anhören",
+    "la": "Sanctus Heribertus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Juan XXIII · Pacem in terris, encíclica sobre la paz, 11 de abril de 1963 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-xxiii/es/encyclicals/documents/hf_j-xxiii_enc_11041963_pacem.html",
+    "lang": "es"
+   },
+   {
+    "label": "John XXIII · Pacem in terris, encyclical on peace, April 11, 1963 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-xxiii/en/encyclicals/documents/hf_j-xxiii_enc_11041963_pacem.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Pacem in terris",
+   "paras": [
+    "El 11 de abril de 1963, Jueves Santo, San Juan XXIII publicó Pacem in terris, una encíclica sobre la paz entre todos los pueblos. Por primera vez una encíclica se dirigía no solo a los católicos, sino a todos los hombres de buena voluntad.",
+    "Empieza así: la paz en la tierra, suprema aspiración de toda la humanidad a través de la historia, solo puede establecerse y consolidarse respetando el orden que Dios ha querido.",
+    "La primera parte habla de los derechos y deberes de cada persona: a la vida, a la verdad, a la libertad religiosa, al trabajo, a una vida digna.",
+    "Las partes siguientes tratan de la autoridad y del bien común, de las relaciones entre las naciones, que deben basarse en la verdad, la justicia, la solidaridad y la libertad, y de la comunidad mundial.",
+    "La última parte da normas a los cristianos para actuar en la vida pública, con competencia y con un corazón unido a Dios.",
+    "San Heriberto, canciller de emperadores y arzobispo, vivió entre poderosos y buscó la paz con lealtad y perdón. Este texto ayuda a entender esa vocación.",
+    "El texto está gratis en la página del Vaticano. La introducción y la primera parte se leen en media hora."
+   ]
+  },
+  "en": {
+   "title": "Pacem in terris",
+   "paras": [
+    "On April 11, 1963, Holy Thursday, Saint John XXIII published Pacem in terris, an encyclical on peace among all peoples. For the first time an encyclical was addressed not only to Catholics but to all people of good will.",
+    "It begins: peace on earth, which all men of every era have most eagerly yearned for, can be firmly established only if the order laid down by God is dutifully observed.",
+    "The first part speaks of the rights and duties of each person: to life, to truth, to religious freedom, to work, to a dignified life.",
+    "The following parts treat authority and the common good, the relations between nations, which must rest on truth, justice, solidarity and freedom, and the world community.",
+    "The last part gives Christians guidelines for acting in public life, with competence and with a heart united to God.",
+    "Saint Heribert, chancellor of emperors and archbishop, lived among the powerful and sought peace with loyalty and forgiveness. This text helps us understand that vocation.",
+    "The text is free on the Vatican website, in English and Spanish. The introduction and first part can be read in half an hour."
+   ]
+  }
+ }
+}

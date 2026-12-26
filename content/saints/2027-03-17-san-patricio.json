@@ -1,0 +1,510 @@
+{
+ "date": "2027-03-17",
+ "slug": "san-patricio",
+ "kind": "saint",
+ "image": "img/2027-03-17-san-patricio.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Patricio",
+  "title": "Obispo y apóstol de Irlanda",
+  "liturgy": "Miércoles de la V semana de Cuaresma · Conmemoración de San Patricio, obispo · Dn 3,14-20.91-92.95; Cántico Dn 3,52-56; Jn 8,31-42",
+  "virtue": "La fe que vence el miedo",
+  "gesture": "Hoy reza despacio: «Cristo conmigo, Cristo delante de mí».",
+  "prayer": "San Patricio, hijo de un diácono y nieto de un sacerdote, a los dieciséis años te llevaron cautivo a Irlanda. Allí, cuidando ovejas, aprendiste a rezar: hasta cien veces en el día y otras tantas en la noche. Después de seis años escapaste, y ya libre, en tu tierra, soñaste que el pueblo de Irlanda te llamaba: te rogamos, muchacho santo, ven a caminar otra vez entre nosotros. Y volviste, ya no como esclavo, sino como obispo y pastor, a anunciar a Cristo al pueblo que te había tenido cautivo. Hoy Jesús nos dice: la verdad os hará libres. Señor, que nuestra fe sea tan fuerte como la de San Patricio. Amén.",
+  "life": [
+   "Patricio vivió en el siglo V. Él mismo cuenta su historia en su «Confesión»: su padre, Calpornio, era diácono, y su abuelo, Potito, sacerdote, en un lugar de Britania llamado Bannavem Taburniae. A los dieciséis años se lo llevaron cautivo a Irlanda.",
+   "Allí trabajó como pastor de ovejas, y en la soledad se volvió hacia Dios: cuenta que rezaba hasta cien veces en el día y otras tantas en la noche. Después de seis años oyó una voz que le decía que su barco estaba listo, huyó y, tras muchas dificultades, volvió a su tierra.",
+   "Ya en Britania, tuvo un sueño: un hombre llamado Victorico le traía cartas de Irlanda, y una empezaba con las palabras «la voz de los irlandeses». Oyó entonces que le decían: te rogamos, muchacho santo, ven a caminar otra vez entre nosotros. Con los años volvió a Irlanda como obispo, y pasó el resto de su vida anunciando el Evangelio a ese pueblo.",
+   "Ya anciano escribió su «Confesión», donde se llama a sí mismo «Patricio, pecador». Según la tradición, explicaba la Santísima Trinidad con una hoja de trébol y partió al cielo un 17 de marzo. Es el patrono de Irlanda."
+  ],
+  "facts": [
+   "Fue llevado cautivo a Irlanda a los dieciséis años.",
+   "Escribió una «Confesión» que todavía se conserva.",
+   "Es el patrono de Irlanda."
+  ],
+  "book": {
+   "title": "La Confesión de San Patricio",
+   "author": "San Patricio, siglo V",
+   "quote": "Me llamo Patricio, pecador, el más rústico y el más pequeño de todos los fieles.",
+   "cite": "Confesión, 1 (en paráfrasis)",
+   "note": "La autobiografía espiritual de San Patricio, escrita por él mismo, gratis en confessio.ie en varias lenguas."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 17 de marzo de 2027: miércoles de la V semana de Cuaresma, San Patricio",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-17"
+   },
+   {
+    "label": "Vatican News · San Patricio, 17 de marzo",
+    "url": "https://www.vaticannews.va/es/santos/03/17.html"
+   },
+   {
+    "label": "Royal Irish Academy · La Confesión de San Patricio, gratis y en varias lenguas en confessio.ie",
+    "url": "https://www.ria.ie/node/101302"
+   }
+  ],
+  "nameNote": "«Patricio» viene del latín patricius, «noble», de la clase de los patricios de Roma."
+ },
+ "en": {
+  "name": "Saint Patrick",
+  "title": "Bishop and apostle of Ireland",
+  "liturgy": "Wednesday of the Fifth Week of Lent · Commemoration of Saint Patrick, bishop · Dn 3:14-20, 91-92, 95; Canticle Dn 3:52-56; Jn 8:31-42",
+  "virtue": "Faith that overcomes fear",
+  "gesture": "Today pray slowly: “Christ with me, Christ before me.”",
+  "prayer": "Saint Patrick, son of a deacon and grandson of a priest, at sixteen you were taken captive to Ireland. There, tending sheep, you learned to pray: up to a hundred times by day and as many by night. After six years you escaped, and free again in your homeland, you dreamed that the people of Ireland were calling you: we beg you, holy boy, come and walk among us once more. And you went back, no longer as a slave but as bishop and shepherd, to proclaim Christ to the people who had held you captive. Today Jesus tells us: the truth will set you free. Lord, may our faith be as strong as Saint Patrick’s. Amen.",
+  "life": [
+   "Patrick lived in the fifth century. He tells his own story in his “Confession”: his father, Calpornius, was a deacon, and his grandfather, Potitus, a priest, at a place in Britain called Bannavem Taburniae. At sixteen he was taken captive to Ireland.",
+   "There he worked as a shepherd, and in solitude he turned to God: he says he prayed up to a hundred times by day and as many by night. After six years he heard a voice telling him his ship was ready, fled and, after many hardships, returned home.",
+   "Back in Britain, he had a dream: a man named Victoricus brought him letters from Ireland, and one began with the words “the voice of the Irish.” Then he heard them say: we beg you, holy boy, come and walk among us once more. In time he returned to Ireland as bishop, and spent the rest of his life proclaiming the Gospel to that people.",
+   "As an old man he wrote his “Confession,” where he calls himself “Patrick, a sinner.” According to tradition, he explained the Holy Trinity with a shamrock and went to heaven on a March 17. He is the patron of Ireland."
+  ],
+  "facts": [
+   "He was taken captive to Ireland at sixteen.",
+   "He wrote a “Confession” that still survives.",
+   "He is the patron of Ireland."
+  ],
+  "book": {
+   "title": "The Confession of Saint Patrick",
+   "author": "Saint Patrick, 5th century",
+   "quote": "",
+   "cite": "",
+   "note": "Saint Patrick’s spiritual autobiography, written by himself, free at confessio.ie in several languages."
+  },
+  "sources": [
+   {
+    "label": "Saint Patrick’s Confessio · Royal Irish Academy (confessio.ie)",
+    "url": "https://confessio.ie/etexts/confessio_verse"
+   },
+   {
+    "label": "Royal Irish Academy · La Confesión de San Patricio, gratis y en varias lenguas en confessio.ie",
+    "url": "https://www.ria.ie/node/101302"
+   }
+  ],
+  "nameNote": "“Patrick” comes from the Latin patricius, “noble,” of the patrician class of Rome."
+ },
+ "it": {
+  "name": "San Patrizio",
+  "title": "Vescovo e apostolo dell’Irlanda",
+  "liturgy": "",
+  "virtue": "La fede che vince la paura",
+  "gesture": "Oggi prega piano: «Cristo con me, Cristo davanti a me».",
+  "prayer": "San Patrizio, prega per noi. Amen.",
+  "life": [
+   "Da schiavo ad apostolo dell’Irlanda."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Confessio",
+   "author": "Patricius",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 17 de marzo de 2027: miércoles de la V semana de Cuaresma, San Patricio",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Patrício",
+  "title": "Bispo e apóstolo da Irlanda",
+  "liturgy": "",
+  "virtue": "A fé que vence o medo",
+  "gesture": "Hoje reza devagar: «Cristo comigo, Cristo diante de mim».",
+  "prayer": "São Patrício, rogai por nós. Amém.",
+  "life": [
+   "De escravo a apóstolo da Irlanda."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Confessio",
+   "author": "Patricius",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 17 de marzo de 2027: miércoles de la V semana de Cuaresma, San Patricio",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Patrick",
+  "title": "Évêque et apôtre de l’Irlande",
+  "liturgy": "",
+  "virtue": "La foi qui vainc la peur",
+  "gesture": "Aujourd’hui, prie lentement : « Christ avec moi, Christ devant moi ».",
+  "prayer": "Saint Patrick, prie pour nous. Amen.",
+  "life": [
+   "D’esclave à apôtre de l’Irlande."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Confessio",
+   "author": "Patricius",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 17 de marzo de 2027: miércoles de la V semana de Cuaresma, San Patricio",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Patrick",
+  "title": "Bischof und Apostel Irlands",
+  "liturgy": "",
+  "virtue": "Glaube, der die Angst besiegt",
+  "gesture": "Bete heute langsam: „Christus mit mir, Christus vor mir.“",
+  "prayer": "Heiliger Patrick, bitte für uns. Amen.",
+  "life": [
+   "Vom Sklaven zum Apostel Irlands."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Confessio",
+   "author": "Patricius",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 17 de marzo de 2027: miércoles de la V semana de Cuaresma, San Patricio",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Patricius",
+  "title": "Episcopus et apostolus Hiberniae",
+  "liturgy": "",
+  "virtue": "Fides quae timorem vincit",
+  "gesture": "Hodie lente ora: «Christus mecum, Christus ante me».",
+  "prayer": "Sancte Patrici, ora pro nobis. Amen.",
+  "life": [
+   "Servus factus apostolus Hiberniae."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Confessio",
+   "author": "Patricius",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 17 de marzo de 2027: miércoles de la V semana de Cuaresma, San Patricio",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-17"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Patricius",
+  "es": "Patricio",
+  "it": "Patrizio",
+  "pt": "Patrício",
+  "fr": "Patrick",
+  "en": "Patrick",
+  "de": "Patrick",
+  "pl": "Patryk",
+  "tl": "Patricio",
+  "sw": "Patrisi"
+ },
+ "feast": {
+  "es": "17 de marzo",
+  "en": "March 17",
+  "it": "17 marzo",
+  "pt": "17 de março",
+  "fr": "17 mars",
+  "de": "17. März",
+  "la": "XVI Kalendas Apriles"
+ },
+ "places": [
+  {
+   "lat": 54.3503,
+   "lon": -6.6528,
+   "year": "450",
+   "es": {
+    "place": "Armagh",
+    "note": "La sede que la tradición une a San Patricio."
+   },
+   "en": {
+    "place": "Armagh",
+    "note": "The see tradition links to Saint Patrick."
+   },
+   "it": {
+    "place": "Armagh",
+    "note": "Sede patriziana."
+   },
+   "pt": {
+    "place": "Armagh",
+    "note": "Sé de São Patrício."
+   },
+   "fr": {
+    "place": "Armagh",
+    "note": "Siège de saint Patrick."
+   },
+   "de": {
+    "place": "Armagh",
+    "note": "Bischofssitz."
+   },
+   "la": {
+    "place": "Ardmacha",
+    "note": "Sedes."
+   }
+  },
+  {
+   "lat": 54.3297,
+   "lon": -5.7155,
+   "year": "461",
+   "es": {
+    "place": "Downpatrick",
+    "note": "Según la tradición, su sepulcro."
+   },
+   "en": {
+    "place": "Downpatrick",
+    "note": "His grave, by tradition."
+   },
+   "it": {
+    "place": "Downpatrick",
+    "note": "Sepolcro, secondo la tradizione."
+   },
+   "pt": {
+    "place": "Downpatrick",
+    "note": "Sepulcro, segundo a tradição."
+   },
+   "fr": {
+    "place": "Downpatrick",
+    "note": "Tombeau, selon la tradition."
+   },
+   "de": {
+    "place": "Downpatrick",
+    "note": "Grab, nach der Überlieferung."
+   },
+   "la": {
+    "place": "Dunum",
+    "note": "Sepulcrum."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Patricio",
+   "lead": "La «Coraza de San Patricio», la oración que la tradición le atribuye, el himno irlandés «Be Thou My Vision», sobre un poema antiguo, y el himno popular «Hail Glorious Saint Patrick», que cantan las parroquias el día de su fiesta."
+  },
+  "en": {
+   "title": "Music for Saint Patrick",
+   "lead": "“Saint Patrick’s Breastplate,” the prayer tradition attributes to him, the Irish hymn “Be Thou My Vision,” on an ancient poem, and the popular hymn “Hail Glorious Saint Patrick,” sung by parishes on his feast."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "St Patrick’s Breastplate",
+   "lang": "en",
+   "sub": {
+    "es": "La coraza de San Patricio",
+    "en": "Saint Patrick’s Breastplate",
+    "it": "La corazza di san Patrizio",
+    "pt": "A couraça de São Patrício",
+    "fr": "La cuirasse de saint Patrick",
+    "de": "Der Brustpanzer des heiligen Patrick",
+    "la": "Lorica Sancti Patricii"
+   },
+   "note": {
+    "es": "«Cristo conmigo, Cristo delante de mí, Cristo detrás de mí»: la oración que, según la tradición, rezaba San Patricio.",
+    "en": "“Christ with me, Christ before me, Christ behind me”: the prayer that, by tradition, Saint Patrick prayed.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro del Keble College, Oxford",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=FOtuA7RYO5o"
+    }
+   ]
+  },
+  {
+   "title": "Be Thou My Vision",
+   "lang": "en",
+   "sub": {
+    "es": "Himno sobre un antiguo poema irlandés",
+    "en": "Hymn on an ancient Irish poem",
+    "it": "Inno su un antico poema irlandese",
+    "pt": "Hino sobre um antigo poema irlandês",
+    "fr": "Hymne sur un ancien poème irlandais",
+    "de": "Hymnus nach einem altirischen Gedicht",
+    "la": "Hymnus Hibernicus"
+   },
+   "note": {
+    "es": "«Sé tú mi visión, Señor de mi corazón»: la fe de los irlandeses que Patricio llevó a Cristo.",
+    "en": "“Be thou my vision, O Lord of my heart”: the faith of the Irish people Patrick brought to Christ.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro de la catedral de Salisbury",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=8v8FnoHbDgY"
+    }
+   ]
+  },
+  {
+   "title": "Hail Glorious Saint Patrick",
+   "lang": "en",
+   "sub": {
+    "es": "Himno popular de su fiesta",
+    "en": "Popular hymn for his feast",
+    "it": "Inno popolare",
+    "pt": "Hino popular",
+    "fr": "Hymne populaire",
+    "de": "Volkstümlicher Hymnus",
+    "la": "Hymnus popularis"
+   },
+   "note": {
+    "es": "«Salve, glorioso San Patricio, amado santo de nuestra isla»: el canto de las parroquias el 17 de marzo.",
+    "en": "“Hail, glorious Saint Patrick, dear saint of our isle”: the parishes’ song on March 17.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Parroquia de San José, Bracknell",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=TVkTPbWAQ1Y"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=FOtuA7RYO5o,8v8FnoHbDgY,TVkTPbWAQ1Y",
+   "label": {
+    "es": "San Patricio: escucha las tres piezas seguidas",
+    "en": "Saint Patrick: play all three pieces",
+    "it": "San Patrizio: ascolta tutti i brani",
+    "pt": "São Patrício: ouve todas as peças",
+    "fr": "Saint Patrick : écoute les trois pièces",
+    "de": "Heiliger Patrick: alle Stücke anhören",
+    "la": "Sanctus Patricius: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Royal Irish Academy · La Confesión de San Patricio, gratis y en varias lenguas en confessio.ie",
+    "url": "https://www.ria.ie/node/101302",
+    "lang": "es"
+   },
+   {
+    "label": "Saint Patrick’s Confessio · Royal Irish Academy (confessio.ie)",
+    "url": "https://confessio.ie/etexts/confessio_verse",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "La Confesión de San Patricio",
+   "paras": [
+    "La «Confesión» es uno de los muy pocos textos escritos por un santo misionero del primer milenio que conservamos. San Patricio la escribió ya anciano, para dar gracias a Dios y para defenderse de quienes lo criticaban.",
+    "Empieza presentándose con humildad: se llama Patricio, pecador, hombre sencillo de campo, el más pequeño de todos los creyentes, despreciado por muchos.",
+    "Después cuenta su cautiverio en Irlanda, cuando tenía unos dieciséis años, y cómo allí, cuidando ovejas, el amor de Dios fue creciendo en él, hasta rezar cien veces al día.",
+    "Narra su huida, el barco que lo esperaba lejos de donde trabajaba, y el sueño en el que los irlandeses le pedían que volviera a caminar entre ellos.",
+    "La última parte es una gran acción de gracias por la misión: miles de personas bautizadas en una tierra que no conocía a Cristo, y la certeza de que todo fue obra de Dios.",
+    "Es un texto breve y muy personal, lleno de citas de la Biblia. La Real Academia Irlandesa lo ofrece gratis en confessio.ie, en varias lenguas, junto con una explicación de qué es historia y qué es leyenda.",
+    "Se lee entero en menos de una hora."
+   ]
+  },
+  "en": {
+   "title": "The Confession of Saint Patrick",
+   "paras": [
+    "The “Confession” is one of the very few texts written by a missionary saint of the first millennium that we still have. Saint Patrick wrote it in old age, to thank God and to answer those who criticized him.",
+    "It begins with a humble self-introduction: his name is Patrick, a sinner, a simple country person, the least of all believers, looked down upon by many.",
+    "Then he tells of his captivity in Ireland, when he was about sixteen, and how there, tending sheep, God’s love grew in him, until he prayed a hundred times a day.",
+    "He recounts his escape, the ship waiting far from where he worked, and the dream in which the Irish asked him to come and walk among them again.",
+    "The last part is a great thanksgiving for the mission: thousands baptized in a land that did not know Christ, and the certainty that it was all God’s work.",
+    "It is a short and very personal text, full of quotations from the Bible. The Royal Irish Academy offers it free at confessio.ie, in several languages, together with an explanation of what is history and what is legend.",
+    "It can be read whole in less than an hour."
+   ]
+  }
+ }
+}

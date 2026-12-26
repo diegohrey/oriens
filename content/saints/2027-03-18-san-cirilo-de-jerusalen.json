@@ -1,0 +1,510 @@
+{
+ "date": "2027-03-18",
+ "slug": "san-cirilo-de-jerusalen",
+ "kind": "saint",
+ "image": "img/2027-03-18-san-cirilo-de-jerusalen.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Cirilo de Jerusalén",
+  "title": "Obispo y doctor de la Iglesia",
+  "liturgy": "Jueves de la V semana de Cuaresma · Conmemoración de San Cirilo de Jerusalén, obispo y doctor de la Iglesia · Gn 17,3-9; Sal 105; Jn 8,51-59",
+  "virtue": "Enseñar la fe con paciencia",
+  "gesture": "Hoy reza el Credo despacio, frase por frase.",
+  "prayer": "San Cirilo de Jerusalén, obispo de la ciudad santa, tres veces te desterraron en tiempos de mucha confusión, y tres veces volviste a tu pueblo. Al final de tu vida, en el concilio de Constantinopla, confesaste con toda la Iglesia la fe de Nicea. En la basílica del Santo Sepulcro, durante la Cuaresma, preparabas a los catecúmenos para el bautismo, y en la semana de Pascua les explicabas los sacramentos que acababan de recibir. Tus catequesis todavía nos enseñan a creer, a vivir y a celebrar. Hoy Jesús nos dice: antes que Abrahán existiera, yo soy. Señor, en estos últimos días de Cuaresma, renueva en nosotros la alegría de nuestro bautismo. Amén.",
+  "life": [
+   "Cirilo nació hacia el año 315, cerca de Jerusalén. Fue ordenado sacerdote por San Máximo, obispo de la ciudad, y hacia el año 348 lo sucedió como obispo de Jerusalén.",
+   "Hacia esos años predicó sus famosas catequesis en la basílica que el emperador Constantino había levantado sobre el Santo Sepulcro. Son un discurso de introducción, dieciocho instrucciones de Cuaresma para los catecúmenos que se preparaban al bautismo, y cinco catequesis «mistagógicas», en la semana de Pascua, para los recién bautizados.",
+   "Fueron años de grandes discusiones sobre la fe, y Cirilo fue desterrado tres veces: en 357, en 360 y en 367, esta última vez hasta 378. En 381 participó en el concilio de Constantinopla, que confirmó la fe de Nicea.",
+   "Partió al cielo hacia el año 386, probablemente un 18 de marzo. Es doctor de la Iglesia. Benedicto XVI dijo de sus catequesis que son una catequesis integral, que implica el cuerpo, el alma y el espíritu."
+  ],
+  "facts": [
+   "Predicó sus catequesis en la basílica del Santo Sepulcro.",
+   "Fue desterrado tres veces.",
+   "Participó en el concilio de Constantinopla de 381."
+  ],
+  "book": {
+   "title": "Catequesis",
+   "author": "San Cirilo de Jerusalén, hacia 348",
+   "quote": "Una catequesis integral que, al implicar el cuerpo, el alma y el espíritu…",
+   "cite": "Benedicto XVI, audiencia del 27 de junio de 2007",
+   "note": "Las instrucciones que Cirilo daba a los que iban a ser bautizados en Jerusalén, y a los recién bautizados en la Pascua."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 18 de marzo de 2027: jueves de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-18"
+   },
+   {
+    "label": "Catholic Encyclopedia · St. Cyril of Jerusalem (New Advent, en inglés)",
+    "url": "https://www.newadvent.org/cathen/04595b.htm"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 27 de junio de 2007, sobre San Cirilo de Jerusalén (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20070627.html"
+   }
+  ],
+  "nameNote": "«Cirilo» viene del griego kýrios, «señor»."
+ },
+ "en": {
+  "name": "Saint Cyril of Jerusalem",
+  "title": "Bishop and Doctor of the Church",
+  "liturgy": "Thursday of the Fifth Week of Lent · Commemoration of Saint Cyril of Jerusalem, bishop and Doctor of the Church · Gn 17:3-9; Ps 105; Jn 8:51-59",
+  "virtue": "Teaching the faith patiently",
+  "gesture": "Today pray the Creed slowly, line by line.",
+  "prayer": "Saint Cyril of Jerusalem, bishop of the holy city, three times you were exiled in times of great confusion, and three times you returned to your people. At the end of your life, at the Council of Constantinople, you confessed the faith of Nicaea with the whole Church. In the basilica of the Holy Sepulchre, during Lent, you prepared catechumens for baptism, and in Easter week you explained to them the sacraments they had just received. Your catecheses still teach us to believe, to live and to celebrate. Today Jesus tells us: before Abraham was, I am. Lord, in these last days of Lent, renew in us the joy of our baptism. Amen.",
+  "life": [
+   "Cyril was born around 315, near Jerusalem. He was ordained a priest by Saint Maximus, bishop of the city, and around 348 succeeded him as bishop of Jerusalem.",
+   "Around those years he preached his famous catecheses in the basilica Emperor Constantine had built over the Holy Sepulchre. They are an introductory address, eighteen Lenten instructions for catechumens preparing for baptism, and five “mystagogical” catecheses, in Easter week, for the newly baptized.",
+   "These were years of great disputes about the faith, and Cyril was exiled three times: in 357, in 360 and in 367, the last time until 378. In 381 he took part in the Council of Constantinople, which confirmed the faith of Nicaea.",
+   "He went to heaven around 386, probably on a March 18. He is a Doctor of the Church. Benedict XVI said of his catecheses that they are an integral catechesis, involving body, soul and spirit."
+  ],
+  "facts": [
+   "He preached his catecheses in the basilica of the Holy Sepulchre.",
+   "He was exiled three times.",
+   "He took part in the Council of Constantinople of 381."
+  ],
+  "book": {
+   "title": "Catechetical Lectures",
+   "author": "Saint Cyril of Jerusalem, around 348",
+   "quote": "",
+   "cite": "",
+   "note": "The instructions Cyril gave to those about to be baptized in Jerusalem, and to the newly baptized at Easter."
+  },
+  "sources": [
+   {
+    "label": "Saint Cyril of Jerusalem · Catechetical Lectures (New Advent)",
+    "url": "https://www.newadvent.org/fathers/3101.htm"
+   },
+   {
+    "label": "Benedict XVI · General audience of June 27, 2007, on Saint Cyril of Jerusalem (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070627.html"
+   }
+  ],
+  "nameNote": "“Cyril” comes from the Greek kyrios, “lord.”"
+ },
+ "it": {
+  "name": "San Cirillo di Gerusalemme",
+  "title": "Vescovo e dottore della Chiesa",
+  "liturgy": "",
+  "virtue": "Insegnare la fede con pazienza",
+  "gesture": "Oggi prega il Credo piano, frase per frase.",
+  "prayer": "San Cirillo, prega per noi. Amen.",
+  "life": [
+   "Preparava i catecumeni al battesimo."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catecheses",
+   "author": "Cyrillus Hierosolymitanus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 18 de marzo de 2027: jueves de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-18"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Cirilo de Jerusalém",
+  "title": "Bispo e doutor da Igreja",
+  "liturgy": "",
+  "virtue": "Ensinar a fé com paciência",
+  "gesture": "Hoje reza o Credo devagar, frase a frase.",
+  "prayer": "São Cirilo, rogai por nós. Amém.",
+  "life": [
+   "Preparava os catecúmenos para o batismo."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catecheses",
+   "author": "Cyrillus Hierosolymitanus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 18 de marzo de 2027: jueves de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-18"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Cyrille de Jérusalem",
+  "title": "Évêque et docteur de l’Église",
+  "liturgy": "",
+  "virtue": "Enseigner la foi avec patience",
+  "gesture": "Aujourd’hui, prie le Credo lentement, phrase par phrase.",
+  "prayer": "Saint Cyrille, prie pour nous. Amen.",
+  "life": [
+   "Il préparait les catéchumènes au baptême."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catecheses",
+   "author": "Cyrillus Hierosolymitanus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 18 de marzo de 2027: jueves de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-18"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Kyrill von Jerusalem",
+  "title": "Bischof und Kirchenlehrer",
+  "liturgy": "",
+  "virtue": "Den Glauben geduldig lehren",
+  "gesture": "Bete heute langsam das Credo, Satz für Satz.",
+  "prayer": "Heiliger Kyrill, bitte für uns. Amen.",
+  "life": [
+   "Er bereitete die Taufbewerber vor."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catecheses",
+   "author": "Cyrillus Hierosolymitanus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 18 de marzo de 2027: jueves de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-18"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Cyrillus Hierosolymitanus",
+  "title": "Episcopus et Ecclesiae doctor",
+  "liturgy": "",
+  "virtue": "Fidem patienter docere",
+  "gesture": "Hodie lente Credo ora.",
+  "prayer": "Sancte Cyrille, ora pro nobis. Amen.",
+  "life": [
+   "Catechumenos ad baptismum praeparabat."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catecheses",
+   "author": "Cyrillus Hierosolymitanus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 18 de marzo de 2027: jueves de la V semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-18"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Cyrillus",
+  "es": "Cirilo",
+  "it": "Cirillo",
+  "pt": "Cirilo",
+  "fr": "Cyrille",
+  "en": "Cyril",
+  "de": "Kyrill",
+  "pl": "Cyryl",
+  "tl": "Cirilo",
+  "sw": "Sirili"
+ },
+ "feast": {
+  "es": "18 de marzo",
+  "en": "March 18",
+  "it": "18 marzo",
+  "pt": "18 de março",
+  "fr": "18 mars",
+  "de": "18. März",
+  "la": "XV Kalendas Apriles"
+ },
+ "places": [
+  {
+   "lat": 31.7784,
+   "lon": 35.2296,
+   "year": "348",
+   "es": {
+    "place": "Jerusalén, Santo Sepulcro",
+    "note": "Allí predicaba sus catequesis."
+   },
+   "en": {
+    "place": "Jerusalem, Holy Sepulchre",
+    "note": "He preached his catecheses here."
+   },
+   "it": {
+    "place": "Gerusalemme, Santo Sepolcro",
+    "note": "Le catechesi."
+   },
+   "pt": {
+    "place": "Jerusalém, Santo Sepulcro",
+    "note": "As catequeses."
+   },
+   "fr": {
+    "place": "Jérusalem, Saint-Sépulcre",
+    "note": "Les catéchèses."
+   },
+   "de": {
+    "place": "Jerusalem, Grabeskirche",
+    "note": "Katechesen."
+   },
+   "la": {
+    "place": "Hierosolyma, Sanctum Sepulcrum",
+    "note": "Catecheses."
+   }
+  },
+  {
+   "lat": 41.0082,
+   "lon": 28.9784,
+   "year": "381",
+   "es": {
+    "place": "Constantinopla",
+    "note": "El concilio de 381."
+   },
+   "en": {
+    "place": "Constantinople",
+    "note": "The Council of 381."
+   },
+   "it": {
+    "place": "Costantinopoli",
+    "note": "Concilio del 381."
+   },
+   "pt": {
+    "place": "Constantinopla",
+    "note": "Concílio de 381."
+   },
+   "fr": {
+    "place": "Constantinople",
+    "note": "Concile de 381."
+   },
+   "de": {
+    "place": "Konstantinopel",
+    "note": "Konzil von 381."
+   },
+   "la": {
+    "place": "Constantinopolis",
+    "note": "Concilium anni 381."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Cirilo de Jerusalén",
+   "lead": "El salmo 42, «Como busca la cierva corrientes de agua», que la Iglesia canta en la noche de Pascua camino de la fuente bautismal, en la música de Palestrina, y dos cantos al misterio de la Eucaristía, que Cirilo explicaba a los recién bautizados: «O sacrum convivium» y «Adoro te devote»."
+  },
+  "en": {
+   "title": "Music for Saint Cyril of Jerusalem",
+   "lead": "Psalm 42, “As the deer longs for running streams,” which the Church sings on Easter night on the way to the baptismal font, set by Palestrina, and two songs to the mystery of the Eucharist, which Cyril explained to the newly baptized: “O sacrum convivium” and “Adoro te devote.”"
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Sicut cervus · Palestrina",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 42",
+    "en": "Psalm 42",
+    "it": "Salmo 42",
+    "pt": "Salmo 42",
+    "fr": "Psaume 42",
+    "de": "Psalm 42",
+    "la": "Psalmus XLI"
+   },
+   "note": {
+    "es": "«Como busca la cierva corrientes de agua, así mi alma te busca a ti, Dios mío»: el salmo de los que van a ser bautizados.",
+    "en": "“As the deer longs for running streams, so my soul longs for you, O God”: the psalm of those about to be baptized.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "James Kennerley",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=WUE2bAQHyns"
+    }
+   ]
+  },
+  {
+   "title": "O sacrum convivium · Messiaen",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona eucarística",
+    "en": "Eucharistic antiphon",
+    "it": "Antifona eucaristica",
+    "pt": "Antífona eucarística",
+    "fr": "Antienne eucharistique",
+    "de": "Eucharistische Antiphon",
+    "la": "Antiphona"
+   },
+   "note": {
+    "es": "«Oh sagrado banquete, en que Cristo es nuestra comida»: el misterio que Cirilo explicaba en la semana de Pascua.",
+    "en": "“O sacred banquet, in which Christ is received”: the mystery Cyril explained in Easter week.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Choir of Clare College, Cambridge; Graham Ross",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=atc_0ERYlWs"
+    }
+   ]
+  },
+  {
+   "title": "Adoro te devote",
+   "lang": "la",
+   "sub": {
+    "es": "Himno eucarístico de Santo Tomás de Aquino",
+    "en": "Eucharistic hymn of Saint Thomas Aquinas",
+    "it": "Inno eucaristico",
+    "pt": "Hino eucarístico",
+    "fr": "Hymne eucharistique",
+    "de": "Eucharistischer Hymnus",
+    "la": "Hymnus eucharisticus"
+   },
+   "note": {
+    "es": "«Te adoro con devoción, Dios escondido»: la fe en la presencia de Cristo que Cirilo enseñaba a los recién bautizados.",
+    "en": "“Godhead here in hiding, whom I do adore”: the faith in Christ’s presence Cyril taught the newly baptized.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=SC9Ycn-cHBo"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=WUE2bAQHyns,atc_0ERYlWs,SC9Ycn-cHBo",
+   "label": {
+    "es": "San Cirilo de Jerusalén: escucha las tres piezas seguidas",
+    "en": "Saint Cyril of Jerusalem: play all three pieces",
+    "it": "San Cirillo di Gerusalemme: ascolta tutti i brani",
+    "pt": "São Cirilo de Jerusalém: ouve todas as peças",
+    "fr": "Saint Cyrille de Jérusalem : écoute les trois pièces",
+    "de": "Heiliger Kyrill von Jerusalem: alle Stücke anhören",
+    "la": "Sanctus Cyrillus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 27 de junio de 2007, sobre San Cirilo de Jerusalén (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20070627.html",
+    "lang": "es"
+   },
+   {
+    "label": "San Cirilo de Jerusalén · Catequesis, traducción inglesa (New Advent)",
+    "url": "https://www.newadvent.org/fathers/3101.htm",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Las catequesis de San Cirilo de Jerusalén",
+   "paras": [
+    "Las catequesis de San Cirilo son veinticuatro instrucciones que el obispo de Jerusalén predicó, hacia el año 348, en la basílica del Santo Sepulcro, a pocos pasos del lugar de la cruz y de la tumba vacía de Jesús.",
+    "Empiezan con un discurso de introducción, que invita a los catecúmenos a entrar con un corazón sincero, porque Dios mira el corazón y no solo la apariencia.",
+    "Siguen dieciocho catequesis de Cuaresma, que explican el Credo frase por frase, con muchas citas de la Biblia: Dios Padre, Jesucristo, el Espíritu Santo, la Iglesia y la resurrección.",
+    "Las cinco últimas, llamadas «mistagógicas», se predicaban en la semana de Pascua a los recién bautizados, y explican lo que habían vivido en la noche santa: el bautismo, la confirmación y la Eucaristía.",
+    "Benedicto XVI, en su audiencia del 27 de junio de 2007, dijo que la enseñanza de Cirilo tiene tres dimensiones: doctrinal, moral y mistagógica, y que es una catequesis integral, que implica el cuerpo, el alma y el espíritu.",
+    "Leerlas en estos últimos días de Cuaresma es una manera hermosa de prepararse para la Pascua, como lo hacían los cristianos de Jerusalén hace dieciséis siglos.",
+    "La audiencia de Benedicto XVI está gratis en español en la página del Vaticano, y las catequesis, en inglés, en New Advent."
+   ]
+  },
+  "en": {
+   "title": "The catecheses of Saint Cyril of Jerusalem",
+   "paras": [
+    "The catecheses of Saint Cyril are twenty-four instructions the bishop of Jerusalem preached, around 348, in the basilica of the Holy Sepulchre, a few steps from the place of the cross and the empty tomb of Jesus.",
+    "They begin with an introductory address, inviting catechumens to enter with a sincere heart, because God looks at the heart and not only at appearances.",
+    "Then come eighteen Lenten catecheses, which explain the Creed line by line, with many quotations from the Bible: God the Father, Jesus Christ, the Holy Spirit, the Church and the resurrection.",
+    "The last five, called “mystagogical,” were preached in Easter week to the newly baptized, and explain what they had lived on the holy night: baptism, confirmation and the Eucharist.",
+    "Benedict XVI, in his audience of June 27, 2007, said that Cyril’s teaching has three dimensions, doctrinal, moral and mystagogical, and that it is an integral catechesis involving body, soul and spirit.",
+    "Reading them in these last days of Lent is a beautiful way to prepare for Easter, as the Christians of Jerusalem did sixteen centuries ago.",
+    "Benedict XVI’s audience is free on the Vatican website, and the catecheses are free in English on New Advent."
+   ]
+  }
+ }
+}
