@@ -1,0 +1,481 @@
+{
+ "date": "2027-02-27",
+ "slug": "san-gregorio-de-narek",
+ "kind": "saint",
+ "image": "img/2027-02-27-san-gregorio-de-narek.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "San Gregorio de Narek",
+  "title": "Monje, poeta y doctor de la Iglesia",
+  "liturgy": "Sábado de la II semana de Cuaresma · Conmemoración de San Gregorio de Narek, abad y doctor de la Iglesia · Miq 7,14-15.18-20; Sal 103; Lc 15,1-3.11-32",
+  "virtue": "La confianza en la misericordia",
+  "gesture": "Hoy da el primer paso para reconciliarte con alguien.",
+  "prayer": "San Gregorio de Narek, monje y poeta de Armenia, doctor de la Iglesia. En tu monasterio, junto al lago Van, escribiste un libro de oraciones que habla con Dios desde lo hondo del corazón. Te reconocías pecador, pero nunca dejaste de confiar en la misericordia. Y rezabas incluso por los que te hacían sufrir: no los destruyas, Señor, transfórmalos. Hoy Jesús nos cuenta la parábola del hijo que vuelve a casa, y del padre que lo ve de lejos, corre a abrazarlo y hace fiesta, porque estaba perdido y lo ha encontrado. Señor, que no tengamos miedo de volver a ti. Danos un corazón de hijo y un corazón de padre para perdonar. Amén.",
+  "life": [
+   "Gregorio nació hacia el año 950 en Vaspurakan, una región de la Armenia histórica, en una familia de hombres de letras. Su madre partió al cielo cuando él era pequeño, y su padre, Khosrov, llegó a ser arzobispo. Confió la educación del niño a un tío, Ananías, abad del monasterio de Narek, una escuela famosa por el estudio de la Biblia y de los Padres de la Iglesia.",
+   "En Narek Gregorio estudió la Escritura, los poetas y los filósofos, fue ordenado sacerdote y vivió como monje. Escribió un comentario al Cantar de los Cantares, himnos y odas para las fiestas de la Iglesia armenia.",
+   "Al final de su vida escribió su gran obra, el Libro de las Lamentaciones: noventa y cinco oraciones en forma de diálogo con Dios, en las que el orante se reconoce pecador y se abandona a la misericordia. En Armenia es tan querido que durante siglos los niños lo leían después de aprender el alfabeto. Partió al cielo en Narek hacia el año 1010.",
+   "Es venerado por la Iglesia apostólica armenia y por la Iglesia católica. El 12 de abril de 2015 el papa Francisco lo proclamó doctor de la Iglesia, y en 2021 su memoria se incluyó en el calendario romano el 27 de febrero."
+  ],
+  "facts": [
+   "Su Libro de las Lamentaciones tiene noventa y cinco oraciones.",
+   "En Armenia los niños lo leían después de aprender el alfabeto.",
+   "Es el primer armenio proclamado doctor de la Iglesia."
+  ],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Juan Pablo II, 1980",
+   "quote": "El padre del hijo pródigo es fiel a su paternidad, fiel al amor que desde siempre sentía por su hijo.",
+   "cite": "Dives in misericordia, 6",
+   "note": "La encíclica de Juan Pablo II sobre la misericordia de Dios, con un capítulo entero sobre la parábola del hijo pródigo."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de febrero de 2027: sábado de la II semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-27"
+   },
+   {
+    "label": "Vatican News · Santos del 27 de febrero: San Gabriel de la Dolorosa y San Gregorio de Narek",
+    "url": "https://www.vaticannews.va/es/santos/02/27.html"
+   },
+   {
+    "label": "Vatican News · Santo do dia, 27 de fevereiro: São Gregório de Narek (en portugués)",
+    "url": "https://www.vaticannews.va/pt/santo-do-dia/02/27/sao-gregorio-de-narek.html"
+   },
+   {
+    "label": "Juan Pablo II · Dives in misericordia, encíclica sobre la misericordia divina, 30 de noviembre de 1980 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html"
+   }
+  ],
+  "nameNote": "«Gregorio» viene del griego y significa «el que vela, el que está despierto». En armenio se dice Grigor Narekatsi."
+ },
+ "en": {
+  "name": "Saint Gregory of Narek",
+  "title": "Monk, poet and Doctor of the Church",
+  "liturgy": "Saturday of the Second Week of Lent · Commemoration of Saint Gregory of Narek, abbot and Doctor of the Church · Mi 7:14-15, 18-20; Ps 103; Lk 15:1-3, 11-32",
+  "virtue": "Trust in mercy",
+  "gesture": "Today take the first step toward making peace with someone.",
+  "prayer": "Saint Gregory of Narek, monk and poet of Armenia, Doctor of the Church. In your monastery near Lake Van you wrote a book of prayers that speaks with God from the depths of the heart. You knew yourself a sinner, but never stopped trusting in mercy. And you prayed even for those who made you suffer: do not destroy them, Lord, transform them. Today Jesus tells us the parable of the son who comes home, and of the father who sees him from afar, runs to embrace him and throws a feast, because he was lost and is found. Lord, may we not be afraid to come back to you. Give us the heart of a son and the heart of a father, to forgive. Amen.",
+  "life": [
+   "Gregory was born around the year 950 in Vaspurakan, a region of historic Armenia, into a family of scholars. His mother went to heaven when he was small, and his father, Khosrov, became an archbishop. He entrusted the boy’s education to an uncle, Ananias, abbot of the monastery of Narek, a school famous for the study of the Bible and the Fathers of the Church.",
+   "At Narek Gregory studied Scripture, the poets and the philosophers, was ordained a priest and lived as a monk. He wrote a commentary on the Song of Songs, and hymns and odes for the feasts of the Armenian Church.",
+   "At the end of his life he wrote his great work, the Book of Lamentations: ninety-five prayers in the form of a dialogue with God, in which the one praying acknowledges himself a sinner and surrenders to mercy. In Armenia it is so beloved that for centuries children read it after learning the alphabet. He went to heaven at Narek around the year 1010.",
+   "He is venerated by the Armenian Apostolic Church and by the Catholic Church. On April 12, 2015, Pope Francis proclaimed him a Doctor of the Church, and in 2021 his memorial was added to the Roman calendar on February 27."
+  ],
+  "facts": [
+   "His Book of Lamentations has ninety-five prayers.",
+   "In Armenia children read it after learning the alphabet.",
+   "He is the first Armenian proclaimed a Doctor of the Church."
+  ],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "John Paul II, 1980",
+   "quote": "",
+   "cite": "",
+   "note": "John Paul II’s encyclical on God’s mercy, with a whole chapter on the parable of the prodigal son."
+  },
+  "sources": [
+   {
+    "label": "Vatican News · Santo do dia, 27 de fevereiro: São Gregório de Narek (en portugués)",
+    "url": "https://www.vaticannews.va/pt/santo-do-dia/02/27/sao-gregorio-de-narek.html"
+   },
+   {
+    "label": "John Paul II · Dives in misericordia, encyclical on the mercy of God, November 30, 1980 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html"
+   }
+  ],
+  "nameNote": "“Gregory” comes from Greek and means “watchful, awake.” In Armenian he is Grigor Narekatsi."
+ },
+ "it": {
+  "name": "San Gregorio di Narek",
+  "title": "Monaco, poeta e dottore della Chiesa",
+  "liturgy": "",
+  "virtue": "La fiducia nella misericordia",
+  "gesture": "Oggi fai il primo passo per riconciliarti con qualcuno.",
+  "prayer": "San Gregorio di Narek, prega per noi. Amen.",
+  "life": [
+   "Il poeta armeno della misericordia."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de febrero de 2027: sábado de la II semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Gregório de Narek",
+  "title": "Monge, poeta e doutor da Igreja",
+  "liturgy": "",
+  "virtue": "A confiança na misericórdia",
+  "gesture": "Hoje dá o primeiro passo para te reconciliares com alguém.",
+  "prayer": "São Gregório de Narek, rogai por nós. Amém.",
+  "life": [
+   "O poeta arménio da misericórdia."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de febrero de 2027: sábado de la II semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Grégoire de Narek",
+  "title": "Moine, poète et docteur de l’Église",
+  "liturgy": "",
+  "virtue": "La confiance en la miséricorde",
+  "gesture": "Aujourd’hui, fais le premier pas pour te réconcilier avec quelqu’un.",
+  "prayer": "Saint Grégoire de Narek, prie pour nous. Amen.",
+  "life": [
+   "Le poète arménien de la miséricorde."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de febrero de 2027: sábado de la II semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Gregor von Narek",
+  "title": "Mönch, Dichter und Kirchenlehrer",
+  "liturgy": "",
+  "virtue": "Vertrauen auf die Barmherzigkeit",
+  "gesture": "Mach heute den ersten Schritt zur Versöhnung mit jemandem.",
+  "prayer": "Heiliger Gregor von Narek, bitte für uns. Amen.",
+  "life": [
+   "Der armenische Dichter der Barmherzigkeit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de febrero de 2027: sábado de la II semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Gregorius Narecensis",
+  "title": "Monachus, poeta et Ecclesiae doctor",
+  "liturgy": "",
+  "virtue": "Fiducia in misericordia",
+  "gesture": "Hodie primum gradum ad reconciliationem fac.",
+  "prayer": "Sancte Gregori, ora pro nobis. Amen.",
+  "life": [
+   "Poeta Armenius misericordiae."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dives in misericordia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de febrero de 2027: sábado de la II semana de Cuaresma",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-02-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Gregorius",
+  "es": "Gregorio",
+  "it": "Gregorio",
+  "pt": "Gregório",
+  "fr": "Grégoire",
+  "en": "Gregory",
+  "de": "Gregor",
+  "pl": "Grzegorz",
+  "tl": "Gregorio",
+  "sw": "Gregori"
+ },
+ "feast": {
+  "es": "27 de febrero",
+  "en": "February 27",
+  "it": "27 febbraio",
+  "pt": "27 de fevereiro",
+  "fr": "27 février",
+  "de": "27. Februar",
+  "la": "III Kalendas Martias"
+ },
+ "places": [
+  {
+   "lat": 38.32,
+   "lon": 43.32,
+   "year": "1010",
+   "es": {
+    "place": "Narek, junto al lago Van",
+    "note": "Su monasterio; allí partió al cielo."
+   },
+   "en": {
+    "place": "Narek, near Lake Van",
+    "note": "His monastery; he went to heaven here."
+   },
+   "it": {
+    "place": "Narek",
+    "note": "Il suo monastero."
+   },
+   "pt": {
+    "place": "Narek",
+    "note": "O seu mosteiro."
+   },
+   "fr": {
+    "place": "Narek",
+    "note": "Son monastère."
+   },
+   "de": {
+    "place": "Narek",
+    "note": "Sein Kloster."
+   },
+   "la": {
+    "place": "Narek",
+    "note": "Monasterium eius."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Gregorio de Narek",
+   "lead": "«Havun havun», un canto del propio Gregorio sobre la mañana de la Resurrección, el Padrenuestro armenio, «Hayr mer», en la música de Komitas, y el canto de Taizé sobre el salmo 103 del día, «Bendice, alma mía, al Señor»."
+  },
+  "en": {
+   "title": "Music for Saint Gregory of Narek",
+   "lead": "“Havun havun,” a song by Gregory himself on the morning of the Resurrection, the Armenian Our Father, “Hayr mer,” set by Komitas, and the Taizé song on the day’s Psalm 103, “Bless the Lord, my soul.”"
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Havun havun · Grigor Narekatsi",
+   "lang": "hy",
+   "sub": {
+    "es": "Canto de San Gregorio de Narek",
+    "en": "Song by Saint Gregory of Narek",
+    "it": "Canto di san Gregorio di Narek",
+    "pt": "Canto de São Gregório de Narek",
+    "fr": "Chant de saint Grégoire de Narek",
+    "de": "Gesang des heiligen Gregor von Narek",
+    "la": "Canticum"
+   },
+   "note": {
+    "es": "Uno de los cantos que escribió Gregorio: el pájaro que anuncia la mañana y la luz de la Resurrección.",
+    "en": "One of the songs Gregory wrote: the bird that announces the morning and the light of the Resurrection.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro Nacional de Cámara de Armenia",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=0CCKqohToZo"
+    }
+   ]
+  },
+  {
+   "title": "Hayr mer · Komitas",
+   "lang": "hy",
+   "sub": {
+    "es": "El Padrenuestro en armenio",
+    "en": "The Our Father in Armenian",
+    "it": "Il Padre nostro in armeno",
+    "pt": "O Pai-nosso em arménio",
+    "fr": "Le Notre Père en arménien",
+    "de": "Das Vaterunser auf Armenisch",
+    "la": "Pater noster Armenice"
+   },
+   "note": {
+    "es": "El Padrenuestro de la liturgia armenia, en la música del sacerdote y compositor Komitas: hoy rezamos al Padre de la parábola, que espera al hijo.",
+    "en": "The Our Father of the Armenian liturgy, set by the priest and composer Komitas: today we pray to the Father of the parable, who waits for his son.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro de Cámara del Estado de Ereván",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=-wI28NPyOpM"
+    }
+   ]
+  },
+  {
+   "title": "Bless the Lord, my soul · Taizé",
+   "lang": "en",
+   "sub": {
+    "es": "Salmo 103, canto de Taizé",
+    "en": "Psalm 103, Taizé chant",
+    "it": "Salmo 103, canto di Taizé",
+    "pt": "Salmo 103, canto de Taizé",
+    "fr": "Psaume 103, chant de Taizé",
+    "de": "Psalm 103, Gesang aus Taizé",
+    "la": "Psalmus CII"
+   },
+   "note": {
+    "es": "«Bendice, alma mía, al Señor, que perdona todas tus culpas»: el salmo responsorial de hoy, en un canto sencillo de Taizé.",
+    "en": "“Bless the Lord, my soul, who forgives all your guilt”: today’s responsorial psalm, in a simple Taizé chant.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Comunidad de Taizé",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=gNFiJ0llxgQ"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=0CCKqohToZo,-wI28NPyOpM,gNFiJ0llxgQ",
+   "label": {
+    "es": "San Gregorio de Narek: escucha las tres piezas seguidas",
+    "en": "Saint Gregory of Narek: play all three pieces",
+    "it": "San Gregorio di Narek: ascolta tutti i brani",
+    "pt": "São Gregório de Narek: ouve todas as peças",
+    "fr": "Saint Grégoire de Narek : écoute les trois pièces",
+    "de": "Heiliger Gregor von Narek: alle Stücke anhören",
+    "la": "Sanctus Gregorius Narecensis: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Juan Pablo II · Dives in misericordia, encíclica sobre la misericordia divina, 30 de noviembre de 1980 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html",
+    "lang": "es"
+   },
+   {
+    "label": "John Paul II · Dives in misericordia, encyclical on the mercy of God, November 30, 1980 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Dives in misericordia",
+   "paras": [
+    "El 30 de noviembre de 1980, primer domingo de Adviento, San Juan Pablo II publicó su segunda encíclica, dedicada a Dios rico en misericordia. Su título viene de la carta a los Efesios.",
+    "Tiene siete capítulos. El primero, «Quien me ve a mí, ve al Padre», presenta a Jesús como el rostro de la misericordia del Padre. Los siguientes recorren el mensaje de Jesús y el Antiguo Testamento, donde Dios se muestra fiel y compasivo con su pueblo.",
+    "El capítulo cuarto está dedicado entero a la parábola del hijo pródigo, el Evangelio de hoy. El Papa mira al hijo que malgasta la herencia y pierde su dignidad, y al padre que lo espera. Dice que el padre del hijo pródigo es fiel a su paternidad, fiel al amor que desde siempre sentía por su hijo.",
+    "Explica que la misericordia no humilla: devuelve al hijo su dignidad. El hijo descubre que, aunque él dejó de comportarse como hijo, el padre nunca dejó de ser padre.",
+    "Los últimos capítulos hablan del misterio pascual como revelación plena de la misericordia, de María como Madre de misericordia, y de la misión de la Iglesia de anunciarla y practicarla.",
+    "San Gregorio de Narek, con sus oraciones de pecador que confía, es como un comentario poético de esta encíclica.",
+    "La encíclica está gratis en la página del Vaticano. El capítulo sobre el hijo pródigo se lee en quince minutos."
+   ]
+  },
+  "en": {
+   "title": "Dives in misericordia",
+   "paras": [
+    "On November 30, 1980, the First Sunday of Advent, Saint John Paul II published his second encyclical, devoted to God rich in mercy. Its title comes from the letter to the Ephesians.",
+    "It has seven chapters. The first, “He who sees me sees the Father,” presents Jesus as the face of the Father’s mercy. The following ones go through Jesus’ message and the Old Testament, where God shows himself faithful and compassionate to his people.",
+    "The fourth chapter is devoted entirely to the parable of the prodigal son, today’s Gospel. The Pope looks at the son who squanders his inheritance and loses his dignity, and at the father who waits for him. He says the father of the prodigal son is faithful to his fatherhood, faithful to the love he had always lavished on his son.",
+    "He explains that mercy does not humiliate: it restores the son’s dignity. The son discovers that, although he stopped behaving as a son, the father never stopped being a father.",
+    "The last chapters speak of the paschal mystery as the full revelation of mercy, of Mary as Mother of mercy, and of the Church’s mission to proclaim and practice it.",
+    "Saint Gregory of Narek, with his prayers of a sinner who trusts, is like a poetic commentary on this encyclical.",
+    "The encyclical is free on the Vatican website, in English and Spanish. The chapter on the prodigal son can be read in fifteen minutes."
+   ]
+  }
+ }
+}
