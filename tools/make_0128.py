@@ -28,7 +28,7 @@ D = {'date': '2027-01-28', 'slug': 'santo-tomas-de-aquino', 'kind': 'saint', 'er
  'es': {'name': 'Santo Tomás de Aquino', 'title': 'Presbítero y doctor de la Iglesia', 'am': AM, 'pm': PM,
   'liturgy': 'Memoria de Santo Tomás de Aquino, presbítero y doctor de la Iglesia · Heb 10,19-25; Sal 24; Mc 4,21-25',
   'virtue': 'El amor a la verdad',
-  'gesture': 'Hoy dedica un rato a aprender algo de tu fe, y pídele luz a Dios antes de empezar.',
+  'gesture': 'Hoy dedica un rato a aprender algo de tu fe y pídele luz a Dios.',
   'life': ['Tomás nació entre 1224 y 1225 en el castillo de Roccasecca, cerca de Aquino, en el sur de Italia, en una familia noble. De niño estudió con los benedictinos de Montecasino. Más tarde, en Nápoles, conoció a los frailes dominicos y quiso entrar en la orden.',
            'Su familia se opuso y lo tuvo un tiempo en casa, pero Tomás no cambió de idea. En 1245 lo enviaron a París a estudiar teología con San Alberto Magno, y entre los dos nació una gran amistad. Sus compañeros lo llamaban el buey mudo, y Alberto les respondió que un día sus mugidos se oirían en el mundo entero.',
            'Enseñó en París y en Italia y escribió obras enormes, como la Suma de Teología, que dejó sin terminar. Benedicto XVI recuerda que enseñó la armonía natural entre la fe cristiana y la razón. En diciembre de 1273, después de una experiencia muy honda durante la Misa, dijo que todo lo que había escrito le parecía paja.',
