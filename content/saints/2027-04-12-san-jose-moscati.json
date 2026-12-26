@@ -1,0 +1,506 @@
+{
+ "date": "2027-04-12",
+ "slug": "san-jose-moscati",
+ "kind": "saint",
+ "image": "img/2027-04-12-san-jose-moscati.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "contemporanea",
+ "es": {
+  "name": "San José Moscati",
+  "title": "El médico de los pobres de Nápoles",
+  "liturgy": "Lunes de la III semana de Pascua · Hch 6,8-15; Sal 118; Jn 6,22-29",
+  "virtue": "Servicio a los enfermos",
+  "gesture": "Hoy visita o llama a alguien que está enfermo.",
+  "prayer": "Señor Jesús, la gente te buscaba y cruzó el lago hasta Cafarnaún para encontrarte. Tú les dijiste: me buscáis porque comisteis pan hasta saciaros. Trabajad no por el alimento que se acaba, sino por el alimento que perdura para la vida eterna. Ellos te preguntaron: ¿qué tenemos que hacer para realizar las obras de Dios? Y tú respondiste: la obra de Dios es esta: que creáis en el que él ha enviado. Hoy San José Moscati, médico de Nápoles, nos enseña a cuidar a los enfermos con ciencia y con amor. Señor, bendice hoy a los médicos, a las enfermeras y a todos los que cuidan a otros, y consuela a todos los que sufren. Amén.",
+  "life": [
+   "José Moscati nació en Benevento, en Italia, en 1880, y creció en Nápoles. Estudió medicina y se hizo un médico excelente, investigador y profesor de la universidad.",
+   "Trabajó en el Hospital de los Incurables de Nápoles y atendía a todos, sobre todo a los más pobres, a quienes muchas veces no cobraba; cuentan que a veces les dejaba dinero para las medicinas.",
+   "En 1906, cuando el Vesubio entró en erupción, ayudó a sacar a los enfermos de un hospital en peligro, y en 1911 trabajó sin descanso durante una epidemia de cólera. Iba a misa cada mañana y veía en cada enfermo al mismo Cristo.",
+   "Partió a la casa del Padre en Nápoles el 12 de abril de 1927, a los cuarenta y seis años. San Pablo VI lo beatificó en 1975 y San Juan Pablo II lo canonizó en 1987. Muchos médicos lo tienen como modelo."
+  ],
+  "facts": [
+   "San José Moscati fue médico y profesor universitario en Nápoles.",
+   "En 1906 ayudó a evacuar a los enfermos durante la erupción del Vesubio.",
+   "San Juan Pablo II lo canonizó en 1987."
+  ],
+  "book": {
+   "title": "Salvifici doloris",
+   "author": "Juan Pablo II, 1984",
+   "quote": "Buen Samaritano es todo hombre, que se para junto al sufrimiento de otro hombre.",
+   "cite": "Salvifici doloris, 28",
+   "note": "La carta de San Juan Pablo II sobre el sentido cristiano del sufrimiento, que habla con gratitud de médicos y enfermeras."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de abril de 2027: lunes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-12"
+   },
+   {
+    "label": "Vatican News · Santos del 12 de abril: San José Moscati, médico de Nápoles",
+    "url": "https://www.vaticannews.va/es/santos/04/12.html"
+   },
+   {
+    "label": "Juan Pablo II · Salvifici doloris, sobre el sentido cristiano del sufrimiento humano, 11 de febrero de 1984 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html"
+   }
+  ],
+  "nameNote": "José viene del hebreo Yosef, «Dios añadirá». Moscati es su apellido familiar."
+ },
+ "en": {
+  "name": "Saint Joseph Moscati",
+  "title": "The doctor of the poor of Naples",
+  "liturgy": "Monday of the Third Week of Easter · Acts 6:8-15; Ps 119; Jn 6:22-29",
+  "virtue": "Serving the sick",
+  "gesture": "Today visit or call someone who is sick.",
+  "prayer": "Lord Jesus, the people were looking for you and crossed the lake to Capernaum to find you. You told them: you are looking for me because you ate the bread and were filled. Do not work for food that runs out, but for the food that endures for eternal life. They asked you: what must we do to perform the works of God? And you answered: this is the work of God, that you believe in the one he has sent. Today Saint Joseph Moscati, a doctor of Naples, teaches us to care for the sick with knowledge and love. Lord, bless doctors today, nurses and all who care for others, and comfort all who suffer. Amen.",
+  "life": [
+   "Joseph Moscati was born in Benevento, Italy, in 1880, and grew up in Naples. He studied medicine and became an excellent doctor, researcher and university professor.",
+   "He worked at the Hospital of the Incurables in Naples and cared for everyone, above all the poorest, whom he often did not charge; it is said he sometimes left them money for medicine.",
+   "In 1906, when Vesuvius erupted, he helped bring the sick out of a hospital in danger, and in 1911 he worked tirelessly during a cholera epidemic. He went to Mass every morning and saw Christ himself in every patient.",
+   "He went home to the Father in Naples on April 12, 1927, at forty-six. Saint Paul VI beatified him in 1975 and Saint John Paul II canonized him in 1987. Many doctors take him as their model."
+  ],
+  "facts": [
+   "Saint Joseph Moscati was a doctor and university professor in Naples.",
+   "In 1906 he helped evacuate the sick during the eruption of Vesuvius.",
+   "Saint John Paul II canonized him in 1987."
+  ],
+  "book": {
+   "title": "Salvifici doloris",
+   "author": "John Paul II, 1984",
+   "quote": "",
+   "cite": "",
+   "note": "Saint John Paul II’s letter on the Christian meaning of suffering, which speaks gratefully of doctors and nurses."
+  },
+  "sources": [
+   {
+    "label": "John Paul II · Salvifici doloris, on the Christian meaning of human suffering, February 11, 1984 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html"
+   }
+  ],
+  "nameNote": "Joseph comes from the Hebrew Yosef, “God will add.” Moscati is his family name."
+ },
+ "it": {
+  "name": "San Giuseppe Moscati",
+  "title": "Il medico dei poveri di Napoli",
+  "liturgy": "",
+  "virtue": "Servizio ai malati",
+  "gesture": "Oggi visita o chiama qualcuno che è malato.",
+  "prayer": "Signore, benedici i medici e consola chi soffre. Amen.",
+  "life": [
+   "Fu medico e professore a Napoli."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Salvifici doloris",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de abril de 2027: lunes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São José Moscati",
+  "title": "O médico dos pobres de Nápoles",
+  "liturgy": "",
+  "virtue": "Serviço aos doentes",
+  "gesture": "Hoje visita ou telefona a alguém que está doente.",
+  "prayer": "Senhor, abençoa os médicos e consola quem sofre. Amém.",
+  "life": [
+   "Foi médico e professor em Nápoles."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Salvifici doloris",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de abril de 2027: lunes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Joseph Moscati",
+  "title": "Le médecin des pauvres de Naples",
+  "liturgy": "",
+  "virtue": "Service des malades",
+  "gesture": "Aujourd’hui, visite ou appelle quelqu’un de malade.",
+  "prayer": "Seigneur, bénis les médecins et console ceux qui souffrent. Amen.",
+  "life": [
+   "Il fut médecin et professeur à Naples."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Salvifici doloris",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de abril de 2027: lunes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Giuseppe Moscati",
+  "title": "Der Arzt der Armen von Neapel",
+  "liturgy": "",
+  "virtue": "Dienst an den Kranken",
+  "gesture": "Besuche oder ruf heute jemanden an, der krank ist.",
+  "prayer": "Herr, segne die Ärzte und tröste die Leidenden. Amen.",
+  "life": [
+   "Er war Arzt und Professor in Neapel."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Salvifici doloris",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de abril de 2027: lunes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Iosephus Moscati",
+  "title": "Medicus pauperum Neapolitanorum",
+  "liturgy": "",
+  "virtue": "Aegrotis servire",
+  "gesture": "Hodie aegrotum visita.",
+  "prayer": "Domine, benedic medicis. Amen.",
+  "life": [
+   "Medicus et professor Neapoli."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Salvifici doloris",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de abril de 2027: lunes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Iosephus Moscati",
+  "es": "José Moscati",
+  "it": "Giuseppe Moscati",
+  "pt": "José Moscati",
+  "fr": "Joseph Moscati",
+  "en": "Joseph Moscati",
+  "de": "Giuseppe Moscati",
+  "pl": "Józef Moscati",
+  "tl": "Jose Moscati",
+  "sw": "Yosefu Moscati"
+ },
+ "feast": {
+  "es": "12 de abril",
+  "en": "April 12",
+  "it": "12 aprile",
+  "pt": "12 de abril",
+  "fr": "12 avril",
+  "de": "12. April",
+  "la": "Pridie Idus Apriles"
+ },
+ "places": [
+  {
+   "lat": 41.1298,
+   "lon": 14.7826,
+   "year": "1880",
+   "es": {
+    "place": "Benevento, Italia",
+    "note": "Nace José Moscati."
+   },
+   "en": {
+    "place": "Benevento, Italy",
+    "note": "Joseph Moscati is born."
+   },
+   "it": {
+    "place": "Benevento",
+    "note": "Nasce Giuseppe Moscati."
+   },
+   "pt": {
+    "place": "Benevento, Itália",
+    "note": "Nasce José Moscati."
+   },
+   "fr": {
+    "place": "Bénévent",
+    "note": "Naissance de Joseph Moscati."
+   },
+   "de": {
+    "place": "Benevent",
+    "note": "Geburt."
+   },
+   "la": {
+    "place": "Beneventum",
+    "note": "Nascitur."
+   }
+  },
+  {
+   "lat": 40.8518,
+   "lon": 14.2681,
+   "year": "1927",
+   "es": {
+    "place": "Nápoles, Italia",
+    "note": "Médico de los pobres en el Hospital de los Incurables."
+   },
+   "en": {
+    "place": "Naples, Italy",
+    "note": "Doctor of the poor at the Hospital of the Incurables."
+   },
+   "it": {
+    "place": "Napoli",
+    "note": "Medico agli Incurabili."
+   },
+   "pt": {
+    "place": "Nápoles",
+    "note": "Médico dos pobres."
+   },
+   "fr": {
+    "place": "Naples",
+    "note": "Médecin des pauvres."
+   },
+   "de": {
+    "place": "Neapel",
+    "note": "Arzt der Armen."
+   },
+   "la": {
+    "place": "Neapolis",
+    "note": "Medicus pauperum."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San José Moscati",
+   "lead": "«Beati quorum via», «dichosos los que caminan», sobre el salmo 118 del día, en la música de Charles Villiers Stanford; el «Panis angelicus» de César Franck en la voz del tenor italiano Luciano Pavarotti, para el alimento que perdura, y «Video caelos apertos», el canto gregoriano de San Esteban, protagonista de la primera lectura."
+  },
+  "en": {
+   "title": "Music for Saint Joseph Moscati",
+   "lead": "“Beati quorum via,” “blessed are those whose way is blameless,” on the day’s Psalm 119, set by Charles Villiers Stanford; César Franck’s “Panis angelicus” sung by the Italian tenor Luciano Pavarotti, for the food that endures; and “Video caelos apertos,” the Gregorian chant of Saint Stephen, hero of the first reading."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Beati quorum via · Stanford",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 118,1, de los Tres motetes latinos, op. 38",
+    "en": "Psalm 119:1, from Three Latin Motets, Op. 38",
+    "it": "Salmo 119",
+    "pt": "Salmo 119",
+    "fr": "Psaume 119",
+    "de": "Psalm 119",
+    "la": "Psalmus CXVIII"
+   },
+   "note": {
+    "es": "«Dichosos los que caminan en la ley del Señor»: el salmo de hoy, en seis voces serenas.",
+    "en": "“Blessed are those who walk in the law of the Lord”: today’s psalm, in six serene voices.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=2biQbSLVu1o"
+    }
+   ]
+  },
+  {
+   "title": "Panis angelicus · Franck",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de Santo Tomás de Aquino",
+    "en": "Hymn by Saint Thomas Aquinas",
+    "it": "Inno di san Tommaso",
+    "pt": "Hino de São Tomás",
+    "fr": "Hymne de saint Thomas",
+    "de": "Hymnus des hl. Thomas",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«El pan de los ángeles se hace pan de los hombres»: el alimento que perdura para la vida eterna.",
+    "en": "“The bread of angels becomes the bread of men”: the food that endures for eternal life.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Luciano Pavarotti",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=Ss_4E90f-iM"
+    }
+   ]
+  },
+  {
+   "title": "Video caelos apertos",
+   "lang": "la",
+   "sub": {
+    "es": "Canto gregoriano de la fiesta de San Esteban",
+    "en": "Gregorian chant for the feast of Saint Stephen",
+    "it": "Canto gregoriano di santo Stefano",
+    "pt": "Canto gregoriano de Santo Estêvão",
+    "fr": "Chant grégorien de saint Étienne",
+    "de": "Gregorianischer Gesang zum Stephanusfest",
+    "la": "Communio"
+   },
+   "note": {
+    "es": "«Veo los cielos abiertos»: las palabras de Esteban, el diácono lleno de gracia de la primera lectura.",
+    "en": "“I see the heavens opened”: the words of Stephen, the deacon full of grace of the first reading.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Stephan George",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=IgE5apvJvtM"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=2biQbSLVu1o,Ss_4E90f-iM,IgE5apvJvtM",
+   "label": {
+    "es": "San José Moscati: escucha las tres piezas seguidas",
+    "en": "Saint Joseph Moscati: play all three pieces",
+    "it": "San Giuseppe Moscati: ascolta tutti i brani",
+    "pt": "São José Moscati: ouve todas as peças",
+    "fr": "Saint Joseph Moscati : écoute les trois pièces",
+    "de": "Hl. Giuseppe Moscati: alle Stücke anhören",
+    "la": "S. Iosephus Moscati: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Juan Pablo II · Salvifici doloris, sobre el sentido cristiano del sufrimiento humano, 11 de febrero de 1984 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html",
+    "lang": "es"
+   },
+   {
+    "label": "John Paul II · Salvifici doloris, on the Christian meaning of human suffering, February 11, 1984 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Salvifici doloris",
+   "paras": [
+    "El 11 de febrero de 1984, fiesta de la Virgen de Lourdes, San Juan Pablo II publicó la carta apostólica Salvifici doloris, sobre el sentido cristiano del sufrimiento humano.",
+    "La escribió tres años después del atentado que sufrió en la plaza de San Pedro, y se nota que habla de algo que conocía por dentro.",
+    "Empieza reconociendo que el sufrimiento es parte de la vida de todos, en el cuerpo y en el alma, y que el ser humano se pregunta siempre por qué sufre. El libro de Job muestra que el sufrimiento no siempre es un castigo.",
+    "La respuesta cristiana está en Cristo: él no explica el sufrimiento desde fuera, sino que lo asume y lo vence por el amor en la cruz y en la Resurrección. Quien sufre unido a él participa de su obra de salvación.",
+    "El capítulo más conocido es el del buen samaritano. Buen samaritano es toda persona que se detiene junto al sufrimiento de otra, y el Papa reconoce cuánto de buen samaritano hay en la profesión del médico y de la enfermera.",
+    "Ese capítulo describe muy bien la vida de San José Moscati, que veía a Cristo en cada enfermo y hacía de su ciencia un servicio.",
+    "El texto está gratis en la página del Vaticano. El capítulo del buen samaritano se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Salvifici doloris",
+   "paras": [
+    "On February 11, 1984, the feast of Our Lady of Lourdes, Saint John Paul II published the apostolic letter Salvifici doloris, on the Christian meaning of human suffering.",
+    "He wrote it three years after the attack he suffered in Saint Peter’s Square, and one can tell he speaks of something he knew from within.",
+    "It begins by acknowledging that suffering is part of everyone’s life, in body and soul, and that human beings always ask why they suffer. The book of Job shows that suffering is not always a punishment.",
+    "The Christian answer is in Christ: he does not explain suffering from outside, but takes it on and overcomes it by love on the cross and in the Resurrection. Whoever suffers united to him shares in his work of salvation.",
+    "The best-known chapter is the one on the Good Samaritan. A Good Samaritan is every person who stops beside the suffering of another, and the Pope acknowledges how much of the Good Samaritan there is in the profession of the doctor and the nurse.",
+    "That chapter describes very well the life of Saint Joseph Moscati, who saw Christ in every patient and made his science a service.",
+    "The text is free on the Vatican website. The chapter on the Good Samaritan takes ten minutes to read."
+   ]
+  }
+ }
+}
