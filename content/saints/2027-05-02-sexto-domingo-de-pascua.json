@@ -1,0 +1,518 @@
+{
+ "date": "2027-05-02",
+ "slug": "sexto-domingo-de-pascua",
+ "kind": "feast",
+ "image": "img/2027-05-02-sexto-domingo-de-pascua.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "VI Domingo de Pascua",
+  "title": "Permaneced en mi amor",
+  "liturgy": "VI Domingo de Pascua · Hch 10,25-26.34-35.44-48; Sal 97; 1 Jn 4,7-10; Jn 15,9-17",
+  "virtue": "Caridad",
+  "gesture": "Hoy da el primer paso para reconciliarte con alguien.",
+  "prayer": "Señor Jesús, tú nos dices hoy: como el Padre me ha amado, así os he amado yo; permaneced en mi amor. Si guardáis mis mandamientos, permaneceréis en mi amor. Os he hablado de esto para que mi alegría esté en vosotros, y vuestra alegría llegue a plenitud. Y San Juan nos dice: queridos, amémonos unos a otros, porque el amor es de Dios. Quien no ama no ha conocido a Dios, porque Dios es amor. En esto consiste el amor: no en que nosotros hayamos amado a Dios, sino en que él nos amó primero. Señor, que hoy permanezca en tu amor, y que tu alegría sea la mía. Amén.",
+  "life": [
+   "En el sexto domingo de Pascua, Jesús sigue hablando a sus discípulos en la Última Cena: como el Padre me ha amado, así os he amado yo; permaneced en mi amor. Y les da su mandamiento: que os améis unos a otros como yo os he amado.",
+   "Jesús ya no nos llama siervos, sino amigos. No somos nosotros los que lo elegimos a él, sino él quien nos eligió, para que demos fruto y nuestro fruto permanezca.",
+   "En la primera lectura, Pedro entra en casa de Cornelio, un pagano, y comprende que Dios no hace distinción de personas: el Espíritu Santo baja también sobre los paganos. En la segunda, San Juan escribe la frase más breve y más grande: Dios es amor.",
+   "El 2 de mayo se celebra a San Atanasio, obispo de Alejandría en el siglo IV y doctor de la Iglesia, que este año cede ante el domingo. Defendió la fe del Concilio de Nicea, que Jesús es verdadero Dios, y por eso fue desterrado cinco veces."
+  ],
+  "facts": [
+   "San Juan escribe: Dios es amor.",
+   "Pedro comprende en casa de Cornelio que Dios no hace distinción de personas.",
+   "San Atanasio fue desterrado cinco veces por defender la fe de Nicea."
+  ],
+  "book": {
+   "title": "San Atanasio de Alejandría",
+   "author": "Benedicto XVI, 2007",
+   "quote": "La idea fundamental de toda la lucha teológica de san Atanasio era precisamente la de que Dios es accesible.",
+   "cite": "Audiencia general del 20 de junio de 2007",
+   "note": "La catequesis de Benedicto XVI sobre San Atanasio, el gran defensor de la divinidad de Cristo."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de mayo de 2027: VI Domingo de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-02"
+   },
+   {
+    "label": "Vatican News · Santos del 2 de mayo: San Atanasio",
+    "url": "https://www.vaticannews.va/es/santos/05/02.html"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 20 de junio de 2007: San Atanasio de Alejandría (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20070620.html"
+   }
+  ],
+  "nameNote": "En griego del Nuevo Testamento, el amor de Dios se dice «agápe»: el amor que se da sin esperar nada."
+ },
+ "en": {
+  "name": "Sixth Sunday of Easter",
+  "title": "Remain in my love",
+  "liturgy": "Sixth Sunday of Easter · Acts 10:25-26, 34-35, 44-48; Ps 98; 1 Jn 4:7-10; Jn 15:9-17",
+  "virtue": "Charity",
+  "gesture": "Today take the first step to make peace with someone.",
+  "prayer": "Lord Jesus, you tell us today: as the Father loves me, so I also love you; remain in my love. If you keep my commandments, you will remain in my love. I have told you this so that my joy may be in you and your joy may be complete. And Saint John tells us: beloved, let us love one another, because love is of God. Whoever is without love does not know God, for God is love. In this is love: not that we have loved God, but that he loved us first. Lord, may I remain in your love today, and may your joy be mine. Amen.",
+  "life": [
+   "On the Sixth Sunday of Easter, Jesus goes on speaking to his disciples at the Last Supper: as the Father loves me, so I also love you; remain in my love. And he gives them his commandment: love one another as I love you.",
+   "Jesus no longer calls us slaves, but friends. It was not we who chose him, but he who chose us, so that we might bear fruit that will remain.",
+   "In the first reading, Peter enters the house of Cornelius, a Gentile, and understands that God shows no partiality: the Holy Spirit comes down on the Gentiles too. In the second, Saint John writes the shortest and greatest sentence: God is love.",
+   "May 2 is the feast of Saint Athanasius, bishop of Alexandria in the fourth century and doctor of the Church, which this year gives way to the Sunday. He defended the faith of the Council of Nicaea, that Jesus is true God, and for that was exiled five times."
+  ],
+  "facts": [
+   "Saint John writes: God is love.",
+   "At Cornelius’s house Peter understands that God shows no partiality.",
+   "Saint Athanasius was exiled five times for defending the faith of Nicaea."
+  ],
+  "book": {
+   "title": "Saint Athanasius of Alexandria",
+   "author": "Benedict XVI, 2007",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI’s catechesis on Saint Athanasius, the great defender of Christ’s divinity."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience, June 20, 2007: Saint Athanasius of Alexandria (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070620.html"
+   }
+  ],
+  "nameNote": "In the Greek of the New Testament, God’s love is called “agape”: love that gives without expecting anything."
+ },
+ "it": {
+  "name": "VI Domenica di Pasqua",
+  "title": "Rimanete nel mio amore",
+  "liturgy": "",
+  "virtue": "Carità",
+  "gesture": "Oggi fai il primo passo per riconciliarti con qualcuno.",
+  "prayer": "Signore, che io rimanga nel tuo amore. Amen.",
+  "life": [
+   "Dio è amore."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Athanasius",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de mayo de 2027: VI Domingo de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "VI Domingo da Páscoa",
+  "title": "Permanecei no meu amor",
+  "liturgy": "",
+  "virtue": "Caridade",
+  "gesture": "Hoje dá o primeiro passo para te reconciliares com alguém.",
+  "prayer": "Senhor, que eu permaneça no teu amor. Amém.",
+  "life": [
+   "Deus é amor."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Athanasius",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de mayo de 2027: VI Domingo de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "VIe dimanche de Pâques",
+  "title": "Demeurez dans mon amour",
+  "liturgy": "",
+  "virtue": "Charité",
+  "gesture": "Aujourd’hui, fais le premier pas pour te réconcilier avec quelqu’un.",
+  "prayer": "Seigneur, que je demeure dans ton amour. Amen.",
+  "life": [
+   "Dieu est amour."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Athanasius",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de mayo de 2027: VI Domingo de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Sechster Sonntag der Osterzeit",
+  "title": "Bleibt in meiner Liebe",
+  "liturgy": "",
+  "virtue": "Nächstenliebe",
+  "gesture": "Mach heute den ersten Schritt zur Versöhnung mit jemandem.",
+  "prayer": "Herr, lass mich in deiner Liebe bleiben. Amen.",
+  "life": [
+   "Gott ist die Liebe."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Athanasius",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de mayo de 2027: VI Domingo de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Dominica VI Paschae",
+  "title": "Manete in dilectione mea",
+  "liturgy": "",
+  "virtue": "Caritas",
+  "gesture": "Hodie primum gradum ad pacem fac.",
+  "prayer": "Domine, fac ut maneam in dilectione tua. Amen.",
+  "life": [
+   "Deus caritas est."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Athanasius",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 2 de mayo de 2027: VI Domingo de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-02"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «amor»",
+  "la": "Quid significet «caritas»",
+  "en": "What “love” means",
+  "it": "Che cosa significa «amore»",
+  "pt": "O que significa «amor»",
+  "fr": "Ce que signifie « amour »",
+  "de": "Was „Liebe“ bedeutet",
+  "pl": "Co znaczy „miłość”",
+  "tl": "Ano ang kahulugan ng «pag-ibig»",
+  "sw": "Maana ya «upendo»"
+ },
+ "names": {
+  "la": "caritas",
+  "es": "amor",
+  "it": "amore",
+  "pt": "amor",
+  "fr": "amour",
+  "en": "love",
+  "de": "Liebe",
+  "pl": "miłość",
+  "tl": "pag-ibig",
+  "sw": "upendo"
+ },
+ "feast": {
+  "es": "VI Domingo de Pascua, 2 de mayo de 2027",
+  "en": "Sixth Sunday of Easter, May 2, 2027",
+  "it": "VI Domenica di Pasqua, 2 maggio 2027",
+  "pt": "VI Domingo da Páscoa, 2 de maio de 2027",
+  "fr": "VIe dimanche de Pâques, 2 mai 2027",
+  "de": "Sechster Sonntag der Osterzeit, 2. Mai 2027",
+  "la": "Dominica VI Paschae"
+ },
+ "places": [
+  {
+   "lat": 32.5,
+   "lon": 34.8917,
+   "year": "40",
+   "es": {
+    "place": "Cesarea Marítima",
+    "note": "Pedro en casa de Cornelio."
+   },
+   "en": {
+    "place": "Caesarea Maritima",
+    "note": "Peter at the house of Cornelius."
+   },
+   "it": {
+    "place": "Cesarea Marittima",
+    "note": "Pietro da Cornelio."
+   },
+   "pt": {
+    "place": "Cesareia Marítima",
+    "note": "Pedro em casa de Cornélio."
+   },
+   "fr": {
+    "place": "Césarée maritime",
+    "note": "Pierre chez Corneille."
+   },
+   "de": {
+    "place": "Caesarea Maritima",
+    "note": "Petrus bei Kornelius."
+   },
+   "la": {
+    "place": "Caesarea",
+    "note": "Petrus apud Cornelium."
+   }
+  },
+  {
+   "lat": 31.2001,
+   "lon": 29.9187,
+   "year": "373",
+   "es": {
+    "place": "Alejandría",
+    "note": "Sede de San Atanasio."
+   },
+   "en": {
+    "place": "Alexandria",
+    "note": "See of Saint Athanasius."
+   },
+   "it": {
+    "place": "Alessandria",
+    "note": "Sede di sant’Atanasio."
+   },
+   "pt": {
+    "place": "Alexandria",
+    "note": "Sede de Santo Atanásio."
+   },
+   "fr": {
+    "place": "Alexandrie",
+    "note": "Siège de saint Athanase."
+   },
+   "de": {
+    "place": "Alexandria",
+    "note": "Bischofssitz des Athanasius."
+   },
+   "la": {
+    "place": "Alexandria",
+    "note": "Sedes Athanasii."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del amor",
+   "lead": "«Ubi caritas», «donde hay caridad y amor, allí está Dios», en la música de Ola Gjeilo, porque Dios es amor; el «Credo III», la fe de Nicea que San Atanasio defendió, y «Regina caeli», la antífona de la Virgen en Pascua."
+  },
+  "en": {
+   "title": "Music of love",
+   "lead": "“Ubi caritas,” “where charity and love are, God is there,” in Ola Gjeilo’s music, for God is love; “Credo III,” the faith of Nicaea that Saint Athanasius defended; and “Regina caeli,” Our Lady’s Easter antiphon."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Ubi caritas · Gjeilo",
+   "lang": "la",
+   "sub": {
+    "es": "Motete contemporáneo",
+    "en": "Contemporary motet",
+    "it": "Mottetto contemporaneo",
+    "pt": "Moteto contemporâneo",
+    "fr": "Motet contemporain",
+    "de": "Zeitgenössische Motette",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Donde hay caridad y amor, allí está Dios»: Dios es amor.",
+    "en": "“Where charity and love are, God is there”: God is love.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Les Voix Dominicaines",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=NLn1aUqXW50"
+    }
+   ]
+  },
+  {
+   "title": "Credo III",
+   "lang": "la",
+   "sub": {
+    "es": "Símbolo de Nicea, en gregoriano",
+    "en": "Nicene Creed, in Gregorian chant",
+    "it": "Credo gregoriano",
+    "pt": "Credo gregoriano",
+    "fr": "Credo grégorien",
+    "de": "Gregorianisches Credo",
+    "la": "Symbolum"
+   },
+   "note": {
+    "es": "«Dios de Dios, luz de luz»: la fe que San Atanasio defendió toda su vida.",
+    "en": "“God from God, light from light”: the faith Saint Athanasius defended all his life.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Schola Cantorum Sancti Blasii",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=Sz85AGGUfm8"
+    }
+   ]
+  },
+  {
+   "title": "Regina caeli",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona mariana de Pascua",
+    "en": "Marian antiphon of Easter",
+    "it": "Antifona mariana di Pasqua",
+    "pt": "Antífona mariana da Páscoa",
+    "fr": "Antienne mariale de Pâques",
+    "de": "Marianische Osterantiphon",
+    "la": "Antiphona Mariana"
+   },
+   "note": {
+    "es": "«Reina del cielo, alégrate, aleluya»: comienza mayo, el mes de la Virgen.",
+    "en": "“Queen of heaven, rejoice, alleluia”: May begins, the month of Our Lady.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=fkghcNdfpxs"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=NLn1aUqXW50,Sz85AGGUfm8,fkghcNdfpxs",
+   "label": {
+    "es": "El amor: escucha las tres piezas seguidas",
+    "en": "Love: play all three pieces",
+    "it": "L’amore: ascolta tutti i brani",
+    "pt": "O amor: ouve todas as peças",
+    "fr": "L’amour : écoute les trois pièces",
+    "de": "Die Liebe: alle Stücke anhören",
+    "la": "Caritas: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 20 de junio de 2007: San Atanasio de Alejandría (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20070620.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience, June 20, 2007: Saint Athanasius of Alexandria (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070620.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "San Atanasio de Alejandría",
+   "paras": [
+    "El 20 de junio de 2007, Benedicto XVI dedicó su audiencia general a San Atanasio, obispo de Alejandría, en Egipto, en el siglo IV.",
+    "Siendo diácono y secretario del obispo Alejandro, participó en el Concilio de Nicea del año 325, que respondió a Arrio, quien negaba que Jesús fuera verdadero Dios.",
+    "En 328 sucedió a Alejandro como obispo. No quiso ceder ante los arrianos, y por eso fue desterrado cinco veces entre 336 y 366. En sus destierros difundió en Occidente la fe de Nicea y el ideal de los monjes.",
+    "Su obra más conocida es La Encarnación del Verbo. El Papa resume su gran idea: Dios es accesible. En Cristo, Dios se ha hecho cercano, y podemos vivir en comunión con él.",
+    "Atanasio escribió también sobre la divinidad del Espíritu Santo, cartas de Pascua a las Iglesias de Egipto y comentarios a los salmos.",
+    "Su Vida de San Antonio, el padre de los monjes, se leyó en todo el mundo cristiano. El Papa presenta a Atanasio como un ejemplo de quien se acerca a Dios y, por eso, se acerca a los hombres.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Saint Athanasius of Alexandria",
+   "paras": [
+    "On June 20, 2007, Benedict XVI devoted his general audience to Saint Athanasius, bishop of Alexandria, in Egypt, in the fourth century.",
+    "As deacon and secretary to Bishop Alexander, he took part in the Council of Nicaea in 325, which answered Arius, who denied that Jesus was true God.",
+    "In 328 he succeeded Alexander as bishop. He would not yield to the Arians, and for that was exiled five times between 336 and 366. In his exiles he spread the faith of Nicaea and the monastic ideal in the West.",
+    "His best-known work is On the Incarnation of the Word. The Pope sums up his great idea: God is accessible. In Christ, God has come close, and we can live in communion with him.",
+    "Athanasius also wrote on the divinity of the Holy Spirit, Easter letters to the Churches of Egypt and commentaries on the psalms.",
+    "His Life of Saint Anthony, the father of monks, was read throughout the Christian world. The Pope presents Athanasius as an example of one who draws near to God and, for that very reason, draws near to people.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}

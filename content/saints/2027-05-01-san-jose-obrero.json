@@ -1,0 +1,473 @@
+{
+ "date": "2027-05-01",
+ "slug": "san-jose-obrero",
+ "kind": "saint",
+ "image": "img/2027-05-01-san-jose-obrero.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "San José Obrero",
+  "title": "El carpintero de Nazaret",
+  "liturgy": "San José Obrero · Gn 1,26–2,3 o Col 3,14-15.17.23-24; Sal 89; Mt 13,54-58",
+  "virtue": "Laboriosidad",
+  "gesture": "Hoy haz tu trabajo con cuidado, ofreciéndoselo a Dios.",
+  "prayer": "Señor Jesús, hoy fuiste a tu pueblo, enseñabas en la sinagoga, y la gente decía asombrada: ¿de dónde saca este esa sabiduría y esos milagros? ¿No es el hijo del carpintero? ¿No se llama su madre María? Señor, tú quisiste aprender a trabajar en el taller de José, con sus manos y su paciencia. San Pablo nos dice hoy: todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres. Haz prósperas, Señor, las obras de nuestras manos. Bendice hoy mi trabajo y el de todos los que trabajan, y da trabajo digno a quien no lo tiene, por la intercesión de San José. Amén.",
+  "life": [
+   "El 1 de mayo, día en que muchos países celebran a los trabajadores, la Iglesia recuerda a San José Obrero. El papa Pío XII instituyó esta fiesta en 1955, para que los trabajadores tuvieran un modelo y un protector.",
+   "Los Evangelios llaman a Jesús «el hijo del carpintero». La palabra griega que usan, téktōn, se refiere a quien trabaja la madera o la construcción: un oficio duro y no muy bien pagado. Jesús aprendió ese oficio de José.",
+   "En Nazaret, José ganó con sus manos el pan de la Sagrada Familia. Durante años, el Hijo de Dios trabajó junto a él en un taller de pueblo, y así dio dignidad a todo trabajo honrado.",
+   "Hoy rezamos por todos los que trabajan, por los que buscan empleo, por quienes trabajan en condiciones injustas y por los que ya no pueden trabajar. San José es su patrono y su intercesor."
+  ],
+  "facts": [
+   "Pío XII instituyó la fiesta de San José Obrero en 1955.",
+   "Los Evangelios llaman a Jesús «el hijo del carpintero».",
+   "Jesús aprendió el oficio de José en Nazaret."
+  ],
+  "book": {
+   "title": "San José, el carpintero",
+   "author": "Francisco, 2022",
+   "quote": "El trabajo es una unción de dignidad y esto es importante.",
+   "cite": "Audiencia general del 12 de enero de 2022",
+   "note": "Una de las catequesis del papa Francisco sobre San José, dedicada a su trabajo de carpintero y a la dignidad del trabajo."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de mayo de 2027: San José Obrero",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-01"
+   },
+   {
+    "label": "Vatican News · Santos del 1 de mayo: San José Obrero",
+    "url": "https://www.vaticannews.va/es/santos/05/01.html"
+   },
+   {
+    "label": "Francisco · Audiencia general del 12 de enero de 2022: San José, el carpintero (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220112-udienza-generale.html"
+   }
+  ],
+  "nameNote": "José viene del hebreo «Yosef»: Dios añadirá."
+ },
+ "en": {
+  "name": "Saint Joseph the Worker",
+  "title": "The carpenter of Nazareth",
+  "liturgy": "Saint Joseph the Worker · Gn 1:26–2:3 or Col 3:14-15, 17, 23-24; Ps 90; Mt 13:54-58",
+  "virtue": "Diligence",
+  "gesture": "Today do your work carefully, offering it to God.",
+  "prayer": "Lord Jesus, today you went to your native place and taught in the synagogue, and the people were astonished and said: where did this man get such wisdom and mighty deeds? Is he not the carpenter’s son? Is not his mother named Mary? Lord, you chose to learn to work in Joseph’s workshop, with his hands and his patience. Saint Paul tells us today: whatever you do, do from the heart, as for the Lord and not for others. Prosper, Lord, the work of our hands. Bless my work today and that of all who work, and give decent work to those who have none, through the intercession of Saint Joseph. Amen.",
+  "life": [
+   "On May 1, a day when many countries celebrate workers, the Church remembers Saint Joseph the Worker. Pope Pius XII instituted this feast in 1955, so that workers would have a model and a protector.",
+   "The Gospels call Jesus “the carpenter’s son.” The Greek word they use, tekton, refers to someone who works in wood or building: a hard trade and not well paid. Jesus learned that trade from Joseph.",
+   "In Nazareth, Joseph earned the Holy Family’s bread with his hands. For years the Son of God worked beside him in a village workshop, and so gave dignity to all honest work.",
+   "Today we pray for all who work, for those looking for work, for those who work in unjust conditions and for those who can no longer work. Saint Joseph is their patron and intercessor."
+  ],
+  "facts": [
+   "Pius XII instituted the feast of Saint Joseph the Worker in 1955.",
+   "The Gospels call Jesus “the carpenter’s son.”",
+   "Jesus learned Joseph’s trade in Nazareth."
+  ],
+  "book": {
+   "title": "Saint Joseph the carpenter",
+   "author": "Pope Francis, 2022",
+   "quote": "",
+   "cite": "",
+   "note": "One of Pope Francis’s catecheses on Saint Joseph, devoted to his work as a carpenter and to the dignity of work."
+  },
+  "sources": [
+   {
+    "label": "Pope Francis · General Audience, January 12, 2022: Saint Joseph the carpenter (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/audiences/2022/documents/20220112-udienza-generale.html"
+   }
+  ],
+  "nameNote": "Joseph comes from the Hebrew “Yosef”: God will add."
+ },
+ "it": {
+  "name": "San Giuseppe Lavoratore",
+  "title": "Il falegname di Nazaret",
+  "liturgy": "",
+  "virtue": "Laboriosità",
+  "gesture": "Oggi fai con cura il tuo lavoro, offrendolo a Dio.",
+  "prayer": "Signore, rendi salda l’opera delle nostre mani. Amen.",
+  "life": [
+   "Pio XII istituì la festa nel 1955."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Ioseph faber",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de mayo de 2027: San José Obrero",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São José Operário",
+  "title": "O carpinteiro de Nazaré",
+  "liturgy": "",
+  "virtue": "Laboriosidade",
+  "gesture": "Hoje faz o teu trabalho com cuidado, oferecendo-o a Deus.",
+  "prayer": "Senhor, faz prosperar a obra das nossas mãos. Amém.",
+  "life": [
+   "Pio XII instituiu a festa em 1955."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Ioseph faber",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de mayo de 2027: San José Obrero",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Joseph travailleur",
+  "title": "Le charpentier de Nazareth",
+  "liturgy": "",
+  "virtue": "Ardeur au travail",
+  "gesture": "Aujourd’hui, fais ton travail avec soin, en l’offrant à Dieu.",
+  "prayer": "Seigneur, consolide l’ouvrage de nos mains. Amen.",
+  "life": [
+   "Pie XII institua la fête en 1955."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Ioseph faber",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de mayo de 2027: San José Obrero",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Josef der Arbeiter",
+  "title": "Der Zimmermann von Nazaret",
+  "liturgy": "",
+  "virtue": "Fleiß",
+  "gesture": "Tu heute deine Arbeit sorgfältig und schenke sie Gott.",
+  "prayer": "Herr, lass gedeihen das Werk unserer Hände. Amen.",
+  "life": [
+   "Pius XII. führte das Fest 1955 ein."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Ioseph faber",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de mayo de 2027: San José Obrero",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Ioseph Opifex",
+  "title": "Faber Nazarenus",
+  "liturgy": "",
+  "virtue": "Industria",
+  "gesture": "Hodie opus tuum Deo offer.",
+  "prayer": "Opus manuum nostrarum dirige, Domine. Amen.",
+  "life": [
+   "Festum anno MCMLV institutum."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Ioseph faber",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de mayo de 2027: San José Obrero",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Ioseph",
+  "es": "José",
+  "it": "Giuseppe",
+  "pt": "José",
+  "fr": "Joseph",
+  "en": "Joseph",
+  "de": "Josef",
+  "pl": "Józef",
+  "tl": "Jose",
+  "sw": "Yosefu"
+ },
+ "feast": {
+  "es": "1 de mayo",
+  "en": "May 1",
+  "it": "1 maggio",
+  "pt": "1 de maio",
+  "fr": "1er mai",
+  "de": "1. Mai",
+  "la": "Kalendis Maiis"
+ },
+ "places": [
+  {
+   "lat": 32.7022,
+   "lon": 35.2978,
+   "year": "10",
+   "es": {
+    "place": "Nazaret",
+    "note": "El taller de José, donde trabajó Jesús."
+   },
+   "en": {
+    "place": "Nazareth",
+    "note": "Joseph’s workshop, where Jesus worked."
+   },
+   "it": {
+    "place": "Nazaret",
+    "note": "La bottega di Giuseppe."
+   },
+   "pt": {
+    "place": "Nazaré",
+    "note": "A oficina de José."
+   },
+   "fr": {
+    "place": "Nazareth",
+    "note": "L’atelier de Joseph."
+   },
+   "de": {
+    "place": "Nazaret",
+    "note": "Die Werkstatt Josefs."
+   },
+   "la": {
+    "place": "Nazareth",
+    "note": "Officina Ioseph."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San José Obrero",
+   "lead": "«Te Ioseph celebrent», «que te celebren, José, los ejércitos del cielo», el himno de su fiesta; «The heavens are telling», «los cielos cuentan la gloria de Dios», de La Creación de Haydn, para la primera lectura sobre la obra de Dios, y «Iste confessor», el himno de los santos confesores."
+  },
+  "en": {
+   "title": "Music for Saint Joseph the Worker",
+   "lead": "“Te Ioseph celebrent,” “let the hosts of heaven celebrate you, Joseph,” the hymn of his feast; “The heavens are telling” from Haydn’s Creation, for the first reading on God’s work; and “Iste confessor,” the hymn of holy confessors."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Te Ioseph celebrent",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de San José",
+    "en": "Hymn of Saint Joseph",
+    "it": "Inno di san Giuseppe",
+    "pt": "Hino de São José",
+    "fr": "Hymne de saint Joseph",
+    "de": "Hymnus zum hl. Josef",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "El himno de las vísperas de San José, el esposo de María y el carpintero de Nazaret.",
+    "en": "The hymn of Vespers of Saint Joseph, husband of Mary and carpenter of Nazareth.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Meditation and Hymns",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=5owi6_6TbwI"
+    }
+   ]
+  },
+  {
+   "title": "The heavens are telling · Haydn",
+   "lang": "en",
+   "sub": {
+    "es": "Coro de «La Creación»",
+    "en": "Chorus from The Creation",
+    "it": "Coro da La Creazione",
+    "pt": "Coro de A Criação",
+    "fr": "Chœur de La Création",
+    "de": "Chor aus der Schöpfung",
+    "la": "Chorus"
+   },
+   "note": {
+    "es": "La primera lectura de hoy cuenta la obra de Dios en la creación: el hombre trabaja continuando esa obra.",
+    "en": "Today’s first reading tells of God’s work in creation: we work by continuing that work.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Bel Canto Company, Greensboro",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=fGTl5jFZNUk"
+    }
+   ]
+  },
+  {
+   "title": "Iste confessor",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de los santos confesores",
+    "en": "Hymn of holy confessors",
+    "it": "Inno dei confessori",
+    "pt": "Hino dos confessores",
+    "fr": "Hymne des confesseurs",
+    "de": "Hymnus der Bekenner",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "Para un santo que confesó su fe sin grandes palabras, con una vida fiel y trabajadora.",
+    "en": "For a saint who confessed his faith without great words, by a faithful, hard-working life.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Pieter Stevens",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=bfMy8JDl6Hg"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=5owi6_6TbwI,fGTl5jFZNUk,bfMy8JDl6Hg",
+   "label": {
+    "es": "San José Obrero: escucha las tres piezas seguidas",
+    "en": "Saint Joseph the Worker: play all three pieces",
+    "it": "San Giuseppe Lavoratore: ascolta tutti i brani",
+    "pt": "São José Operário: ouve todas as peças",
+    "fr": "Saint Joseph travailleur : écoute les trois pièces",
+    "de": "Hl. Josef der Arbeiter: alle Stücke anhören",
+    "la": "S. Ioseph Opifex: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Francisco · Audiencia general del 12 de enero de 2022: San José, el carpintero (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/audiences/2022/documents/20220112-udienza-generale.html",
+    "lang": "es"
+   },
+   {
+    "label": "Pope Francis · General Audience, January 12, 2022: Saint Joseph the carpenter (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/audiences/2022/documents/20220112-udienza-generale.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "San José, el carpintero",
+   "paras": [
+    "El 12 de enero de 2022, el papa Francisco continuó su serie de catequesis sobre San José y la dedicó a su trabajo de carpintero.",
+    "Explica que la palabra griega téktōn que usan los Evangelios abarcaba varios oficios de la madera y la construcción. Era un trabajo duro y mal pagado en la Palestina del siglo I.",
+    "Jesús aprendió el oficio de su padre. Por eso la gente de Nazaret se escandalizaba: ¿cómo podía el hijo del carpintero tener tanta sabiduría y hacer milagros? Es el Evangelio de hoy.",
+    "El Papa recuerda a los trabajadores de hoy que sufren: la explotación, el trabajo en negro, el trabajo infantil, los accidentes laborales y el desempleo, que tantos sufrieron durante la pandemia.",
+    "Dice que el trabajo es parte de la dignidad de la persona: con él nos expresamos, servimos a los demás y nos santificamos. El trabajo es una unción de dignidad, y la Iglesia debe ayudar a devolverle su valor, más allá de la ganancia.",
+    "Termina rezando una oración que San Pablo VI dirigió a San José en 1969, pidiendo su protección para los trabajadores y la paz del mundo.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Saint Joseph the carpenter",
+   "paras": [
+    "On January 12, 2022, Pope Francis continued his series of catecheses on Saint Joseph and devoted it to his work as a carpenter.",
+    "He explains that the Greek word tekton the Gospels use covered several trades in wood and building. It was hard, poorly paid work in first-century Palestine.",
+    "Jesus learned his father’s trade. That is why the people of Nazareth were scandalized: how could the carpenter’s son have such wisdom and work miracles? It is today’s Gospel.",
+    "The Pope remembers today’s workers who suffer: exploitation, undeclared work, child labor, workplace accidents and unemployment, which so many suffered during the pandemic.",
+    "He says work is part of a person’s dignity: through it we express ourselves, serve others and become holy. Work is an anointing of dignity, and the Church must help restore its value beyond profit.",
+    "He closes by praying a prayer Saint Paul VI addressed to Saint Joseph in 1969, asking his protection for workers and for peace in the world.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
