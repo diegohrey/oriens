@@ -21,7 +21,7 @@ D = {'date': '2027-04-07', 'slug': 'san-juan-bautista-de-la-salle', 'kind': 'sai
  'es': {'name': 'San Juan Bautista de La Salle', 'title': 'Escuelas para los niños pobres', 'am': AM, 'pm': PM,
   'liturgy': 'Memoria de San Juan Bautista de La Salle, presbítero · Hch 5,17-26; Sal 33; Jn 3,16-21',
   'virtue': 'Paciencia',
-  'gesture': 'Hoy da las gracias a un maestro que te enseñó algo importante.',
+  'gesture': 'Hoy agradece a un maestro que te enseñó algo importante.',
   'life': ['Juan Bautista de La Salle nació en Reims, en Francia, en 1651, en una familia acomodada. Fue ordenado sacerdote y era canónigo de la catedral, con una vida cómoda y asegurada.',
            'Un encuentro con un laico que quería abrir escuelas para niños pobres cambió su vida. Empezó a ayudar a unos maestros, los recibió en su casa y poco a poco renunció a su cargo y a su fortuna para vivir como ellos.',
            'Con ellos fundó los Hermanos de las Escuelas Cristianas, religiosos laicos dedicados a enseñar gratis a los niños pobres. Enseñaban en francés, no en latín, agrupaban a los alumnos por niveles y preparaban a los maestros para su tarea.',
