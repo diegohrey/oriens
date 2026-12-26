@@ -1,0 +1,503 @@
+{
+ "date": "2027-01-23",
+ "slug": "san-ildefonso-de-toledo",
+ "kind": "saint",
+ "image": "img/2027-01-23-san-ildefonso-de-toledo.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "medieval",
+ "es": {
+  "name": "San Ildefonso de Toledo",
+  "title": "Obispo, devoto de la Virgen",
+  "liturgy": "Sábado de la II semana del tiempo ordinario · memoria libre de Santa María en sábado · se recuerda a San Ildefonso, obispo de Toledo",
+  "virtue": "La devoción filial a María",
+  "gesture": "Hoy reza un Avemaría despacio y dile a María, con tus palabras, lo que llevas en el corazón.",
+  "prayer": "San Ildefonso de Toledo, tu padre no quería que fueras monje, y tú seguiste el camino que Dios te mostraba. Fuiste abad de tu monasterio y después obispo de tu ciudad. Amaste mucho a la Virgen María y escribiste un libro entero en su honor. Lo empezaste con una oración: mi Señora, Madre de mi Señor. Hoy es sábado, el día que la Iglesia dedica a María. Queremos rezarle con tu misma confianza, como hijos que hablan con su madre. Santa María, pide para nosotros el Espíritu Santo, para conocer a tu Hijo y amarlo de verdad. Bendice a los obispos y a los sacerdotes, y a todos los que enseñan la fe con paciencia y con cariño. Amén.",
+  "life": [
+   "Ildefonso vivió en el siglo VII en Toledo, en la Hispania de los visigodos. Venía de una familia distinguida y era sobrino de San Eugenio, obispo de Toledo antes que él.",
+   "Contra la voluntad firme de su padre, entró en el monasterio de Agali, cerca de la ciudad, y con el tiempo llegó a ser su abad. Un relato escrito un siglo después dice que fue discípulo de San Isidoro de Sevilla.",
+   "A finales del año 657 el rey Recesvinto lo llamó a ser obispo de Toledo, y gobernó la diócesis algo más de nueve años. Escribió un libro en defensa de la virginidad perpetua de María, una obra sobre hombres ilustres de la Iglesia de Toledo y un tratado sobre el bautismo.",
+   "Partió hacia Dios el 23 de enero de 667 y fue sepultado en la basílica de Santa Leocadia. Relatos posteriores cuentan que la Virgen se le apareció y le regaló una casulla por su amor a ella; por eso se le pinta recibiéndola de sus manos."
+  ],
+  "facts": [
+   "Era sobrino de San Eugenio, su antecesor como obispo de Toledo, según la Enciclopedia Católica.",
+   "Escribió un libro sobre la virginidad perpetua de María, que empieza con una oración a ella.",
+   "La tradición cuenta que la Virgen le regaló una casulla, y así se le representa."
+  ],
+  "book": {
+   "title": "Sobre la virginidad perpetua de Santa María",
+   "author": "San Ildefonso de Toledo, entre 657 y 667",
+   "quote": "",
+   "cite": "",
+   "note": "El libro que Ildefonso escribió en honor de María. Empieza con una oración en la que la llama «mi Señora» y pide el Espíritu para hablar bien de ella."
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Ildephonsus (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07649b.htm"
+   },
+   {
+    "label": "Universidad de Oxford, Cult of Saints · Ildefonso empieza su obra Sobre la virginidad de Santa María con una oración (en inglés)",
+    "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E05940_Ildefonsus_of_Toledo_Spain_begins_his_work_On_the_Virginity_of_Holy_Mary_with_an_elaborate_prayer_to_Mary_mother_of_Christ_S00033_Composed_in_Latin_in_Toledo_before_667_/13876778"
+   },
+   {
+    "label": "EWTN · Lecturas del 23 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-23"
+   }
+  ],
+  "nameNote": "«Ildefonso» viene del germánico de los visigodos: hild, «combate», y funs, «dispuesto»."
+ },
+ "en": {
+  "name": "Saint Ildephonsus of Toledo",
+  "title": "Bishop, devoted to the Virgin",
+  "liturgy": "Saturday of the Second Week in Ordinary Time · optional memorial of Saint Mary on Saturday · Saint Ildephonsus, bishop of Toledo, is remembered",
+  "virtue": "Filial devotion to Mary",
+  "gesture": "Today pray a Hail Mary slowly and tell Mary, in your own words, what is in your heart.",
+  "prayer": "Saint Ildephonsus of Toledo, your father did not want you to become a monk, and you followed the path God showed you. You were abbot of your monastery and then bishop of your city. You loved the Virgin Mary deeply and wrote a whole book in her honor. You began it with a prayer: my Lady, Mother of my Lord. Today is Saturday, the day the Church dedicates to Mary. We want to pray to her with your same trust, like children speaking to their mother. Holy Mary, ask the Holy Spirit for us, so that we may know your Son and truly love him. Bless bishops and priests, and all who teach the faith with patience and love. Amen.",
+  "life": [
+   "Ildephonsus lived in the 7th century in Toledo, in Visigothic Spain. He came from a distinguished family and was the nephew of Saint Eugenius, bishop of Toledo before him.",
+   "Against his father’s strong opposition, he entered the monastery of Agali, near the city, and in time became its abbot. An account written a century later says he was a disciple of Saint Isidore of Seville.",
+   "Toward the end of 657 King Reccesvinth called him to be bishop of Toledo, and he governed the diocese a little more than nine years. He wrote a book defending Mary’s perpetual virginity, a work on illustrious men of the Church of Toledo and a treatise on baptism.",
+   "He went home to God on January 23, 667, and was buried in the basilica of Saint Leocadia. Later accounts tell that the Virgin appeared to him and gave him a chasuble for his love of her; so he is painted receiving it from her hands."
+  ],
+  "facts": [
+   "He was the nephew of Saint Eugenius, his predecessor as bishop of Toledo, according to the Catholic Encyclopedia.",
+   "He wrote a book on Mary’s perpetual virginity, which begins with a prayer to her.",
+   "Tradition says the Virgin gave him a chasuble, and he is shown that way."
+  ],
+  "book": {
+   "title": "On the Perpetual Virginity of Holy Mary",
+   "author": "Saint Ildephonsus of Toledo, between 657 and 667",
+   "quote": "My Lady, my Ruler, who rules over me, my Lord’s Mother.",
+   "cite": "Opening prayer, tr. Cult of Saints, Oxford",
+   "note": "The book Ildephonsus wrote in Mary’s honor. It begins with a prayer calling her “my Lady” and asking for the Spirit to speak rightly of her."
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Ildephonsus (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07649b.htm"
+   },
+   {
+    "label": "University of Oxford, Cult of Saints · Ildefonsus begins On the Virginity of Holy Mary with a prayer to Mary",
+    "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E05940_Ildefonsus_of_Toledo_Spain_begins_his_work_On_the_Virginity_of_Holy_Mary_with_an_elaborate_prayer_to_Mary_mother_of_Christ_S00033_Composed_in_Latin_in_Toledo_before_667_/13876778"
+   }
+  ],
+  "nameNote": "“Ildephonsus” comes from Visigothic Germanic: hild, “battle,” and funs, “ready.”"
+ },
+ "it": {
+  "name": "Sant’Ildefonso di Toledo",
+  "title": "Vescovo, devoto della Vergine",
+  "liturgy": "",
+  "virtue": "La devozione filiale a Maria",
+  "gesture": "Oggi prega un’Ave Maria con calma.",
+  "prayer": "Sant’Ildefonso, insegnaci ad amare Maria come figli. Amen.",
+  "life": [
+   "Abate e vescovo di Toledo, scrisse un libro in onore della verginità di Maria."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De virginitate perpetua S. Mariae",
+   "author": "S. Ildephonsus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Ildephonsus (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07649b.htm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Ildefonso de Toledo",
+  "title": "Bispo, devoto da Virgem",
+  "liturgy": "",
+  "virtue": "A devoção filial a Maria",
+  "gesture": "Hoje reza uma Ave-Maria com calma.",
+  "prayer": "Santo Ildefonso, ensina-nos a amar Maria como filhos. Amém.",
+  "life": [
+   "Abade e bispo de Toledo, escreveu um livro em honra da virgindade de Maria."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De virginitate perpetua S. Mariae",
+   "author": "S. Ildephonsus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Ildephonsus (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07649b.htm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Ildefonse de Tolède",
+  "title": "Évêque, dévot de la Vierge",
+  "liturgy": "",
+  "virtue": "La dévotion filiale à Marie",
+  "gesture": "Aujourd’hui, prie un Je vous salue Marie lentement.",
+  "prayer": "Saint Ildefonse, apprends-nous à aimer Marie comme ses enfants. Amen.",
+  "life": [
+   "Abbé puis évêque de Tolède, il écrivit un livre en l’honneur de la virginité de Marie."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De virginitate perpetua S. Mariae",
+   "author": "S. Ildephonsus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Ildephonsus (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07649b.htm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Ildefons von Toledo",
+  "title": "Bischof, Marienverehrer",
+  "liturgy": "",
+  "virtue": "Kindliche Marienliebe",
+  "gesture": "Bete heute langsam ein Ave Maria.",
+  "prayer": "Heiliger Ildefons, lehre uns, Maria wie Kinder zu lieben. Amen.",
+  "life": [
+   "Abt und Bischof von Toledo, schrieb ein Buch zur Ehre der Jungfräulichkeit Mariens."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De virginitate perpetua S. Mariae",
+   "author": "S. Ildephonsus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Ildephonsus (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07649b.htm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Ildephonsus Toletanus",
+  "title": "Episcopus",
+  "liturgy": "",
+  "virtue": "Pietas filialis erga Mariam",
+  "gesture": "Hodie lente Ave Maria ora.",
+  "prayer": "Sancte Ildephonse, doce nos Mariam diligere. Amen.",
+  "life": [
+   "Abbas et episcopus Toletanus, de virginitate Mariae scripsit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De virginitate perpetua S. Mariae",
+   "author": "S. Ildephonsus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "Catholic Encyclopedia · St. Ildephonsus (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07649b.htm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Ildephonsus",
+  "es": "Ildefonso",
+  "it": "Ildefonso",
+  "pt": "Ildefonso",
+  "fr": "Ildefonse",
+  "en": "Ildephonsus",
+  "de": "Ildefons",
+  "pl": "Ildefons",
+  "tl": "Ildefonso",
+  "sw": "Ildefonso"
+ },
+ "feast": {
+  "es": "23 de enero",
+  "en": "January 23",
+  "it": "23 gennaio",
+  "pt": "23 de janeiro",
+  "fr": "23 janvier",
+  "de": "23. Januar",
+  "la": "Die XXIII Ianuarii"
+ },
+ "places": [
+  {
+   "lat": 39.8628,
+   "lon": -4.0273,
+   "year": "657",
+   "es": {
+    "place": "Toledo",
+    "note": "Abad de Agali y obispo de Toledo."
+   },
+   "en": {
+    "place": "Toledo",
+    "note": "Abbot of Agali and bishop of Toledo."
+   },
+   "it": {
+    "place": "Toledo",
+    "note": "Abate e vescovo."
+   },
+   "pt": {
+    "place": "Toledo",
+    "note": "Abade e bispo."
+   },
+   "fr": {
+    "place": "Tolède",
+    "note": "Abbé et évêque."
+   },
+   "de": {
+    "place": "Toledo",
+    "note": "Abt und Bischof."
+   },
+   "la": {
+    "place": "Toletum",
+    "note": "Abbas et episcopus."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Ildefonso",
+   "lead": "Un canto de la antigua liturgia hispana, que Ildefonso rezaba en Toledo, y la Salve de Tomás Luis de Victoria en su versión de la catedral de Toledo."
+  },
+  "en": {
+   "title": "Music for Saint Ildephonsus",
+   "lead": "A chant of the ancient Hispanic liturgy that Ildephonsus prayed in Toledo, and Tomás Luis de Victoria’s Salve Regina in its Toledo Cathedral version."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Gratias Dei Patris",
+   "lang": "la",
+   "sub": {
+    "es": "Canto mozárabe, liturgia hispana",
+    "en": "Mozarabic chant, Hispanic liturgy",
+    "it": "Canto mozarabico",
+    "pt": "Canto moçárabe",
+    "fr": "Chant mozarabe",
+    "de": "Mozarabischer Gesang",
+    "la": "Cantus Mozarabicus"
+   },
+   "note": {
+    "es": "Un canto del rito hispano o mozárabe, la liturgia propia de Hispania en tiempos de Ildefonso, que todavía se celebra en Toledo.",
+    "en": "A chant of the Hispanic or Mozarabic rite, the liturgy of Spain in Ildephonsus’s time, still celebrated in Toledo.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Canto mozárabe",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=1L1rMHXvrpE"
+    }
+   ]
+  },
+  {
+   "title": "Salve Regina · Victoria (versión toledana)",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona a 8 voces",
+    "en": "Antiphon for 8 voices",
+    "it": "Antifona a 8 voci",
+    "pt": "Antífona a 8 vozes",
+    "fr": "Antienne à 8 voix",
+    "de": "Antiphon zu 8 Stimmen",
+    "la": "Antiphona"
+   },
+   "note": {
+    "es": "La Salve del gran compositor de Ávila, en la versión que se cantaba en la catedral de Toledo, la ciudad de Ildefonso.",
+    "en": "The Salve Regina of the great composer from Ávila, in the version sung at Toledo Cathedral, Ildephonsus’s city.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "Salve, Regina, mater misericordiae,\nvita, dulcedo et spes nostra, salve."
+   ],
+   "tr": {
+    "es": [
+     "Dios te salve, Reina y Madre de misericordia,\nvida, dulzura y esperanza nuestra, Dios te salve."
+    ],
+    "en": [
+     "Hail, holy Queen, mother of mercy,\nour life, our sweetness and our hope."
+    ],
+    "it": [
+     ""
+    ],
+    "pt": [
+     ""
+    ],
+    "fr": [
+     ""
+    ],
+    "de": [
+     ""
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Ensemble Plus Ultra",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=UgFtpeqVaNY"
+    }
+   ]
+  },
+  {
+   "title": "Ave maris stella",
+   "lang": "la",
+   "sub": {
+    "es": "Himno gregoriano de las vísperas de la Virgen",
+    "en": "Gregorian vespers hymn of the Virgin",
+    "it": "Inno gregoriano",
+    "pt": "Hino gregoriano",
+    "fr": "Hymne grégorienne",
+    "de": "Gregorianischer Hymnus",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "El himno del sábado de María: «Salve, estrella del mar».",
+    "en": "The hymn for Mary’s Saturday: “Hail, star of the sea.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Canto gregoriano",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=83VCRk8nMkw"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=1L1rMHXvrpE,UgFtpeqVaNY,83VCRk8nMkw",
+   "label": {
+    "es": "San Ildefonso: escucha las tres piezas seguidas",
+    "en": "Saint Ildephonsus: play all three pieces",
+    "it": "Sant’Ildefonso: ascolta tutti i brani",
+    "pt": "Santo Ildefonso: ouve todas as peças",
+    "fr": "Saint Ildefonse : écoute les trois pièces",
+    "de": "Heiliger Ildefons: alle Stücke anhören",
+    "la": "S. Ildephonsus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Universidad de Oxford, Cult of Saints · Ildefonso empieza su obra Sobre la virginidad de Santa María con una oración (en inglés)",
+    "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E05940_Ildefonsus_of_Toledo_Spain_begins_his_work_On_the_Virginity_of_Holy_Mary_with_an_elaborate_prayer_to_Mary_mother_of_Christ_S00033_Composed_in_Latin_in_Toledo_before_667_/13876778",
+    "lang": "en"
+   },
+   {
+    "label": "Catholic Encyclopedia · St. Ildephonsus (New Advent)",
+    "url": "https://www.newadvent.org/cathen/07649b.htm",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Sobre la virginidad perpetua de Santa María",
+   "paras": [
+    "Ildefonso escribió este libro siendo obispo de Toledo, entre los años 657 y 667. Su título completo dice que es contra tres que no creían: defiende la virginidad perpetua de María frente a quienes la negaban.",
+    "Lo más conocido del libro es su comienzo: una larga oración a María. Ildefonso la llama su Señora y la Madre de su Señor, y le pide al Espíritu de Dios saber conocer, decir y amar lo que es verdad sobre ella.",
+    "En esa oración la alaba como bendita entre las mujeres, elegida por Dios y saludada por el ángel, virgen que da a luz a Dios y permanece pura. Y termina prometiendo alabarla y servirla.",
+    "Detrás de la defensa de la doctrina hay un hombre que ama. Ildefonso no escribe sobre María desde lejos: le habla a ella mientras escribe, como un hijo.",
+    "Por este amor, los relatos posteriores contaron que la Virgen le regaló una casulla, y Toledo lo tiene como uno de sus grandes santos.",
+    "Sigue sirviendo una idea sencilla: antes de hablar de Dios o de María, pedir el Espíritu Santo para hablar con verdad y con amor.",
+    "Para un cuarto de hora, lee la descripción de la oración inicial en el registro del proyecto Cult of Saints de la Universidad de Oxford, en inglés."
+   ]
+  },
+  "en": {
+   "title": "On the Perpetual Virginity of Holy Mary",
+   "paras": [
+    "Ildephonsus wrote this book as bishop of Toledo, between 657 and 667. Its full title says it is against three unbelievers: it defends Mary’s perpetual virginity against those who denied it.",
+    "The best-known part of the book is its beginning: a long prayer to Mary. Ildephonsus calls her his Lady and the Mother of his Lord, and asks the Spirit of God to know, speak and love what is true of her.",
+    "In that prayer he praises her as blessed among women, chosen by God and greeted by the angel, a virgin who gives birth to God and remains pure. And he ends by promising to praise and serve her.",
+    "Behind the defense of doctrine is a man who loves. Ildephonsus does not write about Mary from a distance: he speaks to her as he writes, like a son.",
+    "Because of this love, later accounts told that the Virgin gave him a chasuble, and Toledo honors him as one of its great saints.",
+    "One simple idea still helps: before speaking of God or of Mary, ask the Holy Spirit to speak truthfully and lovingly.",
+    "For a quarter of an hour, read the description of the opening prayer in the Cult of Saints record of the University of Oxford."
+   ]
+  }
+ }
+}

@@ -1,0 +1,553 @@
+{
+ "date": "2027-01-24",
+ "slug": "iii-domingo-del-tiempo-ordinario",
+ "kind": "feast",
+ "image": "img/2027-01-24-iii-domingo-del-tiempo-ordinario.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "III Domingo del Tiempo Ordinario",
+  "title": "Domingo de la Palabra de Dios · con San Francisco de Sales",
+  "liturgy": "III Domingo del tiempo ordinario, ciclo B · Domingo de la Palabra de Dios · Jon 3; Sal 25; 1 Cor 7; Mc 1,14-20 · se recuerda a San Francisco de Sales",
+  "virtue": "La escucha de la Palabra",
+  "gesture": "Hoy lee despacio el Evangelio del domingo, Marcos 1,14-20, y quédate con una frase para toda la semana.",
+  "prayer": "Señor Jesús, hoy es domingo, el domingo de la Palabra de Dios. En el Evangelio pasas por la orilla del lago y dices: el tiempo se ha cumplido, el Reino de Dios está cerca, conviértanse y crean en el Evangelio. Simón y Andrés dejaron las redes, Santiago y Juan dejaron la barca y te siguieron. Hoy también nos llamas a nosotros, en el trabajo, en la casa, en lo que hacemos cada día. Danos un corazón que escuche tu Palabra y no la deje para mañana. Hoy recordamos a San Francisco de Sales, que enseñó que todos podemos ser santos en nuestra propia vida. Que tu Palabra esté en nuestras casas, en nuestras manos y en nuestra boca. Amén.",
+  "life": [
+   "En el Evangelio de este domingo, Jesús empieza a predicar en Galilea: «El tiempo se ha cumplido y el Reino de Dios está al llegar; convertíos y creed en el Evangelio». Luego, junto al lago, llama a Simón y a Andrés, y después a Santiago y a Juan: «Seguidme y haré que seáis pescadores de hombres». Ellos dejan las redes y lo siguen.",
+   "La primera lectura cuenta cómo Jonás predica en Nínive, y la ciudad entera se convierte. Desde 2019, el tercer domingo del tiempo ordinario es también el Domingo de la Palabra de Dios, que el papa Francisco instituyó con la carta Aperuit illis.",
+   "Este domingo cae el 24 de enero, día de San Francisco de Sales. Nació en 1567 en una familia noble de Saboya, estudió en París y se doctoró en derecho en Padua. Hacia los veinte años pasó por una crisis interior muy honda y salió de ella decidiendo amar a Dios sin esperar nada a cambio.",
+   "Fue ordenado sacerdote en 1593 y fue obispo de Ginebra desde 1602, con sede en Annecy. Escribió la Introducción a la vida devota y el Tratado del amor de Dios, y fundó con Santa Juana Francisca de Chantal la Orden de la Visitación. Partió hacia Dios en 1622, a los 55 años, y el papa Pío IX lo proclamó doctor de la Iglesia."
+  ],
+  "facts": [
+   "El Evangelio de este domingo, ciclo B, es Marcos 1,14-20: la llamada de los primeros pescadores.",
+   "El papa Francisco dedicó el tercer domingo del tiempo ordinario a la Palabra de Dios en 2019, con la carta Aperuit illis.",
+   "San Francisco de Sales escribió su Introducción a la vida devota para los que viven en la ciudad, en el matrimonio y en el trabajo, recuerda Benedicto XVI."
+  ],
+  "book": {
+   "title": "Aperuit illis",
+   "author": "Papa Francisco, 2019",
+   "quote": "La Biblia no puede ser sólo patrimonio de algunos.",
+   "cite": "Aperuit illis, 4",
+   "note": "La carta breve con la que el papa Francisco creó el Domingo de la Palabra de Dios. Se lee en un rato y explica por qué la Biblia es para todos."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 24 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-24"
+   },
+   {
+    "label": "Francisco · Aperuit illis, carta apostólica que instituye el Domingo de la Palabra de Dios, 30 de septiembre de 2019 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/motu_proprio/documents/papa-francesco-motu-proprio-20190930_aperuit-illis.html"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 2 de marzo de 2011: San Francisco de Sales (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110302.html"
+   }
+  ],
+  "nameNote": "«Palabra de Dios» traduce el latín Verbum Dei; en el Evangelio de Juan, el Verbo es Jesús mismo."
+ },
+ "en": {
+  "name": "Third Sunday in Ordinary Time",
+  "title": "Sunday of the Word of God · with Saint Francis de Sales",
+  "liturgy": "Third Sunday in Ordinary Time, Year B · Sunday of the Word of God · Jon 3; Ps 25; 1 Cor 7; Mk 1:14-20 · Saint Francis de Sales is remembered",
+  "virtue": "Listening to the Word",
+  "gesture": "Today read Sunday’s Gospel slowly, Mark 1:14-20, and keep one sentence with you all week.",
+  "prayer": "Lord Jesus, today is Sunday, the Sunday of the Word of God. In the Gospel you walk along the lakeshore and say: the time is fulfilled, the Kingdom of God is near, repent and believe in the Gospel. Simon and Andrew left their nets, James and John left the boat and followed you. Today you call us too, at work, at home, in what we do every day. Give us a heart that listens to your Word and does not put it off until tomorrow. Today we remember Saint Francis de Sales, who taught that all of us can be saints in our own lives. May your Word be in our homes, in our hands and on our lips. Amen.",
+  "life": [
+   "In this Sunday’s Gospel, Jesus begins to preach in Galilee: “The time is fulfilled, and the Kingdom of God is at hand; repent, and believe in the Gospel.” Then, by the lake, he calls Simon and Andrew, and then James and John: “Follow me and I will make you fishers of men.” They leave their nets and follow him.",
+   "The first reading tells how Jonah preached in Nineveh, and the whole city turned back to God. Since 2019, the Third Sunday in Ordinary Time is also the Sunday of the Word of God, which Pope Francis established with the letter Aperuit illis.",
+   "This Sunday falls on January 24, the day of Saint Francis de Sales. He was born in 1567 into a noble family of Savoy, studied in Paris and took his doctorate in law at Padua. At about twenty he went through a deep inner crisis and came out of it by deciding to love God without expecting anything in return.",
+   "He was ordained a priest in 1593 and was bishop of Geneva from 1602, with his seat at Annecy. He wrote the Introduction to the Devout Life and the Treatise on the Love of God, and founded the Order of the Visitation with Saint Jane Frances de Chantal. He went home to God in 1622, at 55, and Pope Pius IX proclaimed him a Doctor of the Church."
+  ],
+  "facts": [
+   "This Sunday’s Gospel, Year B, is Mark 1:14-20: the call of the first fishermen.",
+   "Pope Francis dedicated the Third Sunday in Ordinary Time to the Word of God in 2019, with the letter Aperuit illis.",
+   "Saint Francis de Sales wrote his Introduction to the Devout Life for people living in the city, in marriage and at work, as Benedict XVI recalled."
+  ],
+  "book": {
+   "title": "Aperuit illis",
+   "author": "Pope Francis, 2019",
+   "quote": "",
+   "cite": "",
+   "note": "The short letter with which Pope Francis created the Sunday of the Word of God. It can be read in a short while and explains why the Bible is for everyone."
+  },
+  "sources": [
+   {
+    "label": "Francis · Aperuit illis, instituting the Sunday of the Word of God, September 30, 2019 (press.vatican.va)",
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/09/30/190930c.html"
+   },
+   {
+    "label": "Benoît XVI · Audience générale du 2 mars 2011 : saint François de Sales (vatican.va)",
+    "url": "https://w2.vatican.va/content/benedict-xvi/fr/audiences/2011/documents/hf_ben-xvi_aud_20110302.html"
+   }
+  ],
+  "nameNote": "“Word of God” translates the Latin Verbum Dei; in John’s Gospel, the Word is Jesus himself."
+ },
+ "it": {
+  "name": "III Domenica del Tempo Ordinario",
+  "title": "Domenica della Parola di Dio",
+  "liturgy": "",
+  "virtue": "L’ascolto della Parola",
+  "gesture": "Oggi leggi con calma il Vangelo della domenica.",
+  "prayer": "Signore Gesù, donaci un cuore che ascolta la tua Parola. Amen.",
+  "life": [
+   "«Seguitemi, vi farò pescatori di uomini»: Simone, Andrea, Giacomo e Giovanni lasciano le reti."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Aperuit illis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 24 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-24"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "III Domingo do Tempo Comum",
+  "title": "Domingo da Palavra de Deus",
+  "liturgy": "",
+  "virtue": "A escuta da Palavra",
+  "gesture": "Hoje lê com calma o Evangelho do domingo.",
+  "prayer": "Senhor Jesus, dá-nos um coração que escuta a tua Palavra. Amém.",
+  "life": [
+   "«Segui-me e farei de vós pescadores de homens»: os primeiros discípulos deixam as redes."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Aperuit illis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 24 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-24"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "IIIe dimanche du Temps ordinaire",
+  "title": "Dimanche de la Parole de Dieu",
+  "liturgy": "",
+  "virtue": "L’écoute de la Parole",
+  "gesture": "Aujourd’hui, lis lentement l’Évangile du dimanche.",
+  "prayer": "Seigneur Jésus, donne-nous un cœur qui écoute ta Parole. Amen.",
+  "life": [
+   "« Venez à ma suite, je vous ferai pêcheurs d’hommes » : les premiers disciples laissent leurs filets."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Aperuit illis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 24 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-24"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Dritter Sonntag im Jahreskreis",
+  "title": "Sonntag des Wortes Gottes",
+  "liturgy": "",
+  "virtue": "Das Hören auf das Wort",
+  "gesture": "Lies heute langsam das Sonntagsevangelium.",
+  "prayer": "Herr Jesus, schenke uns ein Herz, das dein Wort hört. Amen.",
+  "life": [
+   "„Kommt her, mir nach! Ich werde euch zu Menschenfischern machen“: die ersten Jünger verlassen ihre Netze."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Aperuit illis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 24 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-24"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Dominica III per annum",
+  "title": "Dominica Verbi Dei",
+  "liturgy": "",
+  "virtue": "Auditio Verbi",
+  "gesture": "Hodie Evangelium dominicae lente lege.",
+  "prayer": "Domine Iesu, da nobis cor quod Verbum tuum audiat. Amen.",
+  "life": [
+   "«Venite post me, et faciam vos fieri piscatores hominum.»"
+  ],
+  "facts": [],
+  "book": {
+   "title": "Aperuit illis",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del domingo 24 de enero de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-01-24"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «Palabra de Dios»",
+  "la": "Quid significet «Verbum Dei»",
+  "en": "What “Word of God” means",
+  "it": "Che cosa significa «Parola di Dio»",
+  "pt": "O que significa «Palavra de Deus»",
+  "fr": "Ce que signifie « Parole de Dieu »",
+  "de": "Was „Wort Gottes“ bedeutet",
+  "pl": "Co znaczy „Słowo Boże”",
+  "tl": "Ano ang kahulugan ng «Salita ng Diyos»",
+  "sw": "Maana ya «Neno la Mungu»"
+ },
+ "names": {
+  "la": "Verbum Dei",
+  "es": "Palabra de Dios",
+  "it": "Parola di Dio",
+  "pt": "Palavra de Deus",
+  "fr": "Parole de Dieu",
+  "en": "Word of God",
+  "de": "Wort Gottes",
+  "pl": "Słowo Boże",
+  "tl": "Salita ng Diyos",
+  "sw": "Neno la Mungu"
+ },
+ "feast": {
+  "es": "Domingo 24 de enero de 2027",
+  "en": "Sunday, January 24, 2027",
+  "it": "Domenica 24 gennaio 2027",
+  "pt": "Domingo, 24 de janeiro de 2027",
+  "fr": "Dimanche 24 janvier 2027",
+  "de": "Sonntag, 24. Januar 2027",
+  "la": "Dominica XXIV Ianuarii MMXXVII"
+ },
+ "places": [
+  {
+   "lat": 32.88,
+   "lon": 35.575,
+   "year": "s. I",
+   "es": {
+    "place": "Mar de Galilea",
+    "note": "Jesús llama a los primeros pescadores."
+   },
+   "en": {
+    "place": "Sea of Galilee",
+    "note": "Jesus calls the first fishermen."
+   },
+   "it": {
+    "place": "Mare di Galilea",
+    "note": "Gesù chiama i primi pescatori."
+   },
+   "pt": {
+    "place": "Mar da Galileia",
+    "note": "Jesus chama os primeiros pescadores."
+   },
+   "fr": {
+    "place": "Mer de Galilée",
+    "note": "Jésus appelle les premiers pêcheurs."
+   },
+   "de": {
+    "place": "See Gennesaret",
+    "note": "Jesus ruft die ersten Fischer."
+   },
+   "la": {
+    "place": "Mare Galilaeae",
+    "note": "Iesus piscatores vocat."
+   }
+  },
+  {
+   "lat": 45.8992,
+   "lon": 6.1294,
+   "year": "1602",
+   "es": {
+    "place": "Annecy",
+    "note": "San Francisco de Sales, obispo de Ginebra."
+   },
+   "en": {
+    "place": "Annecy",
+    "note": "Saint Francis de Sales, bishop of Geneva."
+   },
+   "it": {
+    "place": "Annecy",
+    "note": "San Francesco di Sales, vescovo."
+   },
+   "pt": {
+    "place": "Annecy",
+    "note": "São Francisco de Sales, bispo."
+   },
+   "fr": {
+    "place": "Annecy",
+    "note": "Saint François de Sales, évêque."
+   },
+   "de": {
+    "place": "Annecy",
+    "note": "Franz von Sales, Bischof."
+   },
+   "la": {
+    "place": "Anneciacum",
+    "note": "S. Franciscus Salesius, episcopus."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del III domingo",
+   "lead": "La antífona de comunión de este domingo, «Venid detrás de mí», el canto más querido sobre los pescadores del lago, y el salmo 25 del día en canto gregoriano."
+  },
+  "en": {
+   "title": "Music for the Third Sunday",
+   "lead": "This Sunday’s communion antiphon, “Come after me,” the best-loved hymn about the fishermen of the lake, and the day’s Psalm 25 in Gregorian chant."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Venite post me",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona de comunión del III domingo",
+    "en": "Communion antiphon of the Third Sunday",
+    "it": "Antifona di comunione",
+    "pt": "Antífona de comunhão",
+    "fr": "Antienne de communion",
+    "de": "Communio",
+    "la": "Communio"
+   },
+   "note": {
+    "es": "Las palabras de Jesús en el Evangelio de hoy, cantadas en la comunión.",
+    "en": "Jesus’ words in today’s Gospel, sung at communion.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "latin": [
+    "Venite post me:\nfaciam vos fieri piscatores hominum;\nat illi, relictis retibus et navi,\nsecuti sunt Dominum."
+   ],
+   "tr": {
+    "es": [
+     "Venid detrás de mí:\nos haré pescadores de hombres;\ny ellos, dejando las redes y la barca,\nsiguieron al Señor."
+    ],
+    "en": [
+     "Come after me:\nI will make you fishers of men;\nand they left their nets and the boat\nand followed the Lord."
+    ],
+    "it": [
+     ""
+    ],
+    "pt": [
+     ""
+    ],
+    "fr": [
+     ""
+    ],
+    "de": [
+     ""
+    ],
+    "la": [
+     ""
+    ]
+   },
+   "listen": [
+    {
+     "by": "Canto gregoriano",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=oimYNgNTk-U"
+    }
+   ]
+  },
+  {
+   "title": "Pescador de hombres",
+   "lang": "es",
+   "sub": {
+    "es": "Canto de Cesáreo Gabaráin",
+    "en": "Hymn by Cesáreo Gabaráin",
+    "it": "Canto di Cesáreo Gabaráin",
+    "pt": "Canto de Cesáreo Gabaráin",
+    "fr": "Chant de Cesáreo Gabaráin",
+    "de": "Lied von Cesáreo Gabaráin",
+    "la": "Cantus"
+   },
+   "note": {
+    "es": "«Tú has venido a la orilla»: el canto que se ha cantado en tantas parroquias, sobre el mismo Evangelio de hoy.",
+    "en": "“You have come down to the lakeshore”: the hymn sung in so many parishes, on today’s very Gospel.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "EzerYah Producciones",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=CHK8tcBI2C4"
+    }
+   ]
+  },
+  {
+   "title": "Ad te levavi",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 25 en canto gregoriano",
+    "en": "Psalm 25 in Gregorian chant",
+    "it": "Salmo 25, canto gregoriano",
+    "pt": "Salmo 25, canto gregoriano",
+    "fr": "Psaume 25, chant grégorien",
+    "de": "Psalm 25, gregorianisch",
+    "la": "Psalmus XXIV"
+   },
+   "note": {
+    "es": "«A ti, Señor, levanto mi alma»: el salmo 25, el mismo del salmo responsorial de hoy, que pide al Señor enseñarnos sus caminos.",
+    "en": "“To you, O Lord, I lift up my soul”: Psalm 25, today’s responsorial psalm, which asks the Lord to teach us his ways.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Vox Clamantis",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=BtxHgMSeLA0"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=oimYNgNTk-U,CHK8tcBI2C4,BtxHgMSeLA0",
+   "label": {
+    "es": "III domingo: escucha las tres piezas seguidas",
+    "en": "Third Sunday: play all three pieces",
+    "it": "III domenica: ascolta tutti i brani",
+    "pt": "III domingo: ouve todas as peças",
+    "fr": "IIIe dimanche : écoute les trois pièces",
+    "de": "Dritter Sonntag: alle Stücke anhören",
+    "la": "Dominica III: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Francisco · Aperuit illis, carta apostólica que instituye el Domingo de la Palabra de Dios, 30 de septiembre de 2019 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/motu_proprio/documents/papa-francesco-motu-proprio-20190930_aperuit-illis.html",
+    "lang": "es"
+   },
+   {
+    "label": "Francis · Aperuit illis, instituting the Sunday of the Word of God, September 30, 2019 (press.vatican.va)",
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/09/30/190930c.html",
+    "lang": "en"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 2 de marzo de 2011: San Francisco de Sales (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20110302.html",
+    "lang": "es"
+   }
+  ],
+  "es": {
+   "title": "Aperuit illis",
+   "paras": [
+    "El papa Francisco firmó esta carta el 30 de septiembre de 2019, en la memoria de San Jerónimo, al empezar los mil seiscientos años de su partida. Su título viene del Evangelio de Lucas: «Les abrió el entendimiento para comprender las Escrituras».",
+    "Con ella dedicó el tercer domingo del tiempo ordinario a celebrar, estudiar y difundir la Palabra de Dios. Recuerda una frase de San Jerónimo: «La ignorancia de las Escrituras es ignorancia de Cristo».",
+    "El Papa explica que eligió una fecha cercana a los días en que los cristianos rezan por su unidad, porque la Biblia nos une. Por eso este domingo tiene también un valor ecuménico.",
+    "Una idea recorre toda la carta: la Biblia no puede ser solo patrimonio de algunos. Es el libro de todo el pueblo de Dios.",
+    "La carta vuelve varias veces al relato de Emaús, cuando Jesús resucitado explica las Escrituras a dos discípulos que caminan tristes, y ellos le dicen: «Quédate con nosotros, porque atardece». Y recuerda que María es bienaventurada porque creyó en la Palabra.",
+    "Siguen sirviendo dos ideas: tener la Biblia a mano en casa y leerla un poco cada día; y dejar que la Palabra nos lleve a los demás, sobre todo a los pobres.",
+    "Para un cuarto de hora, lee la carta completa, que tiene quince números cortos, gratis en la página del Vaticano."
+   ]
+  },
+  "en": {
+   "title": "Aperuit illis",
+   "paras": [
+    "Pope Francis signed this letter on September 30, 2019, the memorial of Saint Jerome, at the start of the 1600th anniversary of his death. Its title comes from Luke’s Gospel: “He opened their minds to understand the Scriptures.”",
+    "With it he dedicated the Third Sunday in Ordinary Time to celebrating, studying and spreading the Word of God. He recalls Saint Jerome’s saying: “Ignorance of the Scriptures is ignorance of Christ.”",
+    "The Pope explains that he chose a date close to the days when Christians pray for their unity, because the Bible unites us. So this Sunday also has ecumenical value.",
+    "One idea runs through the whole letter: the Bible cannot be the heritage of only a few. It is the book of the whole people of God.",
+    "The letter returns several times to the story of Emmaus, when the risen Jesus explains the Scriptures to two sad disciples on the road, and they say to him: “Stay with us, for it is evening.” And it recalls that Mary is blessed because she believed the Word.",
+    "Two ideas still help: keep the Bible at hand at home and read a little each day; and let the Word lead us to others, especially the poor.",
+    "For a quarter of an hour, read the whole letter, fifteen short numbers, free on the Vatican website."
+   ]
+  }
+ }
+}
