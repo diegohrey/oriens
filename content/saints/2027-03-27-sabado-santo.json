@@ -1,0 +1,481 @@
+{
+ "date": "2027-03-27",
+ "slug": "sabado-santo",
+ "kind": "feast",
+ "image": "img/2027-03-27-sabado-santo.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "Sábado Santo",
+  "title": "El gran silencio y la Vigilia pascual",
+  "liturgy": "Sábado Santo · Durante el día no hay misa · Por la noche, Vigilia pascual: Gn 1,1–2,2; Gn 22,1-18; Ex 14,15–15,1; Is 54,5-14; Is 55,1-11; Bar 3,9-15.32–4,4; Ez 36,16-28; Rom 6,3-11; Mc 16,1-7",
+  "virtue": "Esperar en silencio",
+  "gesture": "Hoy guarda un rato de silencio junto a una imagen de la Virgen.",
+  "prayer": "Señor Jesús, hoy es Sábado Santo. Un gran silencio envuelve la tierra, porque el Rey duerme. Tu cuerpo descansa en el sepulcro nuevo, envuelto en lienzos y perfumes, y una piedra cierra la entrada. Las mujeres que te siguieron desde Galilea miran dónde te pusieron, y esperan. Tu madre espera. La Iglesia espera contigo, junto al sepulcro, en oración. Bajaste hasta los que estaban en tinieblas, buscaste a Adán como a la oveja perdida y le dijiste: despierta, tú que duermes, levántate, y Cristo será tu luz. Señor, que esta noche se encienda en nosotros tu luz, y que despertemos contigo a la alegría de la Pascua, con María, que nunca dejó de creer. Amén.",
+  "life": [
+   "El Sábado Santo es el día del silencio. Jesús descansa en el sepulcro, y la Iglesia permanece junto a él en oración, con María, meditando su pasión y su descenso a los infiernos, como dice el Credo, y esperando su resurrección. Durante el día no se celebra la misa, el altar sigue desnudo y las campanas no suenan.",
+   "Una homilía antigua, que la Iglesia lee hoy en el oficio de lectura, empieza así: ¿qué es lo que hoy sucede? Un gran silencio envuelve la tierra; un gran silencio, porque el Rey duerme. Y cuenta que Cristo baja a buscar a Adán como a la oveja perdida, lo toma de la mano y lo llama a despertar.",
+   "Al caer la noche empieza la Vigilia pascual, «la madre de todas las vigilias». Comienza fuera del templo, con la bendición del fuego nuevo y el cirio pascual, que entra en la iglesia a oscuras mientras se canta tres veces: luz de Cristo. Luego se canta el pregón pascual, el Exsultet, que repite: esta es la noche.",
+   "Siguen hasta siete lecturas del Antiguo Testamento, de la creación al anuncio de un corazón nuevo, el canto del Gloria con las campanas, la carta a los Romanos sobre el bautismo, el aleluya y el evangelio de Marcos: las mujeres encuentran la piedra corrida y un joven vestido de blanco les dice que Jesús ha resucitado. Esa noche se bautiza a los catecúmenos y todos renuevan sus promesas bautismales."
+  ],
+  "facts": [
+   "Durante el día no se celebra la misa.",
+   "La Vigilia empieza con el fuego nuevo y el cirio pascual.",
+   "Esta noche se canta el pregón pascual, el Exsultet."
+  ],
+  "book": {
+   "title": "Homilía antigua sobre el grande y santo Sábado",
+   "author": "Autor desconocido de los primeros siglos",
+   "quote": "¿Qué es lo que hoy sucede? Un gran silencio envuelve la tierra; un gran silencio porque el Rey duerme.",
+   "cite": "Oficio de lectura del Sábado Santo",
+   "note": "La homilía que la Iglesia lee el Sábado Santo, sobre el descenso de Cristo a los infiernos para despertar a Adán."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de marzo de 2027: Sábado Santo y Vigilia pascual",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-27"
+   },
+   {
+    "label": "Homilía antigua sobre el grande y santo Sábado (vatican.va)",
+    "url": "https://www.vatican.va/spirit/documents/spirit_20010414_omelia-sabato-santo_sp.html"
+   }
+  ],
+  "nameNote": "«Pascua» viene del hebreo pésaj, «paso»: el paso del Señor que liberó a Israel, y el paso de Jesús de la cruz a la vida."
+ },
+ "en": {
+  "name": "Holy Saturday",
+  "title": "The great silence and the Easter Vigil",
+  "liturgy": "Holy Saturday · No Mass during the day · At night, the Easter Vigil: Gn 1:1–2:2; Gn 22:1-18; Ex 14:15–15:1; Is 54:5-14; Is 55:1-11; Bar 3:9-15, 32–4:4; Ez 36:16-28; Rom 6:3-11; Mk 16:1-7",
+  "virtue": "Waiting in silence",
+  "gesture": "Today keep a moment of silence before an image of the Virgin.",
+  "prayer": "Lord Jesus, today is Holy Saturday. A great silence covers the earth, because the King is asleep. Your body rests in the new tomb, wrapped in linen and spices, and a stone closes the entrance. The women who followed you from Galilee see where you were laid, and wait. Your mother waits. The Church waits with you, by the tomb, in prayer. You went down to those who were in darkness, you sought Adam like the lost sheep and said to him: awake, O sleeper, arise, and Christ will give you light. Lord, may your light be kindled in us tonight, and may we awaken with you to the joy of Easter, with Mary, who never stopped believing. Amen.",
+  "life": [
+   "Holy Saturday is the day of silence. Jesus rests in the tomb, and the Church remains beside him in prayer, with Mary, meditating on his passion and his descent into hell, as the Creed says, and awaiting his resurrection. During the day Mass is not celebrated, the altar remains bare and the bells do not ring.",
+   "An ancient homily, which the Church reads today in the Office of Readings, begins: what is happening today? A great silence covers the earth; a great silence, because the King is asleep. And it tells how Christ goes down to seek Adam like the lost sheep, takes him by the hand and calls him to awake.",
+   "At nightfall the Easter Vigil begins, “the mother of all vigils.” It starts outside the church, with the blessing of the new fire and the paschal candle, which enters the dark church while “the light of Christ” is sung three times. Then the Easter proclamation, the Exsultet, is sung, repeating: this is the night.",
+   "Up to seven Old Testament readings follow, from the creation to the promise of a new heart, the Gloria with the bells, the letter to the Romans on baptism, the alleluia and Mark’s Gospel: the women find the stone rolled back and a young man dressed in white tells them that Jesus has risen. That night catechumens are baptized and all renew their baptismal promises."
+  ],
+  "facts": [
+   "No Mass is celebrated during the day.",
+   "The Vigil begins with the new fire and the paschal candle.",
+   "Tonight the Easter proclamation, the Exsultet, is sung."
+  ],
+  "book": {
+   "title": "Ancient homily for Holy Saturday",
+   "author": "Unknown author of the early centuries",
+   "quote": "",
+   "cite": "",
+   "note": "The homily the Church reads on Holy Saturday, on Christ’s descent into hell to awaken Adam."
+  },
+  "sources": [
+   {
+    "label": "Ancient homily for Holy Saturday (vatican.va)",
+    "url": "https://www.vatican.va/spirit/documents/spirit_20010414_omelia-sabato-santo_en.html"
+   }
+  ],
+  "nameNote": "“Pasch” comes from the Hebrew pesach, “passing over”: the Lord’s passing that freed Israel, and Jesus’ passing from the cross to life."
+ },
+ "it": {
+  "name": "Sabato Santo",
+  "title": "Il grande silenzio e la Veglia pasquale",
+  "liturgy": "",
+  "virtue": "Attendere in silenzio",
+  "gesture": "Oggi custodisci un po’ di silenzio davanti a un’immagine della Vergine.",
+  "prayer": "Signore, accendi in noi la tua luce. Amen.",
+  "life": [
+   "Un grande silenzio avvolge la terra."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia antiqua in Sabbato Sancto",
+   "author": "Auctor ignotus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de marzo de 2027: Sábado Santo y Vigilia pascual",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Sábado Santo",
+  "title": "O grande silêncio e a Vigília pascal",
+  "liturgy": "",
+  "virtue": "Esperar em silêncio",
+  "gesture": "Hoje guarda um momento de silêncio diante de uma imagem da Virgem.",
+  "prayer": "Senhor, acende em nós a tua luz. Amém.",
+  "life": [
+   "Um grande silêncio envolve a terra."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia antiqua in Sabbato Sancto",
+   "author": "Auctor ignotus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de marzo de 2027: Sábado Santo y Vigilia pascual",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Samedi saint",
+  "title": "Le grand silence et la Veillée pascale",
+  "liturgy": "",
+  "virtue": "Attendre en silence",
+  "gesture": "Aujourd’hui, garde un moment de silence devant une image de la Vierge.",
+  "prayer": "Seigneur, allume en nous ta lumière. Amen.",
+  "life": [
+   "Un grand silence enveloppe la terre."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia antiqua in Sabbato Sancto",
+   "author": "Auctor ignotus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de marzo de 2027: Sábado Santo y Vigilia pascual",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Karsamstag",
+  "title": "Die große Stille und die Osternacht",
+  "liturgy": "",
+  "virtue": "In Stille warten",
+  "gesture": "Halte heute eine stille Zeit vor einem Marienbild.",
+  "prayer": "Herr, entzünde in uns dein Licht. Amen.",
+  "life": [
+   "Große Stille liegt über der Erde."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia antiqua in Sabbato Sancto",
+   "author": "Auctor ignotus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de marzo de 2027: Sábado Santo y Vigilia pascual",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sabbatum Sanctum",
+  "title": "Magnum silentium et Vigilia paschalis",
+  "liturgy": "",
+  "virtue": "In silentio exspectare",
+  "gesture": "Hodie silentium serva.",
+  "prayer": "Domine, accende in nobis lumen tuum. Amen.",
+  "life": [
+   "Magnum silentium in terra."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia antiqua in Sabbato Sancto",
+   "author": "Auctor ignotus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 27 de marzo de 2027: Sábado Santo y Vigilia pascual",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-03-27"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «Pascua»",
+  "la": "Quid significet «Pascha»",
+  "en": "What “Pasch” means",
+  "it": "Che cosa significa «Pasqua»",
+  "pt": "O que significa «Páscoa»",
+  "fr": "Ce que signifie « Pâque »",
+  "de": "Was „Pascha“ bedeutet",
+  "pl": "Co znaczy „Pascha”",
+  "tl": "Ano ang kahulugan ng «Paskuwa»",
+  "sw": "Maana ya «Pasaka»"
+ },
+ "names": {
+  "la": "Pascha",
+  "es": "Pascua",
+  "it": "Pasqua",
+  "pt": "Páscoa",
+  "fr": "Pâque",
+  "en": "Pasch",
+  "de": "Pascha",
+  "pl": "Pascha",
+  "tl": "Paskuwa",
+  "sw": "Pasaka"
+ },
+ "feast": {
+  "es": "Sábado Santo, 27 de marzo de 2027",
+  "en": "Holy Saturday, March 27, 2027",
+  "it": "Sabato Santo, 27 marzo 2027",
+  "pt": "Sábado Santo, 27 de março de 2027",
+  "fr": "Samedi saint, 27 mars 2027",
+  "de": "Karsamstag, 27. März 2027",
+  "la": "Sabbatum Sanctum"
+ },
+ "places": [
+  {
+   "lat": 31.7784,
+   "lon": 35.2296,
+   "year": "30",
+   "es": {
+    "place": "Jerusalén, el Santo Sepulcro",
+    "note": "El sepulcro nuevo donde descansó el cuerpo de Jesús."
+   },
+   "en": {
+    "place": "Jerusalem, the Holy Sepulchre",
+    "note": "The new tomb where Jesus’ body rested."
+   },
+   "it": {
+    "place": "Gerusalemme, Santo Sepolcro",
+    "note": "Il sepolcro nuovo."
+   },
+   "pt": {
+    "place": "Jerusalém, Santo Sepulcro",
+    "note": "O sepulcro novo."
+   },
+   "fr": {
+    "place": "Jérusalem, Saint-Sépulcre",
+    "note": "Le tombeau neuf."
+   },
+   "de": {
+    "place": "Jerusalem, Grabeskirche",
+    "note": "Das neue Grab."
+   },
+   "la": {
+    "place": "Hierosolyma, Sanctum Sepulcrum",
+    "note": "Monumentum novum."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del Sábado Santo",
+   "lead": "El responsorio «Sepulto Domino», «sepultado el Señor», en la música de Tomás Luis de Victoria; el coro «Ruht wohl», «descansad en paz», con el que Bach cierra su Pasión según San Juan junto al sepulcro, y por la noche, el pregón pascual, el «Exsultet»."
+  },
+  "en": {
+   "title": "Music for Holy Saturday",
+   "lead": "The responsory “Sepulto Domino,” “the Lord being buried,” set by Tomás Luis de Victoria; the chorus “Ruht wohl,” “rest well,” with which Bach closes his Saint John Passion beside the tomb; and at night, the Easter proclamation, the “Exsultet.”"
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Sepulto Domino · Victoria",
+   "lang": "la",
+   "sub": {
+    "es": "Responsorio de Tinieblas del Sábado Santo",
+    "en": "Tenebrae responsory for Holy Saturday",
+    "it": "Responsorio delle Tenebre",
+    "pt": "Responsório das Trevas",
+    "fr": "Répons des Ténèbres",
+    "de": "Tenebrae-Responsorium",
+    "la": "Responsorium"
+   },
+   "note": {
+    "es": "«Sepultado el Señor, sellaron el sepulcro, rodando una piedra a la entrada»: el canto del gran silencio.",
+    "en": "“The Lord being buried, they sealed the tomb, rolling a stone to its entrance”: the chant of the great silence.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro de la Catedral de Westminster",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=k2PsUA-lU90"
+    }
+   ]
+  },
+  {
+   "title": "Ruht wohl · Bach",
+   "lang": "de",
+   "sub": {
+    "es": "Pasión según San Juan, BWV 245",
+    "en": "Saint John Passion, BWV 245",
+    "it": "Passione secondo Giovanni",
+    "pt": "Paixão segundo São João",
+    "fr": "Passion selon saint Jean",
+    "de": "Johannes-Passion",
+    "la": "Passio secundum Ioannem"
+   },
+   "note": {
+    "es": "«Descansad en paz, santos restos; ya no os lloraré»: el canto de cuna de Bach ante el sepulcro, que ya mira hacia el cielo abierto.",
+    "en": "“Rest well, you holy limbs; I will weep for you no more”: Bach’s lullaby at the tomb, already looking toward heaven opened.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Philippe Herreweghe",
+     "kind": {
+      "es": "coro y orquesta",
+      "en": "choir and orchestra",
+      "it": "coro e orchestra",
+      "pt": "coro e orquestra",
+      "fr": "chœur et orchestre",
+      "de": "Chor und Orchester",
+      "la": "chorus et orchestra"
+     },
+     "url": "https://www.youtube.com/watch?v=1cMrlPdvpSg"
+    }
+   ]
+  },
+  {
+   "title": "Exsultet",
+   "lang": "la",
+   "sub": {
+    "es": "Pregón pascual de la Vigilia",
+    "en": "Easter proclamation of the Vigil",
+    "it": "Preconio pasquale",
+    "pt": "Precónio pascal",
+    "fr": "Annonce de la Pâque",
+    "de": "Osterlob",
+    "la": "Praeconium paschale"
+   },
+   "note": {
+    "es": "«Exulten los coros de los ángeles… esta es la noche»: el canto que anuncia la Pascua junto al cirio encendido.",
+    "en": "“Exult, let them exult, the hosts of heaven… this is the night”: the chant that proclaims Easter beside the lit candle.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Marvels of Christendom",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=NEs4d3cCX9s"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=k2PsUA-lU90,1cMrlPdvpSg,NEs4d3cCX9s",
+   "label": {
+    "es": "Sábado Santo: escucha las tres piezas seguidas",
+    "en": "Holy Saturday: play all three pieces",
+    "it": "Sabato Santo: ascolta tutti i brani",
+    "pt": "Sábado Santo: ouve todas as peças",
+    "fr": "Samedi saint : écoute les trois pièces",
+    "de": "Karsamstag: alle Stücke anhören",
+    "la": "Sabbatum Sanctum: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Homilía antigua sobre el grande y santo Sábado (vatican.va)",
+    "url": "https://www.vatican.va/spirit/documents/spirit_20010414_omelia-sabato-santo_sp.html",
+    "lang": "es"
+   },
+   {
+    "label": "Ancient homily for Holy Saturday (vatican.va)",
+    "url": "https://www.vatican.va/spirit/documents/spirit_20010414_omelia-sabato-santo_en.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "La homilía antigua del Sábado Santo",
+   "paras": [
+    "En el oficio de lectura del Sábado Santo, la Iglesia lee una homilía muy antigua, de autor desconocido, sobre el descenso de Cristo a los infiernos. Es uno de los textos más bellos de toda la liturgia.",
+    "Empieza con una pregunta: ¿qué es lo que hoy sucede? Y responde: un gran silencio envuelve la tierra; un gran silencio, porque el Rey duerme. La tierra está en silencio porque Dios, hecho hombre, descansa en el sepulcro.",
+    "Pero ese silencio no es vacío. La homilía cuenta que Cristo baja a buscar a los que vivían en tinieblas, y sobre todo a Adán, el primer hombre, como el pastor que busca a la oveja perdida.",
+    "Cristo toma a Adán de la mano y le dice: despierta, tú que duermes, levántate, y Cristo será tu luz. Y más adelante: levántate, salgamos de aquí.",
+    "La homilía une la cruz con el paraíso perdido: el costado de Cristo, abierto por la lanza, recuerda el costado de Adán del que nació Eva, y el árbol de la cruz reemplaza al árbol del que Adán fue apartado. Cristo le dice: dormí en la cruz y la lanza atravesó mi costado por ti.",
+    "Es un texto para leer despacio, en el silencio de este día, mientras la Iglesia espera junto al sepulcro la noche de la Pascua.",
+    "La homilía está gratis en la página del Vaticano, en español y en inglés, y se lee en cinco minutos."
+   ]
+  },
+  "en": {
+   "title": "The ancient homily for Holy Saturday",
+   "paras": [
+    "In the Office of Readings for Holy Saturday, the Church reads a very ancient homily, by an unknown author, on Christ’s descent into hell. It is one of the most beautiful texts in the whole liturgy.",
+    "It begins with a question: what is happening today? And it answers: a great silence covers the earth; a great silence, because the King is asleep. The earth is silent because God, made man, rests in the tomb.",
+    "But that silence is not empty. The homily tells that Christ goes down to seek those who lived in darkness, and above all Adam, the first man, like the shepherd seeking the lost sheep.",
+    "Christ takes Adam by the hand and says to him: awake, O sleeper, arise, and Christ will give you light. And later: rise, let us go hence.",
+    "The homily joins the cross with paradise lost: Christ’s side, opened by the lance, recalls the side of Adam from which Eve came, and the tree of the cross replaces the tree from which Adam was banished. Christ tells him: I slept on the cross and the lance pierced my side for you.",
+    "It is a text to read slowly, in the silence of this day, while the Church waits by the tomb for the night of Easter.",
+    "The homily is free on the Vatican website, in Spanish and English, and takes five minutes to read."
+   ]
+  }
+ }
+}
