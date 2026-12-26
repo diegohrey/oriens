@@ -1,0 +1,473 @@
+{
+ "date": "2027-04-15",
+ "slug": "san-abundio",
+ "kind": "saint",
+ "image": "img/2027-04-15-san-abundio.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "San Abundio",
+  "title": "El servidor humilde de la basílica de San Pedro",
+  "liturgy": "Jueves de la III semana de Pascua · Hch 8,26-40; Sal 65; Jn 6,44-51",
+  "virtue": "Humildad en el servicio",
+  "gesture": "Hoy haz con cuidado un trabajo sencillo que nadie va a ver.",
+  "prayer": "Señor Jesús, tú nos dices hoy: nadie puede venir a mí si no lo atrae el Padre que me ha enviado. Yo soy el pan vivo que ha bajado del cielo; el que coma de este pan vivirá para siempre. Hoy los Hechos cuentan que Felipe se encontró en el camino con un hombre de Etiopía que leía al profeta Isaías y no lo entendía. Felipe subió a su carro, le anunció a Jesús, y aquel hombre pidió el bautismo y siguió su camino lleno de alegría. Señor, atráeme hoy hacia ti, ponme en el camino de alguien que te busca, y dame hoy tu pan para el viaje. Amén.",
+  "life": [
+   "De San Abundio sabemos poco. Vivió en Roma en el siglo VI y fue clérigo de la basílica de San Pedro, donde se ocupaba del cuidado del templo y de su servicio diario.",
+   "Lo conocemos gracias a San Gregorio Magno, que habló de él en sus Diálogos. Gregorio lo recuerda como un hombre humilde que cumplía su servicio con gran dignidad.",
+   "San Gregorio cuenta también que, por la oración de Abundio, una persona enferma recobró la salud. Así lo transmite la tradición de la Iglesia.",
+   "Abundio partió a la casa del Padre en el año 564. Su vida recuerda que la santidad también se vive en los trabajos sencillos: abrir la puerta, preparar el altar, cuidar la casa de Dios."
+  ],
+  "facts": [
+   "San Abundio fue clérigo de la basílica de San Pedro en el siglo VI.",
+   "San Gregorio Magno habla de él en sus Diálogos.",
+   "Partió a la casa del Padre en el año 564."
+  ],
+  "book": {
+   "title": "Ecclesia de Eucharistia",
+   "author": "San Juan Pablo II, 2003",
+   "quote": "La Iglesia vive de la Eucaristía.",
+   "cite": "Ecclesia de Eucharistia, 1",
+   "note": "La última encíclica de San Juan Pablo II, firmada un Jueves Santo, sobre la Eucaristía, el pan vivo bajado del cielo del Evangelio de hoy."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de abril de 2027: jueves de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-15"
+   },
+   {
+    "label": "Vatican News · Santos del 15 de abril: San Abundio, clérigo vaticano",
+    "url": "https://www.vaticannews.va/es/santos/04/15.html"
+   },
+   {
+    "label": "San Juan Pablo II · Ecclesia de Eucharistia, 2003 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html"
+   }
+  ],
+  "nameNote": "Abundio viene del latín «abundans», el que tiene en abundancia."
+ },
+ "en": {
+  "name": "Saint Abundius",
+  "title": "The humble servant of Saint Peter’s Basilica",
+  "liturgy": "Thursday of the Third Week of Easter · Acts 8:26-40; Ps 66; Jn 6:44-51",
+  "virtue": "Humility in service",
+  "gesture": "Today do carefully a simple task no one will see.",
+  "prayer": "Lord Jesus, you tell us today: no one can come to me unless the Father who sent me draws him. I am the living bread that came down from heaven; whoever eats this bread will live forever. Today the Acts tell us that Philip met on the road a man from Ethiopia who was reading the prophet Isaiah and did not understand it. Philip climbed into his chariot, proclaimed Jesus to him, and that man asked for baptism and went on his way rejoicing. Lord, draw me to you today, put me on the path of someone who is seeking you, and give me your bread for the journey. Amen.",
+  "life": [
+   "We know little of Saint Abundius. He lived in Rome in the sixth century and was a cleric of Saint Peter’s Basilica, where he looked after the church and its daily service.",
+   "We know him thanks to Saint Gregory the Great, who spoke of him in his Dialogues. Gregory remembers him as a humble man who carried out his service with great dignity.",
+   "Saint Gregory also tells that through Abundius’s prayer a sick person recovered. So the Church’s tradition hands it down.",
+   "Abundius went home to the Father in 564. His life reminds us that holiness is also lived in simple tasks: opening the door, preparing the altar, caring for God’s house."
+  ],
+  "facts": [
+   "Saint Abundius was a cleric of Saint Peter’s Basilica in the sixth century.",
+   "Saint Gregory the Great speaks of him in his Dialogues.",
+   "He went home to the Father in 564."
+  ],
+  "book": {
+   "title": "Ecclesia de Eucharistia",
+   "author": "Saint John Paul II, 2003",
+   "quote": "The Church draws her life from the Eucharist.",
+   "cite": "Ecclesia de Eucharistia, 1",
+   "note": "Saint John Paul II’s last encyclical, signed on a Holy Thursday, on the Eucharist, the living bread from heaven of today’s Gospel."
+  },
+  "sources": [
+   {
+    "label": "Saint John Paul II · Ecclesia de Eucharistia, 2003 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html"
+   }
+  ],
+  "nameNote": "Abundius comes from the Latin “abundans,” one who has in abundance."
+ },
+ "it": {
+  "name": "Sant’Abbondio",
+  "title": "L’umile servitore della basilica di San Pietro",
+  "liturgy": "",
+  "virtue": "Umiltà nel servizio",
+  "gesture": "Oggi fai con cura un lavoro semplice che nessuno vedrà.",
+  "prayer": "Signore, attirami a te e dammi il tuo pane. Amen.",
+  "life": [
+   "Ne parla san Gregorio Magno."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Ecclesia de Eucharistia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de abril de 2027: jueves de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Abúndio",
+  "title": "O humilde servidor da basílica de São Pedro",
+  "liturgy": "",
+  "virtue": "Humildade no serviço",
+  "gesture": "Hoje faz com cuidado um trabalho simples que ninguém vai ver.",
+  "prayer": "Senhor, atrai-me a ti e dá-me o teu pão. Amém.",
+  "life": [
+   "São Gregório Magno fala dele."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Ecclesia de Eucharistia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de abril de 2027: jueves de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Abonde",
+  "title": "L’humble serviteur de la basilique Saint-Pierre",
+  "liturgy": "",
+  "virtue": "Humilité dans le service",
+  "gesture": "Aujourd’hui, fais avec soin un travail simple que personne ne verra.",
+  "prayer": "Seigneur, attire-moi à toi et donne-moi ton pain. Amen.",
+  "life": [
+   "Saint Grégoire le Grand parle de lui."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Ecclesia de Eucharistia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de abril de 2027: jueves de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Abundius",
+  "title": "Der demütige Diener von Sankt Peter",
+  "liturgy": "",
+  "virtue": "Demut im Dienst",
+  "gesture": "Tu heute sorgfältig eine einfache Arbeit, die niemand sieht.",
+  "prayer": "Herr, zieh mich zu dir und gib mir dein Brot. Amen.",
+  "life": [
+   "Gregor der Große berichtet von ihm."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Ecclesia de Eucharistia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de abril de 2027: jueves de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Abundius",
+  "title": "Humilis minister basilicae Sancti Petri",
+  "liturgy": "",
+  "virtue": "Humilitas in ministerio",
+  "gesture": "Hodie opus humile diligenter fac.",
+  "prayer": "Domine, trahe me ad te. Amen.",
+  "life": [
+   "De eo Gregorius Magnus narrat."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Ecclesia de Eucharistia",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de abril de 2027: jueves de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Abundius",
+  "es": "Abundio",
+  "it": "Abbondio",
+  "pt": "Abúndio",
+  "fr": "Abonde",
+  "en": "Abundius",
+  "de": "Abundius",
+  "pl": "Abundiusz",
+  "tl": "Abundio",
+  "sw": "Abundio"
+ },
+ "feast": {
+  "es": "15 de abril",
+  "en": "April 15",
+  "it": "15 aprile",
+  "pt": "15 de abril",
+  "fr": "15 avril",
+  "de": "15. April",
+  "la": "XVII Kalendas Maias"
+ },
+ "places": [
+  {
+   "lat": 41.9022,
+   "lon": 12.4539,
+   "year": "564",
+   "es": {
+    "place": "Roma, basílica de San Pedro",
+    "note": "Lugar de su servicio."
+   },
+   "en": {
+    "place": "Rome, Saint Peter’s Basilica",
+    "note": "Place of his service."
+   },
+   "it": {
+    "place": "Roma, basilica di San Pietro",
+    "note": "Luogo del suo servizio."
+   },
+   "pt": {
+    "place": "Roma, basílica de São Pedro",
+    "note": "Lugar do seu serviço."
+   },
+   "fr": {
+    "place": "Rome, basilique Saint-Pierre",
+    "note": "Lieu de son service."
+   },
+   "de": {
+    "place": "Rom, Petersdom",
+    "note": "Ort seines Dienstes."
+   },
+   "la": {
+    "place": "Roma, basilica Sancti Petri",
+    "note": "Locus ministerii."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Abundio",
+   "lead": "«Ego sum panis vivus», «yo soy el pan vivo», el Evangelio de hoy en la polifonía de William Byrd; «Adoro te devote», el himno eucarístico de Santo Tomás de Aquino, y «Sicut cervus», «como busca la cierva corrientes de agua», de Palestrina, para el etíope que buscaba a Dios en el camino."
+  },
+  "en": {
+   "title": "Music for Saint Abundius",
+   "lead": "“Ego sum panis vivus,” “I am the living bread,” today’s Gospel in William Byrd’s polyphony; “Adoro te devote,” Saint Thomas Aquinas’s Eucharistic hymn; and “Sicut cervus,” “as the deer longs for running streams,” by Palestrina, for the Ethiopian who sought God on the road."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Ego sum panis vivus · Byrd",
+   "lang": "la",
+   "sub": {
+    "es": "Motete sobre Juan 6",
+    "en": "Motet on John 6",
+    "it": "Mottetto su Giovanni 6",
+    "pt": "Moteto sobre João 6",
+    "fr": "Motet sur Jean 6",
+    "de": "Motette über Johannes 6",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Yo soy el pan vivo bajado del cielo»: las palabras exactas del Evangelio de hoy.",
+    "en": "“I am the living bread come down from heaven”: the very words of today’s Gospel.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "OldPost661",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=18_Syc3FZDY"
+    }
+   ]
+  },
+  {
+   "title": "Adoro te devote",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de Santo Tomás de Aquino",
+    "en": "Hymn of Saint Thomas Aquinas",
+    "it": "Inno di san Tommaso",
+    "pt": "Hino de São Tomás",
+    "fr": "Hymne de saint Thomas",
+    "de": "Hymnus des hl. Thomas",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "Para el que cuidaba el altar de San Pedro: adorar al Señor escondido en el pan.",
+    "en": "For the one who cared for the altar of Saint Peter’s: adoring the Lord hidden in the bread.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=SC9Ycn-cHBo"
+    }
+   ]
+  },
+  {
+   "title": "Sicut cervus · Palestrina",
+   "lang": "la",
+   "sub": {
+    "es": "Motete sobre el salmo 41",
+    "en": "Motet on Psalm 42",
+    "it": "Mottetto sul salmo 42",
+    "pt": "Moteto sobre o salmo 42",
+    "fr": "Motet sur le psaume 42",
+    "de": "Motette über Psalm 42",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Mi alma tiene sed de Dios»: como el etíope que leía a Isaías en el camino.",
+    "en": "“My soul thirsts for God”: like the Ethiopian reading Isaiah on the road.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=P7j1JEXWP3g"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=18_Syc3FZDY,SC9Ycn-cHBo,P7j1JEXWP3g",
+   "label": {
+    "es": "San Abundio: escucha las tres piezas seguidas",
+    "en": "Saint Abundius: play all three pieces",
+    "it": "Sant’Abbondio: ascolta tutti i brani",
+    "pt": "Santo Abúndio: ouve todas as peças",
+    "fr": "Saint Abonde : écoute les trois pièces",
+    "de": "Hl. Abundius: alle Stücke anhören",
+    "la": "S. Abundius: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "San Juan Pablo II · Ecclesia de Eucharistia, 2003 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html",
+    "lang": "es"
+   },
+   {
+    "label": "Saint John Paul II · Ecclesia de Eucharistia, 2003 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Ecclesia de Eucharistia",
+   "paras": [
+    "San Juan Pablo II firmó esta encíclica el Jueves Santo de 2003, en el año veinticinco de su pontificado. Fue la última de sus encíclicas.",
+    "Empieza con una frase que lo resume todo: la Iglesia vive de la Eucaristía. En el pan y el vino consagrados, Cristo mismo está presente y sigue entregándose a los suyos.",
+    "El primer capítulo se llama «Misterio de la fe». El Papa explica que la Misa hace presente el único sacrificio de la cruz, y que en ella recibimos al Señor resucitado.",
+    "Los capítulos siguientes muestran que la Eucaristía edifica la Iglesia, que está unida a los apóstoles y a sus sucesores, y que pide vivir en comunión con toda la Iglesia.",
+    "Un capítulo entero habla del decoro de la celebración: cuidar el templo, el altar y los cantos es una manera de decir con las cosas cuánto vale lo que se celebra. San Abundio lo hacía cada día en San Pedro.",
+    "El último capítulo mira a María, «mujer eucarística», que llevó en su seno al mismo Jesús que recibimos en la comunión.",
+    "El texto está gratis en la página del Vaticano. Se puede leer por capítulos, uno cada día."
+   ]
+  },
+  "en": {
+   "title": "Ecclesia de Eucharistia",
+   "paras": [
+    "Saint John Paul II signed this encyclical on Holy Thursday 2003, in the twenty-fifth year of his pontificate. It was the last of his encyclicals.",
+    "It begins with a sentence that sums it all up: the Church draws her life from the Eucharist. In the consecrated bread and wine, Christ himself is present and keeps giving himself to his own.",
+    "The first chapter is called “The Mystery of Faith.” The Pope explains that the Mass makes present the one sacrifice of the cross, and that in it we receive the risen Lord.",
+    "The following chapters show that the Eucharist builds the Church, that it is bound to the apostles and their successors, and that it calls for living in communion with the whole Church.",
+    "A whole chapter speaks of the dignity of the celebration: caring for the church, the altar and the music is a way of saying with things how much what is celebrated is worth. Saint Abundius did it each day at Saint Peter’s.",
+    "The last chapter looks to Mary, “woman of the Eucharist,” who carried in her womb the same Jesus we receive in communion.",
+    "The text is free on the Vatican website. It can be read chapter by chapter, one each day."
+   ]
+  }
+ }
+}

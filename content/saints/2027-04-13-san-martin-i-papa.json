@@ -1,0 +1,506 @@
+{
+ "date": "2027-04-13",
+ "slug": "san-martin-i-papa",
+ "kind": "saint",
+ "image": "img/2027-04-13-san-martin-i-papa.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Martín I, papa",
+  "title": "El papa que defendió la fe desde el destierro",
+  "liturgy": "Martes de la III semana de Pascua · Hch 7,51–8,1a; Sal 30; Jn 6,30-35",
+  "virtue": "Firmeza en la fe",
+  "gesture": "Hoy perdona de corazón a alguien que te hizo daño.",
+  "prayer": "Señor Jesús, la gente te pidió una señal: nuestros padres comieron el maná en el desierto. Y tú les respondiste: no fue Moisés quien os dio pan del cielo; es mi Padre el que os da el verdadero pan del cielo. El pan de Dios es el que baja del cielo y da la vida al mundo. Ellos te dijeron: Señor, danos siempre de ese pan. Y tú les dijiste: yo soy el pan de vida. El que viene a mí no pasará hambre, y el que cree en mí nunca tendrá sed. Señor, danos hoy ese pan, y que nuestra hambre más profunda solo se sacie en ti. Amén.",
+  "life": [
+   "Martín nació en Todi, en Italia, a fines del siglo VI, y fue elegido papa en el año 649. En su tiempo se discutía una pregunta importante: si Jesús, verdadero Dios y verdadero hombre, tenía también una voluntad humana verdadera.",
+   "El emperador de Constantinopla había prohibido hablar del tema. Pero Martín reunió ese mismo año un concilio en la basílica de Letrán, en Roma, que enseñó con claridad que Cristo tiene dos voluntades, la divina y la humana, unidas sin confusión. San Máximo el Confesor lo ayudó con su teología.",
+   "El emperador se enfadó. En 653 Martín fue detenido en Roma, llevado preso a Constantinopla y después desterrado a Quersoneso, en Crimea, lejos de su Iglesia.",
+   "Allí partió a la casa del Padre en el año 655, fiel hasta el final. La Iglesia lo venera como mártir. En la primera lectura de hoy, Esteban, el primer mártir, perdona a quienes lo apedrean: San Martín siguió su mismo camino."
+  ],
+  "facts": [
+   "San Martín I fue elegido papa en el año 649.",
+   "Reunió un concilio en Letrán que enseñó que Cristo tiene dos voluntades.",
+   "Fue desterrado a Crimea, donde partió a la casa del Padre en 655."
+  ],
+  "book": {
+   "title": "San Máximo el Confesor",
+   "author": "Benedicto XVI, 2008",
+   "quote": "Cambiando la voluntad humana por la voluntad divina nace el verdadero hombre.",
+   "cite": "Audiencia general del 25 de junio de 2008",
+   "note": "La catequesis de Benedicto XVI sobre San Máximo, el monje que ayudó a San Martín I a defender las dos voluntades de Cristo."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de abril de 2027: martes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-13"
+   },
+   {
+    "label": "Vatican News · Santos del 13 de abril: San Martín I, papa",
+    "url": "https://www.vaticannews.va/es/santos/04/13.html"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 25 de junio de 2008: San Máximo el Confesor (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080625.html"
+   }
+  ],
+  "nameNote": "Martín viene del latín Martinus, «consagrado a Marte», un nombre que los cristianos hicieron suyo por San Martín de Tours."
+ },
+ "en": {
+  "name": "Saint Martin I, Pope",
+  "title": "The pope who defended the faith from exile",
+  "liturgy": "Tuesday of the Third Week of Easter · Acts 7:51–8:1a; Ps 31; Jn 6:30-35",
+  "virtue": "Steadfast faith",
+  "gesture": "Today forgive from the heart someone who hurt you.",
+  "prayer": "Lord Jesus, the people asked you for a sign: our ancestors ate manna in the desert. And you answered them: it was not Moses who gave you bread from heaven; it is my Father who gives you the true bread from heaven. The bread of God is the one who comes down from heaven and gives life to the world. They said to you: Lord, give us this bread always. And you told them: I am the bread of life. Whoever comes to me will never hunger, and whoever believes in me will never thirst. Lord, give us that bread today, and may our deepest hunger be satisfied only in you. Amen.",
+  "life": [
+   "Martin was born in Todi, Italy, at the end of the sixth century, and was elected pope in 649. In his time an important question was being debated: whether Jesus, true God and true man, also had a true human will.",
+   "The emperor in Constantinople had forbidden discussion of the matter. But that same year Martin gathered a council in the Lateran basilica in Rome, which taught clearly that Christ has two wills, divine and human, united without confusion. Saint Maximus the Confessor helped him with his theology.",
+   "The emperor was angered. In 653 Martin was arrested in Rome, taken as a prisoner to Constantinople and then exiled to Chersonesus, in Crimea, far from his Church.",
+   "There he went home to the Father in 655, faithful to the end. The Church venerates him as a martyr. In today’s first reading, Stephen, the first martyr, forgives those who stone him: Saint Martin followed the same path."
+  ],
+  "facts": [
+   "Saint Martin I was elected pope in 649.",
+   "He gathered a council at the Lateran that taught that Christ has two wills.",
+   "He was exiled to Crimea, where he went home to the Father in 655."
+  ],
+  "book": {
+   "title": "Saint Maximus the Confessor",
+   "author": "Benedict XVI, 2008",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI’s catechesis on Saint Maximus, the monk who helped Saint Martin I defend Christ’s two wills."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience, June 25, 2008: Saint Maximus the Confessor (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080625.html"
+   }
+  ],
+  "nameNote": "Martin comes from the Latin Martinus, “devoted to Mars,” a name Christians made their own through Saint Martin of Tours."
+ },
+ "it": {
+  "name": "San Martino I, papa",
+  "title": "Il papa che difese la fede dall’esilio",
+  "liturgy": "",
+  "virtue": "Fermezza nella fede",
+  "gesture": "Oggi perdona di cuore chi ti ha fatto del male.",
+  "prayer": "Signore, dacci sempre questo pane. Amen.",
+  "life": [
+   "Fu esiliato in Crimea."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Maximus Confessor",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de abril de 2027: martes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Martinho I, papa",
+  "title": "O papa que defendeu a fé no exílio",
+  "liturgy": "",
+  "virtue": "Firmeza na fé",
+  "gesture": "Hoje perdoa de coração a quem te magoou.",
+  "prayer": "Senhor, dá-nos sempre deste pão. Amém.",
+  "life": [
+   "Foi exilado na Crimeia."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Maximus Confessor",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de abril de 2027: martes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Martin Ier, pape",
+  "title": "Le pape qui défendit la foi en exil",
+  "liturgy": "",
+  "virtue": "Fermeté dans la foi",
+  "gesture": "Aujourd’hui, pardonne de tout cœur à qui t’a blessé.",
+  "prayer": "Seigneur, donne-nous toujours de ce pain. Amen.",
+  "life": [
+   "Il fut exilé en Crimée."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Maximus Confessor",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de abril de 2027: martes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Martin I., Papst",
+  "title": "Der Papst, der den Glauben im Exil verteidigte",
+  "liturgy": "",
+  "virtue": "Festigkeit im Glauben",
+  "gesture": "Vergib heute von Herzen jemandem, der dich verletzt hat.",
+  "prayer": "Herr, gib uns immer dieses Brot. Amen.",
+  "life": [
+   "Er wurde auf die Krim verbannt."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Maximus Confessor",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de abril de 2027: martes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Martinus I, papa",
+  "title": "Papa qui fidem in exsilio defendit",
+  "liturgy": "",
+  "virtue": "Firmitas fidei",
+  "gesture": "Hodie ex corde ignosce.",
+  "prayer": "Domine, semper da nobis panem hunc. Amen.",
+  "life": [
+   "In Chersonesum relegatus est."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Maximus Confessor",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de abril de 2027: martes de la III semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Martinus",
+  "es": "Martín",
+  "it": "Martino",
+  "pt": "Martinho",
+  "fr": "Martin",
+  "en": "Martin",
+  "de": "Martin",
+  "pl": "Marcin",
+  "tl": "Martin",
+  "sw": "Martino"
+ },
+ "feast": {
+  "es": "13 de abril",
+  "en": "April 13",
+  "it": "13 aprile",
+  "pt": "13 de abril",
+  "fr": "13 avril",
+  "de": "13. April",
+  "la": "Idibus Aprilibus"
+ },
+ "places": [
+  {
+   "lat": 41.8859,
+   "lon": 12.5057,
+   "year": "649",
+   "es": {
+    "place": "Roma, San Juan de Letrán",
+    "note": "Concilio sobre las dos voluntades de Cristo."
+   },
+   "en": {
+    "place": "Rome, Saint John Lateran",
+    "note": "Council on Christ’s two wills."
+   },
+   "it": {
+    "place": "Roma, Laterano",
+    "note": "Concilio Lateranense."
+   },
+   "pt": {
+    "place": "Roma, Latrão",
+    "note": "Concílio de Latrão."
+   },
+   "fr": {
+    "place": "Rome, Latran",
+    "note": "Concile du Latran."
+   },
+   "de": {
+    "place": "Rom, Lateran",
+    "note": "Laterankonzil."
+   },
+   "la": {
+    "place": "Roma, Lateranum",
+    "note": "Concilium Lateranense."
+   }
+  },
+  {
+   "lat": 44.6115,
+   "lon": 33.4932,
+   "year": "655",
+   "es": {
+    "place": "Quersoneso, Crimea",
+    "note": "Lugar de su destierro."
+   },
+   "en": {
+    "place": "Chersonesus, Crimea",
+    "note": "Place of his exile."
+   },
+   "it": {
+    "place": "Chersoneso, Crimea",
+    "note": "Luogo dell’esilio."
+   },
+   "pt": {
+    "place": "Quersoneso, Crimeia",
+    "note": "Lugar do exílio."
+   },
+   "fr": {
+    "place": "Chersonèse, Crimée",
+    "note": "Lieu de l’exil."
+   },
+   "de": {
+    "place": "Chersones, Krim",
+    "note": "Ort des Exils."
+   },
+   "la": {
+    "place": "Chersonesus",
+    "note": "Locus exsilii."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Martín I",
+   "lead": "«I am the bread of life», «yo soy el pan de vida», el Evangelio de hoy en el canto de Suzanne Toolan; «In manus tuas», «a tus manos, Señor», el salmo del día en la polifonía de John Sheppard, y «Tu es pastor ovium», «tú eres el pastor de las ovejas», el motete de Palestrina para los papas."
+  },
+  "en": {
+   "title": "Music for Saint Martin I",
+   "lead": "“I am the bread of life,” today’s Gospel in Suzanne Toolan’s hymn; “In manus tuas,” “into your hands, Lord,” the day’s psalm in John Sheppard’s polyphony; and “Tu es pastor ovium,” “you are the shepherd of the sheep,” Palestrina’s motet for the popes."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "I am the bread of life · Toolan",
+   "lang": "en",
+   "sub": {
+    "es": "Canto sobre Juan 6",
+    "en": "Hymn on John 6",
+    "it": "Canto su Giovanni 6",
+    "pt": "Canto sobre João 6",
+    "fr": "Chant sur Jean 6",
+    "de": "Lied über Johannes 6",
+    "la": "Cantus"
+   },
+   "note": {
+    "es": "«Yo soy el pan de vida; el que viene a mí no pasará hambre»: el Evangelio de hoy, cantado.",
+    "en": "“I am the bread of life; whoever comes to me shall not hunger”: today’s Gospel, sung.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "MusicMinistry",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=1RaGkqtDE80"
+    }
+   ]
+  },
+  {
+   "title": "In manus tuas · Sheppard",
+   "lang": "la",
+   "sub": {
+    "es": "Responsorio de Completas, salmo 30",
+    "en": "Compline responsory, Psalm 31",
+    "it": "Responsorio di Compieta",
+    "pt": "Responsório de Completas",
+    "fr": "Répons des Complies",
+    "de": "Komplet-Responsorium",
+    "la": "Responsorium ad Completorium"
+   },
+   "note": {
+    "es": "«A tus manos, Señor, encomiendo mi espíritu»: el salmo de hoy y la oración de cada noche.",
+    "en": "“Into your hands, Lord, I commend my spirit”: today’s psalm and the prayer of every night.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=kkbF5jSi7ZA"
+    }
+   ]
+  },
+  {
+   "title": "Tu es pastor ovium · Palestrina",
+   "lang": "la",
+   "sub": {
+    "es": "Motete para los papas",
+    "en": "Motet for the popes",
+    "it": "Mottetto per i papi",
+    "pt": "Moteto para os papas",
+    "fr": "Motet pour les papes",
+    "de": "Motette für die Päpste",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Tú eres el pastor de las ovejas, el príncipe de los apóstoles»: para un papa que no abandonó a su rebaño.",
+    "en": "“You are the shepherd of the sheep, prince of the apostles”: for a pope who did not abandon his flock.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro de la Capilla Sixtina",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=uGByXr88Mqc"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=1RaGkqtDE80,kkbF5jSi7ZA,uGByXr88Mqc",
+   "label": {
+    "es": "San Martín I: escucha las tres piezas seguidas",
+    "en": "Saint Martin I: play all three pieces",
+    "it": "San Martino I: ascolta tutti i brani",
+    "pt": "São Martinho I: ouve todas as peças",
+    "fr": "Saint Martin Ier : écoute les trois pièces",
+    "de": "Hl. Martin I.: alle Stücke anhören",
+    "la": "S. Martinus I: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 25 de junio de 2008: San Máximo el Confesor (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080625.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience, June 25, 2008: Saint Maximus the Confessor (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080625.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "San Máximo el Confesor",
+   "paras": [
+    "El 25 de junio de 2008, Benedicto XVI dedicó su audiencia general a San Máximo el Confesor, monje y teólogo del siglo VII, el gran compañero de San Martín I en la defensa de la fe.",
+    "Máximo nació en Palestina hacia el año 580 y se hizo monje. Fue llamado «el Confesor» porque defendió la fe con valentía, aunque eso le costó persecución y destierro.",
+    "El Papa explica la cuestión que estaba en juego: algunos decían que Cristo solo tenía una voluntad, la divina. Máximo respondía que un hombre sin voluntad humana no es un hombre completo, y que Cristo asumió de verdad nuestra voluntad humana, sin pecado.",
+    "Máximo participó en el concilio de Letrán de 649, convocado por San Martín I, que confirmó esa enseñanza. Por eso los dos fueron perseguidos y terminaron sus vidas en el destierro.",
+    "El centro de la catequesis es el huerto de Getsemaní: allí Jesús dice «no se haga mi voluntad, sino la tuya». La voluntad humana de Cristo dice sí a la del Padre, y en ese sí está nuestra salvación.",
+    "El Papa saca una consecuencia para nosotros: la libertad humana no se pierde al decir sí a Dios, sino que llega a su plenitud. Cambiando la voluntad humana por la voluntad divina nace el verdadero hombre.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Saint Maximus the Confessor",
+   "paras": [
+    "On June 25, 2008, Benedict XVI devoted his general audience to Saint Maximus the Confessor, a seventh-century monk and theologian, Saint Martin I’s great companion in defending the faith.",
+    "Maximus was born in Palestine around 580 and became a monk. He was called “the Confessor” because he defended the faith bravely, though it cost him persecution and exile.",
+    "The Pope explains the question at stake: some said Christ had only one will, the divine. Maximus answered that a man without a human will is not a complete man, and that Christ truly took on our human will, without sin.",
+    "Maximus took part in the Lateran council of 649, called by Saint Martin I, which confirmed this teaching. That is why both were persecuted and ended their lives in exile.",
+    "The heart of the catechesis is the garden of Gethsemane: there Jesus says “not my will, but yours be done.” Christ’s human will says yes to the Father’s, and in that yes is our salvation.",
+    "The Pope draws a conclusion for us: human freedom is not lost by saying yes to God, but reaches its fullness. By exchanging the human will for the divine will, the true human being is born.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
