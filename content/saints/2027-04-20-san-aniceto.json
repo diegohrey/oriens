@@ -1,0 +1,539 @@
+{
+ "date": "2027-04-20",
+ "slug": "san-aniceto",
+ "kind": "saint",
+ "image": "img/2027-04-20-san-aniceto.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Aniceto, papa",
+  "title": "El papa que recibió a San Policarpo en paz",
+  "liturgy": "Martes de la IV semana de Pascua · Hch 11,19-26; Sal 86; Jn 10,22-30",
+  "virtue": "Paz en la diferencia",
+  "gesture": "Hoy escucha con calma a alguien que no piensa como tú.",
+  "prayer": "Señor Jesús, era invierno en Jerusalén, y tú paseabas en el templo por el pórtico de Salomón. Y nos dices hoy: mis ovejas escuchan mi voz, yo las conozco y ellas me siguen. Yo les doy vida eterna; no se perderán jamás, y nadie las arrebatará de mi mano. Mi Padre, que me las ha dado, es más grande que todos, y nadie puede arrebatarlas de la mano de mi Padre. Yo y el Padre somos uno. Hoy los Hechos cuentan que en Antioquía muchos creyeron, y que allí, por primera vez, los discípulos fueron llamados cristianos. Señor, guárdame hoy en tu mano, y que mi vida haga honor al nombre de cristiano. Amén.",
+  "life": [
+   "Aniceto nació en Siria y fue obispo de Roma desde hacia el año 155, en tiempos del emperador Marco Aurelio. Era una Iglesia todavía joven, que vivía entre persecuciones y debates.",
+   "Una de las preguntas de su tiempo era cuándo celebrar la Pascua. Las Iglesias de Asia la celebraban el día catorce del mes judío de Nisán, cayera en el día que cayera; Roma la celebraba siempre en domingo.",
+   "San Policarpo, obispo de Esmirna y discípulo del apóstol San Juan, viajó ya anciano a Roma para hablar con Aniceto. San Ireneo cuenta que no lograron ponerse de acuerdo, pero que no rompieron la comunión: Aniceto le dejó celebrar la Eucaristía en Roma, y se despidieron en paz.",
+   "Aniceto partió a la casa del Padre hacia el año 166, y la tradición lo venera como mártir. Su encuentro con Policarpo sigue siendo un ejemplo de cómo dos santos pueden pensar distinto en lo que no es esencial y seguir unidos en la fe."
+  ],
+  "facts": [
+   "San Aniceto fue papa desde hacia el año 155.",
+   "San Policarpo de Esmirna viajó a Roma para hablar con él sobre la fecha de la Pascua.",
+   "Aunque no se pusieron de acuerdo, se despidieron en comunión y en paz."
+  ],
+  "book": {
+   "title": "San Ireneo de Lyon",
+   "author": "Benedicto XVI, 2007",
+   "quote": "Donde está la Iglesia, allí está también el Espíritu de Dios.",
+   "cite": "San Ireneo, citado en la audiencia general del 28 de marzo de 2007",
+   "note": "La catequesis de Benedicto XVI sobre San Ireneo, discípulo de San Policarpo y quien nos contó el encuentro de Policarpo con San Aniceto."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de abril de 2027: martes de la IV semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-20"
+   },
+   {
+    "label": "Vatican News · Santos del 20 de abril: San Aniceto, papa",
+    "url": "https://www.vaticannews.va/es/santos/04/20.html"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 28 de marzo de 2007: San Ireneo de Lyon (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20070328.html"
+   }
+  ],
+  "nameNote": "Aniceto viene del griego «aníketos»: invencible."
+ },
+ "en": {
+  "name": "Saint Anicetus, Pope",
+  "title": "The pope who received Saint Polycarp in peace",
+  "liturgy": "Tuesday of the Fourth Week of Easter · Acts 11:19-26; Ps 87; Jn 10:22-30",
+  "virtue": "Peace amid differences",
+  "gesture": "Today listen calmly to someone who thinks differently from you.",
+  "prayer": "Lord Jesus, it was winter in Jerusalem, and you were walking in the temple, in the portico of Solomon. And you tell us today: my sheep hear my voice, I know them and they follow me. I give them eternal life; they shall never perish, and no one will snatch them out of my hand. My Father, who has given them to me, is greater than all, and no one can snatch them out of the Father’s hand. The Father and I are one. Today the Acts tell us that in Antioch many believed, and that there, for the first time, the disciples were called Christians. Lord, keep me today in your hand, and may my life honor the name of Christian. Amen.",
+  "life": [
+   "Anicetus was born in Syria and was bishop of Rome from around 155, in the time of the emperor Marcus Aurelius. It was a still young Church, living amid persecutions and debates.",
+   "One of the questions of his time was when to celebrate Easter. The Churches of Asia celebrated it on the fourteenth day of the Jewish month of Nisan, whatever day it fell on; Rome always celebrated it on a Sunday.",
+   "Saint Polycarp, bishop of Smyrna and disciple of the apostle Saint John, traveled to Rome in his old age to speak with Anicetus. Saint Irenaeus tells that they could not agree, but did not break communion: Anicetus let him celebrate the Eucharist in Rome, and they parted in peace.",
+   "Anicetus went home to the Father around 166, and tradition venerates him as a martyr. His meeting with Polycarp is still an example of how two saints can think differently about what is not essential and remain united in the faith."
+  ],
+  "facts": [
+   "Saint Anicetus was pope from around 155.",
+   "Saint Polycarp of Smyrna traveled to Rome to speak with him about the date of Easter.",
+   "Though they did not agree, they parted in communion and in peace."
+  ],
+  "book": {
+   "title": "Saint Irenaeus of Lyon",
+   "author": "Benedict XVI, 2007",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI’s catechesis on Saint Irenaeus, disciple of Saint Polycarp and the one who told us of Polycarp’s meeting with Saint Anicetus."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience, March 28, 2007: Saint Irenaeus of Lyon (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html"
+   }
+  ],
+  "nameNote": "Anicetus comes from the Greek “aniketos”: unconquerable."
+ },
+ "it": {
+  "name": "Sant’Aniceto, papa",
+  "title": "Il papa che accolse san Policarpo in pace",
+  "liturgy": "",
+  "virtue": "Pace nella diversità",
+  "gesture": "Oggi ascolta con calma chi non la pensa come te.",
+  "prayer": "Signore, custodiscimi oggi nella tua mano. Amen.",
+  "life": [
+   "San Policarpo andò a Roma a parlare con lui."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Irenaeus Lugdunensis",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de abril de 2027: martes de la IV semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Aniceto, papa",
+  "title": "O papa que recebeu São Policarpo em paz",
+  "liturgy": "",
+  "virtue": "Paz na diferença",
+  "gesture": "Hoje escuta com calma alguém que não pensa como tu.",
+  "prayer": "Senhor, guarda-me hoje na tua mão. Amém.",
+  "life": [
+   "São Policarpo foi a Roma falar com ele."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Irenaeus Lugdunensis",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de abril de 2027: martes de la IV semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Anicet, pape",
+  "title": "Le pape qui reçut saint Polycarpe en paix",
+  "liturgy": "",
+  "virtue": "Paix dans la différence",
+  "gesture": "Aujourd’hui, écoute calmement quelqu’un qui ne pense pas comme toi.",
+  "prayer": "Seigneur, garde-moi aujourd’hui dans ta main. Amen.",
+  "life": [
+   "Saint Polycarpe vint à Rome lui parler."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Irenaeus Lugdunensis",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de abril de 2027: martes de la IV semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Anicet, Papst",
+  "title": "Der Papst, der den hl. Polykarp in Frieden empfing",
+  "liturgy": "",
+  "virtue": "Frieden trotz Verschiedenheit",
+  "gesture": "Hör heute in Ruhe jemandem zu, der anders denkt als du.",
+  "prayer": "Herr, bewahre mich heute in deiner Hand. Amen.",
+  "life": [
+   "Polykarp reiste nach Rom, um mit ihm zu sprechen."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Irenaeus Lugdunensis",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de abril de 2027: martes de la IV semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Anicetus, papa",
+  "title": "Papa qui Polycarpum in pace suscepit",
+  "liturgy": "",
+  "virtue": "Pax in diversitate",
+  "gesture": "Hodie alium patienter audi.",
+  "prayer": "Domine, custodi me in manu tua. Amen.",
+  "life": [
+   "Polycarpus Romam venit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Sanctus Irenaeus Lugdunensis",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de abril de 2027: martes de la IV semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-04-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Anicetus",
+  "es": "Aniceto",
+  "it": "Aniceto",
+  "pt": "Aniceto",
+  "fr": "Anicet",
+  "en": "Anicetus",
+  "de": "Anicet",
+  "pl": "Anicet",
+  "tl": "Aniceto",
+  "sw": "Aniseto"
+ },
+ "feast": {
+  "es": "20 de abril",
+  "en": "April 20",
+  "it": "20 aprile",
+  "pt": "20 de abril",
+  "fr": "20 avril",
+  "de": "20. April",
+  "la": "XII Kalendas Maias"
+ },
+ "places": [
+  {
+   "lat": 41.9022,
+   "lon": 12.4539,
+   "year": "155",
+   "es": {
+    "place": "Roma",
+    "note": "Recibe a San Policarpo."
+   },
+   "en": {
+    "place": "Rome",
+    "note": "He receives Saint Polycarp."
+   },
+   "it": {
+    "place": "Roma",
+    "note": "Accoglie san Policarpo."
+   },
+   "pt": {
+    "place": "Roma",
+    "note": "Recebe São Policarpo."
+   },
+   "fr": {
+    "place": "Rome",
+    "note": "Il reçoit saint Polycarpe."
+   },
+   "de": {
+    "place": "Rom",
+    "note": "Er empfängt Polykarp."
+   },
+   "la": {
+    "place": "Roma",
+    "note": "Polycarpum suscipit."
+   }
+  },
+  {
+   "lat": 38.4237,
+   "lon": 27.1428,
+   "year": "155",
+   "es": {
+    "place": "Esmirna (hoy Izmir)",
+    "note": "Sede de San Policarpo."
+   },
+   "en": {
+    "place": "Smyrna (today Izmir)",
+    "note": "See of Saint Polycarp."
+   },
+   "it": {
+    "place": "Smirne",
+    "note": "Sede di san Policarpo."
+   },
+   "pt": {
+    "place": "Esmirna",
+    "note": "Sede de São Policarpo."
+   },
+   "fr": {
+    "place": "Smyrne",
+    "note": "Siège de saint Polycarpe."
+   },
+   "de": {
+    "place": "Smyrna",
+    "note": "Bischofssitz Polykarps."
+   },
+   "la": {
+    "place": "Smyrna",
+    "note": "Sedes Polycarpi."
+   }
+  },
+  {
+   "lat": 36.2021,
+   "lon": 36.1606,
+   "year": "40",
+   "es": {
+    "place": "Antioquía",
+    "note": "Allí los discípulos fueron llamados cristianos por primera vez."
+   },
+   "en": {
+    "place": "Antioch",
+    "note": "There the disciples were first called Christians."
+   },
+   "it": {
+    "place": "Antiochia",
+    "note": "Qui per la prima volta «cristiani»."
+   },
+   "pt": {
+    "place": "Antioquia",
+    "note": "Ali, pela primeira vez, «cristãos»."
+   },
+   "fr": {
+    "place": "Antioche",
+    "note": "Là, pour la première fois, « chrétiens »."
+   },
+   "de": {
+    "place": "Antiochia",
+    "note": "Hier zuerst „Christen“ genannt."
+   },
+   "la": {
+    "place": "Antiochia",
+    "note": "Primum christiani appellati."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Aniceto",
+   "lead": "«Victimae paschali laudes», la secuencia de Pascua, en el canto de Solesmes; «Christos anesti», «Cristo ha resucitado», el canto pascual de Oriente, la tradición de San Policarpo, y «Surrexit Christus» de Taizé, para celebrar la misma Pascua con una sola voz."
+  },
+  "en": {
+   "title": "Music for Saint Anicetus",
+   "lead": "“Victimae paschali laudes,” the Easter sequence, sung at Solesmes; “Christos anesti,” “Christ is risen,” the Easter hymn of the East, Saint Polycarp’s tradition; and Taizé’s “Surrexit Christus,” to celebrate the same Easter with one voice."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Victimae paschali laudes",
+   "lang": "la",
+   "sub": {
+    "es": "Secuencia de Pascua",
+    "en": "Easter sequence",
+    "it": "Sequenza di Pasqua",
+    "pt": "Sequência da Páscoa",
+    "fr": "Séquence de Pâques",
+    "de": "Ostersequenz",
+    "la": "Sequentia"
+   },
+   "note": {
+    "es": "La secuencia de Occidente para la Pascua, que Roma celebraba siempre en domingo.",
+    "en": "The West’s Easter sequence, for the Easter that Rome always kept on Sunday.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Monjes de Solesmes, dom Joseph Gajard",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=16dWntSFtyw"
+    }
+   ]
+  },
+  {
+   "title": "Christos anesti",
+   "lang": "grc",
+   "sub": {
+    "es": "Tropario pascual bizantino",
+    "en": "Byzantine Easter troparion",
+    "it": "Tropario pasquale",
+    "pt": "Tropário pascal",
+    "fr": "Tropaire pascal",
+    "de": "Ostertroparion",
+    "la": "Troparium"
+   },
+   "note": {
+    "es": "El canto pascual de las Iglesias de Oriente, herederas de Esmirna y de San Policarpo.",
+    "en": "The Easter hymn of the Eastern Churches, heirs of Smyrna and Saint Polycarp.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Ars Gratia Populi",
+     "kind": {
+      "es": "canto oriental",
+      "en": "Eastern chant",
+      "it": "canto orientale",
+      "pt": "canto oriental",
+      "fr": "chant oriental",
+      "de": "ostkirchlicher Gesang",
+      "la": "cantus orientalis"
+     },
+     "url": "https://www.youtube.com/watch?v=k3ruT8wwY5U"
+    }
+   ]
+  },
+  {
+   "title": "Surrexit Christus · Taizé",
+   "lang": "la",
+   "sub": {
+    "es": "Canto de Taizé",
+    "en": "Taizé chant",
+    "it": "Canto di Taizé",
+    "pt": "Canto de Taizé",
+    "fr": "Chant de Taizé",
+    "de": "Taizé-Gesang",
+    "la": "Cantus Taizé"
+   },
+   "note": {
+    "es": "Una comunidad que reúne a cristianos de muchas Iglesias canta la misma Pascua.",
+    "en": "A community that gathers Christians of many Churches sings the same Easter.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Comunidad de Taizé",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=ZywXuMyYnkw"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=16dWntSFtyw,k3ruT8wwY5U,ZywXuMyYnkw",
+   "label": {
+    "es": "San Aniceto: escucha las tres piezas seguidas",
+    "en": "Saint Anicetus: play all three pieces",
+    "it": "Sant’Aniceto: ascolta tutti i brani",
+    "pt": "Santo Aniceto: ouve todas as peças",
+    "fr": "Saint Anicet : écoute les trois pièces",
+    "de": "Hl. Anicet: alle Stücke anhören",
+    "la": "S. Anicetus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 28 de marzo de 2007: San Ireneo de Lyon (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20070328.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience, March 28, 2007: Saint Irenaeus of Lyon (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "San Ireneo de Lyon",
+   "paras": [
+    "El 28 de marzo de 2007, Benedicto XVI dedicó su audiencia general a San Ireneo, obispo de Lyon en el siglo II. Ireneo es un puente entre Oriente y Occidente.",
+    "Nació en Esmirna hacia los años 135 o 140, y de joven escuchó a San Policarpo, el obispo que había conocido al apóstol San Juan. Por eso Ireneo es testigo de la fe de los apóstoles.",
+    "En 177 era sacerdote en Lyon, en la Galia, y fue enviado a Roma con una carta de su comunidad. Al volver, la Iglesia de Lyon había sufrido la persecución, y lo eligieron obispo.",
+    "Sus grandes obras son los cinco libros contra las herejías y una breve exposición de la predicación apostólica, que el Papa llama un primer catecismo.",
+    "El Papa explica la gran idea de Ireneo: la verdadera tradición no es secreta ni de unos pocos elegidos, sino pública, la misma en todas partes, transmitida por los obispos sucesores de los apóstoles y guiada por el Espíritu Santo.",
+    "Para Ireneo, la Iglesia de Roma es una garantía especial de esa tradición. Fue también él quien nos contó el encuentro de su maestro Policarpo con el papa Aniceto. Y resume: donde está la Iglesia, allí está también el Espíritu de Dios.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Saint Irenaeus of Lyon",
+   "paras": [
+    "On March 28, 2007, Benedict XVI devoted his general audience to Saint Irenaeus, bishop of Lyon in the second century. Irenaeus is a bridge between East and West.",
+    "He was born in Smyrna around 135 or 140, and as a young man listened to Saint Polycarp, the bishop who had known the apostle Saint John. That is why Irenaeus is a witness to the faith of the apostles.",
+    "In 177 he was a priest in Lyon, in Gaul, and was sent to Rome with a letter from his community. When he returned, the Church of Lyon had suffered persecution, and he was chosen bishop.",
+    "His great works are the five books against heresies and a short exposition of the apostolic preaching, which the Pope calls a first catechism.",
+    "The Pope explains Irenaeus’s great idea: true tradition is not secret or for a chosen few, but public, the same everywhere, handed on by the bishops who succeed the apostles and guided by the Holy Spirit.",
+    "For Irenaeus, the Church of Rome is a special guarantee of that tradition. It was also he who told us of his teacher Polycarp’s meeting with Pope Anicetus. And he sums it up: where the Church is, there is the Spirit of God.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
