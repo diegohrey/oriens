@@ -417,17 +417,34 @@ const eraOf = s => ERAS.find(e => e.k === s.era) || ERAS.find(e => (yearOf(s.pla
 
 function saintsMap(L, link) {
   const t = T[L].world, ER = T[L].eras || T.en.eras, era = s => eraOf(s);
-  const withPlaces = saints.filter(s => s.places?.length).sort((a, b) => ERAS.indexOf(era(a)) - ERAS.indexOf(era(b)) || (yearOf(a.places[0].year) ?? 0) - (yearOf(b.places[0].year) ?? 0));
+  const todayB = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
+  const withPlaces = saints.filter(s => s.places?.length && s.date <= todayB).sort((a, b) => ERAS.indexOf(era(a)) - ERAS.indexOf(era(b)) || (yearOf(a.places[0].year) ?? 0) - (yearOf(b.places[0].year) ?? 0));
   // Dos órdenes para encender las luces: como salieron en Oriens (fecha) o histórico (época y año).
   const byDate = [...withPlaces].sort((a, b) => a.date < b.date ? -1 : 1);
   const routes = (k, labels) => withPlaces.map((s, i) => {
     const dots = s.places.map(p => { const [x, y] = pt(p); return `<circle class="stop" cx="${x}" cy="${y}" r="${(3.2 / k).toFixed(2)}"><title>${esc(p[L].place)}, ${esc(p.yearL?.[L] || p.year)}</title></circle>`; }).join('');
     const b = bulbs(s.places, k);
     return `<g class="route" data-saint="${s.slug}" data-era="${era(s).k}" data-hist="${i}" data-ed="${byDate.indexOf(s)}" data-n="${b.n}" style="--i:${i};--era:${era(s).color}"><path d="${routeD(s.places)}" pathLength="1" stroke-width="${(1.4 / k).toFixed(2)}"/>${dots}<g class="lights">${b.svg}</g></g>`;
-  }).join('') + (labels ? `<g class="place-labels">${[...new Map(withPlaces.flatMap(s => s.places).filter(inDetail).map(p => [p[L].place, p])).values()]
-    .map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y + (p.label === 'below' ? 15 : -7) / k).toFixed(1)}" font-size="${(13 / k).toFixed(2)}">${esc(p[L].place)}</text>`; }).join('')}</g>` : '');
+  }).join('') + (labels ? eraLabels(k) : '');
+  // Nombres de lugares del recuadro, uno por época: se muestran de a una época (o la elegida) para que no se amontonen.
+  function eraLabels(k) {
+    return ERAS.map(e => {
+      const boxes = [], out = [], cnt = new Map();
+      withPlaces.filter(s => era(s) === e).flatMap(s => s.places).filter(inDetail).forEach(p => { const c = cnt.get(p[L].place); cnt.set(p[L].place, c ? [c[0] + 1, c[1]] : [1, p]); });
+      // Los lugares que más se repiten primero; si un nombre choca con otro, se prueba debajo del punto, y si no cabe, se omite.
+      [...cnt.values()].sort((a, b) => b[0] - a[0]).forEach(([, p]) => {
+        const name = p[L].place, [x, y] = pt(p).map(Number), fs = 13 / k, w = name.length * fs * 0.55 + fs * 0.4, h = fs * 1.15;
+        for (const dy of p.label === 'below' ? [15, -7] : [-7, 15]) {
+          const ty = y + dy / k, b = [x - w / 2, ty - h, x + w / 2, ty + h * 0.25];
+          if (boxes.some(c => b[0] < c[2] && b[2] > c[0] && b[1] < c[3] && b[3] > c[1])) continue;
+          boxes.push(b); out.push(`<text x="${x}" y="${ty.toFixed(1)}" font-size="${fs.toFixed(2)}">${esc(name)}</text>`); break;
+        }
+      });
+      return out.length ? `<g class="place-labels era-labels" data-era="${e.k}">${out.join('')}</g>` : '';
+    }).join('');
+  }
   // En el mapa grande solo llevan nombre los lugares fuera del recuadro de detalle (campo `short` en el JSON del santo).
-  const far = `<g class="place-labels">${withPlaces.flatMap(s => s.places).filter(p => p.short && !inDetail(p)).map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y - 10).toFixed(1)}" font-size="17">${esc(p.short)}</text>`; }).join('')}</g>`;
+  const far = `<g class="place-labels">${withPlaces.flatMap(s => s.places).filter(p => p.short && !inDetail(p)).map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y - 10).toFixed(1)}" font-size="17">${esc(p.short === true ? p[L].place : p.short)}</text>`; }).join('')}</g>`;
   const k = 430 / DETAIL.w; // la vista de detalle se ve a unos 430 px de ancho
   const vb = [DETAIL.x, DETAIL.y, DETAIL.w, DETAIL.h].map(n => n.toFixed(1)).join(' ');
   const eraKey = `<div class="era-key" role="group" aria-label="${esc(ER.title)}"><p class="era-title">${esc(ER.title)}</p><button type="button" class="era-btn is-on" data-era="">${esc(ER.all)}</button>${ERAS.filter(e => withPlaces.some(s => era(s) === e)).map(e => `<button type="button" class="era-btn" data-era="${e.k}" style="--era:${e.color}"><span class="era-dot" aria-hidden="true"></span>${esc(ER.names[ERAS.indexOf(e)])} <span class="quiet">${e.range}</span></button>`).join('')}<p class="quiet era-note">${esc(ER.note)}</p></div>`;
@@ -445,7 +462,7 @@ function saintsMap(L, link) {
       ${routes(0.75, false)}${far}</svg></figure>
     <figure class="chart detail"><svg viewBox="${vb}" role="img" aria-label="${esc(t.detail)}">
       <rect class="sea" x="${DETAIL.x}" y="${DETAIL.y}" width="${DETAIL.w}" height="${DETAIL.h}"/><path class="grat" d="${GEO.graticule}"/><use href="#land" class="land"/>
-      ${routes(k, true)}</svg><figcaption>${esc(t.detail)}</figcaption></figure>
+      ${routes(k, true)}</svg><figcaption>${esc(t.detail)} <span class="era-now" aria-live="polite"></span></figcaption></figure>
   </div>
   <ol class="legend">${legend}</ol>
 <script>(function(){var S=0.07,G=0.35,maps=document.querySelectorAll('.maps');
@@ -455,7 +472,11 @@ maps.forEach(function(m){m.classList.add('js')});var cur='ed',started=false;
 function start(){if(!started){started=true;light(cur)}}
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){start();io.disconnect()}},{threshold:.25});maps.forEach(function(m){io.observe(m)})}else start();
 var ob=document.querySelectorAll('.order-btn');ob.forEach(function(x){x.addEventListener('click',function(){cur=x.dataset.order;ob.forEach(function(y){y.classList.toggle('is-on',y===x)});started=true;light(cur)})})})();</script>
-<script>(function(){var b=document.querySelectorAll('.era-btn');b.forEach(function(x){x.addEventListener('click',function(){var e=x.dataset.era;b.forEach(function(y){y.classList.toggle('is-on',y===x)});document.querySelectorAll('.maps').forEach(function(m){if(e)m.dataset.era=e;else delete m.dataset.era});document.querySelectorAll('.route,.legend > li').forEach(function(r){r.classList.toggle('era-off',!!e&&r.dataset.era!==e)})})})})();</script>
+<script>(function(){var b=document.querySelectorAll('.era-btn');b.forEach(function(x){x.addEventListener('click',function(){var e=x.dataset.era;b.forEach(function(y){y.classList.toggle('is-on',y===x)});document.querySelectorAll('.maps').forEach(function(m){if(e)m.dataset.era=e;else delete m.dataset.era});document.querySelectorAll('.route,.legend > li').forEach(function(r){r.classList.toggle('era-off',!!e&&r.dataset.era!==e)});window.oriensEra&&window.oriensEra(e)})})})();</script>
+<script>(function(){var g=[].slice.call(document.querySelectorAll('.detail .era-labels'));if(!g.length)return;var cap=document.querySelector('.era-now'),names={};document.querySelectorAll('.era-btn[data-era]').forEach(function(b){if(b.dataset.era)names[b.dataset.era]=b.textContent.trim()});var i=0,fixed='',tm;
+function show(k){g.forEach(function(x){x.classList.toggle('show',x.dataset.era===k)});if(cap)cap.textContent=k&&names[k]?'· '+names[k]:''}
+function tick(){if(fixed)return;show(g[i%g.length].dataset.era);i++}
+window.oriensEra=function(e){fixed=e||'';if(fixed)show(fixed);else tick()};document.querySelectorAll('.maps').forEach(function(m){m.classList.add('cycle')});tick();tm=setInterval(tick,5000)})();</script>
 </section>`;
 }
 

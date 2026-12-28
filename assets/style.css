@@ -368,3 +368,8 @@ h2 { font-size: 26px }
 .hello-links { font-size: 16px; line-height: 1.5 }
 .sky-text .duskline, .sky-text .litline { color: inherit } .sky-text .duskline { opacity: .85 }
 .memoriam { margin-top: 1.6em !important; font-style: italic; font-size: 15px; color: var(--quiet); letter-spacing: .02em }
+
+/* Nombres de lugares por época: aparecen y se desvanecen para no amontonarse. */
+.maps.cycle .era-labels { opacity: 0; transition: opacity .9s ease }
+.maps.cycle .era-labels.show { opacity: 1 }
+.era-now { font-style: italic; opacity: .85 }
