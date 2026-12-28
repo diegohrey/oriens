@@ -184,6 +184,7 @@ ${body}
   <p>${esc(t.footer)}</p>
   ${art ? `<p class="quiet" data-art>${esc(t.footerArt)}</p>` : ''}
   <p><a href="${wa(t.wa.portrait.split(',')[0])}">${esc(t.contact)}</a>${social ? ` · ${social}` : ''}</p>
+  <p class="memoriam">In memoriam: María del Carmen Rodríguez de Rey (27 de diciembre de 1931 – 13 de diciembre de 2023)</p>
 </footer>
 <script src="${link('assets/sun.js')}"></script>
 <script src="${link('assets/app.js')}"></script>

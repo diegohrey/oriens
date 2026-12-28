@@ -367,3 +367,4 @@ h2 { font-size: 26px }
 .hello-meaning, .hello-root { display: block; font-size: 17px; font-style: italic; opacity: .9; margin-top: .15em }
 .hello-links { font-size: 16px; line-height: 1.5 }
 .sky-text .duskline, .sky-text .litline { color: inherit } .sky-text .duskline { opacity: .85 }
+.memoriam { margin-top: 1.6em !important; font-style: italic; font-size: 15px; color: var(--quiet); letter-spacing: .02em }
