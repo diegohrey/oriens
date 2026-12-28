@@ -21,7 +21,7 @@
   "liturgy": "Fiesta de los Santos Inocentes, mártires · cuarto día de la Octava de Navidad",
   "virtue": "El cuidado de los más pequeños",
   "gesture": "Hoy haz algo concreto por un niño: llama a un ahijado, ayuda a una mamá cansada o apoya una obra que cuide a niños.",
-  "prayer": "Señor, hoy recordamos a los niños de Belén que partieron sin saber por qué. Eran pequeños, no sabían hablar, y ya dieron testimonio de Jesús. Te encomendamos a todos los niños que sufren la guerra, el hambre, el abandono. Te encomendamos también a los niños de nuestra ciudad que trabajan en la calle o duermen sin abrigo. Te encomendamos a los papás que lloran a un hijo. Que ningún niño sea olvidado y que todos encuentren brazos que los cuiden. Danos ojos para ver al niño que tenemos cerca, manos para cuidarlo y voz para defender su vida. Y a los que esperan un hijo, dales alegría y valor. Santos Inocentes, rueguen por nosotros. Amén.",
+  "prayer": "Señor, hoy recordamos a los niños de Belén que partieron sin saber por qué. Eran pequeños, no sabían hablar, y ya dieron testimonio de Jesús. Te encomendamos a todos los niños que sufren la guerra, el hambre, el abandono. Te encomendamos a los niños de nuestra ciudad que trabajan en la calle o duermen sin abrigo. Te encomendamos a los papás que lloran a un hijo. Que ningún niño sea olvidado y que todos encuentren brazos que los cuiden. Danos ojos para ver al niño que tenemos cerca, manos para cuidarlo y voz para defender su vida. Y a los que esperan un hijo, dales alegría y valor. Santos Inocentes, rueguen por nosotros. Amén.",
   "life": [
    "El Evangelio de hoy (Mt 2,13-18) cuenta que un ángel avisó en sueños a José y que la Sagrada Familia huyó a Egipto. El rey Herodes, al ver que los magos no volvían, mandó acabar con los niños de Belén y sus alrededores, de dos años para abajo.",
    "San Mateo recuerda entonces las palabras del profeta Jeremías: «En Ramá se oyó una voz, llanto y gran lamento: es Raquel, que llora a sus hijos» (Mt 2,18). Es el dolor de todas las madres que pierden a un hijo.",
@@ -50,7 +50,8 @@
     "url": "https://www.ewtnnews.com/es/eventos/calendario-liturgico-diciembre-2026"
    }
   ],
-  "nameNote": "«Inocentes» no es el nombre de una persona: son los niños de Belén, sin culpa, que la Iglesia honra como mártires."
+  "nameNote": "«Inocentes» no es el nombre de una persona: son los niños de Belén, sin culpa, que la Iglesia honra como mártires.",
+  "audio": "audio/2026-12-28-santos-inocentes.m4a"
  },
  "en": {
   "name": "The Holy Innocents",
