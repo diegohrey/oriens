@@ -543,6 +543,11 @@ if (fs.existsSync(path.join(ROOT, 'video'))) fs.cpSync(path.join(ROOT, 'video'),
 // Páginas estáticas hechas a mano (p. ej. static/es/contador/): se copian tal cual a la raíz del sitio.
 if (fs.existsSync(path.join(ROOT, 'static'))) fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true });
 
+// Días ya publicados (hora de Bogotá): solo estos aparecen en listas, calendario, mapa y sitemap.
+// Los futuros existen como página, pero worker.js los oculta hasta las 5:30 a. m. de su fecha.
+const TODAY_B = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
+const SOON_B = new Date(Date.now() - 5 * 3600e3 + 2 * 864e5).toISOString().slice(0, 10);
+const shown = s => s.date <= TODAY_B;
 for (const L of cfg.languages) {
   const t = T[L];
   if (!saints.length) { write(P.home(L), layout({ L, pagePath: P.home(L), title: 'Oriens', desc: t.siteDesc, body: `<section class="band"><p>${t.empty}</p></section>` })); continue; }
@@ -551,7 +556,7 @@ for (const L of cfg.languages) {
   // Inicio: el santo vigente + datos de todos para que el navegador cambie al amanecer sin recompilar.
   {
     const pagePath = P.home(L), link = linker(pagePath);
-    const data = saints.map(s => ({
+    const data = saints.filter(s => s.date <= SOON_B).map(s => ({
       date: s.date, sunrise: sunriseOf(s), dusk: t.duskOn(sunsetOf(s)), available: s.available, url: link(P.saint(L, s)), linkLabel: readLabel(s, t),
       img: hasImg(s) ? link(s.image) : null, ph: hasImg(s) ? '' : placeholderSvg(L, noArt(s)), noArt: noArt(s), dateLabel: dateLabel(s, L),
       obra: s.available ? t.obraText(s[L].name) : t.obraSold(s[L].name), obralink: wa(t.wa.obra(s[L].name)),
@@ -569,7 +574,7 @@ for (const L of cfg.languages) {
   // Ficha de cada santo.
   saints.forEach((s, i) => {
     const pagePath = P.saint(L, s), link = linker(pagePath), c = s[L];
-    const prev = saints[i - 1], next = saints[i + 1];
+    const prev = saints[i - 1], next = saints[i + 1] && shown(saints[i + 1]) ? saints[i + 1] : null;
     const body = `${saintHero(s, L, link, { ficha: false })}
 <article class="life band">
   <h2>${isMystery(s) ? t.story : t.life}</h2>
@@ -595,7 +600,7 @@ ${noArt(s) ? '' : obraBlock(s, L)}
   // Santoral: calendario por meses dentro del año litúrgico, con el santo de cada día al centro.
   {
     const pagePath = P.calendar(L), link = linker(pagePath), lt = LT[L], C = lt.cal;
-    const byDate = new Map(saints.map(s => [s.date, s]));
+    const byDate = new Map(saints.filter(shown).map(s => [s.date, s]));
     const n = Sun.now(), todayIso = `${n.y}-${String(n.m).padStart(2, '0')}-${String(n.d).padStart(2, '0')}`;
     const first = saints[0].date.slice(0, 7), lastS = saints.at(-1).date.slice(0, 7);
     let [ey, em] = (lastS > todayIso.slice(0, 7) ? lastS : todayIso.slice(0, 7)).split('-').map(Number);
@@ -633,7 +638,7 @@ ${noArt(s) ? '' : obraBlock(s, L)}
   <div><h2>${esc(C.seasonsTitle)}</h2><ul class="symbol-list">${['advent', 'christmas', 'ordinary', 'lent', 'holyweek', 'easter'].map(k => `<li>${icon(k)}<span><strong>${esc(lt.seasons[k])}</strong> · ${esc(lt.symbols[k])}</span></li>`).join('')}</ul>
   <p class="quiet">${esc(C.note)}</p></div>
 </section>`;
-    const items = [...saints].reverse().map(s => `<li><a href="${link(P.saint(L, s))}">
+    const items = saints.filter(shown).reverse().map(s => `<li><a href="${link(P.saint(L, s))}">
       <span class="thumb">${hasImg(s) ? `<img src="${link(s.image)}" alt="" loading="lazy" width="300" height="300">` : placeholderSvg(L, noArt(s))}</span>
       <span class="cal-date">${esc(dateLabel(s, L))} · ${esc(editionNum(s.date, L))}</span><span class="cal-name">${esc(s[L].name)}</span></a></li>`).join('');
     const body = `<section class="band page-head"><h1>${t.calendarTitle}</h1><p class="lead">${esc(C.lead)}</p><p class="lit-year">${esc(C.year(cy.from, cy.to, cy.sunday, cy.weekday))}</p></section>
@@ -738,7 +743,7 @@ location.replace(p+'/${PREVIEW ? 'index.html' : ''}')})()</script></head>
 write('404.html', layout({ L: cfg.defaultLanguage, pagePath: '404/', title: 'Oriens', desc: T.es.siteDesc,
   body: `<section class="band page-head"><h1>${T.es.notFound}</h1><p><a class="btn btn-sun" href="../es/">${T.es.backHome}</a></p></section>` }));
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${cfg.site}/sitemap.xml\n`);
-const urls = cfg.languages.flatMap(L => [P.home(L), P.calendar(L), P.world(L), P.portraits(L), P.about(L), ...(NOVENAS[L] ? [`${L}/novena/`] : []), ...saints.map(s => P.saint(L, s))]);
+const urls = cfg.languages.flatMap(L => [P.home(L), P.calendar(L), P.world(L), P.portraits(L), P.about(L), ...(NOVENAS[L] ? [`${L}/novena/`] : []), ...saints.filter(shown).map(s => P.saint(L, s))]);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${cfg.site}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 if (!cfg.whatsapp) console.warn('Aviso: config.json → whatsapp está vacío; los botones abren WhatsApp sin número.');
