@@ -1,0 +1,506 @@
+{
+ "date": "2027-05-26",
+ "slug": "san-felipe-neri",
+ "kind": "saint",
+ "image": "img/2027-05-26-san-felipe-neri.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "moderna",
+ "es": {
+  "name": "San Felipe Neri, presbítero",
+  "title": "El santo de la alegría",
+  "liturgy": "San Felipe Neri · Eclo 36,1.4-5a.10-17; Sal 78; Mc 10,32-45",
+  "virtue": "Alegría",
+  "gesture": "Hoy haz reír a alguien que está triste.",
+  "prayer": "Señor Jesús, hoy subías a Jerusalén delante de tus discípulos, y Santiago y Juan te pidieron sentarse uno a tu derecha y otro a tu izquierda en tu gloria. Y tú les dijiste: no sabéis lo que pedís. El que quiera ser grande entre vosotros, que sea vuestro servidor, porque el Hijo del hombre no ha venido a ser servido, sino a servir y a dar su vida en rescate por muchos. Señor, dame la alegría de San Felipe Neri, que servía a todos con buen humor y preparaba a los jóvenes para confesarse y rezar. Quítame la tristeza y el orgullo, y hazme hoy instrumento de tu alegría. Amén.",
+  "life": [
+   "Felipe Neri nació en Florencia el 21 de julio de 1515. Joven todavía, dejó un buen futuro en los negocios de un pariente y se fue a Roma, donde vivió sesenta años. Allí fue primero un laico que estudiaba, rezaba en las catacumbas y servía a los pobres y a los enfermos.",
+   "Cuentan que en la fiesta de Pentecostés de 1544, rezando en las catacumbas de San Sebastián, sintió con tanta fuerza el amor del Espíritu Santo que su corazón quedó ardiendo para siempre. En 1548 fundó una cofradía para atender a los peregrinos pobres.",
+   "En 1551 fue ordenado sacerdote. Pasaba horas en el confesionario, y reunía a jóvenes y adultos para rezar, leer la Biblia y las vidas de los santos, cantar y ayudar a los pobres. Así nació el Oratorio, aprobado por el papa Gregorio XIII en 1575, y de sus cantos nació la forma musical que llamamos oratorio.",
+   "Era famoso por su buen humor y su sencillez: decía que un corazón alegre se hace santo más fácilmente. Partió a la casa del Padre en Roma el 26 de mayo de 1595, y fue canonizado en 1622, el mismo día que San Ignacio, Santa Teresa, San Francisco Javier y San Isidro."
+  ],
+  "facts": [
+   "Vivió sesenta años en Roma y lo llaman el apóstol de Roma.",
+   "Fundó el Oratorio, aprobado en 1575.",
+   "De su Oratorio nació la forma musical del oratorio."
+  ],
+  "book": {
+   "title": "Mensaje en el quinto centenario de San Felipe Neri",
+   "author": "Papa Francisco, 2015",
+   "quote": "Estas peculiaridades suyas tenían su origen en su ardiente experiencia de Cristo.",
+   "cite": "Mensaje del 26 de mayo de 2015",
+   "note": "El papa Francisco escribió a los oratorianos en los quinientos años del nacimiento de su fundador."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de mayo de 2027: San Felipe Neri",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-26"
+   },
+   {
+    "label": "Vatican News · Santos del 26 de mayo: San Felipe Neri",
+    "url": "https://www.vaticannews.va/es/santos/05/26.html"
+   },
+   {
+    "label": "Papa Francisco · Mensaje en el quinto centenario del nacimiento de San Felipe Neri, 26 de mayo de 2015 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/messages/pont-messages/2015/documents/papa-francesco_20150526_messaggio-v-centenario-san-filippo-neri.html"
+   }
+  ],
+  "nameNote": "Felipe viene del griego «Phílippos»: el amigo de los caballos."
+ },
+ "en": {
+  "name": "Saint Philip Neri, Priest",
+  "title": "The saint of joy",
+  "liturgy": "Saint Philip Neri · Sir 36:1, 4-5a, 10-17; Ps 79; Mk 10:32-45",
+  "virtue": "Joy",
+  "gesture": "Today make someone who is sad laugh.",
+  "prayer": "Lord Jesus, today you were going up to Jerusalem ahead of your disciples, and James and John asked you to let them sit one at your right and the other at your left in your glory. And you said to them: you do not know what you are asking. Whoever wishes to be great among you will be your servant, for the Son of Man did not come to be served but to serve and to give his life as a ransom for many. Lord, give me the joy of Saint Philip Neri, who served everyone with good humor and prepared young people to go to confession and to pray. Take from me sadness and pride, and make me today an instrument of your joy. Amen.",
+  "life": [
+   "Philip Neri was born in Florence on July 21, 1515. Still young, he left a good future in a relative’s business and went to Rome, where he lived for sixty years. There he was first a layman who studied, prayed in the catacombs and served the poor and the sick.",
+   "It is said that on the feast of Pentecost in 1544, praying in the catacombs of Saint Sebastian, he felt the love of the Holy Spirit so strongly that his heart was set on fire forever. In 1548 he founded a confraternity to care for poor pilgrims.",
+   "In 1551 he was ordained a priest. He spent hours in the confessional, and gathered young people and adults to pray, read the Bible and the lives of the saints, sing and help the poor. So the Oratory was born, approved by Pope Gregory XIII in 1575, and from its songs came the musical form we call the oratorio.",
+   "He was famous for his good humor and simplicity: he said a cheerful heart becomes holy more easily. He went home to the Father in Rome on May 26, 1595, and was canonized in 1622, on the same day as Saint Ignatius, Saint Teresa, Saint Francis Xavier and Saint Isidore."
+  ],
+  "facts": [
+   "He lived sixty years in Rome and is called the apostle of Rome.",
+   "He founded the Oratory, approved in 1575.",
+   "From his Oratory came the musical form of the oratorio."
+  ],
+  "book": {
+   "title": "Message for the fifth centenary of Saint Philip Neri",
+   "author": "Pope Francis, 2015",
+   "quote": "",
+   "cite": "",
+   "note": "Pope Francis wrote to the Oratorians on the five hundredth anniversary of their founder’s birth."
+  },
+  "sources": [
+   {
+    "label": "Pope Francis · Message for the fifth centenary of the birth of Saint Philip Neri, May 26, 2015 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/messages/pont-messages/2015/documents/papa-francesco_20150526_messaggio-v-centenario-san-filippo-neri.html"
+   }
+  ],
+  "nameNote": "Philip comes from the Greek “Philippos”: lover of horses."
+ },
+ "it": {
+  "name": "San Filippo Neri, presbitero",
+  "title": "Il santo della gioia",
+  "liturgy": "",
+  "virtue": "Gioia",
+  "gesture": "Oggi fa’ sorridere qualcuno che è triste.",
+  "prayer": "Signore, fammi strumento della tua gioia. Amen.",
+  "life": [
+   "Fondò l’Oratorio, approvato nel 1575."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Nuntius in V centenario S. Philippi Nerii",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de mayo de 2027: San Felipe Neri",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Filipe Néri, presbítero",
+  "title": "O santo da alegria",
+  "liturgy": "",
+  "virtue": "Alegria",
+  "gesture": "Hoje faz rir alguém que está triste.",
+  "prayer": "Senhor, faz-me instrumento da tua alegria. Amém.",
+  "life": [
+   "Fundou o Oratório, aprovado em 1575."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Nuntius in V centenario S. Philippi Nerii",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de mayo de 2027: San Felipe Neri",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Philippe Néri, prêtre",
+  "title": "Le saint de la joie",
+  "liturgy": "",
+  "virtue": "Joie",
+  "gesture": "Aujourd’hui, fais rire quelqu’un qui est triste.",
+  "prayer": "Seigneur, fais de moi l’instrument de ta joie. Amen.",
+  "life": [
+   "Il fonda l’Oratoire, approuvé en 1575."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Nuntius in V centenario S. Philippi Nerii",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de mayo de 2027: San Felipe Neri",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Philipp Neri, Priester",
+  "title": "Der Heilige der Freude",
+  "liturgy": "",
+  "virtue": "Freude",
+  "gesture": "Bring heute jemanden, der traurig ist, zum Lachen.",
+  "prayer": "Herr, mach mich zum Werkzeug deiner Freude. Amen.",
+  "life": [
+   "Er gründete das Oratorium, 1575 bestätigt."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Nuntius in V centenario S. Philippi Nerii",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de mayo de 2027: San Felipe Neri",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Philippus Nerius, presbyter",
+  "title": "Sanctus laetitiae",
+  "liturgy": "",
+  "virtue": "Laetitia",
+  "gesture": "Hodie tristem ride fac.",
+  "prayer": "Domine, fac me instrumentum laetitiae tuae. Amen.",
+  "life": [
+   "Oratorium condidit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Nuntius in V centenario S. Philippi Nerii",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 26 de mayo de 2027: San Felipe Neri",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-26"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Philippus",
+  "es": "Felipe",
+  "it": "Filippo",
+  "pt": "Filipe",
+  "fr": "Philippe",
+  "en": "Philip",
+  "de": "Philipp",
+  "pl": "Filip",
+  "tl": "Felipe",
+  "sw": "Filipo"
+ },
+ "feast": {
+  "es": "26 de mayo",
+  "en": "May 26",
+  "it": "26 maggio",
+  "pt": "26 de maio",
+  "fr": "26 mai",
+  "de": "26. Mai",
+  "la": "VII Kalendas Iunias"
+ },
+ "places": [
+  {
+   "lat": 43.7696,
+   "lon": 11.2558,
+   "year": "1515",
+   "es": {
+    "place": "Florencia",
+    "note": "Donde nació."
+   },
+   "en": {
+    "place": "Florence",
+    "note": "Where he was born."
+   },
+   "it": {
+    "place": "Firenze",
+    "note": "Vi nacque."
+   },
+   "pt": {
+    "place": "Florença",
+    "note": "Ali nasceu."
+   },
+   "fr": {
+    "place": "Florence",
+    "note": "Il y naquit."
+   },
+   "de": {
+    "place": "Florenz",
+    "note": "Geburtsort."
+   },
+   "la": {
+    "place": "Florentia",
+    "note": "Natus est."
+   }
+  },
+  {
+   "lat": 41.8985,
+   "lon": 12.4692,
+   "year": "1575",
+   "es": {
+    "place": "Roma, Santa María en Vallicella",
+    "note": "La Chiesa Nuova, casa del Oratorio."
+   },
+   "en": {
+    "place": "Rome, Santa Maria in Vallicella",
+    "note": "The Chiesa Nuova, home of the Oratory."
+   },
+   "it": {
+    "place": "Roma, Chiesa Nuova",
+    "note": "Casa dell’Oratorio."
+   },
+   "pt": {
+    "place": "Roma, Chiesa Nuova",
+    "note": "Casa do Oratório."
+   },
+   "fr": {
+    "place": "Rome, Chiesa Nuova",
+    "note": "Maison de l’Oratoire."
+   },
+   "de": {
+    "place": "Rom, Chiesa Nuova",
+    "note": "Haus des Oratoriums."
+   },
+   "la": {
+    "place": "Roma, S. Maria in Vallicella",
+    "note": "Oratorium."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Felipe Neri",
+   "lead": "«Gaudete in Domino semper», «estad siempre alegres en el Señor», para el santo de la alegría; «Super flumina Babylonis», de Palestrina, el gran músico de la Roma de Felipe, y «Exsultate justi», de Viadana, «aclamad, justos, al Señor»."
+  },
+  "en": {
+   "title": "Music for Saint Philip Neri",
+   "lead": "“Gaudete in Domino semper,” “rejoice in the Lord always,” for the saint of joy; Palestrina’s “Super flumina Babylonis,” by the great musician of Philip’s Rome; and Viadana’s “Exsultate justi,” “rejoice in the Lord, you just.”"
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Gaudete in Domino semper",
+   "lang": "la",
+   "sub": {
+    "es": "Introito gregoriano",
+    "en": "Gregorian introit",
+    "it": "Introito gregoriano",
+    "pt": "Intróito gregoriano",
+    "fr": "Introït grégorien",
+    "de": "Gregorianischer Introitus",
+    "la": "Introitus"
+   },
+   "note": {
+    "es": "«Estad siempre alegres en el Señor; os lo repito: estad alegres»: el lema de toda su vida.",
+    "en": "“Rejoice in the Lord always; again I say, rejoice”: the motto of his whole life.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Graduale Project",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=fh-s8GgB8q8"
+    }
+   ]
+  },
+  {
+   "title": "Super flumina Babylonis · Palestrina",
+   "lang": "la",
+   "sub": {
+    "es": "Motete sobre el salmo 136",
+    "en": "Motet on Psalm 137",
+    "it": "Mottetto sul salmo 136",
+    "pt": "Moteto sobre o salmo 136",
+    "fr": "Motet sur le psaume 136",
+    "de": "Motette über Psalm 137",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "Palestrina, el maestro de la música sagrada en la Roma de San Felipe, al que tradicionalmente se cuenta entre sus amigos.",
+    "en": "Palestrina, master of sacred music in Saint Philip’s Rome, traditionally counted among his friends.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "UNT A Cappella Choir",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=_19wqEm8zs8"
+    }
+   ]
+  },
+  {
+   "title": "Exsultate justi · Viadana",
+   "lang": "la",
+   "sub": {
+    "es": "Motete sobre el salmo 32",
+    "en": "Motet on Psalm 33",
+    "it": "Mottetto sul salmo 32",
+    "pt": "Moteto sobre o salmo 32",
+    "fr": "Motet sur le psaume 32",
+    "de": "Motette über Psalm 33",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Aclamad, justos, al Señor»: un canto alegre de su tiempo, como los que animaban el Oratorio.",
+    "en": "“Rejoice in the Lord, you just”: a joyful song of his time, like those that enlivened the Oratory.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Paul Jernberg",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=N06oUUJArrQ"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=fh-s8GgB8q8,_19wqEm8zs8,N06oUUJArrQ",
+   "label": {
+    "es": "San Felipe Neri: escucha las tres piezas seguidas",
+    "en": "Saint Philip Neri: play all three pieces",
+    "it": "San Filippo Neri: ascolta tutti i brani",
+    "pt": "São Filipe Néri: ouve todas as peças",
+    "fr": "Saint Philippe Néri : écoute les trois pièces",
+    "de": "Hl. Philipp Neri: alle Stücke anhören",
+    "la": "S. Philippus Nerius: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Papa Francisco · Mensaje en el quinto centenario del nacimiento de San Felipe Neri, 26 de mayo de 2015 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/messages/pont-messages/2015/documents/papa-francesco_20150526_messaggio-v-centenario-san-filippo-neri.html",
+    "lang": "es"
+   },
+   {
+    "label": "Pope Francis · Message for the fifth centenary of the birth of Saint Philip Neri, May 26, 2015 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/messages/pont-messages/2015/documents/papa-francesco_20150526_messaggio-v-centenario-san-filippo-neri.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Mensaje en el quinto centenario de San Felipe Neri",
+   "paras": [
+    "El 26 de mayo de 2015, el papa Francisco escribió a la Confederación del Oratorio en los quinientos años del nacimiento de San Felipe Neri, nacido en Florencia el 21 de julio de 1515.",
+    "Recuerda que Felipe vivió sesenta años en Roma y que se ganó el título de apóstol de Roma. Su apostolado se basaba en la relación personal y la amistad.",
+    "Explica que la alegría es el fundamento del espíritu oratoriano, y desea que siga siendo el clima de sus comunidades y de su trabajo apostólico.",
+    "Describe el Oratorio como una comunidad de la Iglesia centrada en la oración, la Escritura, la preparación para los sacramentos, las vidas de los santos y la caridad con los pobres.",
+    "Habla de su entrega apasionada al sacramento de la confesión y de cómo acompañaba a sus discípulos en su crecimiento espiritual y en las dificultades de la vida.",
+    "Dice que todas esas peculiaridades nacían de su ardiente experiencia de Cristo, y que hoy los jóvenes necesitan personas que recen y enseñen a rezar.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Message for the fifth centenary of Saint Philip Neri",
+   "paras": [
+    "On May 26, 2015, Pope Francis wrote to the Confederation of the Oratory for the five hundredth anniversary of the birth of Saint Philip Neri, born in Florence on July 21, 1515.",
+    "He recalls that Philip lived sixty years in Rome and earned the title of apostle of Rome. His apostolate rested on personal relationship and friendship.",
+    "He explains that joy is the foundation of the Oratorian spirit, and hopes it will remain the atmosphere of their communities and their apostolic work.",
+    "He describes the Oratory as a Church community centered on prayer, Scripture, preparation for the sacraments, the lives of the saints and charity to the poor.",
+    "He speaks of Philip’s passionate dedication to the sacrament of confession and of how he accompanied his disciples in their spiritual growth and in life’s difficulties.",
+    "He says that all these traits were born of his ardent experience of Christ, and that young people today need people who pray and teach others to pray.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
