@@ -60,3 +60,4 @@ El repositorio ya trae `wrangler.jsonc`, que publica la carpeta `dist/` como Wor
 ## Páginas estáticas
 
 Todo lo que está en `static/` se copia tal cual a la raíz del sitio. Ahí vive el contador de católicos (`static/es/contador/index.html` → oriens.today/es/contador/). Cada octubre, con el informe de Fides, se actualizan en su `<script>` el total y la fecha de partida (`TOTAL0`, `BASE`) y el crecimiento de cada continente (`g`).
+
