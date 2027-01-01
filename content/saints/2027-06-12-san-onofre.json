@@ -1,0 +1,506 @@
+{
+ "date": "2027-06-12",
+ "slug": "san-onofre",
+ "kind": "saint",
+ "image": "img/2027-06-12-san-onofre.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Onofre, anacoreta",
+  "title": "El ermitaño del desierto",
+  "liturgy": "Sábado de la X semana del tiempo ordinario · 2 Cor 5,14-21; Sal 102; Mt 5,33-37",
+  "virtue": "Sinceridad",
+  "gesture": "Hoy di siempre la verdad, también en lo pequeño.",
+  "prayer": "Señor Jesús, hoy nos dices: habéis oído que se dijo a los antiguos: no jurarás en falso, y cumplirás tus votos al Señor. Pero yo os digo: no juréis en absoluto, ni por el cielo, que es el trono de Dios, ni por la tierra, que es el estrado de sus pies, ni por Jerusalén, que es la ciudad del gran Rey. Ni jures por tu cabeza, porque no puedes volver blanco o negro un solo pelo. A vosotros os basta decir sí o no. Lo que pasa de ahí viene del Maligno. Señor, que hoy mi palabra sea sencilla y verdadera, como la tuya, y que nunca engañe a nadie. Amén.",
+  "life": [
+   "Onofre fue un ermitaño que vivió en el desierto de Egipto, probablemente en el siglo IV o V. Lo poco que sabemos de él viene del relato de un monje llamado Pafnucio, que recorrió el desierto para conocer a los solitarios que vivían allí.",
+   "Según ese relato, Onofre había sido monje en un monasterio cerca de Hermópolis, y dejó la comunidad para vivir solo en el desierto, siguiendo el ejemplo de Elías y de Juan Bautista. Pasó allí muchísimos años en oración y penitencia.",
+   "Cuentan que Pafnucio lo encontró ya muy anciano, cubierto solo por su larga barba y sus cabellos, y que Onofre le habló de la ayuda de Dios en su soledad. Según la tradición, un ángel le llevaba la comunión los domingos.",
+   "Pafnucio estuvo con él cuando partió a la casa del Padre, y lo sepultó en el desierto. Su devoción se extendió por Oriente y Occidente, y en América Latina es muy querido: en Colombia, un municipio de Sucre lleva su nombre."
+  ],
+  "facts": [
+   "Fue ermitaño en el desierto de Egipto.",
+   "Su historia la contó el monje Pafnucio.",
+   "Un municipio de Sucre, en Colombia, lleva su nombre."
+  ],
+  "book": {
+   "title": "Catecismo de la Iglesia Católica: El octavo mandamiento",
+   "author": "Catecismo de la Iglesia Católica, 1992",
+   "quote": "La verdad como rectitud de la acción y de la palabra humana, tiene por nombre veracidad, sinceridad o franqueza.",
+   "cite": "Catecismo de la Iglesia Católica, 2468",
+   "note": "Las páginas del Catecismo sobre el mandamiento de no mentir, que explican el Evangelio de hoy: que vuestro sí sea sí."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-12"
+   },
+   {
+    "label": "Vatican News · Santos del 12 de junio: San Onofre, anacoreta",
+    "url": "https://www.vaticannews.va/es/santos/06/12.html"
+   },
+   {
+    "label": "Catecismo de la Iglesia Católica, 2464-2513: El octavo mandamiento (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html"
+   }
+  ],
+  "nameNote": "Onofre viene del egipcio, a través del griego «Onúphrios»: el que siempre es bueno."
+ },
+ "en": {
+  "name": "Saint Onuphrius, Anchorite",
+  "title": "The hermit of the desert",
+  "liturgy": "Saturday of the Tenth Week in Ordinary Time · 2 Cor 5:14-21; Ps 103; Mt 5:33-37",
+  "virtue": "Sincerity",
+  "gesture": "Today always tell the truth, even in small things.",
+  "prayer": "Lord Jesus, today you tell us: you have heard that it was said to your ancestors: do not take a false oath, but make good to the Lord all that you vow. But I say to you: do not swear at all, not by heaven, for it is God’s throne, nor by the earth, for it is his footstool, nor by Jerusalem, for it is the city of the great King. Do not swear by your head, for you cannot make a single hair white or black. Let your yes mean yes, and your no mean no. Anything more is from the Evil One. Lord, may my word today be simple and true, like yours, and may I never deceive anyone. Amen.",
+  "life": [
+   "Onuphrius was a hermit who lived in the desert of Egypt, probably in the fourth or fifth century. The little we know of him comes from the account of a monk named Paphnutius, who traveled the desert to meet the solitaries who lived there.",
+   "According to that account, Onuphrius had been a monk in a monastery near Hermopolis, and left the community to live alone in the desert, following the example of Elijah and John the Baptist. He spent a great many years there in prayer and penance.",
+   "It is told that Paphnutius found him very old, covered only by his long beard and hair, and that Onuphrius spoke to him of God’s help in his solitude. According to tradition, an angel brought him communion on Sundays.",
+   "Paphnutius was with him when he went home to the Father, and buried him in the desert. His devotion spread through East and West, and in Latin America he is much loved: in Colombia, a municipality in Sucre bears his name."
+  ],
+  "facts": [
+   "He was a hermit in the desert of Egypt.",
+   "His story was told by the monk Paphnutius.",
+   "A municipality in Sucre, Colombia, bears his name."
+  ],
+  "book": {
+   "title": "Catechism of the Catholic Church: The Eighth Commandment",
+   "author": "Catechism of the Catholic Church, 1992",
+   "quote": "",
+   "cite": "",
+   "note": "The Catechism’s pages on the commandment not to lie, which explain today’s Gospel: let your yes mean yes."
+  },
+  "sources": [
+   {
+    "label": "Catechism of the Catholic Church, 2464-2513: The Eighth Commandment (vatican.va)",
+    "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8.html"
+   }
+  ],
+  "nameNote": "Onuphrius comes from Egyptian, through the Greek “Onouphrios”: the one who is always good."
+ },
+ "it": {
+  "name": "Sant’Onofrio, anacoreta",
+  "title": "L’eremita del deserto",
+  "liturgy": "",
+  "virtue": "Sincerità",
+  "gesture": "Oggi di’ sempre la verità, anche nelle piccole cose.",
+  "prayer": "Signore, che la mia parola sia semplice e vera. Amen.",
+  "life": [
+   "Eremita in Egitto."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: octavum praeceptum",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Onofre, anacoreta",
+  "title": "O eremita do deserto",
+  "liturgy": "",
+  "virtue": "Sinceridade",
+  "gesture": "Hoje diz sempre a verdade, também no pequeno.",
+  "prayer": "Senhor, que a minha palavra seja simples e verdadeira. Amém.",
+  "life": [
+   "Eremita no Egito."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: octavum praeceptum",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Onuphre, anachorète",
+  "title": "L’ermite du désert",
+  "liturgy": "",
+  "virtue": "Sincérité",
+  "gesture": "Aujourd’hui, dis toujours la vérité, même dans les petites choses.",
+  "prayer": "Seigneur, que ma parole soit simple et vraie. Amen.",
+  "life": [
+   "Ermite en Égypte."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: octavum praeceptum",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Onuphrius, Einsiedler",
+  "title": "Der Einsiedler der Wüste",
+  "liturgy": "",
+  "virtue": "Aufrichtigkeit",
+  "gesture": "Sag heute immer die Wahrheit, auch im Kleinen.",
+  "prayer": "Herr, lass mein Wort einfach und wahr sein. Amen.",
+  "life": [
+   "Einsiedler in Ägypten."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: octavum praeceptum",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Onuphrius, anachoreta",
+  "title": "Eremita deserti",
+  "liturgy": "",
+  "virtue": "Sinceritas",
+  "gesture": "Hodie semper verum dic.",
+  "prayer": "Domine, sit verbum meum simplex et verum. Amen.",
+  "life": [
+   "Eremita in Aegypto."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: octavum praeceptum",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 12 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-12"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Onuphrius",
+  "es": "Onofre",
+  "it": "Onofrio",
+  "pt": "Onofre",
+  "fr": "Onuphre",
+  "en": "Onuphrius",
+  "de": "Onuphrius",
+  "pl": "Onufry",
+  "tl": "Onofre",
+  "sw": "Onofri"
+ },
+ "feast": {
+  "es": "12 de junio",
+  "en": "June 12",
+  "it": "12 giugno",
+  "pt": "12 de junho",
+  "fr": "12 juin",
+  "de": "12. Juni",
+  "la": "Pridie Idus Iunias"
+ },
+ "places": [
+  {
+   "lat": 27.78,
+   "lon": 30.8,
+   "year": "400",
+   "es": {
+    "place": "Desierto de Egipto, cerca de Hermópolis",
+    "note": "Donde vivió como ermitaño."
+   },
+   "en": {
+    "place": "Desert of Egypt, near Hermopolis",
+    "note": "Where he lived as a hermit."
+   },
+   "it": {
+    "place": "Deserto d’Egitto",
+    "note": "Eremita."
+   },
+   "pt": {
+    "place": "Deserto do Egito",
+    "note": "Eremita."
+   },
+   "fr": {
+    "place": "Désert d’Égypte",
+    "note": "Ermite."
+   },
+   "de": {
+    "place": "Wüste Ägyptens",
+    "note": "Einsiedler."
+   },
+   "la": {
+    "place": "Desertum Aegypti",
+    "note": "Eremita."
+   }
+  },
+  {
+   "lat": 9.7372,
+   "lon": -75.5264,
+   "year": "1774",
+   "es": {
+    "place": "San Onofre, Sucre, Colombia",
+    "note": "Municipio que lleva su nombre."
+   },
+   "en": {
+    "place": "San Onofre, Sucre, Colombia",
+    "note": "A municipality that bears his name."
+   },
+   "it": {
+    "place": "San Onofre, Colombia",
+    "note": "Porta il suo nome."
+   },
+   "pt": {
+    "place": "San Onofre, Colômbia",
+    "note": "Leva o seu nome."
+   },
+   "fr": {
+    "place": "San Onofre, Colombie",
+    "note": "Porte son nom."
+   },
+   "de": {
+    "place": "San Onofre, Kolumbien",
+    "note": "Trägt seinen Namen."
+   },
+   "la": {
+    "place": "San Onofre",
+    "note": "Nomen eius."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Onofre",
+   "lead": "«Bless the Lord, O my soul», de Ippolitov-Ivanov, «bendice, alma mía, al Señor», con el salmo de hoy; «Sicut cervus», de Palestrina, «como busca la cierva corrientes de agua», la sed de Dios del que vive en el desierto, y el «Miserere» de Allegri, el salmo de la penitencia."
+  },
+  "en": {
+   "title": "Music for Saint Onuphrius",
+   "lead": "Ippolitov-Ivanov’s “Bless the Lord, O my soul,” with today’s psalm; Palestrina’s “Sicut cervus,” “as the deer longs for running streams,” the thirst for God of one who lives in the desert; and Allegri’s “Miserere,” the psalm of repentance."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Bless the Lord, O my soul · Ippolitov-Ivanov",
+   "lang": "en",
+   "sub": {
+    "es": "Salmo 102",
+    "en": "Psalm 103",
+    "it": "Salmo 102",
+    "pt": "Salmo 102",
+    "fr": "Psaume 102",
+    "de": "Psalm 103",
+    "la": "Psalmus CII"
+   },
+   "note": {
+    "es": "«Bendice, alma mía, al Señor»: el salmo de la misa de hoy.",
+    "en": "“Bless the Lord, O my soul”: the psalm of today’s Mass.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro de la Basílica del Santuario Nacional",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=94lqclKKaCc"
+    }
+   ]
+  },
+  {
+   "title": "Sicut cervus · Palestrina",
+   "lang": "la",
+   "sub": {
+    "es": "Motete",
+    "en": "Motet",
+    "it": "Mottetto",
+    "pt": "Moteto",
+    "fr": "Motet",
+    "de": "Motette",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Como busca la cierva corrientes de agua, así mi alma te busca a ti, Dios mío».",
+    "en": "“As the deer longs for running streams, so my soul longs for you, O God.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=P7j1JEXWP3g"
+    }
+   ]
+  },
+  {
+   "title": "Miserere · Allegri",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 50",
+    "en": "Psalm 51",
+    "it": "Salmo 50",
+    "pt": "Salmo 50",
+    "fr": "Psaume 50",
+    "de": "Psalm 51",
+    "la": "Psalmus L"
+   },
+   "note": {
+    "es": "«Misericordia, Dios mío, por tu bondad»: la oración de penitencia de los ermitaños.",
+    "en": "“Have mercy on me, O God, in your goodness”: the prayer of repentance of the hermits.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "The Tallis Scholars",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=Hm2x22I_CPE"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=94lqclKKaCc,P7j1JEXWP3g,Hm2x22I_CPE",
+   "label": {
+    "es": "San Onofre: escucha las tres piezas seguidas",
+    "en": "Saint Onuphrius: play all three pieces",
+    "it": "Sant’Onofrio: ascolta tutti i brani",
+    "pt": "Santo Onofre: ouve todas as peças",
+    "fr": "Saint Onuphre : écoute les trois pièces",
+    "de": "Hl. Onuphrius: alle Stücke anhören",
+    "la": "S. Onuphrius: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Catecismo de la Iglesia Católica, 2464-2513: El octavo mandamiento (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html",
+    "lang": "es"
+   },
+   {
+    "label": "Catechism of the Catholic Church, 2464-2513: The Eighth Commandment (vatican.va)",
+    "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Catecismo de la Iglesia Católica: El octavo mandamiento",
+   "paras": [
+    "Los números 2464 a 2513 del Catecismo explican el octavo mandamiento: no darás falso testimonio ni mentirás.",
+    "Empiezan por Dios, que es la fuente de toda verdad. En Jesucristo la verdad de Dios se manifestó en plenitud, y él mismo dijo: yo soy la verdad.",
+    "El número 2468 explica que la verdad en la acción y en la palabra se llama veracidad, sinceridad o franqueza. Es la virtud de mostrarse verdadero en lo que uno hace y dice.",
+    "Después hablan del testimonio de la verdad, que llega hasta el martirio, y de las faltas contra ella: el falso testimonio, la calumnia, la maledicencia, la mentira y la adulación.",
+    "Recuerdan que quien ha faltado contra la verdad debe reparar el daño, y que el derecho a conocer la verdad no es absoluto: hay secretos, como el de la confesión, que se deben guardar.",
+    "Terminan con el uso de los medios de comunicación, y con la verdad, la belleza y el arte sagrado, que ayudan a acercarse a Dios.",
+    "El texto está gratis en la página del Vaticano y se lee en media hora."
+   ]
+  },
+  "en": {
+   "title": "Catechism of the Catholic Church: The Eighth Commandment",
+   "paras": [
+    "Paragraphs 2464 to 2513 of the Catechism explain the eighth commandment: you shall not bear false witness against your neighbor.",
+    "They begin with God, the source of all truth. In Jesus Christ the whole of God’s truth has been made manifest, and he himself said: I am the truth.",
+    "Paragraph 2468 explains that truth in action and speech is called truthfulness, sincerity or candor. It is the virtue of showing oneself true in what one does and says.",
+    "Then they speak of bearing witness to the truth, even to martyrdom, and of the offenses against it: false witness, calumny, detraction, lying and flattery.",
+    "They recall that whoever has offended against the truth must make reparation, and that the right to know the truth is not absolute: there are secrets, like that of confession, which must be kept.",
+    "They end with the use of the media, and with truth, beauty and sacred art, which help us draw near to God.",
+    "The text is free on the Vatican website and takes half an hour to read."
+   ]
+  }
+ }
+}
