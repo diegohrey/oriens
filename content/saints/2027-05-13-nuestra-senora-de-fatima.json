@@ -1,0 +1,481 @@
+{
+ "date": "2027-05-13",
+ "slug": "nuestra-senora-de-fatima",
+ "kind": "feast",
+ "image": "img/2027-05-13-nuestra-senora-de-fatima.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "contemporanea",
+ "es": {
+  "name": "Nuestra Señora de Fátima",
+  "title": "La Virgen que pidió el rosario por la paz",
+  "liturgy": "Nuestra Señora de Fátima · Hch 22,30; 23,6-11; Sal 15; Jn 17,20-26",
+  "virtue": "Oración",
+  "gesture": "Hoy reza un misterio del rosario por la paz.",
+  "prayer": "Señor Jesús, hoy rezaste al Padre por todos los que creerían en ti: que todos sean uno, como tú, Padre, en mí y yo en ti, que ellos también lo sean en nosotros, para que el mundo crea que tú me has enviado. Padre, este es mi deseo: que los que me confiaste estén conmigo donde yo estoy. Y a Pablo, de noche, le dijiste: ánimo, lo mismo que has dado testimonio de mí en Jerusalén, tienes que darlo en Roma. Señor, en este día de la Virgen de Fátima, pongo en sus manos mi familia y la paz del mundo. Que rece el rosario con el corazón, y que sea uno con mis hermanos, como tú pediste al Padre. Amén.",
+  "life": [
+   "El 13 de mayo de 1917, en plena Primera Guerra Mundial, tres niños pastores de Fátima, en Portugal, contaron que la Virgen se les había aparecido en la Cova da Iria. Eran Lucía dos Santos y sus primos Francisco y Jacinta Marto.",
+   "Según su relato, la Virgen volvió el día trece de cada mes hasta octubre. Les pidió rezar el rosario todos los días por la paz del mundo, ofrecer sacrificios y rezar por los pecadores. El 13 de octubre se presentó como la Señora del Rosario.",
+   "Aquel día, según muchos testigos, miles de personas vieron un fenómeno extraordinario en el sol. En 1930 el obispo de Leiría declaró dignas de fe las apariciones, y Fátima se convirtió en uno de los grandes santuarios marianos del mundo.",
+   "Francisco y Jacinta partieron al cielo muy jóvenes, pocos años después. El papa Francisco los canonizó en Fátima el 13 de mayo de 2017, en el centenario de las apariciones."
+  ],
+  "facts": [
+   "Las apariciones empezaron el 13 de mayo de 1917.",
+   "La Virgen pidió rezar el rosario todos los días por la paz.",
+   "Francisco canonizó a Francisco y Jacinta Marto en 2017."
+  ],
+  "book": {
+   "title": "Homilía en Fátima, 2017",
+   "author": "Francisco, 2017",
+   "quote": "La vida sólo puede sobrevivir gracias a la generosidad de otra vida.",
+   "cite": "Homilía del 13 de mayo de 2017",
+   "note": "La homilía de la misa en que el papa Francisco canonizó a los pastorcitos Francisco y Jacinta, en el centenario de Fátima."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de mayo de 2027: Nuestra Señora de Fátima",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-13"
+   },
+   {
+    "label": "Francisco · Homilía en Fátima, 13 de mayo de 2017, canonización de Francisco y Jacinta Marto (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html"
+   }
+  ],
+  "nameNote": "Rosario viene del latín «rosarium»: un jardín de rosas, una corona de oraciones ofrecida a la Virgen."
+ },
+ "en": {
+  "name": "Our Lady of Fatima",
+  "title": "Our Lady who asked for the rosary for peace",
+  "liturgy": "Our Lady of Fatima · Acts 22:30; 23:6-11; Ps 16; Jn 17:20-26",
+  "virtue": "Prayer",
+  "gesture": "Today pray one mystery of the rosary for peace.",
+  "prayer": "Lord Jesus, today you prayed to the Father for all who would believe in you: that they may all be one, as you, Father, are in me and I in you, that they also may be in us, that the world may believe that you sent me. Father, they are your gift to me; I wish that where I am they also may be with me. And to Paul, at night, you said: take courage. For just as you have borne witness to my cause in Jerusalem, so you must also bear witness in Rome. Lord, on this day of Our Lady of Fatima, I place my family and the peace of the world in her hands. May I pray the rosary with my heart, and be one with my brothers and sisters, as you asked the Father. Amen.",
+  "life": [
+   "On May 13, 1917, in the middle of the First World War, three shepherd children of Fatima, in Portugal, said that Our Lady had appeared to them at the Cova da Iria. They were Lúcia dos Santos and her cousins Francisco and Jacinta Marto.",
+   "According to their account, Our Lady returned on the thirteenth of each month until October. She asked them to pray the rosary every day for peace in the world, to offer sacrifices and to pray for sinners. On October 13 she presented herself as the Lady of the Rosary.",
+   "That day, according to many witnesses, thousands of people saw an extraordinary phenomenon in the sun. In 1930 the bishop of Leiria declared the apparitions worthy of belief, and Fatima became one of the great Marian shrines of the world.",
+   "Francisco and Jacinta went to heaven very young, a few years later. Pope Francis canonized them at Fatima on May 13, 2017, the centenary of the apparitions."
+  ],
+  "facts": [
+   "The apparitions began on May 13, 1917.",
+   "Our Lady asked for the rosary to be prayed every day for peace.",
+   "Francis canonized Francisco and Jacinta Marto in 2017."
+  ],
+  "book": {
+   "title": "Homily at Fatima, 2017",
+   "author": "Pope Francis, 2017",
+   "quote": "",
+   "cite": "",
+   "note": "The homily of the Mass in which Pope Francis canonized the shepherd children Francisco and Jacinta, at the Fatima centenary."
+  },
+  "sources": [
+   {
+    "label": "Pope Francis · Homily at Fatima, May 13, 2017, canonization of Francisco and Jacinta Marto (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html"
+   }
+  ],
+  "nameNote": "Rosary comes from the Latin “rosarium”: a rose garden, a crown of prayers offered to Our Lady."
+ },
+ "it": {
+  "name": "Nostra Signora di Fatima",
+  "title": "La Vergine che chiese il rosario per la pace",
+  "liturgy": "",
+  "virtue": "Preghiera",
+  "gesture": "Oggi prega un mistero del rosario per la pace.",
+  "prayer": "Signore, fa’ che tutti siano una cosa sola. Amen.",
+  "life": [
+   "Dal 13 maggio 1917."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia Fatimae",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de mayo de 2027: Nuestra Señora de Fátima",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Nossa Senhora de Fátima",
+  "title": "A Virgem que pediu o terço pela paz",
+  "liturgy": "",
+  "virtue": "Oração",
+  "gesture": "Hoje reza um mistério do terço pela paz.",
+  "prayer": "Senhor, que todos sejam um. Amém.",
+  "life": [
+   "Desde 13 de maio de 1917."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia Fatimae",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de mayo de 2027: Nuestra Señora de Fátima",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Notre-Dame de Fatima",
+  "title": "La Vierge qui demanda le chapelet pour la paix",
+  "liturgy": "",
+  "virtue": "Prière",
+  "gesture": "Aujourd’hui, prie une dizaine du chapelet pour la paix.",
+  "prayer": "Seigneur, que tous soient un. Amen.",
+  "life": [
+   "Depuis le 13 mai 1917."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia Fatimae",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de mayo de 2027: Nuestra Señora de Fátima",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Unsere Liebe Frau von Fatima",
+  "title": "Die Jungfrau, die um den Rosenkranz für den Frieden bat",
+  "liturgy": "",
+  "virtue": "Gebet",
+  "gesture": "Bete heute ein Gesätz des Rosenkranzes für den Frieden.",
+  "prayer": "Herr, lass alle eins sein. Amen.",
+  "life": [
+   "Seit dem 13. Mai 1917."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia Fatimae",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de mayo de 2027: Nuestra Señora de Fátima",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Beata Maria Virgo de Fatima",
+  "title": "Virgo quae rosarium pro pace petiit",
+  "liturgy": "",
+  "virtue": "Oratio",
+  "gesture": "Hodie rosarium pro pace ora.",
+  "prayer": "Domine, ut omnes unum sint. Amen.",
+  "life": [
+   "Die XIII Maii MCMXVII."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Homilia Fatimae",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 13 de mayo de 2027: Nuestra Señora de Fátima",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-13"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «rosario»",
+  "la": "Quid significet «rosarium»",
+  "en": "What “rosary” means",
+  "it": "Che cosa significa «rosario»",
+  "pt": "O que significa «rosário»",
+  "fr": "Ce que signifie « rosaire »",
+  "de": "Was „Rosenkranz“ bedeutet",
+  "pl": "Co znaczy „różaniec”",
+  "tl": "Ano ang kahulugan ng «rosaryo»",
+  "sw": "Maana ya «rozari»"
+ },
+ "names": {
+  "la": "rosarium",
+  "es": "rosario",
+  "it": "rosario",
+  "pt": "rosário",
+  "fr": "rosaire",
+  "en": "rosary",
+  "de": "Rosenkranz",
+  "pl": "różaniec",
+  "tl": "rosaryo",
+  "sw": "rozari"
+ },
+ "feast": {
+  "es": "13 de mayo",
+  "en": "May 13",
+  "it": "13 maggio",
+  "pt": "13 de maio",
+  "fr": "13 mai",
+  "de": "13. Mai",
+  "la": "III Idus Maias"
+ },
+ "places": [
+  {
+   "lat": 39.6317,
+   "lon": -8.6732,
+   "year": "1917",
+   "es": {
+    "place": "Fátima, Cova da Iria",
+    "note": "Donde los niños vieron a la Virgen."
+   },
+   "en": {
+    "place": "Fatima, Cova da Iria",
+    "note": "Where the children saw Our Lady."
+   },
+   "it": {
+    "place": "Fatima, Cova da Iria",
+    "note": "Luogo delle apparizioni."
+   },
+   "pt": {
+    "place": "Fátima, Cova da Iria",
+    "note": "Lugar das aparições."
+   },
+   "fr": {
+    "place": "Fatima, Cova da Iria",
+    "note": "Lieu des apparitions."
+   },
+   "de": {
+    "place": "Fatima, Cova da Iria",
+    "note": "Ort der Erscheinungen."
+   },
+   "la": {
+    "place": "Fatima",
+    "note": "Locus apparitionum."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de la Virgen de Fátima",
+   "lead": "«A treze de maio», el himno popular de Fátima que cantan los peregrinos; «Totus tuus», de Henryk Górecki, el lema del papa que atribuyó a la Virgen de Fátima su salvación en 1981, y la «Salve Regina» gregoriana."
+  },
+  "en": {
+   "title": "Music for Our Lady of Fatima",
+   "lead": "“A treze de maio,” the popular hymn of Fatima sung by pilgrims; Henryk Górecki’s “Totus tuus,” the motto of the pope who credited Our Lady of Fatima with saving his life in 1981; and the Gregorian “Salve Regina.”"
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "A treze de maio",
+   "lang": "pt",
+   "sub": {
+    "es": "Himno popular de Fátima",
+    "en": "Popular hymn of Fatima",
+    "it": "Inno popolare di Fatima",
+    "pt": "Hino popular de Fátima",
+    "fr": "Hymne populaire de Fatima",
+    "de": "Volkslied von Fatima",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«El trece de mayo, en la Cova da Iria, apareció brillando la Virgen María»: el canto de los peregrinos.",
+    "en": "“On the thirteenth of May, at the Cova da Iria, the Virgin Mary appeared shining”: the pilgrims’ song.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Canal Louva a Deus",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=whXgmjDx5vM"
+    }
+   ]
+  },
+  {
+   "title": "Totus tuus · Górecki",
+   "lang": "la",
+   "sub": {
+    "es": "Motete mariano",
+    "en": "Marian motet",
+    "it": "Mottetto mariano",
+    "pt": "Moteto mariano",
+    "fr": "Motet marial",
+    "de": "Marienmotette",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Todo tuyo, María»: el lema de San Juan Pablo II, que atribuyó a la Virgen de Fátima su salvación en el atentado de 1981.",
+    "en": "“All yours, Mary”: the motto of Saint John Paul II, who credited Our Lady of Fatima with saving his life in 1981.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Choir of New College, Oxford",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=UpYRrRxHWws"
+    }
+   ]
+  },
+  {
+   "title": "Salve Regina",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona mariana",
+    "en": "Marian antiphon",
+    "it": "Antifona mariana",
+    "pt": "Antífona mariana",
+    "fr": "Antienne mariale",
+    "de": "Marianische Antiphon",
+    "la": "Antiphona Mariana"
+   },
+   "note": {
+    "es": "«Dios te salve, Reina y Madre de misericordia»: la antífona con que termina tantos rosarios.",
+    "en": "“Hail, holy Queen, Mother of mercy”: the antiphon that closes so many rosaries.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Monjes de Santo Domingo de Silos",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=hwYDY3kifng"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=whXgmjDx5vM,UpYRrRxHWws,hwYDY3kifng",
+   "label": {
+    "es": "Fátima: escucha las tres piezas seguidas",
+    "en": "Fatima: play all three pieces",
+    "it": "Fatima: ascolta tutti i brani",
+    "pt": "Fátima: ouve todas as peças",
+    "fr": "Fatima : écoute les trois pièces",
+    "de": "Fatima: alle Stücke anhören",
+    "la": "Fatima: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Francisco · Homilía en Fátima, 13 de mayo de 2017, canonización de Francisco y Jacinta Marto (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html",
+    "lang": "es"
+   },
+   {
+    "label": "Pope Francis · Homily at Fatima, May 13, 2017, canonization of Francisco and Jacinta Marto (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Homilía en Fátima, 2017",
+   "paras": [
+    "El 13 de mayo de 2017, en el centenario de las apariciones, el papa Francisco celebró la misa en el santuario de Fátima y canonizó a Francisco y Jacinta Marto, dos de los tres pastorcitos.",
+    "Presenta a María como una madre que cubre a sus hijos con su manto, y a Fátima como un manto de luz de Dios que nos cubre a todos, estemos donde estemos.",
+    "Recuerda que la Virgen no vino para que la viéramos: vino para llevarnos a Dios. Los pastorcitos quedaron envueltos en la luz de Dios que irradiaba de ella.",
+    "El Papa invita a anclar la esperanza en Jesús, en la humanidad que él llevó al cielo, como un ancla firme para la vida.",
+    "Señala el ejemplo de Francisco y Jacinta: su oración por los pecadores, su amor a Jesús escondido en el sagrario y su deseo de consolar a Dios.",
+    "Dice que la vida sólo puede sobrevivir gracias a la generosidad de otra vida, y pide una Iglesia misionera, acogedora, libre y fiel, rica en amor.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Homily at Fatima, 2017",
+   "paras": [
+    "On May 13, 2017, the centenary of the apparitions, Pope Francis celebrated Mass at the shrine of Fatima and canonized Francisco and Jacinta Marto, two of the three shepherd children.",
+    "He presents Mary as a mother who covers her children with her mantle, and Fatima as a mantle of God’s light that covers us all, wherever we are.",
+    "He recalls that Our Lady did not come so that we might see her: she came to lead us to God. The children were enveloped in the light of God that shone from her.",
+    "The Pope invites us to anchor our hope in Jesus, in the humanity he took to heaven, as a firm anchor for life.",
+    "He points to the example of Francisco and Jacinta: their prayer for sinners, their love for Jesus hidden in the tabernacle and their desire to console God.",
+    "He says life can only survive thanks to the generosity of another life, and asks for a missionary Church, welcoming, free and faithful, rich in love.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}

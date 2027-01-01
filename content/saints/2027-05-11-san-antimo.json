@@ -1,0 +1,473 @@
+{
+ "date": "2027-05-11",
+ "slug": "san-antimo",
+ "kind": "saint",
+ "image": "img/2027-05-11-san-antimo.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Antimo, mártir",
+  "title": "El mártir de la Vía Salaria",
+  "liturgy": "Martes de la VII semana de Pascua · Hch 20,17-27; Sal 67; Jn 17,1-11",
+  "virtue": "Constancia",
+  "gesture": "Hoy dedica diez minutos a leer el Evangelio de Juan, capítulo diecisiete.",
+  "prayer": "Señor Jesús, hoy levantaste los ojos al cielo y dijiste: Padre, ha llegado la hora, glorifica a tu Hijo, para que tu Hijo te glorifique. Esta es la vida eterna: que te conozcan a ti, único Dios verdadero, y a tu enviado, Jesucristo. Y Pablo dijo hoy a los presbíteros de Éfeso: no me importa la vida, con tal de completar mi carrera y cumplir el encargo que me dio el Señor Jesús: ser testigo del Evangelio de la gracia de Dios. Señor, tú rezas por nosotros al Padre. Hazme conocerte cada día un poco más, y que mi vida entera sea testimonio de tu gracia para los que viven conmigo. Amén.",
+  "life": [
+   "San Antimo fue un cristiano de Roma de los primeros siglos, de los tiempos en que seguir a Cristo podía costar la vida. Su memoria está unida a la Vía Salaria, una de las grandes calzadas que salían de la ciudad.",
+   "Según la tradición, se refugiaba en una casa de campo a lo largo de esa vía y allí rezaba. Cuentan que ayudó a un sacerdote del dios pagano Silvano a conocer a Cristo, y que destruyó una imagen de aquel ídolo.",
+   "Fue descubierto y detenido, y dio la vida por su fe. Sus compañeros lo sepultaron en el mismo lugar donde acostumbraba rezar.",
+   "Es uno de tantos mártires de Roma de los que sabemos muy poco, pero cuyo nombre la Iglesia ha guardado. Hoy el Evangelio nos deja oír la oración de Jesús por los suyos, la misma que sostuvo a estos testigos."
+  ],
+  "facts": [
+   "Su memoria está unida a la Vía Salaria, en Roma.",
+   "Según la tradición, ayudó a un sacerdote pagano a conocer a Cristo.",
+   "Fue sepultado donde acostumbraba rezar."
+  ],
+  "book": {
+   "title": "La oración sacerdotal de Jesús",
+   "author": "Benedicto XVI, 2012",
+   "quote": "La Iglesia nace de la oración de Jesús.",
+   "cite": "Audiencia general del 25 de enero de 2012",
+   "note": "La catequesis de Benedicto XVI sobre la oración de Jesús en la Última Cena, el Evangelio de estos días."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 11 de mayo de 2027: martes de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-11"
+   },
+   {
+    "label": "Vatican News · Santos del 11 de mayo: San Antimo, mártir de la Vía Salaria",
+    "url": "https://www.vaticannews.va/es/santos/05/11.html"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 25 de enero de 2012: la oración sacerdotal de Jesús (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2012/documents/hf_ben-xvi_aud_20120125.html"
+   }
+  ],
+  "nameNote": "Antimo viene del griego «Ánthimos»: florido, el que florece."
+ },
+ "en": {
+  "name": "Saint Anthimus, Martyr",
+  "title": "The martyr of the Via Salaria",
+  "liturgy": "Tuesday of the Seventh Week of Easter · Acts 20:17-27; Ps 68; Jn 17:1-11",
+  "virtue": "Constancy",
+  "gesture": "Today spend ten minutes reading chapter seventeen of John’s Gospel.",
+  "prayer": "Lord Jesus, today you raised your eyes to heaven and said: Father, the hour has come. Give glory to your son, so that your son may glorify you. Now this is eternal life, that they should know you, the only true God, and the one whom you sent, Jesus Christ. And Paul told the presbyters of Ephesus today: I consider life of no importance to me, if only I may finish my course and the ministry that I received from the Lord Jesus, to bear witness to the Gospel of God’s grace. Lord, you pray for us to the Father. Help me know you a little more each day, and may my whole life be a witness to your grace for those who live with me. Amen.",
+  "life": [
+   "Saint Anthimus was a Christian of Rome in the first centuries, in the days when following Christ could cost one’s life. His memory is bound to the Via Salaria, one of the great roads leading out of the city.",
+   "According to tradition, he took refuge in a country house along that road and prayed there. It is said that he helped a priest of the pagan god Silvanus come to know Christ, and that he destroyed an image of that idol.",
+   "He was discovered and arrested, and gave his life for his faith. His companions buried him in the very place where he used to pray.",
+   "He is one of many martyrs of Rome of whom we know very little, but whose name the Church has kept. Today the Gospel lets us hear Jesus’ prayer for his own, the same prayer that sustained these witnesses."
+  ],
+  "facts": [
+   "His memory is bound to the Via Salaria in Rome.",
+   "According to tradition, he helped a pagan priest come to know Christ.",
+   "He was buried where he used to pray."
+  ],
+  "book": {
+   "title": "The priestly prayer of Jesus",
+   "author": "Benedict XVI, 2012",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI’s catechesis on Jesus’ prayer at the Last Supper, the Gospel of these days."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience, January 25, 2012: the priestly prayer of Jesus (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2012/documents/hf_ben-xvi_aud_20120125.html"
+   }
+  ],
+  "nameNote": "Anthimus comes from the Greek “Anthimos”: flowering, one who blossoms."
+ },
+ "it": {
+  "name": "Sant’Antimo, martire",
+  "title": "Il martire della Via Salaria",
+  "liturgy": "",
+  "virtue": "Costanza",
+  "gesture": "Oggi leggi il capitolo diciassette del Vangelo di Giovanni.",
+  "prayer": "Signore, fa’ che io ti conosca ogni giorno di più. Amen.",
+  "life": [
+   "Sepolto dove pregava."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De oratione sacerdotali Iesu",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 11 de mayo de 2027: martes de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-11"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Antimo, mártir",
+  "title": "O mártir da Via Salária",
+  "liturgy": "",
+  "virtue": "Constância",
+  "gesture": "Hoje lê o capítulo dezessete do Evangelho de João.",
+  "prayer": "Senhor, que eu te conheça cada dia mais. Amém.",
+  "life": [
+   "Sepultado onde rezava."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De oratione sacerdotali Iesu",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 11 de mayo de 2027: martes de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-11"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Anthime, martyr",
+  "title": "Le martyr de la Via Salaria",
+  "liturgy": "",
+  "virtue": "Constance",
+  "gesture": "Aujourd’hui, lis le chapitre dix-sept de l’Évangile de Jean.",
+  "prayer": "Seigneur, fais que je te connaisse chaque jour davantage. Amen.",
+  "life": [
+   "Enseveli là où il priait."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De oratione sacerdotali Iesu",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 11 de mayo de 2027: martes de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-11"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Anthimus, Märtyrer",
+  "title": "Der Märtyrer der Via Salaria",
+  "liturgy": "",
+  "virtue": "Beständigkeit",
+  "gesture": "Lies heute das siebzehnte Kapitel des Johannesevangeliums.",
+  "prayer": "Herr, lass mich dich jeden Tag mehr erkennen. Amen.",
+  "life": [
+   "Begraben, wo er betete."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De oratione sacerdotali Iesu",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 11 de mayo de 2027: martes de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-11"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Anthimus, martyr",
+  "title": "Martyr viae Salariae",
+  "liturgy": "",
+  "virtue": "Constantia",
+  "gesture": "Hodie caput septimum decimum Ioannis lege.",
+  "prayer": "Domine, fac ut te magis cognoscam. Amen.",
+  "life": [
+   "Sepultus ubi orabat."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De oratione sacerdotali Iesu",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 11 de mayo de 2027: martes de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-11"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Anthimus",
+  "es": "Antimo",
+  "it": "Antimo",
+  "pt": "Antimo",
+  "fr": "Anthime",
+  "en": "Anthimus",
+  "de": "Anthimus",
+  "pl": "Antym",
+  "tl": "Antimo",
+  "sw": "Antimo"
+ },
+ "feast": {
+  "es": "11 de mayo",
+  "en": "May 11",
+  "it": "11 maggio",
+  "pt": "11 de maio",
+  "fr": "11 mai",
+  "de": "11. Mai",
+  "la": "V Idus Maias"
+ },
+ "places": [
+  {
+   "lat": 41.933,
+   "lon": 12.505,
+   "year": "303",
+   "es": {
+    "place": "Roma, Vía Salaria",
+    "note": "Donde rezaba y fue sepultado."
+   },
+   "en": {
+    "place": "Rome, Via Salaria",
+    "note": "Where he prayed and was buried."
+   },
+   "it": {
+    "place": "Roma, Via Salaria",
+    "note": "Vi pregava."
+   },
+   "pt": {
+    "place": "Roma, Via Salária",
+    "note": "Ali rezava."
+   },
+   "fr": {
+    "place": "Rome, Via Salaria",
+    "note": "Il y priait."
+   },
+   "de": {
+    "place": "Rom, Via Salaria",
+    "note": "Hier betete er."
+   },
+   "la": {
+    "place": "Roma, via Salaria",
+    "note": "Hic orabat."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Antimo",
+   "lead": "«Sicut cervus», de Palestrina: «como busca la cierva corrientes de agua», porque la vida eterna es conocer a Dios; «Os iusti», «la boca del justo medita la sabiduría», y «Adoro te devote», la oración ante el Señor escondido."
+  },
+  "en": {
+   "title": "Music for Saint Anthimus",
+   "lead": "Palestrina’s “Sicut cervus,” “as the deer longs for running streams,” because eternal life is knowing God; “Os iusti,” “the mouth of the just utters wisdom”; and “Adoro te devote,” the prayer before the hidden Lord."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Sicut cervus · Palestrina",
+   "lang": "la",
+   "sub": {
+    "es": "Motete sobre el salmo 42",
+    "en": "Motet on Psalm 42",
+    "it": "Mottetto sul salmo 42",
+    "pt": "Moteto sobre o salmo 42",
+    "fr": "Motet sur le psaume 42",
+    "de": "Motette über Psalm 42",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Mi alma tiene sed de Dios»: esta es la vida eterna, conocerte a ti.",
+    "en": "“My soul thirsts for God”: this is eternal life, to know you.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=P7j1JEXWP3g"
+    }
+   ]
+  },
+  {
+   "title": "Os iusti",
+   "lang": "la",
+   "sub": {
+    "es": "Gradual gregoriano",
+    "en": "Gregorian gradual",
+    "it": "Graduale gregoriano",
+    "pt": "Gradual gregoriano",
+    "fr": "Graduel grégorien",
+    "de": "Gregorianisches Graduale",
+    "la": "Graduale"
+   },
+   "note": {
+    "es": "«La boca del justo medita la sabiduría»: para un testigo que rezaba escondido.",
+    "en": "“The mouth of the just utters wisdom”: for a witness who prayed in hiding.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Canto gregoriano",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=rm1f0bxPAnA"
+    }
+   ]
+  },
+  {
+   "title": "Adoro te devote",
+   "lang": "la",
+   "sub": {
+    "es": "Himno eucarístico",
+    "en": "Eucharistic hymn",
+    "it": "Inno eucaristico",
+    "pt": "Hino eucarístico",
+    "fr": "Hymne eucharistique",
+    "de": "Eucharistischer Hymnus",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«Te adoro con devoción, Dios escondido»: la oración de quien busca a Cristo en lo secreto.",
+    "en": "“I adore you devoutly, hidden God”: the prayer of one who seeks Christ in secret.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=SC9Ycn-cHBo"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=P7j1JEXWP3g,rm1f0bxPAnA,SC9Ycn-cHBo",
+   "label": {
+    "es": "San Antimo: escucha las tres piezas seguidas",
+    "en": "Saint Anthimus: play all three pieces",
+    "it": "Sant’Antimo: ascolta tutti i brani",
+    "pt": "Santo Antimo: ouve todas as peças",
+    "fr": "Saint Anthime : écoute les trois pièces",
+    "de": "Hl. Anthimus: alle Stücke anhören",
+    "la": "S. Anthimus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 25 de enero de 2012: la oración sacerdotal de Jesús (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2012/documents/hf_ben-xvi_aud_20120125.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience, January 25, 2012: the priestly prayer of Jesus (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2012/documents/hf_ben-xvi_aud_20120125.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "La oración sacerdotal de Jesús",
+   "paras": [
+    "El 25 de enero de 2012, Benedicto XVI dedicó su audiencia general a la oración de Jesús en la Última Cena, el capítulo diecisiete de San Juan, que la tradición llama oración sacerdotal.",
+    "Explica que Jesús la reza en su Hora, la hora de su glorificación, y que su estructura recuerda la fiesta judía de la Expiación, el Yom Kipur, cuando el sumo sacerdote pedía perdón por sí mismo, por los sacerdotes y por todo el pueblo.",
+    "Jesús pide al Padre su gloria. Para él, la gloria es la obediencia total, que llega a su cumbre en la cruz: allí el amor se muestra como la verdadera gloria de Dios.",
+    "Después reza por sus discípulos, para que sean consagrados en la verdad. Consagrar quiere decir pasar una realidad a la propiedad de Dios, apartarla para él y, al mismo tiempo, enviarla al mundo.",
+    "Por último, reza por los que creerán por la palabra de los apóstoles, es decir, por nosotros. Pide que todos sean uno, para que el mundo crea.",
+    "Por eso, dice el Papa, la Iglesia nace de la oración de Jesús. Y nos invita a rezar con esa oración, sabiendo que Jesús reza por nosotros.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "The priestly prayer of Jesus",
+   "paras": [
+    "On January 25, 2012, Benedict XVI devoted his general audience to Jesus’ prayer at the Last Supper, chapter seventeen of Saint John, which tradition calls the priestly prayer.",
+    "He explains that Jesus prays it in his Hour, the hour of his glorification, and that its structure recalls the Jewish feast of Atonement, Yom Kippur, when the high priest asked forgiveness for himself, for the priests and for the whole people.",
+    "Jesus asks the Father for his glory. For him, glory is total obedience, which reaches its summit on the cross: there love shows itself as the true glory of God.",
+    "Then he prays for his disciples, that they be consecrated in the truth. To consecrate means to transfer a reality into God’s ownership, to set it apart for him and, at the same time, to send it into the world.",
+    "Finally he prays for those who will believe through the apostles’ word, that is, for us. He asks that all may be one, so that the world may believe.",
+    "That is why, the Pope says, the Church is born from Jesus’ prayer. And he invites us to pray with that prayer, knowing that Jesus prays for us.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
