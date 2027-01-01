@@ -1,0 +1,502 @@
+{
+ "date": "2027-06-01",
+ "slug": "san-justino",
+ "kind": "saint",
+ "image": "img/2027-06-01-san-justino.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "antigua",
+ "es": {
+  "name": "San Justino, mártir",
+  "title": "El filósofo que encontró la verdad",
+  "liturgy": "San Justino · Tob 2,9-14; Sal 111; Mc 12,13-17",
+  "virtue": "Amor a la verdad",
+  "gesture": "Hoy responde con respeto a alguien que piensa distinto de ti.",
+  "prayer": "Señor Jesús, hoy te quisieron tender una trampa y te preguntaron si era lícito pagar el impuesto al César. Tú pediste una moneda y preguntaste: ¿de quién es esta imagen y esta inscripción? Del César, te dijeron. Y tú, que conocías su hipocresía, respondiste: dad al César lo que es del César, y a Dios lo que es de Dios. Señor, yo llevo tu imagen, porque tú me creaste. Que hoy te dé lo que es tuyo: mi corazón, mi tiempo y mi vida. Como San Justino, que buscó la verdad hasta encontrarte, dame amor a la verdad, y valor para decirla con respeto a los que piensan distinto, sin miedo y sin soberbia. Amén.",
+  "life": [
+   "Justino nació hacia el año 100 en Flavia Neápolis, la antigua Siquem, en Samaría. De familia pagana, pasó muchos años buscando la verdad en las escuelas de los filósofos griegos, sin quedar satisfecho.",
+   "Cuenta él mismo que un día, paseando junto al mar, un anciano le habló de los profetas de Israel y de Cristo, y le dijo que la razón sola no basta para llegar a Dios. Justino leyó las Escrituras y se hizo cristiano, convencido de haber encontrado la verdadera filosofía.",
+   "Abrió una escuela en Roma, donde enseñaba la fe gratis. Escribió dos «Apologías» para defender a los cristianos ante el emperador, y el «Diálogo con Trifón», una conversación con un judío. En la primera Apología describe cómo se reunían los cristianos para la Eucaristía «el día llamado del sol», el domingo.",
+   "Hacia el año 165, bajo el emperador Marco Aurelio, fue denunciado y juzgado en Roma junto con otros cristianos. Se negó a ofrecer sacrificios a los ídolos y dio la vida por Cristo. Enseñó que en todo hombre hay una semilla del Verbo, del Logos de Dios."
+  ],
+  "facts": [
+   "Nació hacia el año 100 en Samaría.",
+   "Enseñaba la fe gratis en una escuela de Roma.",
+   "Describió la misa del domingo, «el día llamado del sol»."
+  ],
+  "book": {
+   "title": "San Justino",
+   "author": "Benedicto XVI, 2007",
+   "quote": "Todo hombre, como criatura racional, participa del Logos, lleva en sí una «semilla» y puede vislumbrar la verdad.",
+   "cite": "Audiencia general del 21 de marzo de 2007",
+   "note": "La catequesis de Benedicto XVI sobre el filósofo que unió la razón y la fe."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de junio de 2027: San Justino, mártir",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-01"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 21 de marzo de 2007: San Justino (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20070321.html"
+   }
+  ],
+  "nameNote": "Justino viene del latín «iustus»: justo."
+ },
+ "en": {
+  "name": "Saint Justin, Martyr",
+  "title": "The philosopher who found the truth",
+  "liturgy": "Saint Justin · Tb 2:9-14; Ps 112; Mk 12:13-17",
+  "virtue": "Love of truth",
+  "gesture": "Today answer respectfully someone who thinks differently from you.",
+  "prayer": "Lord Jesus, today they tried to trap you and asked whether it was lawful to pay the census tax to Caesar. You asked for a coin and said: whose image and inscription is this? Caesar’s, they told you. And you answered: repay to Caesar what belongs to Caesar and to God what belongs to God. Lord, I bear your image, because you created me. May I give you today what is yours: my heart, my time and my life. Like Saint Justin, who sought the truth until he found you, give me love for the truth, and courage to speak it respectfully to those who think differently, without fear and without pride. Amen.",
+  "life": [
+   "Justin was born around 100 in Flavia Neapolis, ancient Shechem, in Samaria. From a pagan family, he spent many years seeking the truth in the schools of the Greek philosophers, without being satisfied.",
+   "He himself tells that one day, walking by the sea, an old man spoke to him of the prophets of Israel and of Christ, and told him that reason alone is not enough to reach God. Justin read the Scriptures and became a Christian, convinced he had found the true philosophy.",
+   "He opened a school in Rome, where he taught the faith for free. He wrote two “Apologies” to defend Christians before the emperor, and the “Dialogue with Trypho,” a conversation with a Jew. In the First Apology he describes how Christians gathered for the Eucharist “on the day called of the sun,” Sunday.",
+   "Around 165, under the emperor Marcus Aurelius, he was denounced and tried in Rome with other Christians. He refused to offer sacrifice to idols and gave his life for Christ. He taught that in every person there is a seed of the Word, the Logos of God."
+  ],
+  "facts": [
+   "He was born around 100 in Samaria.",
+   "He taught the faith for free in a school in Rome.",
+   "He described Sunday Mass, “the day called of the sun.”"
+  ],
+  "book": {
+   "title": "Saint Justin",
+   "author": "Benedict XVI, 2007",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI’s catechesis on the philosopher who united reason and faith."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience, March 21, 2007: Saint Justin (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070321.html"
+   }
+  ],
+  "nameNote": "Justin comes from the Latin “iustus”: just."
+ },
+ "it": {
+  "name": "San Giustino, martire",
+  "title": "Il filosofo che trovò la verità",
+  "liturgy": "",
+  "virtue": "Amore per la verità",
+  "gesture": "Oggi rispondi con rispetto a chi la pensa diversamente.",
+  "prayer": "Signore, dammi amore per la verità. Amen.",
+  "life": [
+   "Descrisse la messa della domenica."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Iustino",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de junio de 2027: San Justino, mártir",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Justino, mártir",
+  "title": "O filósofo que encontrou a verdade",
+  "liturgy": "",
+  "virtue": "Amor à verdade",
+  "gesture": "Hoje responde com respeito a quem pensa diferente.",
+  "prayer": "Senhor, dá-me amor à verdade. Amém.",
+  "life": [
+   "Descreveu a missa do domingo."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Iustino",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de junio de 2027: San Justino, mártir",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Justin, martyr",
+  "title": "Le philosophe qui trouva la vérité",
+  "liturgy": "",
+  "virtue": "Amour de la vérité",
+  "gesture": "Aujourd’hui, réponds avec respect à quelqu’un qui pense autrement.",
+  "prayer": "Seigneur, donne-moi l’amour de la vérité. Amen.",
+  "life": [
+   "Il décrivit la messe du dimanche."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Iustino",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de junio de 2027: San Justino, mártir",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Justin, Märtyrer",
+  "title": "Der Philosoph, der die Wahrheit fand",
+  "liturgy": "",
+  "virtue": "Liebe zur Wahrheit",
+  "gesture": "Antworte heute respektvoll jemandem, der anders denkt.",
+  "prayer": "Herr, schenke mir Liebe zur Wahrheit. Amen.",
+  "life": [
+   "Er beschrieb die Sonntagsmesse."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Iustino",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de junio de 2027: San Justino, mártir",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Iustinus, martyr",
+  "title": "Philosophus qui veritatem invenit",
+  "liturgy": "",
+  "virtue": "Amor veritatis",
+  "gesture": "Hodie aliter sentienti cum reverentia responde.",
+  "prayer": "Domine, da mihi amorem veritatis. Amen.",
+  "life": [
+   "Missam dominicalem descripsit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Iustino",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 1 de junio de 2027: San Justino, mártir",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-01"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Iustinus",
+  "es": "Justino",
+  "it": "Giustino",
+  "pt": "Justino",
+  "fr": "Justin",
+  "en": "Justin",
+  "de": "Justin",
+  "pl": "Justyn",
+  "tl": "Justino",
+  "sw": "Yustino"
+ },
+ "feast": {
+  "es": "1 de junio",
+  "en": "June 1",
+  "it": "1 giugno",
+  "pt": "1 de junho",
+  "fr": "1er juin",
+  "de": "1. Juni",
+  "la": "Kalendis Iuniis"
+ },
+ "places": [
+  {
+   "lat": 32.2211,
+   "lon": 35.2544,
+   "year": "100",
+   "es": {
+    "place": "Nablus, la antigua Siquem",
+    "note": "Donde nació."
+   },
+   "en": {
+    "place": "Nablus, ancient Shechem",
+    "note": "Where he was born."
+   },
+   "it": {
+    "place": "Nablus, antica Sichem",
+    "note": "Vi nacque."
+   },
+   "pt": {
+    "place": "Nablus, antiga Siquém",
+    "note": "Ali nasceu."
+   },
+   "fr": {
+    "place": "Naplouse, l’antique Sichem",
+    "note": "Il y naquit."
+   },
+   "de": {
+    "place": "Nablus, das alte Sichem",
+    "note": "Geburtsort."
+   },
+   "la": {
+    "place": "Flavia Neapolis",
+    "note": "Natus est."
+   }
+  },
+  {
+   "lat": 41.8902,
+   "lon": 12.4922,
+   "year": "165",
+   "es": {
+    "place": "Roma",
+    "note": "Su escuela y su martirio."
+   },
+   "en": {
+    "place": "Rome",
+    "note": "His school and his martyrdom."
+   },
+   "it": {
+    "place": "Roma",
+    "note": "Scuola e martirio."
+   },
+   "pt": {
+    "place": "Roma",
+    "note": "Escola e martírio."
+   },
+   "fr": {
+    "place": "Rome",
+    "note": "Son école et son martyre."
+   },
+   "de": {
+    "place": "Rom",
+    "note": "Schule und Martyrium."
+   },
+   "la": {
+    "place": "Roma",
+    "note": "Schola et martyrium."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Justino",
+   "lead": "«Phôs hilarón», «luz gozosa», uno de los himnos cristianos más antiguos, en griego, como la lengua en que escribió Justino; «Aeterne rerum conditor», el himno de San Ambrosio al Creador que trae el día, y «Gustate et videte», «gustad y ved qué bueno es el Señor», por la Eucaristía que él describió."
+  },
+  "en": {
+   "title": "Music for Saint Justin",
+   "lead": "“Phos hilaron,” “joyful light,” one of the oldest Christian hymns, in Greek, the language Justin wrote in; “Aeterne rerum conditor,” Saint Ambrose’s hymn to the Creator who brings the day; and “Gustate et videte,” “taste and see that the Lord is good,” for the Eucharist he described."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Phôs hilarón · Luz gozosa",
+   "lang": "grc",
+   "sub": {
+    "es": "Himno cristiano griego de los primeros siglos",
+    "en": "Early Christian Greek hymn",
+    "it": "Inno cristiano greco dei primi secoli",
+    "pt": "Hino cristão grego dos primeiros séculos",
+    "fr": "Hymne chrétienne grecque des premiers siècles",
+    "de": "Frühchristlicher griechischer Hymnus",
+    "la": "Hymnus Graecus antiquus"
+   },
+   "note": {
+    "es": "«Luz gozosa de la santa gloria del Padre»: un canto de los cristianos de los primeros siglos.",
+    "en": "“Joyful light of the holy glory of the Father”: a song of the Christians of the first centuries.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Miraculum Rosarum",
+     "kind": {
+      "es": "canto oriental",
+      "en": "Eastern chant",
+      "it": "canto orientale",
+      "pt": "canto oriental",
+      "fr": "chant oriental",
+      "de": "ostkirchlicher Gesang",
+      "la": "cantus orientalis"
+     },
+     "url": "https://www.youtube.com/watch?v=vLUEDtsshY0"
+    }
+   ]
+  },
+  {
+   "title": "Aeterne rerum conditor",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de San Ambrosio",
+    "en": "Hymn of Saint Ambrose",
+    "it": "Inno di sant’Ambrogio",
+    "pt": "Hino de Santo Ambrósio",
+    "fr": "Hymne de saint Ambroise",
+    "de": "Hymnus des hl. Ambrosius",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«Eterno Creador del mundo, que gobiernas la noche y el día»: el himno del amanecer de la Iglesia antigua.",
+    "en": "“Eternal Creator of the world, who rule night and day”: the dawn hymn of the ancient Church.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Schola Gregoriana Mediolanensis",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=UMxSmR1GM18"
+    }
+   ]
+  },
+  {
+   "title": "Gustate et videte",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona de comunión",
+    "en": "Communion antiphon",
+    "it": "Antifona di comunione",
+    "pt": "Antífona de comunhão",
+    "fr": "Antienne de communion",
+    "de": "Kommunionantiphon",
+    "la": "Communio"
+   },
+   "note": {
+    "es": "«Gustad y ved qué bueno es el Señor»: por la Eucaristía del domingo que Justino describió.",
+    "en": "“Taste and see that the Lord is good”: for the Sunday Eucharist Justin described.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Euterpe",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=CcmHDUwD9Jc"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=vLUEDtsshY0,UMxSmR1GM18,CcmHDUwD9Jc",
+   "label": {
+    "es": "San Justino: escucha las tres piezas seguidas",
+    "en": "Saint Justin: play all three pieces",
+    "it": "San Giustino: ascolta tutti i brani",
+    "pt": "São Justino: ouve todas as peças",
+    "fr": "Saint Justin : écoute les trois pièces",
+    "de": "Hl. Justin: alle Stücke anhören",
+    "la": "S. Iustinus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 21 de marzo de 2007: San Justino (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20070321.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience, March 21, 2007: Saint Justin (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070321.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "San Justino",
+   "paras": [
+    "El 21 de marzo de 2007, Benedicto XVI dedicó su catequesis a San Justino, filósofo y mártir, el más importante de los apologistas del siglo II, los escritores que defendían la fe ante la cultura de su tiempo.",
+    "Cuenta que nació hacia el año 100 en Samaría y que buscó la verdad durante mucho tiempo en las escuelas filosóficas griegas.",
+    "Relata su conversión: un anciano que encontró junto al mar le mostró que el esfuerzo humano solo no basta para llegar a Dios, y lo llevó a los profetas. Así se hizo cristiano.",
+    "Explica que fundó en Roma una escuela donde enseñaba gratis la fe como la verdadera filosofía, y que de sus obras nos quedan las dos Apologías y el Diálogo con Trifón.",
+    "Presenta su gran idea: el Logos, la Razón eterna de Dios, está presente en todos los hombres como una semilla, y por eso en la filosofía griega hay destellos de verdad que Cristo lleva a su plenitud.",
+    "Termina aplicando su enseñanza a hoy: Cristo es la verdad, no la costumbre, y eso vale también ante el relativismo de nuestro tiempo.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Saint Justin",
+   "paras": [
+    "On March 21, 2007, Benedict XVI devoted his catechesis to Saint Justin, philosopher and martyr, the most important of the second-century apologists, the writers who defended the faith before the culture of their time.",
+    "He tells that he was born around 100 in Samaria and that he sought the truth for a long time in the Greek philosophical schools.",
+    "He recounts his conversion: an old man he met by the sea showed him that human effort alone is not enough to reach God, and led him to the prophets. So he became a Christian.",
+    "He explains that he founded a school in Rome where he taught the faith for free as the true philosophy, and that of his works we have the two Apologies and the Dialogue with Trypho.",
+    "He presents his great idea: the Logos, the eternal Reason of God, is present in all people as a seed, and so in Greek philosophy there are glimmers of truth that Christ brings to fullness.",
+    "He ends by applying his teaching to today: Christ is the truth, not custom, and this holds also before the relativism of our time.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
