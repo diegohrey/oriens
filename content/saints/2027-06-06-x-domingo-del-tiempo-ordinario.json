@@ -1,0 +1,518 @@
+{
+ "date": "2027-06-06",
+ "slug": "x-domingo-del-tiempo-ordinario",
+ "kind": "feast",
+ "image": "img/2027-06-06-x-domingo-del-tiempo-ordinario.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "X domingo del tiempo ordinario",
+  "title": "Mi madre y mis hermanos",
+  "liturgy": "X domingo del tiempo ordinario · Gén 3,9-15; Sal 129; 2 Cor 4,13–5,1; Mc 3,20-35",
+  "virtue": "Obediencia a Dios",
+  "gesture": "Hoy haz algo que sepas que agrada a Dios.",
+  "prayer": "Señor Jesús, hoy llegaste a casa y se juntó tanta gente que no podías ni comer. Tus parientes vinieron a llevarte, porque decían que no estabas en tus cabales. Y los escribas decían que echabas los demonios con el poder del jefe de los demonios. Tú les respondiste: ¿cómo puede Satanás echar a Satanás? Cuando llegaron tu madre y tus hermanos, miraste a los que estaban sentados a tu alrededor y dijiste: el que hace la voluntad de Dios, ese es mi hermano, y mi hermana, y mi madre. Señor, quiero ser de tu familia, como tu madre, que escuchó tu palabra y la cumplió. Enséñame hoy a hacer la voluntad del Padre. Amén.",
+  "life": [
+   "Después de las grandes fiestas de Pascua, Pentecostés, la Trinidad y el Corpus, la Iglesia vuelve a los domingos del tiempo ordinario. Este es el décimo, del año B, en el que se lee el Evangelio de San Marcos.",
+   "La primera lectura cuenta cómo, después del pecado, Dios llama a Adán: «¿dónde estás?». Y anuncia que el linaje de la mujer aplastará la cabeza de la serpiente. La Iglesia ve en estas palabras el primer anuncio del Salvador y de su madre.",
+   "En el Evangelio, algunos creen que Jesús ha perdido el juicio, y otros que actúa con el poder del demonio. Jesús responde que un reino dividido no puede mantenerse, y dice que su familia son los que hacen la voluntad de Dios. María es la primera de ellos.",
+   "Este año el 6 de junio recuerda también a San Norberto, nacido en Xanten, Alemania, hacia 1080. Después de una conversión profunda, fundó en Prémontré, Francia, la orden de los canónigos premostratenses, y fue arzobispo de Magdeburgo, donde partió a la casa del Padre en 1134."
+  ],
+  "facts": [
+   "Se lee el Evangelio de San Marcos, año B.",
+   "La primera lectura contiene el primer anuncio del Salvador.",
+   "San Norberto fundó los canónigos premostratenses."
+  ],
+  "book": {
+   "title": "Catecismo de la Iglesia Católica: La caída",
+   "author": "Catecismo de la Iglesia Católica, 1992",
+   "quote": "Tras la caída, el hombre no fue abandonado por Dios.",
+   "cite": "Catecismo de la Iglesia Católica, 410",
+   "note": "Las páginas del Catecismo sobre el pecado original y la promesa del Salvador, que explican la primera lectura de hoy."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 6 de junio de 2027: X domingo del tiempo ordinario",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-06"
+   },
+   {
+    "label": "Vatican News · Santos del 6 de junio: San Norberto, obispo",
+    "url": "https://www.vaticannews.va/es/santos/06/06.html"
+   },
+   {
+    "label": "Catecismo de la Iglesia Católica, 385-421: La caída (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p1s2c1p7_sp.html"
+   }
+  ],
+  "nameNote": "Misericordia viene del latín «miser», el que sufre, y «cor», corazón: un corazón que se inclina ante el que sufre."
+ },
+ "en": {
+  "name": "Tenth Sunday in Ordinary Time",
+  "title": "My mother and my brothers",
+  "liturgy": "Tenth Sunday in Ordinary Time · Gn 3:9-15; Ps 130; 2 Cor 4:13–5:1; Mk 3:20-35",
+  "virtue": "Obedience to God",
+  "gesture": "Today do something you know pleases God.",
+  "prayer": "Lord Jesus, today you came home and so many people gathered that you could not even eat. Your relatives came to seize you, for they said you were out of your mind. And the scribes said that you drove out demons by the prince of demons. You answered them: how can Satan drive out Satan? When your mother and your brothers arrived, you looked at those seated around you and said: whoever does the will of God is my brother and sister and mother. Lord, I want to be part of your family, like your mother, who heard your word and kept it. Teach me today to do the will of the Father. Amen.",
+  "life": [
+   "After the great feasts of Easter, Pentecost, the Trinity and Corpus Christi, the Church returns to the Sundays in Ordinary Time. This is the tenth, in Year B, when the Gospel of Saint Mark is read.",
+   "The first reading tells how, after sin, God calls Adam: “where are you?” And he announces that the offspring of the woman will strike the serpent’s head. The Church sees in these words the first announcement of the Savior and his mother.",
+   "In the Gospel, some think Jesus is out of his mind, and others that he acts by the power of the devil. Jesus answers that a divided kingdom cannot stand, and says that his family are those who do the will of God. Mary is the first of them.",
+   "This year June 6 also remembers Saint Norbert, born in Xanten, Germany, around 1080. After a deep conversion, he founded at Prémontré, France, the order of the Premonstratensian canons, and was archbishop of Magdeburg, where he went home to the Father in 1134."
+  ],
+  "facts": [
+   "The Gospel of Saint Mark is read, Year B.",
+   "The first reading contains the first announcement of the Savior.",
+   "Saint Norbert founded the Premonstratensian canons."
+  ],
+  "book": {
+   "title": "Catechism of the Catholic Church: The Fall",
+   "author": "Catechism of the Catholic Church, 1992",
+   "quote": "",
+   "cite": "",
+   "note": "The Catechism’s pages on original sin and the promise of the Savior, which explain today’s first reading."
+  },
+  "sources": [
+   {
+    "label": "Catechism of the Catholic Church, 385-421: The Fall (vatican.va)",
+    "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html"
+   }
+  ],
+  "nameNote": "Mercy, “misericordia” in Latin, from “miser,” one who suffers, and “cor,” heart: a heart that bends toward the one who suffers."
+ },
+ "it": {
+  "name": "X domenica del tempo ordinario",
+  "title": "Mia madre e i miei fratelli",
+  "liturgy": "",
+  "virtue": "Obbedienza",
+  "gesture": "Oggi fa’ una cosa che sai piacere a Dio.",
+  "prayer": "Signore, insegnami a fare la volontà del Padre. Amen.",
+  "life": [
+   "Il primo annuncio del Salvatore."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: De lapsu",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 6 de junio de 2027: X domingo del tiempo ordinario",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-06"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "X domingo do tempo comum",
+  "title": "Minha mãe e meus irmãos",
+  "liturgy": "",
+  "virtue": "Obediência",
+  "gesture": "Hoje faz uma coisa que sabes agradar a Deus.",
+  "prayer": "Senhor, ensina-me a fazer a vontade do Pai. Amém.",
+  "life": [
+   "O primeiro anúncio do Salvador."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: De lapsu",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 6 de junio de 2027: X domingo del tiempo ordinario",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-06"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Xe dimanche du temps ordinaire",
+  "title": "Ma mère et mes frères",
+  "liturgy": "",
+  "virtue": "Obéissance",
+  "gesture": "Aujourd’hui, fais une chose qui plaît à Dieu.",
+  "prayer": "Seigneur, apprends-moi à faire la volonté du Père. Amen.",
+  "life": [
+   "La première annonce du Sauveur."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: De lapsu",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 6 de junio de 2027: X domingo del tiempo ordinario",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-06"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "10. Sonntag im Jahreskreis",
+  "title": "Meine Mutter und meine Brüder",
+  "liturgy": "",
+  "virtue": "Gehorsam",
+  "gesture": "Tu heute etwas, von dem du weißt, dass es Gott gefällt.",
+  "prayer": "Herr, lehre mich, den Willen des Vaters zu tun. Amen.",
+  "life": [
+   "Die erste Ankündigung des Erlösers."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: De lapsu",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 6 de junio de 2027: X domingo del tiempo ordinario",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-06"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Dominica X per annum",
+  "title": "Mater mea et fratres mei",
+  "liturgy": "",
+  "virtue": "Oboedientia",
+  "gesture": "Hodie fac quod Deo placet.",
+  "prayer": "Domine, doce me facere voluntatem Patris. Amen.",
+  "life": [
+   "Protoevangelium."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: De lapsu",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 6 de junio de 2027: X domingo del tiempo ordinario",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-06"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Cómo se dice «misericordia»",
+  "la": "Quomodo dicatur «misericordia»",
+  "en": "How to say “mercy”",
+  "it": "Come si dice «misericordia»",
+  "pt": "Como se diz «misericórdia»",
+  "fr": "Comment dire « miséricorde »",
+  "de": "Wie man „Barmherzigkeit“ sagt",
+  "pl": "Jak się mówi „miłosierdzie”",
+  "tl": "Paano sabihin ang «awa»",
+  "sw": "Jinsi ya kusema «huruma»"
+ },
+ "names": {
+  "la": "Misericordia",
+  "es": "Misericordia",
+  "it": "Misericordia",
+  "pt": "Misericórdia",
+  "fr": "Miséricorde",
+  "en": "Mercy",
+  "de": "Barmherzigkeit",
+  "pl": "Miłosierdzie",
+  "tl": "Awa",
+  "sw": "Huruma"
+ },
+ "feast": {
+  "es": "6 de junio de 2027",
+  "en": "June 6, 2027",
+  "it": "6 giugno 2027",
+  "pt": "6 de junho de 2027",
+  "fr": "6 juin 2027",
+  "de": "6. Juni 2027",
+  "la": "VIII Idus Iunias"
+ },
+ "places": [
+  {
+   "lat": 32.5568,
+   "lon": 35.8469,
+   "year": "28",
+   "es": {
+    "place": "Galilea, en casa",
+    "note": "El que hace la voluntad de Dios es mi madre y mis hermanos."
+   },
+   "en": {
+    "place": "Galilee, at home",
+    "note": "Whoever does God’s will is my mother and brothers."
+   },
+   "it": {
+    "place": "Galilea, in casa",
+    "note": "Chi fa la volontà di Dio."
+   },
+   "pt": {
+    "place": "Galileia, em casa",
+    "note": "Quem faz a vontade de Deus."
+   },
+   "fr": {
+    "place": "Galilée, à la maison",
+    "note": "Qui fait la volonté de Dieu."
+   },
+   "de": {
+    "place": "Galiläa, im Haus",
+    "note": "Wer den Willen Gottes tut."
+   },
+   "la": {
+    "place": "Galilaea, domi",
+    "note": "Qui fecerit voluntatem Dei."
+   }
+  },
+  {
+   "lat": 49.5397,
+   "lon": 3.4525,
+   "year": "1120",
+   "es": {
+    "place": "Prémontré, Francia",
+    "note": "San Norberto funda los premostratenses."
+   },
+   "en": {
+    "place": "Prémontré, France",
+    "note": "Saint Norbert founds the Premonstratensians."
+   },
+   "it": {
+    "place": "Prémontré, Francia",
+    "note": "San Norberto."
+   },
+   "pt": {
+    "place": "Prémontré, França",
+    "note": "São Norberto."
+   },
+   "fr": {
+    "place": "Prémontré, France",
+    "note": "Saint Norbert."
+   },
+   "de": {
+    "place": "Prémontré, Frankreich",
+    "note": "Hl. Norbert."
+   },
+   "la": {
+    "place": "Praemonstratum",
+    "note": "S. Norbertus."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música del X domingo",
+   "lead": "«De profundis», el salmo de hoy, «desde lo hondo a ti grito, Señor», en la versión de Arvo Pärt; «Misericordias Domini» de Mozart, «cantaré eternamente las misericordias del Señor», y la «Salve Regina», para la madre que hizo la voluntad de Dios."
+  },
+  "en": {
+   "title": "Music for the Tenth Sunday",
+   "lead": "“De profundis,” today’s psalm, “out of the depths I cry to you, O Lord,” in Arvo Pärt’s setting; Mozart’s “Misericordias Domini,” “I will sing for ever the mercies of the Lord”; and the “Salve Regina,” for the mother who did the will of God."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "De profundis · Pärt",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 129",
+    "en": "Psalm 130",
+    "it": "Salmo 129",
+    "pt": "Salmo 129",
+    "fr": "Psaume 129",
+    "de": "Psalm 130",
+    "la": "Psalmus CXXIX"
+   },
+   "note": {
+    "es": "«Desde lo hondo a ti grito, Señor»: el salmo de la misericordia, cantado hoy en la misa.",
+    "en": "“Out of the depths I cry to you, O Lord”: the psalm of mercy, sung at today’s Mass.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "The Hilliard Ensemble",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=3OWbJ17NuyE"
+    }
+   ]
+  },
+  {
+   "title": "Misericordias Domini · Mozart",
+   "lang": "la",
+   "sub": {
+    "es": "Ofertorio",
+    "en": "Offertory",
+    "it": "Offertorio",
+    "pt": "Ofertório",
+    "fr": "Offertoire",
+    "de": "Offertorium",
+    "la": "Offertorium"
+   },
+   "note": {
+    "es": "«Cantaré eternamente las misericordias del Señor».",
+    "en": "“I will sing for ever the mercies of the Lord.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Anthony Mondon",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=u5dGgwydwG4"
+    }
+   ]
+  },
+  {
+   "title": "Salve Regina",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona mariana",
+    "en": "Marian antiphon",
+    "it": "Antifona mariana",
+    "pt": "Antífona mariana",
+    "fr": "Antienne mariale",
+    "de": "Marianische Antiphon",
+    "la": "Antiphona"
+   },
+   "note": {
+    "es": "«Dios te salve, Reina y Madre de misericordia»: la nueva Eva, madre de los que hacen la voluntad de Dios.",
+    "en": "“Hail, holy Queen, Mother of mercy”: the new Eve, mother of those who do the will of God.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Monjes de Santo Domingo de Silos",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=hwYDY3kifng"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=3OWbJ17NuyE,u5dGgwydwG4,hwYDY3kifng",
+   "label": {
+    "es": "X domingo: escucha las tres piezas seguidas",
+    "en": "Tenth Sunday: play all three pieces",
+    "it": "X domenica: ascolta tutti i brani",
+    "pt": "X domingo: ouve todas as peças",
+    "fr": "Xe dimanche : écoute les trois pièces",
+    "de": "10. Sonntag: alle Stücke anhören",
+    "la": "Dominica X: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Catecismo de la Iglesia Católica, 385-421: La caída (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p1s2c1p7_sp.html",
+    "lang": "es"
+   },
+   {
+    "label": "Catechism of the Catholic Church, 385-421: The Fall (vatican.va)",
+    "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Catecismo de la Iglesia Católica: La caída",
+   "paras": [
+    "Los números 385 a 421 del Catecismo explican la caída del hombre, es decir, el pecado de los orígenes y sus consecuencias, y sobre todo la promesa de salvación que Dios hizo enseguida.",
+    "Empiezan diciendo que Dios es infinitamente bueno y que todas sus obras son buenas. El mal no viene de Dios, y solo se entiende a la luz de Cristo, que lo vence.",
+    "Después hablan de la caída de los ángeles y del pecado de Adán y Eva, que desconfiaron de Dios y quisieron ser como él sin él.",
+    "Explican el pecado original: la herida que todos heredamos, que debilita nuestra naturaleza pero no la destruye, y que el bautismo borra, aunque deja la inclinación al mal contra la que luchamos.",
+    "El número 410 dice que, tras la caída, el hombre no fue abandonado por Dios. Dios lo llama y le anuncia la victoria sobre el mal: es lo que se lee hoy en el Génesis.",
+    "El número 411 explica que la tradición cristiana ve en ese pasaje el anuncio de Cristo, el nuevo Adán, y de María, la nueva Eva, que fue la primera en beneficiarse de esa victoria.",
+    "El texto está gratis en la página del Vaticano y se lee en media hora."
+   ]
+  },
+  "en": {
+   "title": "Catechism of the Catholic Church: The Fall",
+   "paras": [
+    "Paragraphs 385 to 421 of the Catechism explain the fall of man, that is, the sin at the beginning and its consequences, and above all the promise of salvation that God made right away.",
+    "They begin by saying that God is infinitely good and all his works are good. Evil does not come from God, and it can only be understood in the light of Christ, who overcomes it.",
+    "Then they speak of the fall of the angels and of the sin of Adam and Eve, who distrusted God and wanted to be like him without him.",
+    "They explain original sin: the wound we all inherit, which weakens our nature but does not destroy it, and which baptism takes away, though it leaves the inclination to evil against which we struggle.",
+    "Paragraph 410 says that after his fall, man was not abandoned by God. God calls him and announces the victory over evil: this is what is read today in Genesis.",
+    "Paragraph 411 explains that Christian tradition sees in that passage the announcement of Christ, the new Adam, and of Mary, the new Eve, who was the first to benefit from that victory.",
+    "The text is free on the Vatican website and takes half an hour to read."
+   ]
+  }
+ }
+}
