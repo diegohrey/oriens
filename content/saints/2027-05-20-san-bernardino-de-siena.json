@@ -1,0 +1,514 @@
+{
+ "date": "2027-05-20",
+ "slug": "san-bernardino-de-siena",
+ "kind": "saint",
+ "image": "img/2027-05-20-san-bernardino-de-siena.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "San Bernardino de Siena, presbítero",
+  "title": "El predicador del nombre de Jesús",
+  "liturgy": "San Bernardino de Siena · Eclo 5,1-8; Sal 1; Mc 9,41-50",
+  "virtue": "Celo apostólico",
+  "gesture": "Hoy di con cariño el nombre de Jesús cada vez que empieces algo.",
+  "prayer": "Señor Jesús, hoy nos dices: el que os dé a beber un vaso de agua porque sois de Cristo, no se quedará sin recompensa. Y también nos dices: tened sal en vosotros y vivid en paz unos con otros. Y la Palabra nos advierte: no demores en convertirte al Señor, no lo dejes de un día para otro. Señor Jesús, San Bernardino llevaba tu nombre escrito en una tabla y lo mostraba a la gente en las plazas. Que tu nombre esté hoy en mis labios y en mi corazón. Jesús, en ti confío. Haz que no haga tropezar a nadie y que sea sal de paz para los que me rodean. Amén.",
+  "life": [
+   "Bernardino nació el 8 de septiembre de 1380 en Massa Marittima, en la Toscana, en la familia Albizzeschi. Quedó huérfano muy pequeño y lo criaron dos tías en Siena.",
+   "En 1400, durante una epidemia de peste en Siena, cuidó a los enfermos y quedó a cargo del gran hospital de Santa María de la Escala. Dos años después entró en la Orden de San Francisco, en la rama de la Observancia, y en 1404 fue ordenado sacerdote.",
+   "Recorrió Italia predicando la conversión y la paz, con palabras sencillas que entendía hasta la gente que no sabía leer. Reunía a miles de personas en las plazas, ayudaba a reconciliar familias enfrentadas y difundió la devoción al nombre de Jesús, con el monograma «IHS» rodeado de un sol de doce rayos.",
+   "Rechazó tres veces ser obispo, de Siena, de Ferrara y de Urbino. Como vicario general de la Observancia, los conventos pasaron de veinte a doscientos. Partió a la casa del Padre el 20 de mayo de 1444 en L’Aquila, y el papa Nicolás V lo canonizó seis años después."
+  ],
+  "facts": [
+   "Cuidó a los enfermos de la peste en Siena en 1400.",
+   "Difundió el monograma «IHS» del nombre de Jesús.",
+   "Rechazó tres veces ser obispo."
+  ],
+  "book": {
+   "title": "Catecismo de la Iglesia Católica: El camino de la oración",
+   "author": "Catecismo de la Iglesia Católica, 1992",
+   "quote": "La invocación del santo Nombre de Jesús es el camino más sencillo de la oración continua.",
+   "cite": "Catecismo de la Iglesia Católica, 2668",
+   "note": "Lo que el Catecismo enseña sobre rezar en el nombre de Jesús, la devoción que San Bernardino predicó por toda Italia."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de mayo de 2027: San Bernardino de Siena",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-20"
+   },
+   {
+    "label": "Vatican News · Santos del 20 de mayo: San Bernardino de Siena",
+    "url": "https://www.vaticannews.va/es/santos/05/20.html"
+   },
+   {
+    "label": "Estado de la Ciudad del Vaticano · Santo del día: San Bernardino de Siena",
+    "url": "https://www.vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/1919-may-20-saint-bernardino-of-siena.html"
+   },
+   {
+    "label": "Catecismo de la Iglesia Católica, 2663-2682: El camino de la oración (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p4s1c2a2_sp.html"
+   }
+  ],
+  "nameNote": "Bernardino es diminutivo de Bernardo, del germánico «bern» y «hard»: fuerte como un oso."
+ },
+ "en": {
+  "name": "Saint Bernardine of Siena, Priest",
+  "title": "The preacher of the name of Jesus",
+  "liturgy": "Saint Bernardine of Siena · Sir 5:1-8; Ps 1; Mk 9:41-50",
+  "virtue": "Apostolic zeal",
+  "gesture": "Today say the name of Jesus lovingly each time you begin something.",
+  "prayer": "Lord Jesus, today you tell us: anyone who gives you a cup of water to drink because you belong to Christ will surely not lose his reward. And you also tell us: keep salt in yourselves and you will have peace with one another. And the Word warns us: delay not your conversion to the Lord, put it not off from day to day. Lord Jesus, Saint Bernardine carried your name written on a tablet and showed it to people in the squares. May your name be on my lips and in my heart today. Jesus, I trust in you. Let me cause no one to stumble, and be salt of peace for those around me. Amen.",
+  "life": [
+   "Bernardine was born on September 8, 1380, in Massa Marittima, in Tuscany, into the Albizzeschi family. He was orphaned very young and raised by two aunts in Siena.",
+   "In 1400, during a plague epidemic in Siena, he cared for the sick and was put in charge of the great hospital of Santa Maria della Scala. Two years later he entered the Order of Saint Francis, in its Observant branch, and in 1404 he was ordained a priest.",
+   "He traveled across Italy preaching conversion and peace, in simple words that even people who could not read understood. He gathered thousands in the squares, helped reconcile feuding families and spread devotion to the name of Jesus, with the monogram “IHS” surrounded by a sun of twelve rays.",
+   "He refused three times to become a bishop, of Siena, Ferrara and Urbino. As vicar general of the Observants, the friaries grew from twenty to two hundred. He went home to the Father on May 20, 1444, in L’Aquila, and Pope Nicholas V canonized him six years later."
+  ],
+  "facts": [
+   "He cared for plague victims in Siena in 1400.",
+   "He spread the “IHS” monogram of the name of Jesus.",
+   "He refused three times to become a bishop."
+  ],
+  "book": {
+   "title": "Catechism of the Catholic Church: The Way of Prayer",
+   "author": "Catechism of the Catholic Church, 1992",
+   "quote": "",
+   "cite": "",
+   "note": "What the Catechism teaches about praying in the name of Jesus, the devotion Saint Bernardine preached all over Italy."
+  },
+  "sources": [
+   {
+    "label": "Estado de la Ciudad del Vaticano · Santo del día: San Bernardino de Siena",
+    "url": "https://www.vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/1919-may-20-saint-bernardino-of-siena.html"
+   },
+   {
+    "label": "Catechism of the Catholic Church, 2663-2682: The Way of Prayer (vatican.va)",
+    "url": "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_2.html"
+   }
+  ],
+  "nameNote": "Bernardine is a diminutive of Bernard, from the Germanic “bern” and “hard”: strong as a bear."
+ },
+ "it": {
+  "name": "San Bernardino da Siena, presbitero",
+  "title": "Il predicatore del nome di Gesù",
+  "liturgy": "",
+  "virtue": "Zelo apostolico",
+  "gesture": "Oggi pronuncia con amore il nome di Gesù.",
+  "prayer": "Gesù, il tuo nome sia nel mio cuore. Amen.",
+  "life": [
+   "Diffuse il monogramma IHS."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: via orationis",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de mayo de 2027: San Bernardino de Siena",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Bernardino de Sena, presbítero",
+  "title": "O pregador do nome de Jesus",
+  "liturgy": "",
+  "virtue": "Zelo apostólico",
+  "gesture": "Hoje diz com carinho o nome de Jesus.",
+  "prayer": "Jesus, que o teu nome esteja no meu coração. Amém.",
+  "life": [
+   "Difundiu o monograma IHS."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: via orationis",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de mayo de 2027: San Bernardino de Siena",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Bernardin de Sienne, prêtre",
+  "title": "Le prédicateur du nom de Jésus",
+  "liturgy": "",
+  "virtue": "Zèle apostolique",
+  "gesture": "Aujourd’hui, dis avec amour le nom de Jésus.",
+  "prayer": "Jésus, que ton nom soit dans mon cœur. Amen.",
+  "life": [
+   "Il répandit le monogramme IHS."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: via orationis",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de mayo de 2027: San Bernardino de Siena",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Bernhardin von Siena, Priester",
+  "title": "Der Prediger des Namens Jesu",
+  "liturgy": "",
+  "virtue": "Apostolischer Eifer",
+  "gesture": "Sprich heute liebevoll den Namen Jesu.",
+  "prayer": "Jesus, dein Name sei in meinem Herzen. Amen.",
+  "life": [
+   "Er verbreitete das Monogramm IHS."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: via orationis",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de mayo de 2027: San Bernardino de Siena",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Bernardinus Senensis, presbyter",
+  "title": "Praedicator nominis Iesu",
+  "liturgy": "",
+  "virtue": "Zelus apostolicus",
+  "gesture": "Hodie nomen Iesu cum amore dic.",
+  "prayer": "Iesu, nomen tuum sit in corde meo. Amen.",
+  "life": [
+   "Monogramma IHS divulgavit."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Catechismus: via orationis",
+   "author": "Catechismus Catholicae Ecclesiae",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 20 de mayo de 2027: San Bernardino de Siena",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-20"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Bernardinus",
+  "es": "Bernardino",
+  "it": "Bernardino",
+  "pt": "Bernardino",
+  "fr": "Bernardin",
+  "en": "Bernardine",
+  "de": "Bernhardin",
+  "pl": "Bernardyn",
+  "tl": "Bernardino",
+  "sw": "Bernardino"
+ },
+ "feast": {
+  "es": "20 de mayo",
+  "en": "May 20",
+  "it": "20 maggio",
+  "pt": "20 de maio",
+  "fr": "20 mai",
+  "de": "20. Mai",
+  "la": "XIII Kalendas Iunias"
+ },
+ "places": [
+  {
+   "lat": 43.3188,
+   "lon": 11.3308,
+   "year": "1400",
+   "es": {
+    "place": "Siena, hospital de Santa María de la Escala",
+    "note": "Cuidó a los enfermos de la peste."
+   },
+   "en": {
+    "place": "Siena, hospital of Santa Maria della Scala",
+    "note": "He cared for plague victims."
+   },
+   "it": {
+    "place": "Siena, Santa Maria della Scala",
+    "note": "Curò gli appestati."
+   },
+   "pt": {
+    "place": "Siena, Santa Maria della Scala",
+    "note": "Cuidou dos doentes."
+   },
+   "fr": {
+    "place": "Sienne, Santa Maria della Scala",
+    "note": "Il soigna les malades."
+   },
+   "de": {
+    "place": "Siena, Santa Maria della Scala",
+    "note": "Pflege der Kranken."
+   },
+   "la": {
+    "place": "Sena, Sancta Maria de Scala",
+    "note": "Aegrotos curavit."
+   }
+  },
+  {
+   "lat": 42.3498,
+   "lon": 13.401,
+   "year": "1444",
+   "es": {
+    "place": "L’Aquila",
+    "note": "Donde partió y reposa."
+   },
+   "en": {
+    "place": "L’Aquila",
+    "note": "Where he went home to God and rests."
+   },
+   "it": {
+    "place": "L’Aquila",
+    "note": "Vi riposa."
+   },
+   "pt": {
+    "place": "L’Aquila",
+    "note": "Ali repousa."
+   },
+   "fr": {
+    "place": "L’Aquila",
+    "note": "Il y repose."
+   },
+   "de": {
+    "place": "L’Aquila",
+    "note": "Hier ruht er."
+   },
+   "la": {
+    "place": "Aquila",
+    "note": "Ibi requiescit."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Bernardino",
+   "lead": "Dos laudas franciscanas italianas, como las que cantaba el pueblo cuando él predicaba: «Laudar vollio per amore» y «Altissima luce», y «O bone Jesu», de Carver, una oración al nombre de Jesús."
+  },
+  "en": {
+   "title": "Music for Saint Bernardine",
+   "lead": "Two Italian Franciscan laude, like those the people sang when he preached: “Laudar vollio per amore” and “Altissima luce,” and Carver’s “O bone Jesu,” a prayer to the name of Jesus."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Laudar vollio per amore",
+   "lang": "it",
+   "sub": {
+    "es": "Lauda franciscana",
+    "en": "Franciscan lauda",
+    "it": "Lauda francescana",
+    "pt": "Lauda franciscana",
+    "fr": "Laude franciscaine",
+    "de": "Franziskanische Lauda",
+    "la": "Lauda"
+   },
+   "note": {
+    "es": "«Quiero alabar por amor»: el canto popular de los franciscanos en las plazas de Italia.",
+    "en": "“I want to praise out of love”: the popular song of the Franciscans in the squares of Italy.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Eric Boulanger",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=KvVknIxmvZk"
+    }
+   ]
+  },
+  {
+   "title": "Altissima luce col grande splendore",
+   "lang": "it",
+   "sub": {
+    "es": "Lauda del Laudario de Cortona",
+    "en": "Lauda from the Cortona Laudario",
+    "it": "Lauda del Laudario di Cortona",
+    "pt": "Lauda do Laudário de Cortona",
+    "fr": "Laude du Laudario de Cortone",
+    "de": "Lauda aus dem Laudario von Cortona",
+    "la": "Lauda"
+   },
+   "note": {
+    "es": "«Altísima luz con gran esplendor»: como el sol que rodeaba el nombre de Jesús en la tabla de San Bernardino.",
+    "en": "“Highest light with great splendor”: like the sun that surrounded the name of Jesus on Saint Bernardine’s tablet.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Lorenzo D’Erasmo",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=l3gOcOAne8c"
+    }
+   ]
+  },
+  {
+   "title": "O bone Jesu · Carver",
+   "lang": "la",
+   "sub": {
+    "es": "Motete",
+    "en": "Motet",
+    "it": "Mottetto",
+    "pt": "Moteto",
+    "fr": "Motet",
+    "de": "Motette",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Oh buen Jesús»: una súplica que repite con amor su nombre.",
+    "en": "“O good Jesus”: a plea that lovingly repeats his name.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Symphony DSCH",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=vvIq0rlVpfc"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=KvVknIxmvZk,l3gOcOAne8c,vvIq0rlVpfc",
+   "label": {
+    "es": "San Bernardino: escucha las tres piezas seguidas",
+    "en": "Saint Bernardine: play all three pieces",
+    "it": "San Bernardino: ascolta tutti i brani",
+    "pt": "São Bernardino: ouve todas as peças",
+    "fr": "Saint Bernardin : écoute les trois pièces",
+    "de": "Hl. Bernhardin: alle Stücke anhören",
+    "la": "S. Bernardinus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Catecismo de la Iglesia Católica, 2663-2682: El camino de la oración (vatican.va)",
+    "url": "https://www.vatican.va/archive/catechism_sp/p4s1c2a2_sp.html",
+    "lang": "es"
+   },
+   {
+    "label": "Catechism of the Catholic Church, 2663-2682: The Way of Prayer (vatican.va)",
+    "url": "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_2.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Catecismo de la Iglesia Católica: El camino de la oración",
+   "paras": [
+    "Los números 2663 a 2682 del Catecismo explican cómo reza la Iglesia: al Padre, a Jesús, al Espíritu Santo y en comunión con la Virgen María.",
+    "Empieza diciendo que la tradición viva de la oración se transmite en la Iglesia, y que los pastores y catequistas tienen la tarea de enseñar a rezar.",
+    "Explica que rezamos al Padre en el nombre de Jesús, porque él es el camino de toda oración cristiana.",
+    "El número 2666 dice que el nombre que todo lo contiene es el que el Hijo de Dios recibió al encarnarse: Jesús. Pronunciarlo con fe es ya una oración.",
+    "El número 2668 enseña que invocar el santo nombre de Jesús es el camino más sencillo de la oración continua, y que se puede repetir en medio del trabajo de cada día.",
+    "Después habla de la oración al Espíritu Santo, «Ven, Espíritu Santo», y del avemaría, que comenta frase por frase.",
+    "Son pocas páginas, gratis en la página del Vaticano, y se leen en veinte minutos."
+   ]
+  },
+  "en": {
+   "title": "Catechism of the Catholic Church: The Way of Prayer",
+   "paras": [
+    "Numbers 2663 to 2682 of the Catechism explain how the Church prays: to the Father, to Jesus, to the Holy Spirit and in communion with the Virgin Mary.",
+    "It begins by saying that the living tradition of prayer is handed on in the Church, and that pastors and catechists have the task of teaching people to pray.",
+    "It explains that we pray to the Father in the name of Jesus, because he is the way of all Christian prayer.",
+    "Number 2666 says that the name that contains everything is the one the Son of God received in his incarnation: Jesus. To say it with faith is already a prayer.",
+    "Number 2668 teaches that invoking the holy name of Jesus is the simplest way of praying always, and that it can be repeated amid the work of each day.",
+    "Then it speaks of prayer to the Holy Spirit, “Come, Holy Spirit,” and of the Hail Mary, which it comments phrase by phrase.",
+    "They are a few pages, free on the Vatican website, and take twenty minutes to read."
+   ]
+  }
+ }
+}
