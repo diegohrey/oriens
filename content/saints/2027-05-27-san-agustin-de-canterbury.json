@@ -1,0 +1,506 @@
+{
+ "date": "2027-05-27",
+ "slug": "san-agustin-de-canterbury",
+ "kind": "saint",
+ "image": "img/2027-05-27-san-agustin-de-canterbury.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "San Agustín de Canterbury, obispo",
+  "title": "El apóstol de Inglaterra",
+  "liturgy": "Jueves de la VIII semana del tiempo ordinario · Eclo 42,15-26; Sal 32; Mc 10,46-52",
+  "virtue": "Valentía apostólica",
+  "gesture": "Hoy cuéntale a alguien algo bueno de Jesús.",
+  "prayer": "Señor Jesús, hoy, al salir de Jericó, un ciego llamado Bartimeo, sentado junto al camino, empezó a gritar: Jesús, hijo de David, ten compasión de mí. Muchos lo regañaban para que se callara, pero él gritaba más fuerte. Tú te detuviste y dijiste: llamadlo. Y le dijeron: ánimo, levántate, que te llama. Él soltó su manto, dio un salto y se acercó a ti. ¿Qué quieres que haga por ti? Maestro, que pueda ver. Señor, yo también te grito hoy: ten compasión de mí. Abre mis ojos para ver tu camino, y dame valor para seguirte, como los monjes que llevaron tu Evangelio a Inglaterra, aunque tenían miedo. Que hoy no me calle tu nombre. Amén.",
+  "life": [
+   "Agustín era prior del monasterio de San Andrés, en Roma, que el papa San Gregorio Magno había fundado en la casa de su familia. En el año 596, Gregorio lo puso al frente de un grupo de unos cuarenta monjes y lo envió a anunciar el Evangelio a los anglosajones de Inglaterra.",
+   "Cuentan que en el camino, en Francia, los monjes oyeron hablar de la dureza de aquellos pueblos y tuvieron miedo, y Agustín volvió a Roma a pedir que los dispensaran. Gregorio lo animó a seguir, y en el año 597 desembarcaron en Kent.",
+   "El rey Etelberto, cuya esposa, Berta, era cristiana, los recibió bien y les dio una iglesia en Canterbury. Poco después el rey pidió el bautismo, y con él se bautizaron miles de personas. Agustín fue ordenado obispo y Gregorio lo nombró el primer arzobispo de Canterbury.",
+   "Siguiendo los consejos de Gregorio, fundó iglesias y un monasterio, y trató de no destruir las costumbres del pueblo, sino de purificarlas con el Evangelio. Partió a la casa del Padre hacia el año 604, y es llamado el apóstol de los ingleses."
+  ],
+  "facts": [
+   "San Gregorio Magno lo envió a Inglaterra con unos cuarenta monjes.",
+   "Desembarcó en Kent en el año 597.",
+   "Fue el primer arzobispo de Canterbury."
+  ],
+  "book": {
+   "title": "San Gregorio Magno",
+   "author": "Benedicto XVI, 2008",
+   "quote": "Era un hombre inmerso en Dios.",
+   "cite": "Audiencia general del 28 de mayo de 2008",
+   "note": "Benedicto XVI habló del papa que envió a San Agustín a Inglaterra, un día después de su fiesta."
+  },
+  "sources": [
+   {
+    "label": "USCCB · Lecturas del 27 de mayo de 2027",
+    "url": "https://bible.usccb.org/es/bible/lecturas/052727.cfm"
+   },
+   {
+    "label": "Vatican News · Santos del 27 de mayo: San Agustín de Canterbury",
+    "url": "https://www.vaticannews.va/es/santos/05/27.html"
+   },
+   {
+    "label": "Benedicto XVI · Audiencia general del 28 de mayo de 2008: San Gregorio Magno (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080528.html"
+   }
+  ],
+  "nameNote": "Agustín viene del latín «Augustinus», derivado de «augustus»: venerable, majestuoso."
+ },
+ "en": {
+  "name": "Saint Augustine of Canterbury, Bishop",
+  "title": "The apostle of England",
+  "liturgy": "Thursday of the Eighth Week in Ordinary Time · Sir 42:15-25; Ps 33; Mk 10:46-52",
+  "virtue": "Apostolic courage",
+  "gesture": "Today tell someone something good about Jesus.",
+  "prayer": "Lord Jesus, today as you were leaving Jericho, a blind man named Bartimaeus, sitting by the roadside, began to cry out: Jesus, son of David, have pity on me. Many rebuked him, telling him to be silent, but he kept calling out all the more. You stopped and said: call him. And they said to him: take courage; get up, he is calling you. He threw aside his cloak, sprang up and came to you. What do you want me to do for you? Master, I want to see. Lord, I too cry out to you today: have pity on me. Open my eyes to see your way, and give me courage to follow you, like the monks who brought your Gospel to England, even though they were afraid. May I not keep silent about your name today. Amen.",
+  "life": [
+   "Augustine was prior of the monastery of Saint Andrew in Rome, which Pope Saint Gregory the Great had founded in his family home. In 596, Gregory put him at the head of a group of about forty monks and sent him to proclaim the Gospel to the Anglo-Saxons of England.",
+   "It is said that on the way, in France, the monks heard of the harshness of those peoples and were afraid, and Augustine went back to Rome to ask that they be excused. Gregory encouraged him to go on, and in 597 they landed in Kent.",
+   "King Ethelbert, whose wife, Bertha, was a Christian, welcomed them and gave them a church in Canterbury. Soon after, the king asked for baptism, and thousands were baptized with him. Augustine was ordained bishop and Gregory named him the first archbishop of Canterbury.",
+   "Following Gregory’s advice, he founded churches and a monastery, and tried not to destroy the people’s customs, but to purify them with the Gospel. He went home to the Father around 604, and is called the apostle of the English."
+  ],
+  "facts": [
+   "Saint Gregory the Great sent him to England with about forty monks.",
+   "He landed in Kent in 597.",
+   "He was the first archbishop of Canterbury."
+  ],
+  "book": {
+   "title": "Saint Gregory the Great",
+   "author": "Benedict XVI, 2008",
+   "quote": "",
+   "cite": "",
+   "note": "Benedict XVI spoke of the pope who sent Saint Augustine to England, one day after his feast."
+  },
+  "sources": [
+   {
+    "label": "Benedict XVI · General Audience, May 28, 2008: Saint Gregory the Great (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080528.html"
+   }
+  ],
+  "nameNote": "Augustine comes from the Latin “Augustinus,” from “augustus”: venerable, majestic."
+ },
+ "it": {
+  "name": "Sant’Agostino di Canterbury, vescovo",
+  "title": "L’apostolo dell’Inghilterra",
+  "liturgy": "",
+  "virtue": "Coraggio apostolico",
+  "gesture": "Oggi racconta a qualcuno qualcosa di bello su Gesù.",
+  "prayer": "Signore, apri i miei occhi. Amen.",
+  "life": [
+   "Primo arcivescovo di Canterbury."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Gregorio Magno",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "USCCB · Lecturas del 27 de mayo de 2027",
+    "url": "https://bible.usccb.org/es/bible/lecturas/052727.cfm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Agostinho de Cantuária, bispo",
+  "title": "O apóstolo da Inglaterra",
+  "liturgy": "",
+  "virtue": "Coragem apostólica",
+  "gesture": "Hoje conta a alguém algo bom de Jesus.",
+  "prayer": "Senhor, abre os meus olhos. Amém.",
+  "life": [
+   "Primeiro arcebispo de Cantuária."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Gregorio Magno",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "USCCB · Lecturas del 27 de mayo de 2027",
+    "url": "https://bible.usccb.org/es/bible/lecturas/052727.cfm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Augustin de Cantorbéry, évêque",
+  "title": "L’apôtre de l’Angleterre",
+  "liturgy": "",
+  "virtue": "Courage apostolique",
+  "gesture": "Aujourd’hui, raconte à quelqu’un quelque chose de beau sur Jésus.",
+  "prayer": "Seigneur, ouvre mes yeux. Amen.",
+  "life": [
+   "Premier archevêque de Cantorbéry."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Gregorio Magno",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "USCCB · Lecturas del 27 de mayo de 2027",
+    "url": "https://bible.usccb.org/es/bible/lecturas/052727.cfm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Augustinus von Canterbury, Bischof",
+  "title": "Der Apostel Englands",
+  "liturgy": "",
+  "virtue": "Apostolischer Mut",
+  "gesture": "Erzähle heute jemandem etwas Gutes von Jesus.",
+  "prayer": "Herr, öffne meine Augen. Amen.",
+  "life": [
+   "Erster Erzbischof von Canterbury."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Gregorio Magno",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "USCCB · Lecturas del 27 de mayo de 2027",
+    "url": "https://bible.usccb.org/es/bible/lecturas/052727.cfm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Augustinus Cantuariensis, episcopus",
+  "title": "Apostolus Anglorum",
+  "liturgy": "",
+  "virtue": "Fortitudo apostolica",
+  "gesture": "Hodie de Iesu bonum narra.",
+  "prayer": "Domine, aperi oculos meos. Amen.",
+  "life": [
+   "Primus archiepiscopus Cantuariensis."
+  ],
+  "facts": [],
+  "book": {
+   "title": "De S. Gregorio Magno",
+   "author": "Benedictus XVI",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "USCCB · Lecturas del 27 de mayo de 2027",
+    "url": "https://bible.usccb.org/es/bible/lecturas/052727.cfm"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Augustinus",
+  "es": "Agustín",
+  "it": "Agostino",
+  "pt": "Agostinho",
+  "fr": "Augustin",
+  "en": "Augustine",
+  "de": "Augustinus",
+  "pl": "Augustyn",
+  "tl": "Agustin",
+  "sw": "Augustino"
+ },
+ "feast": {
+  "es": "27 de mayo",
+  "en": "May 27",
+  "it": "27 maggio",
+  "pt": "27 de maio",
+  "fr": "27 mai",
+  "de": "27. Mai",
+  "la": "VI Kalendas Iunias"
+ },
+ "places": [
+  {
+   "lat": 41.8847,
+   "lon": 12.4897,
+   "year": "596",
+   "es": {
+    "place": "Roma, monasterio de San Andrés en el Celio",
+    "note": "De donde partió con sus monjes."
+   },
+   "en": {
+    "place": "Rome, monastery of Saint Andrew on the Caelian",
+    "note": "Where he set out with his monks."
+   },
+   "it": {
+    "place": "Roma, Sant’Andrea al Celio",
+    "note": "Partenza della missione."
+   },
+   "pt": {
+    "place": "Roma, Santo André no Célio",
+    "note": "Partida da missão."
+   },
+   "fr": {
+    "place": "Rome, Saint-André au Célius",
+    "note": "Départ de la mission."
+   },
+   "de": {
+    "place": "Rom, Sant’Andrea al Celio",
+    "note": "Aufbruch der Mission."
+   },
+   "la": {
+    "place": "Roma, S. Andreas in Caelio",
+    "note": "Profectio."
+   }
+  },
+  {
+   "lat": 51.2798,
+   "lon": 1.0828,
+   "year": "597",
+   "es": {
+    "place": "Canterbury, Inglaterra",
+    "note": "Su sede de primer arzobispo."
+   },
+   "en": {
+    "place": "Canterbury, England",
+    "note": "His see as first archbishop."
+   },
+   "it": {
+    "place": "Canterbury",
+    "note": "Primo arcivescovo."
+   },
+   "pt": {
+    "place": "Cantuária",
+    "note": "Primeiro arcebispo."
+   },
+   "fr": {
+    "place": "Cantorbéry",
+    "note": "Premier archevêque."
+   },
+   "de": {
+    "place": "Canterbury",
+    "note": "Erster Erzbischof."
+   },
+   "la": {
+    "place": "Cantuaria",
+    "note": "Primus archiepiscopus."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Agustín de Canterbury",
+   "lead": "«Ecce sacerdos magnus», «he aquí el gran sacerdote», para un obispo misionero; «Iste confessor», el himno de los santos pastores, y «Venite exultemus Domino», de William Byrd, el gran compositor católico de Inglaterra."
+  },
+  "en": {
+   "title": "Music for Saint Augustine of Canterbury",
+   "lead": "“Ecce sacerdos magnus,” “behold the great priest,” for a missionary bishop; “Iste confessor,” the hymn of holy pastors; and “Venite exultemus Domino,” by William Byrd, the great Catholic composer of England."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Ecce sacerdos magnus",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona de los obispos",
+    "en": "Antiphon for bishops",
+    "it": "Antifona dei vescovi",
+    "pt": "Antífona dos bispos",
+    "fr": "Antienne des évêques",
+    "de": "Antiphon für Bischöfe",
+    "la": "Antiphona"
+   },
+   "note": {
+    "es": "«He aquí el gran sacerdote, que en sus días agradó a Dios»: para el primer arzobispo de Canterbury.",
+    "en": "“Behold the great priest, who in his days pleased God”: for the first archbishop of Canterbury.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Canto gregoriano",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=0jXrDZvgTLM"
+    }
+   ]
+  },
+  {
+   "title": "Iste confessor",
+   "lang": "la",
+   "sub": {
+    "es": "Himno de los pastores",
+    "en": "Hymn for pastors",
+    "it": "Inno dei pastori",
+    "pt": "Hino dos pastores",
+    "fr": "Hymne des pasteurs",
+    "de": "Hymnus für Hirten",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«Este confesor del Señor»: el himno con el que la Iglesia celebra a sus santos obispos.",
+    "en": "“This confessor of the Lord”: the hymn with which the Church celebrates her holy bishops.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Pieter Stevens",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=bfMy8JDl6Hg"
+    }
+   ]
+  },
+  {
+   "title": "Venite exultemus Domino · Byrd",
+   "lang": "la",
+   "sub": {
+    "es": "Motete sobre el salmo 94",
+    "en": "Motet on Psalm 95",
+    "it": "Mottetto sul salmo 94",
+    "pt": "Moteto sobre o salmo 94",
+    "fr": "Motet sur le psaume 94",
+    "de": "Motette über Psalm 95",
+    "la": "Motettum"
+   },
+   "note": {
+    "es": "«Venid, aclamemos al Señor»: la fe que Agustín sembró, cantada siglos después en Inglaterra.",
+    "en": "“Come, let us sing to the Lord”: the faith Augustine sowed, sung centuries later in England.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "QuireCleveland",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=4V0ryMdQFIQ"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=0jXrDZvgTLM,bfMy8JDl6Hg,4V0ryMdQFIQ",
+   "label": {
+    "es": "San Agustín de Canterbury: escucha las tres piezas seguidas",
+    "en": "Saint Augustine of Canterbury: play all three pieces",
+    "it": "Sant’Agostino di Canterbury: ascolta tutti i brani",
+    "pt": "Santo Agostinho de Cantuária: ouve todas as peças",
+    "fr": "Saint Augustin de Cantorbéry : écoute les trois pièces",
+    "de": "Hl. Augustinus von Canterbury: alle Stücke anhören",
+    "la": "S. Augustinus Cantuariensis: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Benedicto XVI · Audiencia general del 28 de mayo de 2008: San Gregorio Magno (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080528.html",
+    "lang": "es"
+   },
+   {
+    "label": "Benedict XVI · General Audience, May 28, 2008: Saint Gregory the Great (vatican.va)",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080528.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "San Gregorio Magno",
+   "paras": [
+    "El 28 de mayo de 2008, un día después de la fiesta de San Agustín de Canterbury, Benedicto XVI habló del papa que lo envió a Inglaterra: San Gregorio Magno, papa del año 590 al 604.",
+    "Cuenta que Gregorio nació en Roma hacia el año 540 en una familia rica, que fue prefecto de la ciudad y que luego lo dejó todo para hacerse monje y convirtió su casa en monasterio.",
+    "Explica que fue enviado como representante del papa a Constantinopla, y que a la vuelta el clero, el pueblo y el senado de Roma lo eligieron papa, aunque él quería rechazarlo.",
+    "Habla de su trabajo por la paz con los lombardos y de su caridad: compraba y repartía trigo, ayudaba a los necesitados y pagaba el rescate de los prisioneros.",
+    "Recuerda que Gregorio se preocupó por la conversión de los pueblos jóvenes de Europa, y que envió a Agustín con un grupo de monjes a evangelizar Inglaterra.",
+    "Dice que, a pesar de su salud frágil, era un hombre inmerso en Dios, y que el pueblo confiaba en él como guía en tiempos muy difíciles.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Saint Gregory the Great",
+   "paras": [
+    "On May 28, 2008, one day after the feast of Saint Augustine of Canterbury, Benedict XVI spoke of the pope who sent him to England: Saint Gregory the Great, pope from 590 to 604.",
+    "He tells that Gregory was born in Rome around 540 into a wealthy family, that he was prefect of the city and then left everything to become a monk and turned his home into a monastery.",
+    "He explains that he was sent as the pope’s representative to Constantinople, and that on his return the clergy, people and senate of Rome elected him pope, though he wanted to refuse.",
+    "He speaks of his work for peace with the Lombards and of his charity: he bought and distributed grain, helped the needy and paid the ransom of prisoners.",
+    "He recalls that Gregory cared for the conversion of the young peoples of Europe, and that he sent Augustine with a group of monks to evangelize England.",
+    "He says that, despite his frail health, he was a man immersed in God, and that the people trusted him as a guide in very difficult times.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
