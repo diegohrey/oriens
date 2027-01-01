@@ -7,6 +7,17 @@
   const saints = listEl ? JSON.parse(listEl.textContent) : null;
   const pad = n => String(n).padStart(2, '0');
   const iso = (y, m, d) => `${y}-${pad(m)}-${pad(d)}`;
+  // La portada trae solo los últimos días ya salidos; el de hoy (y el de ayer, si falta) se piden a datos/<idioma>/<fecha>.json,
+  // que el servidor entrega desde las 5:30 a. m. de su fecha. Si aún no está, se vuelve a intentar en unos minutos.
+  const asked = {};
+  function want(d) {
+    if (!saints || !strings.datos || saints.some(s => s.date === d) || Date.now() - (asked[d] || 0) < 5 * 60e3) return;
+    asked[d] = Date.now();
+    fetch(strings.datos + d + '.json').then(r => (r.ok ? r.json() : null)).then(x => {
+      if (!x || saints.some(s => s.date === x.date)) return;
+      saints.push(x); saints.sort((a, b) => (a.date < b.date ? -1 : 1)); tick();
+    }).catch(() => {});
+  }
 
   function phase(now, rise, set) {
     if (now >= rise - 40 && now < rise + 60) return 'dawn';
@@ -52,9 +63,11 @@
   function tick() {
     const n = S.now(), rise = S.sunrise(n.y, n.m, n.d), dusk = S.sunset(n.y, n.m, n.d);
     if (!sky) return;
-    if (saints) {
+    if (saints && saints.length) {
       sky.dataset.phase = phase(n.min, rise, dusk);
       const today = iso(n.y, n.m, n.d);
+      const y = new Date(Date.UTC(n.y, n.m - 1, n.d - 1));
+      want(today); want(iso(y.getUTCFullYear(), y.getUTCMonth() + 1, y.getUTCDate()));
       const visible = saints.filter(s => s.date < today || (s.date === today && n.min >= rise));
       fill(visible.at(-1) || saints[0]);
       const shown = visible.at(-1) || saints[0];

@@ -51,6 +51,20 @@ El repositorio ya trae `wrangler.jsonc`, que publica la carpeta `dist/` como Wor
 - Foto del dibujo de San Nicolás en `img/2026-12-06-san-nicolas-de-bari.jpg`.
 - Texto de "Quiénes somos" con la historia de Consuelo (hoy es provisional).
 
+## Días futuros y vista de editor
+
+Se pueden subir días con meses de anticipación: el público ve cada día solo **desde las 5:30 a. m. (hora de Bogotá) de su fecha**, y el editor los ve todos.
+
+- `worker.js` corre en Cloudflare antes de servir cada archivo. Mientras un día no sale, su ficha, su `datos/<idioma>/<fecha>.json`, su imagen, su audio y su video responden 404.
+- `build.mjs` marca todo lo que nombra un día futuro (casillas del calendario, lista, mapa, enlace «siguiente», sitemap) con `<!--desde:fecha-->…<!--/desde:fecha-->`, y `gate.mjs` las resuelve en cada visita. Por eso el sitio cambia solo cada día, sin recompilar. El mapa trae los santos de hasta un mes adelante; los de más adelante entran en la siguiente compilación (cada push a `main`).
+- La portada trae solo los últimos días ya salidos y pide el de hoy a `datos/` cuando llega su hora.
+
+**Vista de editor.** En Cloudflare: Workers & Pages → `oriens` → Settings → Variables and Secrets → Add → tipo *Secret*, nombre `EDITOR_KEY`, valor: una clave larga (20 caracteres o más) que solo sepa el editor. Luego se entra una vez en `https://oriens.today/editor?clave=LA-CLAVE` desde cada navegador: queda una cookie por 180 días y arriba sale la franja «Vista de editor». `https://oriens.today/editor/salir` la quita. Sin el secreto, la vista de editor está apagada.
+
+Para verlo todo sin servidor: `node build.mjs --preview`. Para probar el worker: `node build.mjs && node tools/test_worker.mjs`.
+
+**Ojo:** si el repositorio es público, los textos de los días futuros se pueden leer en GitHub aunque el sitio los esconda. Para protegerlos del todo, el repositorio debe ser privado (Cloudflare sigue compilando desde un repositorio privado si su app de GitHub tiene acceso a él).
+
 ## Sumar un idioma
 
 1. Copiar el bloque `es` de `i18n.mjs` con el código nuevo (`la`, `it`, `pt`, `fr`, `de`) y traducirlo.

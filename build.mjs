@@ -8,6 +8,7 @@ import { EXTRA } from './i18n_more.mjs';
 import './assets/sun.js';
 import { dayOf, litDay, edition } from './liturgy.mjs';
 import { LT, icon } from './liturgy-i18n.mjs';
+import { gateText } from './gate.mjs';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(ROOT, 'dist');
@@ -417,39 +418,42 @@ const eraOf = s => ERAS.find(e => e.k === s.era) || ERAS.find(e => (yearOf(s.pla
 
 function saintsMap(L, link) {
   const t = T[L].world, ER = T[L].eras || T.en.eras, era = s => eraOf(s);
-  const todayB = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
-  const withPlaces = saints.filter(s => s.places?.length && s.date <= todayB).sort((a, b) => ERAS.indexOf(era(a)) - ERAS.indexOf(era(b)) || (yearOf(a.places[0].year) ?? 0) - (yearOf(b.places[0].year) ?? 0));
+  // Santos con lugares hasta un mes adelante; los que aún no salen van marcados y worker.js los quita para el público.
+  // (Los de más adelante entran en la siguiente compilación: así la página no pesa de más.)
+  const withPlaces = saints.filter(s => s.places?.length && s.date <= MAP_UNTIL).sort((a, b) => ERAS.indexOf(era(a)) - ERAS.indexOf(era(b)) || (yearOf(a.places[0].year) ?? 0) - (yearOf(b.places[0].year) ?? 0));
   // Dos órdenes para encender las luces: como salieron en Oriens (fecha) o histórico (época y año).
   const byDate = [...withPlaces].sort((a, b) => a.date < b.date ? -1 : 1);
+  const firstOf = e => byDate.find(s => era(s) === e)?.date || '';
   const routes = (k, labels) => withPlaces.map((s, i) => {
     const dots = s.places.map(p => { const [x, y] = pt(p); return `<circle class="stop" cx="${x}" cy="${y}" r="${(3.2 / k).toFixed(2)}"><title>${esc(p[L].place)}, ${esc(p.yearL?.[L] || p.year)}</title></circle>`; }).join('');
     const b = bulbs(s.places, k);
-    return `<g class="route" data-saint="${s.slug}" data-era="${era(s).k}" data-hist="${i}" data-ed="${byDate.indexOf(s)}" data-n="${b.n}" style="--i:${i};--era:${era(s).color}"><path d="${routeD(s.places)}" pathLength="1" stroke-width="${(1.4 / k).toFixed(2)}"/>${dots}<g class="lights">${b.svg}</g></g>`;
+    return gate(s.date, `<g class="route" data-saint="${s.slug}" data-era="${era(s).k}" data-hist="${i}" data-ed="${byDate.indexOf(s)}" data-n="${b.n}" style="--i:${i};--era:${era(s).color}"><path d="${routeD(s.places)}" pathLength="1" stroke-width="${(1.4 / k).toFixed(2)}"/>${dots}<g class="lights">${b.svg}</g></g>`);
   }).join('') + (labels ? eraLabels(k) : '');
   // Nombres de lugares del recuadro, uno por época: se muestran de a una época (o la elegida) para que no se amontonen.
   function eraLabels(k) {
     return ERAS.map(e => {
       const boxes = [], out = [], cnt = new Map();
-      withPlaces.filter(s => era(s) === e).flatMap(s => s.places).filter(inDetail).forEach(p => { const c = cnt.get(p[L].place); cnt.set(p[L].place, c ? [c[0] + 1, c[1]] : [1, p]); });
+      // Cada nombre sale el día del primer santo que pasó por ahí.
+      withPlaces.filter(s => era(s) === e).flatMap(s => s.places.filter(inDetail).map(p => [s.date, p])).forEach(([d, p]) => { const c = cnt.get(p[L].place); cnt.set(p[L].place, c ? [c[0] + 1, c[1], c[2] < d ? c[2] : d] : [1, p, d]); });
       // Los lugares que más se repiten primero; si un nombre choca con otro, se prueba debajo del punto, y si no cabe, se omite.
-      [...cnt.values()].sort((a, b) => b[0] - a[0]).forEach(([, p]) => {
+      [...cnt.values()].sort((a, b) => b[0] - a[0]).forEach(([, p, d]) => {
         const name = p[L].place, [x, y] = pt(p).map(Number), fs = 13 / k, w = name.length * fs * 0.55 + fs * 0.4, h = fs * 1.15;
         for (const dy of p.label === 'below' ? [15, -7] : [-7, 15]) {
           const ty = y + dy / k, b = [x - w / 2, ty - h, x + w / 2, ty + h * 0.25];
           if (boxes.some(c => b[0] < c[2] && b[2] > c[0] && b[1] < c[3] && b[3] > c[1])) continue;
-          boxes.push(b); out.push(`<text x="${x}" y="${ty.toFixed(1)}" font-size="${fs.toFixed(2)}">${esc(name)}</text>`); break;
+          boxes.push(b); out.push(gate(d, `<text x="${x}" y="${ty.toFixed(1)}" font-size="${fs.toFixed(2)}">${esc(name)}</text>`)); break;
         }
       });
-      return out.length ? `<g class="place-labels era-labels" data-era="${e.k}">${out.join('')}</g>` : '';
+      return out.length ? gate(firstOf(e), `<g class="place-labels era-labels" data-era="${e.k}">${out.join('')}</g>`) : '';
     }).join('');
   }
   // En el mapa grande solo llevan nombre los lugares fuera del recuadro de detalle (campo `short` en el JSON del santo).
-  const far = `<g class="place-labels">${withPlaces.flatMap(s => s.places).filter(p => p.short && !inDetail(p)).map(p => { const [x, y] = pt(p); return `<text x="${x}" y="${(+y - 10).toFixed(1)}" font-size="17">${esc(p.short === true ? p[L].place : p.short)}</text>`; }).join('')}</g>`;
+  const far = `<g class="place-labels">${withPlaces.flatMap(s => s.places.map(p => [s.date, p])).filter(([, p]) => p.short && !inDetail(p)).map(([d, p]) => { const [x, y] = pt(p); return gate(d, `<text x="${x}" y="${(+y - 10).toFixed(1)}" font-size="17">${esc(p.short === true ? p[L].place : p.short)}</text>`); }).join('')}</g>`;
   const k = 430 / DETAIL.w; // la vista de detalle se ve a unos 430 px de ancho
   const vb = [DETAIL.x, DETAIL.y, DETAIL.w, DETAIL.h].map(n => n.toFixed(1)).join(' ');
-  const eraKey = `<div class="era-key" role="group" aria-label="${esc(ER.title)}"><p class="era-title">${esc(ER.title)}</p><button type="button" class="era-btn is-on" data-era="">${esc(ER.all)}</button>${ERAS.filter(e => withPlaces.some(s => era(s) === e)).map(e => `<button type="button" class="era-btn" data-era="${e.k}" style="--era:${e.color}"><span class="era-dot" aria-hidden="true"></span>${esc(ER.names[ERAS.indexOf(e)])} <span class="quiet">${e.range}</span></button>`).join('')}<p class="quiet era-note">${esc(ER.note)}</p></div>`;
-  const legend = withPlaces.map(s => `<li data-saint="${s.slug}" data-era="${era(s).k}" style="--era:${era(s).color}"><span class="era-dot" aria-hidden="true"></span><a href="${link(P.saint(L, s))}">${esc(s[L].name)}</a> <span class="quiet era-tag">${esc(ER.names[ERAS.indexOf(era(s))])}</span>
-    <ol>${s.places.map(p => `<li><span class="place">${esc(p[L].place)}</span>, ${esc((p.yearL?.[L] || p.year).replace(/\.$/, ''))}. ${esc(p[L].note)}</li>`).join('')}</ol></li>`).join('');
+  const eraKey = `<div class="era-key" role="group" aria-label="${esc(ER.title)}"><p class="era-title">${esc(ER.title)}</p><button type="button" class="era-btn is-on" data-era="">${esc(ER.all)}</button>${ERAS.filter(e => withPlaces.some(s => era(s) === e)).map(e => gate(firstOf(e), `<button type="button" class="era-btn" data-era="${e.k}" style="--era:${e.color}"><span class="era-dot" aria-hidden="true"></span>${esc(ER.names[ERAS.indexOf(e)])} <span class="quiet">${e.range}</span></button>`)).join('')}<p class="quiet era-note">${esc(ER.note)}</p></div>`;
+  const legend = withPlaces.map(s => gate(s.date, `<li data-saint="${s.slug}" data-era="${era(s).k}" style="--era:${era(s).color}"><span class="era-dot" aria-hidden="true"></span><a href="${link(P.saint(L, s))}">${esc(s[L].name)}</a> <span class="quiet era-tag">${esc(ER.names[ERAS.indexOf(era(s))])}</span>
+    <ol>${s.places.map(p => `<li><span class="place">${esc(p[L].place)}</span>, ${esc((p.yearL?.[L] || p.year).replace(/\.$/, ''))}. ${esc(p[L].note)}</li>`).join('')}</ol></li>`)).join('');
   return `<section class="band map-band">
   <h2>${t.mapTitle}</h2><p class="lead">${esc(t.mapLead)}</p>
   ${eraKey}
@@ -530,7 +534,8 @@ function currentSaint() {
 function write(rel, html) {
   const file = path.join(OUT, rel.endsWith('/') ? rel + 'index.html' : rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html);
+  // En la vista previa (sin worker.js) se ve todo, como el editor.
+  fs.writeFileSync(file, PREVIEW ? gateText(html, () => true) : html);
 }
 
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -543,11 +548,13 @@ if (fs.existsSync(path.join(ROOT, 'video'))) fs.cpSync(path.join(ROOT, 'video'),
 // Páginas estáticas hechas a mano (p. ej. static/es/contador/): se copian tal cual a la raíz del sitio.
 if (fs.existsSync(path.join(ROOT, 'static'))) fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true });
 
-// Días ya publicados (hora de Bogotá): solo estos aparecen en listas, calendario, mapa y sitemap.
-// Los futuros existen como página, pero worker.js los oculta hasta las 5:30 a. m. de su fecha.
+// Días que salen desde hoy (hora de Bogotá): todo lo que los nombra (listas, calendario, mapa, «siguiente», sitemap)
+// va entre marcas <!--desde:fecha--> que worker.js resuelve en cada visita: el público lo ve desde las 5:30 a. m.
+// de esa fecha y el editor lo ve siempre. Así el sitio cambia solo cada día sin recompilar. Ver gate.mjs.
 const TODAY_B = new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10);
-const SOON_B = new Date(Date.now() - 5 * 3600e3 + 2 * 864e5).toISOString().slice(0, 10);
-const shown = s => s.date <= TODAY_B;
+const MAP_UNTIL = new Date(Date.now() - 5 * 3600e3 + 31 * 864e5).toISOString().slice(0, 10);
+const gate = (d, html) => d >= TODAY_B ? `<!--desde:${d}-->${html}<!--/desde:${d}-->` : html;
+const gateUntil = (d, html) => d >= TODAY_B ? `<!--hasta:${d}-->${html}<!--/hasta:${d}-->` : '';
 for (const L of cfg.languages) {
   const t = T[L];
   if (!saints.length) { write(P.home(L), layout({ L, pagePath: P.home(L), title: 'Oriens', desc: t.siteDesc, body: `<section class="band"><p>${t.empty}</p></section>` })); continue; }
@@ -556,7 +563,9 @@ for (const L of cfg.languages) {
   // Inicio: el santo vigente + datos de todos para que el navegador cambie al amanecer sin recompilar.
   {
     const pagePath = P.home(L), link = linker(pagePath);
-    const data = saints.filter(s => s.date <= SOON_B).map(s => ({
+    // Datos de cada día en datos/<idioma>/<fecha>.json (worker.js los esconde hasta su fecha); la portada trae
+    // solo los últimos días ya salidos y pide el de hoy al llegar su hora.
+    const dayData = s => ({
       date: s.date, sunrise: sunriseOf(s), dusk: t.duskOn(sunsetOf(s)), available: s.available, url: link(P.saint(L, s)), linkLabel: readLabel(s, t),
       img: hasImg(s) ? link(s.image) : null, ph: hasImg(s) ? '' : placeholderSvg(L, noArt(s)), noArt: noArt(s), dateLabel: dateLabel(s, L),
       obra: s.available ? t.obraText(s[L].name) : t.obraSold(s[L].name), obralink: wa(t.wa.obra(s[L].name)),
@@ -564,17 +573,20 @@ for (const L of cfg.languages) {
       name: s[L].name, title: s[L].title, edition: editionLabel(s.date, L), lit: litLine(s.date, L, s), prayer: s[L].prayer,
       virtue: s[L].virtue, gesture: s[L].gesture, quote: s[L].book.quote,
       bookref: `${s[L].book.title}|${s[L].book.author}|${s[L].book.cite}`, booknote: s[L].book.note
-    }));
+    });
+    // Los enlaces del JSON van relativos a la portada, que es la que lo usa.
+    if (!PREVIEW) for (const s of saints) write(`datos/${L}/${s.date}.json`, JSON.stringify(dayData(s)));
+    const data = (PREVIEW ? saints : saints.filter(s => s.date <= cur.date).slice(-3)).map(dayData);
     const body = `${saintHero(cur, L, link)}${todayBlock(cur, L)}${nameBlock(cur, L)}${obraBlock(cur, L)}${musicBlock(L)}${offers(L, link)}
 <script type="application/json" id="saints">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
-<script type="application/json" id="strings">${JSON.stringify({ sunBefore: t.sunBefore('{h}', '{at}'), sunAfter: t.sunAfter('{at}') })}</script>`;
+<script type="application/json" id="strings">${JSON.stringify({ sunBefore: t.sunBefore('{h}', '{at}'), sunAfter: t.sunAfter('{at}'), datos: PREVIEW ? '' : link(`datos/${L}/`) })}</script>`;
     write(pagePath, layout({ L, pagePath, title: `Oriens · ${t.tagline}`, desc: t.siteDesc, body, alt: x => P.home(x) }));
   }
 
   // Ficha de cada santo.
   saints.forEach((s, i) => {
     const pagePath = P.saint(L, s), link = linker(pagePath), c = s[L];
-    const prev = saints[i - 1], next = saints[i + 1] && shown(saints[i + 1]) ? saints[i + 1] : null;
+    const prev = saints[i - 1], next = saints[i + 1];
     const body = `${saintHero(s, L, link, { ficha: false })}
 <article class="life band">
   <h2>${isMystery(s) ? t.story : t.life}</h2>
@@ -592,7 +604,7 @@ ${noArt(s) ? '' : obraBlock(s, L)}
 <section class="band sources">
   <h2>${t.sources}</h2>
   <p>${c.sources.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a>`).join(', ')}</p>
-  <nav class="pager">${prev ? `<a href="${link(P.saint(L, prev))}">${t.prev}: ${esc(prev[L].name)}</a>` : '<span></span>'}${next ? `<a href="${link(P.saint(L, next))}">${t.next}: ${esc(next[L].name)}</a>` : ''}</nav>
+  <nav class="pager">${prev ? `<a href="${link(P.saint(L, prev))}">${t.prev}: ${esc(prev[L].name)}</a>` : '<span></span>'}${next ? gate(next.date, `<a href="${link(P.saint(L, next))}">${t.next}: ${esc(next[L].name)}</a>`) : ''}</nav>
 </section>`;
     write(pagePath, layout({ L, pagePath, title: `${c.name} · Oriens`, desc: `${c.name}, ${c.title}. ${c.prayer}`, body, alt: x => P.saint(x, s), art: !noArt(s) }));
   });
@@ -600,7 +612,7 @@ ${noArt(s) ? '' : obraBlock(s, L)}
   // Santoral: calendario por meses dentro del año litúrgico, con el santo de cada día al centro.
   {
     const pagePath = P.calendar(L), link = linker(pagePath), lt = LT[L], C = lt.cal;
-    const byDate = new Map(saints.filter(shown).map(s => [s.date, s]));
+    const byDate = new Map(saints.map(s => [s.date, s]));
     const n = Sun.now(), todayIso = `${n.y}-${String(n.m).padStart(2, '0')}-${String(n.d).padStart(2, '0')}`;
     const first = saints[0].date.slice(0, 7), lastS = saints.at(-1).date.slice(0, 7);
     let [ey, em] = (lastS > todayIso.slice(0, 7) ? lastS : todayIso.slice(0, 7)).split('-').map(Number);
@@ -614,8 +626,13 @@ ${noArt(s) ? '' : obraBlock(s, L)}
     const grid = months.map(([y, m]) => {
       const days = new Date(Date.UTC(y, m, 0)).getUTCDate(), lead = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
       const seasonsIn = [];
+      // Un día que aún no sale lleva dos versiones de su casilla: vacía (hasta su fecha) y con el santo (desde su fecha).
       const cells = Array.from({ length: days }, (_, i) => {
-        const iso = `${y}-${String(m).padStart(2, '0')}-${String(i + 1).padStart(2, '0')}`, s = byDate.get(iso), x = litOf(iso, L, s);
+        const iso = `${y}-${String(m).padStart(2, '0')}-${String(i + 1).padStart(2, '0')}`, s = byDate.get(iso);
+        return s ? gateUntil(iso, cell(iso, i, null)) + gate(iso, cell(iso, i, s)) : cell(iso, i, null);
+      }).join('');
+      function cell(iso, i, s) {
+        const x = litOf(iso, L, s);
         if (!seasonsIn.includes(x.season)) seasonsIn.push(x.season);
         const num = s ? editionNum(iso, L) : '';
         const lit = x.special ? `<span class="d-lit">${esc(x.label)}</span>` : (s && x.winner === 'saint' ? `<span class="d-lit">${esc(x.label)}</span>` : '');
@@ -625,7 +642,7 @@ ${noArt(s) ? '' : obraBlock(s, L)}
         return `<li class="day lc-${x.color}${x.sunday ? ' is-sun' : ''}${s ? ' has-saint' : ''}${x.special ? ' is-special' : ''}" data-date="${iso}" title="${esc(title)}">
   <span class="d-head"><span class="d-num">${i + 1}</span><span class="d-wd">${esc(wdNames[new Date(Date.UTC(y, m - 1, i + 1)).getUTCDay()])}</span>${num ? `<span class="d-ed">${esc(num)}</span>` : ''}</span>
   ${th}${name}${lit}</li>`;
-      }).join('');
+      }
       const chips = seasonsIn.map(k => `<span class="season-chip">${icon(k)}${esc(lt.seasons[k])}</span>`).join('');
       return `<section class="month" aria-labelledby="m-${y}-${m}">
   <header class="month-head"><h2 id="m-${y}-${m}">${esc(monthName(y, m))}</h2><p class="month-seasons">${chips}</p></header>
@@ -638,9 +655,9 @@ ${noArt(s) ? '' : obraBlock(s, L)}
   <div><h2>${esc(C.seasonsTitle)}</h2><ul class="symbol-list">${['advent', 'christmas', 'ordinary', 'lent', 'holyweek', 'easter'].map(k => `<li>${icon(k)}<span><strong>${esc(lt.seasons[k])}</strong> · ${esc(lt.symbols[k])}</span></li>`).join('')}</ul>
   <p class="quiet">${esc(C.note)}</p></div>
 </section>`;
-    const items = saints.filter(shown).reverse().map(s => `<li><a href="${link(P.saint(L, s))}">
+    const items = [...saints].reverse().map(s => gate(s.date, `<li><a href="${link(P.saint(L, s))}">
       <span class="thumb">${hasImg(s) ? `<img src="${link(s.image)}" alt="" loading="lazy" width="300" height="300">` : placeholderSvg(L, noArt(s))}</span>
-      <span class="cal-date">${esc(dateLabel(s, L))} · ${esc(editionNum(s.date, L))}</span><span class="cal-name">${esc(s[L].name)}</span></a></li>`).join('');
+      <span class="cal-date">${esc(dateLabel(s, L))} · ${esc(editionNum(s.date, L))}</span><span class="cal-name">${esc(s[L].name)}</span></a></li>`)).join('');
     const body = `<section class="band page-head"><h1>${t.calendarTitle}</h1><p class="lead">${esc(C.lead)}</p><p class="lit-year">${esc(C.year(cy.from, cy.to, cy.sunday, cy.weekday))}</p></section>
 <section class="band months">${grid}</section>
 ${legend}
@@ -743,8 +760,8 @@ location.replace(p+'/${PREVIEW ? 'index.html' : ''}')})()</script></head>
 write('404.html', layout({ L: cfg.defaultLanguage, pagePath: '404/', title: 'Oriens', desc: T.es.siteDesc,
   body: `<section class="band page-head"><h1>${T.es.notFound}</h1><p><a class="btn btn-sun" href="../es/">${T.es.backHome}</a></p></section>` }));
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${cfg.site}/sitemap.xml\n`);
-const urls = cfg.languages.flatMap(L => [P.home(L), P.calendar(L), P.world(L), P.portraits(L), P.about(L), ...(NOVENAS[L] ? [`${L}/novena/`] : []), ...saints.filter(shown).map(s => P.saint(L, s))]);
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${cfg.site}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+const urls = cfg.languages.flatMap(L => [P.home(L), P.calendar(L), P.world(L), P.portraits(L), P.about(L), ...(NOVENAS[L] ? [`${L}/novena/`] : []), ...saints.map(s => [P.saint(L, s), s.date])]);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => Array.isArray(u) ? gate(u[1], `<url><loc>${cfg.site}/${u[0]}</loc></url>\n`) : `<url><loc>${cfg.site}/${u}</loc></url>\n`).join('')}</urlset>\n`);
 
 if (!cfg.whatsapp) console.warn('Aviso: config.json → whatsapp está vacío; los botones abren WhatsApp sin número.');
 console.log(`Listo: ${saints.length} santo(s), idiomas ${cfg.languages.join(', ')} → ${OUT}${PREVIEW ? ' (vista previa)' : ''}`);
