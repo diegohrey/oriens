@@ -1,0 +1,473 @@
+{
+ "date": "2027-05-15",
+ "slug": "san-isidro-labrador",
+ "kind": "saint",
+ "image": "img/2027-05-15-san-isidro-labrador.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "San Isidro Labrador",
+  "title": "El campesino que rezaba mientras araba",
+  "liturgy": "Sábado de la VII semana de Pascua · Hch 28,16-20.30-31; Sal 10; Jn 21,20-25",
+  "virtue": "Sencillez",
+  "gesture": "Hoy da gracias por tu comida y por quienes la cultivaron.",
+  "prayer": "Señor Jesús, hoy Pedro te preguntó por Juan: Señor, ¿y este qué? Y tú le respondiste: si quiero que se quede hasta que yo vuelva, ¿a ti qué? Tú sígueme. Y Pablo, en Roma, vivió dos años en una casa alquilada, recibía a todos los que iban a verlo, y predicaba el reino de Dios y enseñaba lo que se refiere al Señor Jesucristo con toda libertad, sin que nadie se lo impidiera. Señor, que no me compare con nadie y que te siga hoy en lo sencillo: en mi trabajo, en mi casa, con los que tienen menos que yo. Bendice el trabajo del campo y a los que nos dan el pan. Amén.",
+  "life": [
+   "Isidro nació en Madrid hacia el año 1080, cuando Madrid era apenas una villa. Fue toda su vida un jornalero del campo: trabajaba las tierras de un señor de la ciudad, Juan de Vargas.",
+   "Se casó con María Toribia, venerada después como Santa María de la Cabeza, y tuvieron un hijo. Juntos vivían con sencillez, iban a misa cada mañana y compartían lo poco que tenían con los pobres.",
+   "Según la tradición, algunos compañeros lo acusaron de llegar tarde por ir a rezar. Cuentan que su patrón fue a vigilarlo y vio a unos ángeles arando junto a él. Son leyendas que expresan lo que todos veían: que Isidro trabajaba y rezaba a la vez.",
+   "Partió a la casa del Padre en Madrid hacia 1130. El papa Gregorio XV lo canonizó en 1622, el mismo día que a Ignacio de Loyola, Francisco Javier, Teresa de Jesús y Felipe Neri. Es patrono de Madrid y de los campesinos."
+  ],
+  "facts": [
+   "Isidro fue jornalero del campo en Madrid.",
+   "Su esposa es venerada como Santa María de la Cabeza.",
+   "Gregorio XV lo canonizó en 1622."
+  ],
+  "book": {
+   "title": "Laudato si’",
+   "author": "Francisco, 2015",
+   "quote": "Así santificó el trabajo y le otorgó un peculiar valor para nuestra maduración.",
+   "cite": "Laudato si’, 98",
+   "note": "La encíclica del papa Francisco sobre el cuidado de la casa común, para el día del patrono de los que trabajan la tierra."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de mayo de 2027: sábado de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-15"
+   },
+   {
+    "label": "Vatican News · Santos del 15 de mayo: San Isidro Labrador",
+    "url": "https://www.vaticannews.va/es/santos/05/15.html"
+   },
+   {
+    "label": "Francisco · Laudato si’, carta encíclica sobre el cuidado de la casa común, 2015 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
+   }
+  ],
+  "nameNote": "Isidro viene del griego «Isídoros»: regalo de Isis; los cristianos lo leyeron como regalo recibido."
+ },
+ "en": {
+  "name": "Saint Isidore the Farmer",
+  "title": "The farmer who prayed while he plowed",
+  "liturgy": "Saturday of the Seventh Week of Easter · Acts 28:16-20, 30-31; Ps 11; Jn 21:20-25",
+  "virtue": "Simplicity",
+  "gesture": "Today give thanks for your food and for those who grew it.",
+  "prayer": "Lord Jesus, today Peter asked you about John: Lord, what about him? And you answered him: what if I want him to remain until I come? What concern is it of yours? You follow me. And Paul, in Rome, remained for two full years in his lodgings. He received all who came to him, and with complete assurance and without hindrance he proclaimed the kingdom of God and taught about the Lord Jesus Christ. Lord, may I not compare myself with anyone, and may I follow you today in simple things: in my work, in my home, with those who have less than I do. Bless the work of the fields and those who give us our bread. Amen.",
+  "life": [
+   "Isidore was born in Madrid around the year 1080, when Madrid was only a small town. All his life he was a farm laborer: he worked the lands of a gentleman of the city, Juan de Vargas.",
+   "He married María Toribia, later venerated as Saint Mary de la Cabeza, and they had a son. Together they lived simply, went to Mass each morning and shared the little they had with the poor.",
+   "According to tradition, some fellow workers accused him of arriving late because he went to pray. It is said that his master went to watch him and saw angels plowing beside him. These legends express what everyone saw: that Isidore worked and prayed at the same time.",
+   "He went home to the Father in Madrid around 1130. Pope Gregory XV canonized him in 1622, on the same day as Ignatius of Loyola, Francis Xavier, Teresa of Jesus and Philip Neri. He is patron of Madrid and of farmers."
+  ],
+  "facts": [
+   "Isidore was a farm laborer in Madrid.",
+   "His wife is venerated as Saint Mary de la Cabeza.",
+   "Gregory XV canonized him in 1622."
+  ],
+  "book": {
+   "title": "Laudato si’",
+   "author": "Pope Francis, 2015",
+   "quote": "",
+   "cite": "",
+   "note": "Pope Francis’s encyclical on care for our common home, for the day of the patron of those who work the land."
+  },
+  "sources": [
+   {
+    "label": "Pope Francis · Laudato si’, encyclical on care for our common home, 2015 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
+   }
+  ],
+  "nameNote": "Isidore comes from the Greek “Isidoros”: gift of Isis; Christians read it as a gift received."
+ },
+ "it": {
+  "name": "Sant’Isidoro agricoltore",
+  "title": "Il contadino che pregava arando",
+  "liturgy": "",
+  "virtue": "Semplicità",
+  "gesture": "Oggi ringrazia per il cibo e per chi lo ha coltivato.",
+  "prayer": "Signore, benedici il lavoro dei campi. Amen.",
+  "life": [
+   "Canonizzato nel 1622."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Laudato si’",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de mayo de 2027: sábado de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Santo Isidro Lavrador",
+  "title": "O camponês que rezava enquanto arava",
+  "liturgy": "",
+  "virtue": "Simplicidade",
+  "gesture": "Hoje agradece pela comida e por quem a cultivou.",
+  "prayer": "Senhor, abençoa o trabalho do campo. Amém.",
+  "life": [
+   "Canonizado em 1622."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Laudato si’",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de mayo de 2027: sábado de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Isidore le laboureur",
+  "title": "Le paysan qui priait en labourant",
+  "liturgy": "",
+  "virtue": "Simplicité",
+  "gesture": "Aujourd’hui, rends grâce pour ta nourriture et ceux qui l’ont cultivée.",
+  "prayer": "Seigneur, bénis le travail des champs. Amen.",
+  "life": [
+   "Canonisé en 1622."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Laudato si’",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de mayo de 2027: sábado de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Isidor der Bauer",
+  "title": "Der Bauer, der beim Pflügen betete",
+  "liturgy": "",
+  "virtue": "Einfachheit",
+  "gesture": "Danke heute für dein Essen und für die, die es angebaut haben.",
+  "prayer": "Herr, segne die Arbeit auf dem Feld. Amen.",
+  "life": [
+   "Heiliggesprochen 1622."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Laudato si’",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de mayo de 2027: sábado de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Isidorus agricola",
+  "title": "Agricola qui arando orabat",
+  "liturgy": "",
+  "virtue": "Simplicitas",
+  "gesture": "Hodie pro cibo tuo gratias age.",
+  "prayer": "Domine, benedic labori agrorum. Amen.",
+  "life": [
+   "Canonizatus MDCXXII."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Laudato si’",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 15 de mayo de 2027: sábado de la VII semana de Pascua",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-15"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Isidorus",
+  "es": "Isidro",
+  "it": "Isidoro",
+  "pt": "Isidro",
+  "fr": "Isidore",
+  "en": "Isidore",
+  "de": "Isidor",
+  "pl": "Izydor",
+  "tl": "Isidro",
+  "sw": "Isidori"
+ },
+ "feast": {
+  "es": "15 de mayo",
+  "en": "May 15",
+  "it": "15 maggio",
+  "pt": "15 de maio",
+  "fr": "15 mai",
+  "de": "15. Mai",
+  "la": "Idibus Maiis"
+ },
+ "places": [
+  {
+   "lat": 40.4125,
+   "lon": -3.7113,
+   "year": "1130",
+   "es": {
+    "place": "Madrid",
+    "note": "Donde vivió, trabajó y descansa."
+   },
+   "en": {
+    "place": "Madrid",
+    "note": "Where he lived, worked and rests."
+   },
+   "it": {
+    "place": "Madrid",
+    "note": "Vi visse e riposa."
+   },
+   "pt": {
+    "place": "Madrid",
+    "note": "Ali viveu e repousa."
+   },
+   "fr": {
+    "place": "Madrid",
+    "note": "Il y vécut et repose."
+   },
+   "de": {
+    "place": "Madrid",
+    "note": "Hier lebte und ruht er."
+   },
+   "la": {
+    "place": "Matritum",
+    "note": "Hic vixit."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Isidro Labrador",
+   "lead": "El «Cántico de las criaturas», de Marco Frisina, sobre el himno de San Francisco a la hermana tierra; «Beatus vir», de Monteverdi, «dichoso el que reparte a los pobres», y «Be Thou My Vision», un himno irlandés que pide a Dios ser la luz de cada día."
+  },
+  "en": {
+   "title": "Music for Saint Isidore the Farmer",
+   "lead": "Marco Frisina’s “Canticle of the Creatures,” on Saint Francis’s hymn to sister earth; Monteverdi’s “Beatus vir,” “blessed is the one who gives to the poor”; and “Be Thou My Vision,” an Irish hymn asking God to be the light of each day."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Cantico delle creature · Frisina",
+   "lang": "it",
+   "sub": {
+    "es": "Cántico de San Francisco",
+    "en": "Canticle of Saint Francis",
+    "it": "Cantico di san Francesco",
+    "pt": "Cântico de São Francisco",
+    "fr": "Cantique de saint François",
+    "de": "Sonnengesang",
+    "la": "Canticum"
+   },
+   "note": {
+    "es": "«Alabado seas, mi Señor, por la hermana nuestra madre tierra, que nos sustenta».",
+    "en": "“Praised be you, my Lord, for our sister mother earth, who sustains us.”",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Sulla via di Emmaus",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=H5MbL8NDk08"
+    }
+   ]
+  },
+  {
+   "title": "Beatus vir · Monteverdi",
+   "lang": "la",
+   "sub": {
+    "es": "Salmo 112",
+    "en": "Psalm 112",
+    "it": "Salmo 112",
+    "pt": "Salmo 112",
+    "fr": "Psaume 112",
+    "de": "Psalm 112",
+    "la": "Psalmus"
+   },
+   "note": {
+    "es": "«Dichoso el que teme al Señor… reparte limosna a los pobres»: así vivían Isidro y María.",
+    "en": "“Blessed is the one who fears the Lord… who gives to the poor”: so Isidore and Mary lived.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Capriccio Stravagante y Vox Luminis, Skip Sempé",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=Sa8LvdlIDyI"
+    }
+   ]
+  },
+  {
+   "title": "Be Thou My Vision",
+   "lang": "en",
+   "sub": {
+    "es": "Himno irlandés",
+    "en": "Irish hymn",
+    "it": "Inno irlandese",
+    "pt": "Hino irlandês",
+    "fr": "Hymne irlandais",
+    "de": "Irischer Hymnus",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«Sé tú mi visión, oh Señor de mi corazón»: la oración de quien reza mientras trabaja.",
+    "en": "“Be thou my vision, O Lord of my heart”: the prayer of one who prays while working.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Coro de la catedral de Salisbury",
+     "kind": {
+      "es": "coro",
+      "en": "choir",
+      "it": "coro",
+      "pt": "coro",
+      "fr": "chœur",
+      "de": "Chor",
+      "la": "chorus"
+     },
+     "url": "https://www.youtube.com/watch?v=8v8FnoHbDgY"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=H5MbL8NDk08,Sa8LvdlIDyI,8v8FnoHbDgY",
+   "label": {
+    "es": "San Isidro: escucha las tres piezas seguidas",
+    "en": "Saint Isidore: play all three pieces",
+    "it": "Sant’Isidoro: ascolta tutti i brani",
+    "pt": "Santo Isidro: ouve todas as peças",
+    "fr": "Saint Isidore : écoute les trois pièces",
+    "de": "Hl. Isidor: alle Stücke anhören",
+    "la": "S. Isidorus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Francisco · Laudato si’, carta encíclica sobre el cuidado de la casa común, 2015 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
+    "lang": "es"
+   },
+   {
+    "label": "Pope Francis · Laudato si’, encyclical on care for our common home, 2015 (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Laudato si’",
+   "paras": [
+    "Laudato si’ es la encíclica del papa Francisco sobre el cuidado de la casa común, firmada el 24 de mayo de 2015. Su título viene del Cántico de las criaturas de San Francisco de Asís: alabado seas, mi Señor.",
+    "El Papa empieza mirando lo que le pasa a la tierra: la contaminación, el cambio climático, el problema del agua, la pérdida de biodiversidad y la desigualdad, que hace sufrir sobre todo a los pobres.",
+    "Después ofrece la mirada de la fe: el mundo es una creación, un don de Dios, y no una propiedad que podamos usar sin medida. Todo está conectado: Dios, los seres humanos y la tierra.",
+    "En el número 98 recuerda que Jesús trabajó con sus manos en Nazaret, en contacto con la materia creada por Dios. Así santificó el trabajo y le dio un valor especial para nuestra maduración.",
+    "La encíclica propone una ecología integral, que une el cuidado de la naturaleza con la justicia para los pobres, y pide conversión ecológica: cambiar hábitos, consumir con sobriedad y agradecer.",
+    "Termina con dos oraciones, una por nuestra tierra y otra cristiana con la creación. Es una lectura muy adecuada para el día de un campesino que rezaba mientras trabajaba la tierra.",
+    "El texto está gratis en la página del Vaticano. El capítulo segundo, sobre el Evangelio de la creación, se lee en media hora."
+   ]
+  },
+  "en": {
+   "title": "Laudato si’",
+   "paras": [
+    "Laudato si’ is Pope Francis’s encyclical on care for our common home, signed on May 24, 2015. Its title comes from Saint Francis of Assisi’s Canticle of the Creatures: praised be you, my Lord.",
+    "The Pope begins by looking at what is happening to the earth: pollution, climate change, the water problem, the loss of biodiversity and inequality, which makes the poor suffer most of all.",
+    "Then he offers the gaze of faith: the world is a creation, a gift of God, and not a property we can use without limit. Everything is connected: God, human beings and the earth.",
+    "In number 98 he recalls that Jesus worked with his hands in Nazareth, in contact with the matter God created. In this way he sanctified work and gave it a special value for our growth.",
+    "The encyclical proposes an integral ecology, which joins care for nature with justice for the poor, and asks for ecological conversion: changing habits, consuming soberly and giving thanks.",
+    "It ends with two prayers, one for our earth and a Christian prayer in union with creation. It is fitting reading for the day of a farmer who prayed while he worked the land.",
+    "The text is free on the Vatican website. Chapter two, on the Gospel of creation, takes half an hour to read."
+   ]
+  }
+ }
+}

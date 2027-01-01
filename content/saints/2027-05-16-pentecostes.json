@@ -1,0 +1,485 @@
+{
+ "date": "2027-05-16",
+ "slug": "pentecostes",
+ "kind": "feast",
+ "image": "img/2027-05-16-pentecostes.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "biblica",
+ "es": {
+  "name": "Domingo de Pentecostés",
+  "title": "Ven, Espíritu Santo",
+  "liturgy": "Domingo de Pentecostés · Hch 2,1-11; Sal 103; 1 Cor 12,3-7.12-13; Jn 20,19-23",
+  "virtue": "Docilidad al Espíritu",
+  "gesture": "Hoy reza despacio la secuencia «Ven, Espíritu Santo».",
+  "prayer": "Señor Jesús, hoy, al llegar el día de Pentecostés, estaban todos reunidos en el mismo lugar. De repente vino del cielo un ruido como de un viento recio, y vieron aparecer unas lenguas como de fuego, que se posaron sobre cada uno de ellos. Se llenaron todos del Espíritu Santo y empezaron a hablar en otras lenguas. Y tú, resucitado, te pusiste en medio de tus discípulos y les dijiste: paz a vosotros. Como el Padre me ha enviado, así también os envío yo. Y exhalaste tu aliento sobre ellos: recibid el Espíritu Santo. Ven, Espíritu Santo, llena mi corazón y enciende en mí el fuego de tu amor. Amén.",
+  "life": [
+   "Cincuenta días después de la Pascua, la Iglesia celebra Pentecostés. Con esta fiesta termina el tiempo pascual. Pentecostés era también una fiesta judía, la de las siete semanas, en la que se daba gracias por la cosecha y se recordaba la entrega de la Ley en el Sinaí.",
+   "Los Hechos de los Apóstoles cuentan que, estando todos reunidos, vino un ruido como de viento recio, aparecieron lenguas como de fuego y se llenaron del Espíritu Santo. Gente de muchos pueblos, que estaba en Jerusalén, los oía hablar cada uno en su propia lengua.",
+   "En el Evangelio, Jesús resucitado sopla sobre sus discípulos y les da el Espíritu para perdonar los pecados. San Pablo explica que hay diversidad de dones, pero un mismo Espíritu, y que todos formamos un solo cuerpo.",
+   "Pentecostés es el cumpleaños de la Iglesia: el Espíritu la hace nacer y la envía al mundo. Este año, el 16 de mayo se recuerda también a San Alejandro, obispo de Jerusalén en el siglo III, que fundó allí una biblioteca y una escuela."
+  ],
+  "facts": [
+   "Pentecostés se celebra cincuenta días después de la Pascua.",
+   "Gente de muchos pueblos oyó a los apóstoles en su propia lengua.",
+   "San Alejandro fundó una biblioteca y una escuela en Jerusalén."
+  ],
+  "book": {
+   "title": "Dominum et vivificantem",
+   "author": "Juan Pablo II, 1986",
+   "quote": "De este modo el Concilio Vaticano II habla del nacimiento de la Iglesia el día de Pentecostés.",
+   "cite": "Dominum et vivificantem, 25",
+   "note": "La encíclica de San Juan Pablo II sobre el Espíritu Santo en la vida de la Iglesia y del mundo."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de mayo de 2027: Domingo de Pentecostés",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-16"
+   },
+   {
+    "label": "Vatican News · Santos del 16 de mayo: San Alejandro, obispo de Jerusalén",
+    "url": "https://www.vaticannews.va/es/santos/05/16.html"
+   },
+   {
+    "label": "Juan Pablo II · Dominum et vivificantem, carta encíclica sobre el Espíritu Santo, 1986 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html"
+   }
+  ],
+  "nameNote": "Pentecostés viene del griego «pentekosté»: el día quincuagésimo."
+ },
+ "en": {
+  "name": "Pentecost Sunday",
+  "title": "Come, Holy Spirit",
+  "liturgy": "Pentecost Sunday · Acts 2:1-11; Ps 104; 1 Cor 12:3-7, 12-13; Jn 20:19-23",
+  "virtue": "Docility to the Spirit",
+  "gesture": "Today pray the sequence “Come, Holy Spirit” slowly.",
+  "prayer": "Lord Jesus, today, when the day of Pentecost came, they were all in one place together. And suddenly there came from the sky a noise like a strong driving wind, and there appeared to them tongues as of fire, which came to rest on each one of them. And they were all filled with the Holy Spirit and began to speak in different tongues. And you, risen, stood in the midst of your disciples and said to them: peace be with you. As the Father has sent me, so I send you. And you breathed on them: receive the Holy Spirit. Come, Holy Spirit, fill my heart and kindle in me the fire of your love. Amen.",
+  "life": [
+   "Fifty days after Easter the Church celebrates Pentecost. With this feast the Easter season ends. Pentecost was also a Jewish feast, the feast of Weeks, giving thanks for the harvest and recalling the gift of the Law at Sinai.",
+   "The Acts of the Apostles tell that, as they were all gathered, there came a noise like a strong wind, tongues as of fire appeared and they were filled with the Holy Spirit. People of many nations who were in Jerusalem heard them, each in their own language.",
+   "In the Gospel, the risen Jesus breathes on his disciples and gives them the Spirit to forgive sins. Saint Paul explains that there are different gifts but the same Spirit, and that we all form one body.",
+   "Pentecost is the Church’s birthday: the Spirit brings her to birth and sends her into the world. This year May 16 also remembers Saint Alexander, bishop of Jerusalem in the third century, who founded a library and a school there."
+  ],
+  "facts": [
+   "Pentecost is celebrated fifty days after Easter.",
+   "People of many nations heard the apostles in their own language.",
+   "Saint Alexander founded a library and a school in Jerusalem."
+  ],
+  "book": {
+   "title": "Dominum et vivificantem",
+   "author": "John Paul II, 1986",
+   "quote": "",
+   "cite": "",
+   "note": "Saint John Paul II’s encyclical on the Holy Spirit in the life of the Church and the world."
+  },
+  "sources": [
+   {
+    "label": "John Paul II · Dominum et vivificantem, encyclical on the Holy Spirit, 1986 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html"
+   }
+  ],
+  "nameNote": "Pentecost comes from the Greek “pentekoste”: the fiftieth day."
+ },
+ "it": {
+  "name": "Domenica di Pentecoste",
+  "title": "Vieni, Spirito Santo",
+  "liturgy": "",
+  "virtue": "Docilità allo Spirito",
+  "gesture": "Oggi prega lentamente «Vieni, Santo Spirito».",
+  "prayer": "Vieni, Spirito Santo, accendi il fuoco del tuo amore. Amen.",
+  "life": [
+   "Cinquanta giorni dopo la Pasqua."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dominum et vivificantem",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de mayo de 2027: Domingo de Pentecostés",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "Domingo de Pentecostes",
+  "title": "Vem, Espírito Santo",
+  "liturgy": "",
+  "virtue": "Docilidade ao Espírito",
+  "gesture": "Hoje reza devagar «Vem, Espírito Santo».",
+  "prayer": "Vem, Espírito Santo, acende o fogo do teu amor. Amém.",
+  "life": [
+   "Cinquenta dias depois da Páscoa."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dominum et vivificantem",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de mayo de 2027: Domingo de Pentecostés",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Dimanche de Pentecôte",
+  "title": "Viens, Esprit Saint",
+  "liturgy": "",
+  "virtue": "Docilité à l’Esprit",
+  "gesture": "Aujourd’hui, prie lentement « Viens, Esprit Saint ».",
+  "prayer": "Viens, Esprit Saint, allume le feu de ton amour. Amen.",
+  "life": [
+   "Cinquante jours après Pâques."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dominum et vivificantem",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de mayo de 2027: Domingo de Pentecostés",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Pfingstsonntag",
+  "title": "Komm, Heiliger Geist",
+  "liturgy": "",
+  "virtue": "Offenheit für den Geist",
+  "gesture": "Bete heute langsam „Komm herab, o Heil’ger Geist“.",
+  "prayer": "Komm, Heiliger Geist, entzünde das Feuer deiner Liebe. Amen.",
+  "life": [
+   "Fünfzig Tage nach Ostern."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dominum et vivificantem",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de mayo de 2027: Domingo de Pentecostés",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Dominica Pentecostes",
+  "title": "Veni, Sancte Spiritus",
+  "liturgy": "",
+  "virtue": "Docilitas Spiritui",
+  "gesture": "Hodie lente ora «Veni, Sancte Spiritus».",
+  "prayer": "Veni, Sancte Spiritus, accende ignem amoris tui. Amen.",
+  "life": [
+   "Quinquaginta dies post Pascha."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Dominum et vivificantem",
+   "author": "Ioannes Paulus II",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 16 de mayo de 2027: Domingo de Pentecostés",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-05-16"
+   }
+  ],
+  "nameNote": ""
+ },
+ "namesTitle": {
+  "es": "Qué significa «Pentecostés»",
+  "la": "Quid significet «Pentecoste»",
+  "en": "What “Pentecost” means",
+  "it": "Che cosa significa «Pentecoste»",
+  "pt": "O que significa «Pentecostes»",
+  "fr": "Ce que signifie « Pentecôte »",
+  "de": "Was „Pfingsten“ bedeutet",
+  "pl": "Co znaczy „Pięćdziesiątnica”",
+  "tl": "Ano ang kahulugan ng «Pentekostes»",
+  "sw": "Maana ya «Pentekoste»"
+ },
+ "names": {
+  "la": "Pentecoste",
+  "es": "Pentecostés",
+  "it": "Pentecoste",
+  "pt": "Pentecostes",
+  "fr": "Pentecôte",
+  "en": "Pentecost",
+  "de": "Pfingsten",
+  "pl": "Pięćdziesiątnica",
+  "tl": "Pentekostes",
+  "sw": "Pentekoste"
+ },
+ "feast": {
+  "es": "Domingo de Pentecostés, 16 de mayo de 2027",
+  "en": "Pentecost Sunday, May 16, 2027",
+  "it": "Domenica di Pentecoste, 16 maggio 2027",
+  "pt": "Domingo de Pentecostes, 16 de maio de 2027",
+  "fr": "Dimanche de Pentecôte, 16 mai 2027",
+  "de": "Pfingstsonntag, 16. Mai 2027",
+  "la": "Dominica Pentecostes"
+ },
+ "places": [
+  {
+   "lat": 31.7717,
+   "lon": 35.229,
+   "year": "30",
+   "es": {
+    "place": "Jerusalén, el Cenáculo",
+    "note": "Donde bajó el Espíritu Santo."
+   },
+   "en": {
+    "place": "Jerusalem, the Upper Room",
+    "note": "Where the Holy Spirit came down."
+   },
+   "it": {
+    "place": "Gerusalemme, Cenacolo",
+    "note": "Discesa dello Spirito."
+   },
+   "pt": {
+    "place": "Jerusalém, Cenáculo",
+    "note": "Descida do Espírito."
+   },
+   "fr": {
+    "place": "Jérusalem, Cénacle",
+    "note": "Descente de l’Esprit."
+   },
+   "de": {
+    "place": "Jerusalem, Abendmahlssaal",
+    "note": "Herabkunft des Geistes."
+   },
+   "la": {
+    "place": "Hierusalem, Cenaculum",
+    "note": "Descensus Spiritus."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de Pentecostés",
+   "lead": "«Spiritus Domini replevit orbem terrarum», el canto de entrada de hoy: «el Espíritu del Señor llenó la tierra»; «Veni Sancte Spiritus», la secuencia de la misa de Pentecostés, y «Loquebantur variis linguis», de Thomas Tallis: «hablaban en diversas lenguas»."
+  },
+  "en": {
+   "title": "Music of Pentecost",
+   "lead": "“Spiritus Domini replevit orbem terrarum,” today’s entrance chant: “the Spirit of the Lord has filled the whole world”; “Veni Sancte Spiritus,” the sequence of the Pentecost Mass; and Thomas Tallis’s “Loquebantur variis linguis”: “they spoke in various tongues.”"
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Spiritus Domini",
+   "lang": "la",
+   "sub": {
+    "es": "Introito de Pentecostés",
+    "en": "Introit of Pentecost",
+    "it": "Introito di Pentecoste",
+    "pt": "Intróito de Pentecostes",
+    "fr": "Introït de la Pentecôte",
+    "de": "Introitus von Pfingsten",
+    "la": "Introitus"
+   },
+   "note": {
+    "es": "«El Espíritu del Señor llenó la tierra, aleluya»: así empieza la misa de hoy.",
+    "en": "“The Spirit of the Lord has filled the whole world, alleluia”: so today’s Mass begins.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Monjes de Santo Domingo de Silos",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=P8jDMGDA86g"
+    }
+   ]
+  },
+  {
+   "title": "Veni Sancte Spiritus",
+   "lang": "la",
+   "sub": {
+    "es": "Secuencia de Pentecostés",
+    "en": "Pentecost sequence",
+    "it": "Sequenza di Pentecoste",
+    "pt": "Sequência de Pentecostes",
+    "fr": "Séquence de Pentecôte",
+    "de": "Pfingstsequenz",
+    "la": "Sequentia"
+   },
+   "note": {
+    "es": "«Ven, Espíritu Santo, y envía desde el cielo un rayo de tu luz»: la secuencia que se canta hoy antes del Evangelio.",
+    "en": "“Come, Holy Spirit, send from heaven a ray of your light”: the sequence sung today before the Gospel.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Introibo",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=5V1q8-Cc3Eo"
+    }
+   ]
+  },
+  {
+   "title": "Loquebantur variis linguis · Tallis",
+   "lang": "la",
+   "sub": {
+    "es": "Responsorio de Pentecostés",
+    "en": "Pentecost responsory",
+    "it": "Responsorio di Pentecoste",
+    "pt": "Responsório de Pentecostes",
+    "fr": "Répons de Pentecôte",
+    "de": "Pfingstresponsorium",
+    "la": "Responsorium"
+   },
+   "note": {
+    "es": "«Los apóstoles hablaban en diversas lenguas las maravillas de Dios»: la primera lectura de hoy.",
+    "en": "“The apostles spoke in various tongues of the wonders of God”: today’s first reading.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "John Rutter y The Cambridge Singers",
+     "kind": {
+      "es": "polifonía",
+      "en": "polyphony",
+      "it": "polifonia",
+      "pt": "polifonia",
+      "fr": "polyphonie",
+      "de": "Polyphonie",
+      "la": "polyphonia"
+     },
+     "url": "https://www.youtube.com/watch?v=nXvw43uakXw"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=P8jDMGDA86g,5V1q8-Cc3Eo,nXvw43uakXw",
+   "label": {
+    "es": "Pentecostés: escucha las tres piezas seguidas",
+    "en": "Pentecost: play all three pieces",
+    "it": "Pentecoste: ascolta tutti i brani",
+    "pt": "Pentecostes: ouve todas as peças",
+    "fr": "Pentecôte : écoute les trois pièces",
+    "de": "Pfingsten: alle Stücke anhören",
+    "la": "Pentecoste: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Juan Pablo II · Dominum et vivificantem, carta encíclica sobre el Espíritu Santo, 1986 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html",
+    "lang": "es"
+   },
+   {
+    "label": "John Paul II · Dominum et vivificantem, encyclical on the Holy Spirit, 1986 (vatican.va)",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "Dominum et vivificantem",
+   "paras": [
+    "Dominum et vivificantem, «Señor y dador de vida», es la encíclica de San Juan Pablo II sobre el Espíritu Santo, firmada el 18 de mayo de 1986, en la solemnidad de Pentecostés. Su título viene del Credo.",
+    "La primera parte presenta al Espíritu que Jesús promete en la Última Cena: el Paráclito, el Espíritu de la verdad, que procede del Padre y del Hijo y es el Amor en persona dentro de Dios.",
+    "El Papa explica que la Iglesia nació el día de Pentecostés: el Espíritu bajó sobre los apóstoles reunidos con María, y desde entonces santifica a la Iglesia sin cesar.",
+    "La segunda parte comenta las palabras de Jesús: el Espíritu convencerá al mundo en lo referente al pecado, a la justicia y al juicio. El Espíritu no acusa para condenar, sino para llevarnos a la conversión y al perdón.",
+    "Recuerda que Jesús resucitado sopló sobre los apóstoles y les dijo: recibid el Espíritu Santo; a quienes perdonéis los pecados, les quedan perdonados. El perdón es don del Espíritu.",
+    "La última parte mira al año dos mil y a la Iglesia que camina en la historia, sostenida por el Espíritu, que da vida a los corazones y renueva la faz de la tierra.",
+    "El texto está gratis en la página del Vaticano. La primera parte se lee en una hora."
+   ]
+  },
+  "en": {
+   "title": "Dominum et vivificantem",
+   "paras": [
+    "Dominum et vivificantem, “the Lord and giver of life,” is Saint John Paul II’s encyclical on the Holy Spirit, signed on May 18, 1986, the solemnity of Pentecost. Its title comes from the Creed.",
+    "The first part presents the Spirit whom Jesus promises at the Last Supper: the Paraclete, the Spirit of truth, who proceeds from the Father and the Son and is Love in person within God.",
+    "The Pope explains that the Church was born on the day of Pentecost: the Spirit came down on the apostles gathered with Mary, and since then unceasingly sanctifies the Church.",
+    "The second part comments on Jesus’ words: the Spirit will convince the world concerning sin, righteousness and judgment. The Spirit does not accuse to condemn, but to lead us to conversion and forgiveness.",
+    "It recalls that the risen Jesus breathed on the apostles and said: receive the Holy Spirit; whose sins you forgive are forgiven them. Forgiveness is a gift of the Spirit.",
+    "The last part looks toward the year two thousand and to the Church journeying through history, sustained by the Spirit, who gives life to hearts and renews the face of the earth.",
+    "The text is free on the Vatican website. The first part takes an hour to read."
+   ]
+  }
+ }
+}
