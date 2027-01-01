@@ -1,0 +1,473 @@
+{
+ "date": "2027-06-10",
+ "slug": "san-landerico",
+ "kind": "saint",
+ "image": "img/2027-06-10-san-landerico.jpg",
+ "available": true,
+ "art": false,
+ "imageNote": {
+  "es": "Imagen de referencia; el dibujo de Consuelo llega pronto.",
+  "en": "Reference image; Consuelo’s drawing is coming soon.",
+  "it": "Immagine di riferimento; il disegno di Consuelo arriverà presto.",
+  "pt": "Imagem de referência; o desenho de Consuelo chega em breve.",
+  "fr": "Image de référence ; le dessin de Consuelo arrive bientôt.",
+  "de": "Referenzbild; Consuelos Zeichnung kommt bald.",
+  "la": "Imago ad exemplum; pictura Consuelonis mox veniet."
+ },
+ "era": "media",
+ "es": {
+  "name": "San Landerico, obispo de París",
+  "title": "El obispo que dio de comer a los pobres",
+  "liturgy": "Jueves de la X semana del tiempo ordinario · 2 Cor 3,15–4,1.3-6; Sal 84; Mt 5,20-26",
+  "virtue": "Misericordia",
+  "gesture": "Hoy da el primer paso para hacer las paces con alguien.",
+  "prayer": "Señor Jesús, hoy nos dices: si vuestra justicia no es mayor que la de los escribas y fariseos, no entraréis en el reino de los cielos. Yo os digo: todo el que se deja llevar por la ira contra su hermano será llevado a juicio. Por tanto, si cuando vas a presentar tu ofrenda ante el altar te acuerdas de que tu hermano tiene algo contra ti, deja allí tu ofrenda, ve primero a reconciliarte con tu hermano, y después vuelve a presentar tu ofrenda. Señor, dame un corazón que perdona y que busca la paz con todos, también con los que me han ofendido, y que no deja para mañana la reconciliación. Amén.",
+  "life": [
+   "Landerico fue obispo de París a mediados del siglo VII, en tiempos de los reyes francos de Neustria. Fue el vigésimo octavo obispo de la ciudad, y se le recuerda sobre todo por su amor a los pobres.",
+   "Según la tradición, durante una gran hambre vendió incluso los vasos sagrados y los objetos valiosos de la iglesia para comprar comida y repartirla entre los que no tenían qué comer.",
+   "Cuentan también que hizo construir junto a la catedral una casa para recibir y cuidar a los pobres y a los enfermos. Muchos ven en ella el origen del Hôtel-Dieu de París, el hospital que sigue hoy al lado de Notre-Dame.",
+   "Participó en la vida de la Iglesia de su tiempo y apoyó a los monasterios de la región. Partió a la casa del Padre hacia el año 657, y fue sepultado en París."
+  ],
+  "facts": [
+   "Fue obispo de París en el siglo VII.",
+   "Según la tradición, vendió objetos de la iglesia para alimentar a los pobres.",
+   "Cuentan que fundó la casa que dio origen al Hôtel-Dieu de París."
+  ],
+  "book": {
+   "title": "No amemos de palabra sino con obras",
+   "author": "Papa Francisco, 2017",
+   "quote": "Los pobres no son un problema, sino un recurso al cual acudir para acoger y vivir la esencia del Evangelio.",
+   "cite": "Mensaje para la I Jornada Mundial de los Pobres, 2017",
+   "note": "El mensaje con el que el papa Francisco creó la Jornada Mundial de los Pobres."
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 10 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-10"
+   },
+   {
+    "label": "Vatican News · Santos del 10 de junio: San Landerico, obispo de París",
+    "url": "https://www.vaticannews.va/es/santos/06/10.html"
+   },
+   {
+    "label": "Papa Francisco · Mensaje para la I Jornada Mundial de los Pobres, 2017: «No amemos de palabra sino con obras» (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/messages/poveri/documents/papa-francesco_20170613_messaggio-i-giornatamondiale-poveri-2017.html"
+   }
+  ],
+  "nameNote": "Landerico viene del germánico: «poderoso en su tierra»."
+ },
+ "en": {
+  "name": "Saint Landry, Bishop of Paris",
+  "title": "The bishop who fed the poor",
+  "liturgy": "Thursday of the Tenth Week in Ordinary Time · 2 Cor 3:15–4:1, 3-6; Ps 85; Mt 5:20-26",
+  "virtue": "Mercy",
+  "gesture": "Today take the first step to make peace with someone.",
+  "prayer": "Lord Jesus, today you tell us: unless your righteousness surpasses that of the scribes and Pharisees, you will not enter into the kingdom of heaven. I say to you: whoever is angry with his brother will be liable to judgment. Therefore, if you bring your gift to the altar and there recall that your brother has anything against you, leave your gift there at the altar, go first and be reconciled with your brother, and then come and offer your gift. Lord, give me a heart that forgives and seeks peace with everyone, even with those who have offended me, and that does not leave reconciliation for tomorrow. Amen.",
+  "life": [
+   "Landry was bishop of Paris in the middle of the seventh century, in the time of the Frankish kings of Neustria. He was the twenty-eighth bishop of the city, and he is remembered above all for his love of the poor.",
+   "According to tradition, during a great famine he sold even the sacred vessels and valuable objects of the church to buy food and share it among those who had nothing to eat.",
+   "It is also told that he had a house built beside the cathedral to receive and care for the poor and the sick. Many see in it the origin of the Hôtel-Dieu of Paris, the hospital that still stands today beside Notre-Dame.",
+   "He took part in the life of the Church of his time and supported the monasteries of the region. He went home to the Father around 657, and was buried in Paris."
+  ],
+  "facts": [
+   "He was bishop of Paris in the seventh century.",
+   "According to tradition, he sold church objects to feed the poor.",
+   "It is told that he founded the house that became the Hôtel-Dieu of Paris."
+  ],
+  "book": {
+   "title": "Let us love, not with words but with deeds",
+   "author": "Pope Francis, 2017",
+   "quote": "",
+   "cite": "",
+   "note": "The message with which Pope Francis created the World Day of the Poor."
+  },
+  "sources": [
+   {
+    "label": "Pope Francis · Message for the First World Day of the Poor, 2017: “Let us love, not with words but with deeds” (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/messages/poveri/documents/papa-francesco_20170613_messaggio-i-giornatamondiale-poveri-2017.html"
+   }
+  ],
+  "nameNote": "Landry comes from Germanic roots: “powerful in his land.”"
+ },
+ "it": {
+  "name": "San Landerico, vescovo di Parigi",
+  "title": "Il vescovo che sfamò i poveri",
+  "liturgy": "",
+  "virtue": "Misericordia",
+  "gesture": "Oggi fa’ il primo passo per fare pace con qualcuno.",
+  "prayer": "Signore, dammi un cuore che perdona. Amen.",
+  "life": [
+   "Vescovo di Parigi."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Non amemus verbo sed opere",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 10 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-10"
+   }
+  ],
+  "nameNote": ""
+ },
+ "pt": {
+  "name": "São Landerico, bispo de Paris",
+  "title": "O bispo que alimentou os pobres",
+  "liturgy": "",
+  "virtue": "Misericórdia",
+  "gesture": "Hoje dá o primeiro passo para fazer as pazes com alguém.",
+  "prayer": "Senhor, dá-me um coração que perdoa. Amém.",
+  "life": [
+   "Bispo de Paris."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Non amemus verbo sed opere",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 10 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-10"
+   }
+  ],
+  "nameNote": ""
+ },
+ "fr": {
+  "name": "Saint Landry, évêque de Paris",
+  "title": "L’évêque qui nourrit les pauvres",
+  "liturgy": "",
+  "virtue": "Miséricorde",
+  "gesture": "Aujourd’hui, fais le premier pas pour te réconcilier avec quelqu’un.",
+  "prayer": "Seigneur, donne-moi un cœur qui pardonne. Amen.",
+  "life": [
+   "Évêque de Paris."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Non amemus verbo sed opere",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 10 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-10"
+   }
+  ],
+  "nameNote": ""
+ },
+ "de": {
+  "name": "Heiliger Landerich, Bischof von Paris",
+  "title": "Der Bischof, der die Armen speiste",
+  "liturgy": "",
+  "virtue": "Barmherzigkeit",
+  "gesture": "Mach heute den ersten Schritt zur Versöhnung.",
+  "prayer": "Herr, schenke mir ein Herz, das vergibt. Amen.",
+  "life": [
+   "Bischof von Paris."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Non amemus verbo sed opere",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 10 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-10"
+   }
+  ],
+  "nameNote": ""
+ },
+ "la": {
+  "name": "Sanctus Landericus, episcopus Parisiensis",
+  "title": "Episcopus pauperum",
+  "liturgy": "",
+  "virtue": "Misericordia",
+  "gesture": "Hodie primus ad reconciliationem accede.",
+  "prayer": "Domine, da mihi cor quod ignoscit. Amen.",
+  "life": [
+   "Episcopus Parisiensis."
+  ],
+  "facts": [],
+  "book": {
+   "title": "Non amemus verbo sed opere",
+   "author": "Franciscus",
+   "quote": "",
+   "cite": "",
+   "note": ""
+  },
+  "sources": [
+   {
+    "label": "EWTN · Lecturas del 10 de junio de 2027",
+    "url": "https://www.ewtn.com/es/catolicismo/lecturas/2027-06-10"
+   }
+  ],
+  "nameNote": ""
+ },
+ "names": {
+  "la": "Landericus",
+  "es": "Landerico",
+  "it": "Landerico",
+  "pt": "Landerico",
+  "fr": "Landry",
+  "en": "Landry",
+  "de": "Landerich",
+  "pl": "Landeryk",
+  "tl": "Landerico",
+  "sw": "Landeriko"
+ },
+ "feast": {
+  "es": "10 de junio",
+  "en": "June 10",
+  "it": "10 giugno",
+  "pt": "10 de junho",
+  "fr": "10 juin",
+  "de": "10. Juni",
+  "la": "IV Idus Iunias"
+ },
+ "places": [
+  {
+   "lat": 48.8545,
+   "lon": 2.3488,
+   "year": "651",
+   "es": {
+    "place": "París, junto a Notre-Dame",
+    "note": "La casa para los pobres y enfermos, origen del Hôtel-Dieu."
+   },
+   "en": {
+    "place": "Paris, beside Notre-Dame",
+    "note": "The house for the poor and sick, origin of the Hôtel-Dieu."
+   },
+   "it": {
+    "place": "Parigi, accanto a Notre-Dame",
+    "note": "L’Hôtel-Dieu."
+   },
+   "pt": {
+    "place": "Paris, junto a Notre-Dame",
+    "note": "O Hôtel-Dieu."
+   },
+   "fr": {
+    "place": "Paris, près de Notre-Dame",
+    "note": "L’Hôtel-Dieu."
+   },
+   "de": {
+    "place": "Paris, bei Notre-Dame",
+    "note": "Das Hôtel-Dieu."
+   },
+   "la": {
+    "place": "Lutetia Parisiorum",
+    "note": "Domus Dei."
+   }
+  }
+ ],
+ "hymnsIntro": {
+  "es": {
+   "title": "La música de San Landerico",
+   "lead": "«Ubi caritas», «donde hay caridad y amor, allí está Dios»; «Caritas abundat», de Santa Hildegarda, «la caridad abunda en todo», y el «Panis angelicus» de César Franck, que canta al pan del cielo dado al pobre y al humilde."
+  },
+  "en": {
+   "title": "Music for Saint Landry",
+   "lead": "“Ubi caritas,” “where charity and love are, God is there”; Saint Hildegard’s “Caritas abundat,” “charity abounds in all things”; and César Franck’s “Panis angelicus,” which sings of the bread of heaven given to the poor and humble."
+  },
+  "it": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "pt": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "fr": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "de": {
+   "title": "Musica",
+   "lead": ""
+  },
+  "la": {
+   "title": "Musica",
+   "lead": ""
+  }
+ },
+ "hymns": [
+  {
+   "title": "Ubi caritas",
+   "lang": "la",
+   "sub": {
+    "es": "Canto gregoriano",
+    "en": "Gregorian chant",
+    "it": "Canto gregoriano",
+    "pt": "Canto gregoriano",
+    "fr": "Chant grégorien",
+    "de": "Gregorianischer Choral",
+    "la": "Cantus Gregorianus"
+   },
+   "note": {
+    "es": "«Donde hay caridad y amor, allí está Dios»: que cesen las peleas y las discordias.",
+    "en": "“Where charity and love are, God is there”: let quarrels and strife cease.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Chants of a Lifetime",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=Gf71iuLYfXw"
+    }
+   ]
+  },
+  {
+   "title": "Caritas abundat · Hildegarda",
+   "lang": "la",
+   "sub": {
+    "es": "Antífona",
+    "en": "Antiphon",
+    "it": "Antifona",
+    "pt": "Antífona",
+    "fr": "Antienne",
+    "de": "Antiphon",
+    "la": "Antiphona"
+   },
+   "note": {
+    "es": "«La caridad abunda en todo»: Santa Hildegarda de Bingen canta el amor que todo lo llena.",
+    "en": "“Charity abounds in all things”: Saint Hildegard of Bingen sings of the love that fills all.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Maris Stella",
+     "kind": {
+      "es": "canto gregoriano",
+      "en": "Gregorian chant",
+      "it": "canto gregoriano",
+      "pt": "canto gregoriano",
+      "fr": "chant grégorien",
+      "de": "Gregorianischer Choral",
+      "la": "cantus Gregorianus"
+     },
+     "url": "https://www.youtube.com/watch?v=J8y58FD4wWY"
+    }
+   ]
+  },
+  {
+   "title": "Panis angelicus · Franck",
+   "lang": "la",
+   "sub": {
+    "es": "Himno eucarístico",
+    "en": "Eucharistic hymn",
+    "it": "Inno eucaristico",
+    "pt": "Hino eucarístico",
+    "fr": "Hymne eucharistique",
+    "de": "Eucharistischer Hymnus",
+    "la": "Hymnus"
+   },
+   "note": {
+    "es": "«El pan de los ángeles se hace pan de los hombres», para el pobre, el siervo y el humilde.",
+    "en": "“The bread of angels becomes the bread of men,” for the poor, the servant and the humble.",
+    "it": "",
+    "pt": "",
+    "fr": "",
+    "de": "",
+    "la": ""
+   },
+   "listen": [
+    {
+     "by": "Luciano Pavarotti",
+     "kind": {
+      "es": "voz",
+      "en": "voice",
+      "it": "voce",
+      "pt": "voz",
+      "fr": "voix",
+      "de": "Stimme",
+      "la": "vox"
+     },
+     "url": "https://www.youtube.com/watch?v=Ss_4E90f-iM"
+    }
+   ]
+  }
+ ],
+ "extraPlaylists": [
+  {
+   "url": "https://www.youtube.com/watch_videos?video_ids=Gf71iuLYfXw,J8y58FD4wWY,Ss_4E90f-iM",
+   "label": {
+    "es": "San Landerico: escucha las tres piezas seguidas",
+    "en": "Saint Landry: play all three pieces",
+    "it": "San Landerico: ascolta tutti i brani",
+    "pt": "São Landerico: ouve todas as peças",
+    "fr": "Saint Landry : écoute les trois pièces",
+    "de": "Hl. Landerich: alle Stücke anhören",
+    "la": "S. Landericus: omnia audi"
+   }
+  }
+ ],
+ "bookDeep": {
+  "links": [
+   {
+    "label": "Papa Francisco · Mensaje para la I Jornada Mundial de los Pobres, 2017: «No amemos de palabra sino con obras» (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/es/messages/poveri/documents/papa-francesco_20170613_messaggio-i-giornatamondiale-poveri-2017.html",
+    "lang": "es"
+   },
+   {
+    "label": "Pope Francis · Message for the First World Day of the Poor, 2017: “Let us love, not with words but with deeds” (vatican.va)",
+    "url": "https://www.vatican.va/content/francesco/en/messages/poveri/documents/papa-francesco_20170613_messaggio-i-giornatamondiale-poveri-2017.html",
+    "lang": "en"
+   }
+  ],
+  "es": {
+   "title": "No amemos de palabra sino con obras",
+   "paras": [
+    "El 13 de junio de 2017, fiesta de San Antonio de Padua, el papa Francisco publicó el mensaje para la primera Jornada Mundial de los Pobres, que desde entonces se celebra cada año en noviembre.",
+    "El título viene de la primera carta de San Juan: hijos míos, no amemos de palabra y de boca, sino de verdad y con obras.",
+    "Recuerda que Dios nos amó primero, y que las primeras comunidades cristianas pusieron a los pobres en el centro: compartían sus bienes y elegían diáconos para servirlos.",
+    "Presenta a muchos santos que sirvieron a los pobres, y sobre todo a San Francisco de Asís, que pasó de mirar de lejos a los leprosos a abrazarlos.",
+    "Distingue la pobreza que Jesús bendice, la del corazón humilde, de la pobreza que es fruto de la injusticia, y enumera sus muchos rostros hoy. Dice que los pobres no son un problema, sino un recurso para vivir el Evangelio.",
+    "Termina invitando a cada comunidad a encontrarse con los pobres, a compartir con ellos la mesa y la oración, y recuerda que el Padrenuestro es la oración de los pobres.",
+    "El texto está gratis en la página del Vaticano y se lee en diez minutos."
+   ]
+  },
+  "en": {
+   "title": "Let us love, not with words but with deeds",
+   "paras": [
+    "On June 13, 2017, the feast of Saint Anthony of Padua, Pope Francis published the message for the first World Day of the Poor, which has been celebrated every year in November since then.",
+    "The title comes from the first letter of Saint John: little children, let us love, not in word or speech, but in truth and action.",
+    "He recalls that God loved us first, and that the first Christian communities put the poor at the center: they shared their goods and chose deacons to serve them.",
+    "He presents many saints who served the poor, and above all Saint Francis of Assisi, who went from looking at lepers from afar to embracing them.",
+    "He distinguishes the poverty Jesus blesses, that of the humble heart, from the poverty that is the fruit of injustice, and lists its many faces today. He says the poor are not a problem but a resource for living the Gospel.",
+    "He ends by inviting every community to meet the poor, to share with them the table and prayer, and recalls that the Our Father is the prayer of the poor.",
+    "The text is free on the Vatican website and takes ten minutes to read."
+   ]
+  }
+ }
+}
